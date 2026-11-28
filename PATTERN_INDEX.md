@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-379 patterns in 392 entries, frontier **P451**. The P-sequence is shared with
+380 patterns in 393 entries, frontier **P452**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -440,5 +440,6 @@ BEFORE changing it.
 - **P449** - align anchors were tuned by hand, one dry run at a time
 - **P450** - review sheets and previews were rebuilt by hand every set
 - **P451** - narrate-reel learned the dev server was down only from a failed call
+- **P452** - a clip used twice in a plan could not be a cover
 
-<!-- pattern-index-stamp entries=392 patterns=379 frontier=451 sha1=791514bf470e1ff75b4922071add6d668e34d96e -->
+<!-- pattern-index-stamp entries=393 patterns=380 frontier=452 sha1=e31ad46c82e5c4f3b7e50bb53eeb305b969b925e -->

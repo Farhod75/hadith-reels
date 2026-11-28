@@ -17370,3 +17370,26 @@ with the command.
 **Status:** FIXED
 
 ---
+## PATTERN 452: a clip used twice in a plan could not be a cover
+
+**Date:** 2026-11-28  **Repo:** hadith-reels  **Severity:** friction
+
+**What happened.** #3435 shows the garden before and after the embers ("Paradise is true ... the Fire
+is true ... Allah will admit him into Paradise"), so `b3435-garden-s.mp4` is twice in the plan.
+`make-covers.py --scene ru=garden` counted two matches and refused.
+
+**Fix.** `pick_scenes()` counts distinct clip names. The "two languages on one scene" guard is
+unchanged.
+
+**Also from this set (no code):** the first #3435 render put the embers under the matn's last clause
+- "Allah will admit him into Paradise" - because one clip ran from "the Fire is true" to the moral.
+The operator caught it on TJ. P449's suggestion fits lengths, not meaning: read each slot against
+the subtitles before rendering.
+
+**Tests.** scripts/lib/test_make_covers.py.
+
+**Tripwire:** `--scene ... matches 2 clips` naming the same file twice.
+
+**Status:** FIXED
+
+---

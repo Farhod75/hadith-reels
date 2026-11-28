@@ -66,7 +66,7 @@ def pick_scenes(clips, langs, overrides=None):
             idx = 1
         out[lang] = clips[min(idx, n - 1)]
     for lang, key in overrides.items():
-        hits = [c for c in clips if key in c]
+        hits = list(dict.fromkeys(c for c in clips if key in c))   # P452: a clip used twice in the plan is one scene
         if len(hits) != 1:
             raise ValueError('--scene %s=%s matches %d clips: %s' % (lang, key, len(hits), hits))
         out[lang] = hits[0]

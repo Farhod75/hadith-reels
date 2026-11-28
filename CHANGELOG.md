@@ -1,3 +1,15 @@
+## [2026-11-28a] - P452: make-covers counts a repeated clip once
+
+### Fixed
+
+- **scripts/make-covers.py:** `--scene` matches distinct clip names, so a clip used twice in a plan can be a cover (#3435 garden).
+
+### Docs
+
+- fix_patterns.md P452 (with the #3435 embers-under-Paradise slip, caught by the operator), PATTERN_INDEX.md; test in scripts/lib/test_make_covers.py.
+
+---
+
 ## [2026-11-27i] - Library: Bukhari #3435 (Tawheed 3) approved, promoted and aligned with HadeethEnc
 
 ### Changed (hadith_library, operator approved)

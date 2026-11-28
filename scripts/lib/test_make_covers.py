@@ -88,3 +88,13 @@ def test_the_cover_goes_beside_its_reel():
     leg = os.path.join('out', 'work', 'adults', 'muslim-223', 'uz')
     assert mc.cover_dest('223', 'uz', {'uz': leg}) == os.path.join(leg, 'cover-223-uz.jpg')
     assert mc.cover_dest('223', 'tj', {}) == os.path.join(mc.OUT, 'cover-223-tj.jpg')
+
+
+def test_a_clip_used_twice_in_the_plan_is_one_scene():
+    # P452: #3435 shows b3435-garden before and after the embers; --scene uz=garden refused it
+    import importlib.util, os
+    spec = importlib.util.spec_from_file_location('mc', os.path.join(os.path.dirname(__file__), '..', 'make-covers.py'))
+    mc = importlib.util.module_from_spec(spec); spec.loader.exec_module(mc)
+    clips = ['b-dawn-s.mp4', 'b-ink-s.mp4', 'b-garden-s.mp4', 'b-embers-s.mp4', 'b-garden-s.mp4', 'b-today-s.mp4']
+    out = mc.pick_scenes(clips, ['en', 'ru'], {'en': 'dawn', 'ru': 'garden'})
+    assert out['ru'] == 'b-garden-s.mp4'
