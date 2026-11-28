@@ -63,6 +63,9 @@ COMPOSER = ('https://business.facebook.com/latest/reels_composer'
 META_UP = '''async (page) => {
   const V=%s;
   await page.goto(%s); await page.waitForTimeout(6000);
+  // P453: a dropped Meta session lands on login/checkpoint - stop before the file chooser waits 30 s
+  if (/login|checkpoint/i.test(page.url()) || !(await page.getByText(/Добавить видео|Загрузить видео/).count()))
+    return {stop: 'Meta: logged out or checkpoint - log in in this browser, then run this file again', url: page.url()};
   const [fc] = await Promise.all([page.waitForEvent('filechooser', {timeout:30000}),
     page.getByText(/Добавить видео|Загрузить видео/).first().click()]);
   await fc.setFiles(V);

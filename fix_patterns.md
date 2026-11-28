@@ -17393,3 +17393,25 @@ the subtitles before rendering.
 **Status:** FIXED
 
 ---
+## PATTERN 453: a dropped Meta session showed up only as a 30 s file-chooser timeout
+
+**Date:** 2026-11-28  **Repo:** hadith-reels  **Severity:** friction
+
+**What happened.** During #3435 Meta logged the Playwright browser out. The profile is persistent
+(`--user-data-dir ...\mcp-chrome-c52a602`) and the Facebook cookies `c_user`/`xs` run to 2027-11-28, so
+nothing local deleted the session: Meta ended it on its side. A likely trigger is the browser changing
+under it - the MCP was launched as `@playwright/mcp@latest`, so an update can swap the browser build.
+
+**Fix.** `metaup<N>-<l>.js` checks the composer right after `goto`: a login/checkpoint URL or no
+"add video" button returns `{stop: 'Meta: logged out or checkpoint ...'}` before the file chooser is
+awaited. Outside the repo: `claude_desktop_config.json` now pins `@playwright/mcp@0.0.86` (backup
+`claude_desktop_config.json.bak-2026-11-28`); takes effect after the Claude app restarts. Upgrade on
+purpose, not on every launch.
+
+**Tests.** scripts/lib/test_publish_js.py.
+
+**Tripwire:** `metaup` returning `stop: Meta: logged out`, or a `filechooser` timeout on the composer.
+
+**Status:** FIXED
+
+---

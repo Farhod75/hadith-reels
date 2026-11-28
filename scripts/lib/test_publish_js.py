@@ -68,3 +68,9 @@ def test_meta_share_refuses_without_a_cover_and_checks_the_audience():
 def test_meta_upload_and_cover_point_at_the_given_files():
     assert json.dumps("U/adults-en-x-reel.mp4") in pj.meta_up_js("U/adults-en-x-reel.mp4")
     assert json.dumps("U/cover-1-en.jpg") in pj.meta_cover_js("U/cover-1-en.jpg")
+
+
+def test_meta_up_stops_before_the_chooser_when_logged_out():
+    js = pj.meta_up_js("V.mp4")
+    assert "logged out or checkpoint" in js
+    assert js.index("/login|checkpoint/i") < js.index("waitForEvent('filechooser'")

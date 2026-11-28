@@ -1,3 +1,15 @@
+## [2026-11-28b] - P453: metaup stops when Meta has logged the browser out
+
+### Fixed
+
+- **scripts/publish-js.py:** `metaup<N>-<l>.js` returns `stop` on a login/checkpoint page instead of timing out on the file chooser.
+
+### Docs
+
+- fix_patterns.md P453 (Playwright MCP pinned to 0.0.86 in the desktop config, outside the repo), PATTERN_INDEX.md; test in scripts/lib/test_publish_js.py.
+
+---
+
 ## [2026-11-28a] - P452: make-covers counts a repeated clip once
 
 ### Fixed
