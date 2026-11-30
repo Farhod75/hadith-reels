@@ -1,3 +1,12 @@
+## [2026-11-30a] - P454: real reference before any still of a real place or object
+
+### Docs
+
+- **CLAUDE.md** flow step 4: look at real photos/specs before prompting a landmark or period object, review picks zoomed in against them (left/right pairs, era forms, scale), keep unrelated props apart.
+- fix_patterns.md P454 (#15: Masjid an-Nabawi umbrellas, same-foot and modern sandals, miswak with obdasta), PATTERN_INDEX.md.
+
+---
+
 ## [2026-11-28b] - P453: metaup stops when Meta has logged the browser out
 
 ### Fixed

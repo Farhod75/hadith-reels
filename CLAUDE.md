@@ -879,7 +879,17 @@ and reading the four languages side by side against the Arabic (Workflow I, 3a).
    -Prompt "<what to change AND what to keep>"` (FLUX Kontext, P402/P412).
    Review the stills (MODE B, era, and for prayer/dua scenes the PRAYER
    DIRECTION rule - never facing the sun or a door, P340) AND the action
-   itself - where water comes from and lands, what a gesture means (P343),
+   itself - where water comes from and lands, what a gesture means (P343).
+   **P454 - REAL REFERENCE FIRST (operator, said more than once).** Before writing a still
+   prompt for any real place, building or object - a landmark (al-Masjid an-Nabawi, its
+   courtyard umbrellas), a period object (sandals, a miswak, a vessel) - look at real photos and
+   specs of it on the internet and write the prompt from them: shape, scale, material, how it is
+   used. A description from memory is not a reference. Then review every pick ZOOMED IN against
+   that reference: paired things are a true left + right pair (mirror images); 7th-century scenes
+   carry no modern forms (no slides, no wide-band flip-flops); no toes or feet inside footwear; a
+   landmark keeps its distinctive features at their real scale. Do not combine unrelated props in
+   one frame (the operator took the obdasta out of the miswak frame). Show him only picks that
+   passed this check, and say which reference each was checked against,
    then
    `.\scripts\generate-scene.ps1 -Name "<prefix><number>-<scene>" -Image "out\refs\<pick>.jpg" -Duration 10 -Prompt "<MOTION only>"`
 5. **Moving the clips is no longer required (P217).** `generate-scene.ps1`

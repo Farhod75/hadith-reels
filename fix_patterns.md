@@ -17415,3 +17415,32 @@ purpose, not on every launch.
 **Status:** FIXED
 
 ---
+## PATTERN 454: stills prompted from memory, not from a real reference - the operator caught it twice
+
+**Date:** 2026-11-30  **Repo:** hadith-reels  **Severity:** content (visible in a published reel if missed)
+
+**What happened.** Set #15 (Bukhari, love of the Prophet). The operator asked for the obdasta, the sandals
+and the other props to be checked against real references on the internet. The research was done in
+text only and the prompts were written from it:
+- **al-Masjid an-Nabawi umbrellas.** First "patio umbrellas on stands", then small square tents on short
+  columns. The real ones (SL Rasch, 2010) are 250 umbrellas, each a 25.5 x 25.5 m PTFE membrane opened on a
+  single ~20 m stone-clad column, funnel-shaped, overlapping into one roof, blue oriental motifs on the
+  underside. The operator: "the umbrellas do not look alike - take a reference picture from the internet".
+- **Sandals.** The adult pair on the doorstep was two sandals of the same foot, and the mosque-entrance
+  rows were modern slide sandals. The operator: "again the sandals are wrong, look at the big sandals".
+- **Miswak + obdasta** were put in one frame; he wanted them apart (obdasta removed).
+- Mount Uhud first came out flat-topped (a mesa), then over-sharp spires.
+
+**Fix.** CLAUDE.md flow step 4 now carries the P454 rule: look at real photos/specs before prompting any
+real place or object, write the prompt from them, review each pick zoomed in against the reference (true
+left/right pairs, era forms, no body parts in footwear, landmark features at real scale), keep unrelated
+props apart, and tell the operator which reference each pick was checked against. The #15 prompts were
+rewritten from the specs (umbrella size, column height, funnel membrane, blue underside; sandal sole,
+toe thong, instep strap, mirror pairs) and regenerated.
+
+**Tripwire:** a still of a named landmark or a period object whose prompt cites no reference; any pair of
+footwear, gloves or doors in a frame - check left/right before showing it.
+
+**Status:** FIXED (rule); applied on #15
+
+---
