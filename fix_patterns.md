@@ -17449,3 +17449,26 @@ footwear, gloves or doors in a frame - check left/right before showing it.
 **Status:** FIXED (rule); applied on #15
 
 ---
+## PATTERN 455: one align for four languages put the scenes on the wrong words in UZ
+
+**Date:** 2026-11-30  **Repo:** hadith-reels  **Severity:** content (scene says something the words do not)
+
+**What happened.** #15 (Bukhari, love of the Prophet). The plan's single align (matn:0.45 / matn:0.8) is a
+FRACTION of the matn. EN/RU/TJ say "none of you believes until I am dearer ... than his father, his child
+and all people"; UZ says "father, child and all people" FIRST and "more beloved ... will not believe" last.
+The dry run would have put the "all people" scene (mosque entrance, rows of sandals) on UZ "will not
+believe" and the father/child scene after "otasidan". RU also put "his child" on the mosque scene. Caught
+by reading each language's word timings (scribe json) against the slots - the P452 lesson from #3435.
+
+**Fix.** `render-set.py`: `langs.<lang>.align` overrides the plan's align for that language (same length,
+same checks). #15's anchors were set from the scribe word starts: door on "father", masjid on "all", and in
+the moral miswak on "it shows in obeying", today on "Today", per language.
+
+**Tests.** scripts/lib/test_render_set.py (test_a_language_can_carry_its_own_align).
+
+**Tripwire:** a matn whose word order differs between languages; check every language's slots against its
+own word timings before --render.
+
+**Status:** FIXED
+
+---

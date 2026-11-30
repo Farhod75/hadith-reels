@@ -270,3 +270,12 @@ def test_the_matn_moral_boundary_moves_when_the_kinds_cannot_fit(monkeypatch):
     sug, _ = rs.suggest_align(plan, {}, [], 1.0)
     assert calls[0] == plan
     assert sug == ['start', 'matn:0.2', 'matn:0.5', 'moral', 'moral']
+
+
+def test_a_language_can_carry_its_own_align():
+    """P455: UZ says 'father, child and all people' before 'more beloved ... will not believe'."""
+    src = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'render-set.py'), encoding='utf-8').read()
+    assert "lalign = cfg.get('align') or align" in src
+    a = rs.aligned_durations(['start', 'matn:0.31', 'matn:0.52', 'moral'], 19.1, 21.2, 7.92, 40.9, 0.6)
+    b = rs.aligned_durations(['start', 'matn:0.57', 'matn:0.85', 'moral'], 19.1, 21.2, 7.92, 40.9, 0.6)
+    assert a[0] < b[0] and len(a) == len(b) == 4

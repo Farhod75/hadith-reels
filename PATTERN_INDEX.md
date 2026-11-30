@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-382 patterns in 395 entries, frontier **P454**. The P-sequence is shared with
+383 patterns in 396 entries, frontier **P455**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -443,5 +443,6 @@ BEFORE changing it.
 - **P452** - a clip used twice in a plan could not be a cover
 - **P453** - a dropped Meta session showed up only as a 30 s file-chooser timeout
 - **P454** - stills prompted from memory, not from a real reference - the operator caught it twice
+- **P455** - one align for four languages put the scenes on the wrong words in UZ
 
-<!-- pattern-index-stamp entries=395 patterns=382 frontier=454 sha1=cad03455b01904d8cfb84b738057d0ffa85d185d -->
+<!-- pattern-index-stamp entries=396 patterns=383 frontier=455 sha1=587de7f9bf981f4c2853c9243c3ec8e4b64647df -->

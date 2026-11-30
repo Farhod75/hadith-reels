@@ -1,3 +1,15 @@
+## [2026-11-30b] - P455: per-language align in render plans
+
+### Fixed
+
+- **scripts/render-set.py:** `langs.<lang>.align` overrides the plan's `align` for one language - UZ word order put #15's scenes on the wrong words.
+
+### Docs
+
+- fix_patterns.md P455, PATTERN_INDEX.md; test in scripts/lib/test_render_set.py.
+
+---
+
 ## [2026-11-30a] - P454: real reference before any still of a real place or object
 
 ### Docs

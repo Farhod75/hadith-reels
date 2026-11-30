@@ -419,7 +419,12 @@ def main(argv=None):
         cfg = plan['langs'][lang]
         nar, src = narration_seconds(ff, slug, lang)
         durations = None
-        if align:
+        # P455: a language whose word order differs (UZ puts 'father ... all people' before the verb)
+        # carries its own anchors in langs.<lang>.align; the others use the plan's align
+        lalign = cfg.get('align') or align
+        if lalign and len(lalign) != len(std):
+            raise SystemExit('FAILED: %s "align" has %d anchors for %d scenes (P455)' % (lang, len(lalign), len(std)))
+        if lalign:
             w = os.path.join(REPO, 'out', 'work', 'adults', slug, lang)
             story = mg.duration(ff, os.path.join(w, 'adults-%s-%s-story.mp3' % (lang, slug)))
             moral = mg.duration(ff, os.path.join(w, 'adults-%s-%s-moral.mp3' % (lang, slug)))
@@ -432,7 +437,7 @@ def main(argv=None):
                 m0, how = round(story * lead_in_fraction(draft_s_block(slug, lang), lang), 3), 'letter share'
             try:
                 lang_data[lang] = (story, moral, m0, nar)
-                durations = aligned_durations(align, story, moral, m0, nar, tail_pad)
+                durations = aligned_durations(lalign, story, moral, m0, nar, tail_pad)
             except ValueError as e:
                 print('  %s  STOP (P386 align): %s' % (lang, e)); bad += 1; align_stop = True; continue
             fits = lambda clips: all(d <= s for d, (_, s) in zip(durations, clips))
@@ -441,7 +446,7 @@ def main(argv=None):
             elif slow and len(slow) == len(std) and fits(slow):
                 which, scenes = 'scenes_slow', [n for n, _ in slow]
             else:
-                over = ['%s (%s) needs %.2fs, clip is %.2fs' % (n, a, d, c) for (n, c), a, d in zip(std, align, durations) if d > c]
+                over = ['%s (%s) needs %.2fs, clip is %.2fs' % (n, a, d, c) for (n, c), a, d in zip(std, lalign, durations) if d > c]
                 print('  %s  STOP (P386 align): %s - add a clip for that part or move an anchor'
                       % (lang, '; '.join(over))); bad += 1; align_stop = True; continue
             need = max(durations)
