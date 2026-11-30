@@ -17438,6 +17438,11 @@ props apart, and tell the operator which reference each pick was checked against
 rewritten from the specs (umbrella size, column height, funnel membrane, blue underside; sandal sole,
 toe thong, instep strap, mirror pairs) and regenerated.
 
+**Also (same day).** The re-prompted door still came back with a stitched welt, heel straps and small
+fasteners - modern shop sandals. It was fixed with a Kontext edit (b15-door3) and one more Kling run.
+The operator: this is all done while writing the prompt. Rule extended: every era detail (construction,
+what must be absent, left/right pairs) is written into the FIRST prompt, not repaired afterwards.
+
 **Tripwire:** a still of a named landmark or a period object whose prompt cites no reference; any pair of
 footwear, gloves or doors in a frame - check left/right before showing it.
 

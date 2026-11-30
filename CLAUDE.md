@@ -888,7 +888,10 @@ and reading the four languages side by side against the Arabic (Workflow I, 3a).
    that reference: paired things are a true left + right pair (mirror images); 7th-century scenes
    carry no modern forms (no slides, no wide-band flip-flops); no toes or feet inside footwear; a
    landmark keeps its distinctive features at their real scale. Do not combine unrelated props in
-   one frame (the operator took the obdasta out of the miswak frame). Show him only picks that
+   one frame (the operator took the obdasta out of the miswak frame). Every era detail goes INTO
+   THE PROMPT up front - construction (hand-cut sole, no stitched welt), what is absent (no buckles,
+   no metal, no heel straps), true left/right pairs - not fixed afterwards with an edit (the
+   operator, #15: "this is all done while writing the prompt"). Show him only picks that
    passed this check, and say which reference each was checked against,
    then
    `.\scripts\generate-scene.ps1 -Name "<prefix><number>-<scene>" -Image "out\refs\<pick>.jpg" -Duration 10 -Prompt "<MOTION only>"`

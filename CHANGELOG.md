@@ -4,6 +4,7 @@
 
 - **CLAUDE.md** flow step 4: look at real photos/specs before prompting a landmark or period object, review picks zoomed in against them (left/right pairs, era forms, scale), keep unrelated props apart.
 - fix_patterns.md P454 (#15: Masjid an-Nabawi umbrellas, same-foot and modern sandals, miswak with obdasta), PATTERN_INDEX.md.
+- P454 extended: era details (construction, absent hardware, left/right pairs) go into the first prompt, not into a later edit.
 
 ---
 
