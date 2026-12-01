@@ -1,0 +1,132 @@
+{
+  "schema": 2,
+  "slug": "muslim-2691",
+  "library_id": "3dc5a3a5-1490-44b6-b402-6856bd43fb1a",
+  "collection": "Sahih Muslim",
+  "hadith_number": "2691",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "65905",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-01",
+      "references_ar": "صحيح البخاري (4/ 126) (3293).\nصحيح مسلم (4/ 2071) (2691).\nإرشاد الساري لشرح صحيح البخاري (5/ 300).\nالبحر المحيط الثجاج في شرح صحيح الإمام مسلم بن الحجاج (42/ 136).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/65905",
+          "raw": "raw/hadeethenc-65905-ar.json",
+          "raw_sha256": "739108d58c7dde3c66e1a3512ac606ec07efcda94f11076f01918831f90d56ea",
+          "title": "من قال: لا إله إلا الله، وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، في يوم مائة مرة",
+          "hadeeth": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: «مَنْ قَالَ: لاَ إِلَهَ إِلَّا اللَّهُ، وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ المُلْكُ وَلَهُ الحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، كَانَتْ لَهُ عَدْلَ عَشْرِ رِقَابٍ، وَكُتِبَتْ لَهُ مِائَةُ حَسَنَةٍ، وَمُحِيَتْ عَنْهُ مِائَةُ سَيِّئَةٍ، وَكَانَتْ لَهُ حِرْزًا مِنَ الشَّيْطَانِ يَوْمَهُ ذَلِكَ حَتَّى يُمْسِيَ، وَلَمْ يَأْتِ أَحَدٌ بِأَفْضَلَ مِمَّا جَاءَ بِهِ إِلَّا أَحَدٌ عَمِلَ أَكْثَرَ مِنْ ذَلِكَ».",
+          "explanation": "أخبرَ النبيُّ صلى الله عليه وسلم أنّ من قال: \n\n(لا إله) ولا معبود بحق (إلا الله، وحده لا شريك له) في ألوهيته وربوبيته وأسمائه وصفاته، (له الملك) والتصرّف والتدبير كله، (وله الحمد) على جميع ما يَخلقه ويُقدِّره، (وهو على كل شيء قدير) بلا مُمانِع ولا مُدافِع، وما لم يشأ لم يكن. \n\nفمن قال هذا الذكر في يوم وكَرَّره مائة مرة، كُتب له من الأجر عند الله كمن أَعْتق عشر رقاب من الرَّقِيق، وكُتبت له بهن مائة حسنة ودرجة في الجنة، ومُحِيَتْ عنه وَوُضِعتْ مائةُ سيئة، وكانت له حِرزًا وحفظًا ومَنَعَةً وحِصْنًا من الشيطان وإغوائه وتسلُّطه يومه ذلك حتى يدخل المساء بغروب الشمس، ولم يأتِ أحد يوم القيامة بأفضل مما جاء به إلا أحدٌ عَمِل أكثرَ من ذلك وزاد عليه.",
+          "lessons": [
+            "فضل كلمة التوحيد وعِظَم أجرها.",
+            "سعة فضل الله سبحانه وتعالى على عباده حيث شرع لهم الذكر المَيْسور لكل أحد، ورتَّب عليه الثواب الجزيل.",
+            "لو قال هذا التهليل أكثر من مائة مرة في اليوم، كان له هذا الأجر المذكور في الحديث على المائة، ويكون له ثواب آخر على الزيادة، وليس هذا من الحدود التي نُهِيَ عن اعتدائها، ومجاوزة أعدادها، وأن زيادتها لا فضل فيها أو تبطلها.",
+            "قال النووي: ظاهر إطلاق الحديث أنه يحصل هذا الأجر المذكور في هذا الحديث من قال هذا التهليل مائة مرة في يومه، سواء قاله متوالية أو متفرقة في مجالس، أو بعضها أول النهار وبعضها آخره، لكن الأفضل أن يأتي بها متوالية في أول النهار، ليكون حرزًا له في جميع نهاره."
+          ],
+          "word_meanings": [],
+          "attribution": "متفق عليه",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/65905",
+          "raw": "raw/hadeethenc-65905-en.json",
+          "raw_sha256": "ffebb9f910e311be926c4e59f31c74409242745fbd930a537756819b7c781373",
+          "title": "Whoever says a hundred times in a day: \"La ilāha illallāhu wahdahu la sharīka lah, lahu al-mulku wa lahu al-hamdu wa huwa ‘ala kulli shay’in qadīr\" (There is no god but Allah. He is One, and He has no partner with Him; to Him belong the sovereignty and praise, and He is competent over all things)",
+          "hadeeth": "Abu Hurayrah (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Whoever says a hundred times in a day: \"La ilāha illallāhu wahdahu la sharīka lah, lahu al-mulku wa lahu al-hamdu wa huwa ‘ala kulli shay’in qadīr\" (There is no god but Allah. He is One, and He has no partner with Him; to Him belong the sovereignty and praise, and He is competent over all things); he will have a reward equivalent to that of emancipating ten slaves; a hundred good deeds will be added to his record; a hundred of his sins will be erased; and he will be shielded against the devil on that day till the evening; and no one will exceed him in doing good deeds except someone who says more than that.\"",
+          "explanation": "The Prophet (may Allah's peace and blessings be upon him) informed that whoever says: (There is no god) or true deity (but Allah. He is One, and He has no partner with Him) in His divinity, lordship, names, and attributes, (to Him belong sovereignty), control, and management, (and praise) for everything He creates and decrees, (and He is competent over all things) with no one to resist or oppose Him; and whatever He does not will, cannot be. Whoever recites this Dhikr (remembrance) in a day and repeats it one hundred times will receive a reward equivalent to that of freeing ten slaves; a hundred good deeds and ranks will be recorded for him in Paradise; a hundred sins will be erased from his record; it will serve as a shield, protection, and fortress from the devil and his misguidance for the entire day until evening (sunset); no one will come on the Day of Judgment with something better than what he brought, except someone who did more than this and exceeded it.",
+          "lessons": [
+            "The virtue of the word of Tawhid (the declaration of Allah's oneness) and the greatness of its reward.\r",
+            "The vast bounty of Allah Almighty upon His servants is shown in how He has legislated for them an easy Dhikr accessible to everyone, and has promised immense reward for it.\r",
+            "If a person says this declaration of Tawhid (there is no god but Allah) more than one hundred times in a day, he will receive the reward mentioned in the Hadīth for the first hundred, and he will also earn an additional reward for whatever he adds beyond that. This is not among the prescribed limits that are prohibited to exceed, nor is the extra repetition void of virtue or invalidated.\r",
+            "An-Nawawi said: The apparent wording of the Hadīth indicates that the reward mentioned in it is granted to whoever recites this Tahlīl (declaration of Tawhid) one hundred times during the day, whether the recitation is done consecutively or across different gatherings, or partly in the beginning of the day and partly at its end. However, it is better to recite it consecutively at the start of the day so that it serves as a protection for the person throughout the entire day."
+          ],
+          "word_meanings": [],
+          "attribution": "Agreed upon",
+          "grade": "Authentic"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/65905",
+          "raw": "raw/hadeethenc-65905-ru.json",
+          "raw_sha256": "f3ac7ee56e545a5e1044aebd8304a90cea441059f8e1016d0336c46ceb60e037",
+          "title": "Кто скажет: \"Нет божества, кроме Аллаха, Единого, у Которого нет сотоварища. Ему принадлежит власть, Ему причитается хвала, и Ему под силу всякая вещь/Ля иляха илля Ллаху вахда-ху ля шарика ля-ху, ля-ху ль-мульку ва ля-ху ль-хамду ва хува ‘аля кулли шай’ин кадир/\" - сто раз в день",
+          "hadeeth": "От Абу Хурайры (да будет доволен им Аллах) передаётся, что Посланник Аллаха (да благословит его Аллах и приветствует) сказал: «Кто скажет: \"Нет божества, кроме Аллаха, Единого, у Которого нет сотоварища. Ему принадлежит власть, Ему причитается хвала, и Ему под силу всякая вещь/Ля иляха илля Ллаху вахда-ху ля шарика ля-ху, ля-ху ль-мульку ва ля-ху ль-хамду ва хува ‘аля кулли шай’ин кадир/\" - сто раз в день, тому будет записано вознаграждение, равное освобождению десяти рабов, ему запишется сто благих дел, сотня грехов будет стерта с него, и это станет для него защитой от шайтана в этот день до вечера. И никто не совершит деяния, превосходящего это, кроме того, кто скажет эти слова большее число раз».",
+          "explanation": "Пророк (да благословит его Аллах и приветствует) сообщил, что тот, кто скажет: \"Нет божества, кроме Аллаха, Единого, у Которого нет сотоварища /Ля иляха илля Ллаху вахда-ху ля шарика ля-ху/\" - то есть: нет ни одного истинного объекта поклонения, кроме Аллаха, Единственного, не имеющего соучастника ни в Своей божественности, ни в Своём господстве, ни в Своих именах и атрибутах. \"Ему принадлежит власть /Ля-ху ль-мульку/\" - то есть всё управление, распоряжение и власть во вселенной принадлежи Ему Одному. \"Ему причитается хвала /ва ля-ху ль-хамду/\" - за всё, что Он создаёт, предопределяет и вершит. \"И Ему под силу всякая вещь /ва хува ‘аля кулли шай’ин кадир/\" - без противника, без препятствия; и ничто не произойдёт, если Он того не пожелает.\" А потому тот, кто произнесёт эти слова поминания в течение дня и повторит их сто раз, получит от Аллаха награду, подобную награде за освобождение десяти рабов. Ему будет записано сто благих дел и сто степеней в Раю, и сотня грехов будет стерта и снята с него. Они станут для него защитой, охраной, неприступной крепостью от шайтана, его соблазнов и власти на весь этот день - вплоть до захода солнца. И никто не предстанет в День воскресения с деянием, превосходящим это, кроме того, кто сделал больше и превзошёл его в этом.",
+          "lessons": [
+            "Великое достоинство слова единобожия и огромная награда за него.\r",
+            "Безграничная милость Аллаха, Свят Он и Велик, к Своим рабам проявляется в том, что Он узаконил для них лёгкое поминание, доступное каждому, и установил за него великую награду.\r",
+            "Если человек произнесёт эти слова поминания больше ста раз в день, то ему будет записана упомянутая в хадисе награда за сто повторений, а за превышение этого количества он получит дополнительное воздаяние. Это не относится к тем видам поклонения, в которых запрещено превышать установленное число, и где переход границы лишает деяние достоинства или аннулирует его.\r",
+            "Имам ан-Навави сказал: \"Из общего смысла хадиса следует, что тот, кто произнесёт эту формулу единобожия сто раз в течение дня, будь то подряд или с перерывами, в разных местах, либо часть в начале дня, часть в конце, получит ту награду, которая упомянута в этом хадисе. Однако наилучшим является произнести её подряд в начале дня, дабы это стало для него защитой от шайтана на весь день\"."
+          ],
+          "word_meanings": [],
+          "attribution": "Привели Аль-Бухари и Муслим",
+          "grade": "Достоверный хадис"
+        }
+      }
+    }
+  ],
+  "related_events": [
+    {
+      "source": "hadeethenc",
+      "source_id": "5516",
+      "publisher": "HadeethEnc.com",
+      "fetched_at": "2026-12-01",
+      "see_also": "",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/5516",
+          "raw": "raw/hadeethenc-5516-ar.json",
+          "raw_sha256": "f739b2f27abed5f25132f7c65cac6b1b69dabd4b5e61da5d1085d0710aaf484c",
+          "title": "من قال: سبحان الله وبحمده، في يوم مائة مرة، حطت خطاياه وإن كانت مثل زبد البحر",
+          "hadeeth": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «مَنْ قَالَ: سُبْحَانَ اللهِ وَبِحَمْدِهِ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، حُطَّتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ».",
+          "attribution": "متفق عليه",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/5516",
+          "raw": "raw/hadeethenc-5516-en.json",
+          "raw_sha256": "9daef119daed5e18529395f0a6cd979f1de7b0c641ad4e5eb8ab809c4c08914f",
+          "title": "Whoever says ‘subhān Allah wa bihamdih (glory be to Allah, and praise be to Him)’ one hundred times a day, his sins will be erased, even if they were as much as the foam of the sea",
+          "hadeeth": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah’s peace and blessings be upon him) said: \"Whoever says ‘subhān Allah wa bihamdih (glory be to Allah, and praise be to Him)’ one hundred times a day, his sins will be erased, even if they were as much as the foam of the sea.\"",
+          "attribution": "Agreed upon",
+          "grade": "Authentic"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/5516",
+          "raw": "raw/hadeethenc-5516-ru.json",
+          "raw_sha256": "f26ced52da0e2c9d8a94689027741ce30246cf3749b261852c225e6700f64370",
+          "title": "Если человек будет сто раз в день говорить: \"Субхана-Лллахи ва бихамди-хи /Пречист Аллах и хвала Ему/\", то с него будет снято бремя его грехов, даже если они будут подобны пене морской",
+          "hadeeth": "От Абу Хурайры (да будет доволен им Аллах) передаётся, что Посланник Аллаха (да благословит его Аллах и приветствует) сказал: «Если человек будет сто раз в день говорить: \"Субхана-Лллахи ва бихамди-хи /Пречист Аллах и хвала Ему/\", то с него будет снято бремя его грехов, даже если они будут подобны пене морской».",
+          "attribution": "Привели Аль-Бухари и Муслим",
+          "grade": "Достоверный хадис"
+        },
+        "uz": {
+          "url": "https://hadeethenc.com/uz/browse/hadith/5516",
+          "raw": "raw/hadeethenc-5516-uz.json",
+          "raw_sha256": "a7821acce8fc3663f04ededb9d208f804c649ed81d9876352cb3de25d667809a",
+          "title": "Ким бир кунда юз маротаба «Субҳаналлоҳи ва биҳамдиҳ», деб айтса, гуноҳлари денгиз кўпигичалик бўлса ҳам, кечиб юборилади», дедилар",
+          "hadeeth": "Абу Ҳурайра разияллоҳу анҳудан ривоят қилинади: Расулуллоҳ соллаллоҳу алайҳи ва саллам: «Ким бир кунда юз маротаба «Субҳаналлоҳи ва биҳамдиҳ», деб айтса, гуноҳлари денгиз кўпигичалик бўлса ҳам, кечиб юборилади», дедилар.",
+          "attribution": "Муттафақун алайҳ",
+          "grade": "Саҳиҳ"
+        },
+        "tj": {
+          "url": "https://hadeethenc.com/tg/browse/hadith/5516",
+          "raw": "raw/hadeethenc-5516-tg.json",
+          "raw_sha256": "2dd11ee5c65a8c72e147feeda01cba88cc89cc112b1ea01a4b724e5dd3b766e4",
+          "title": "Ҳар кас дар як рӯз сад бор \"Субҳоналлоҳи ва биҳамдиҳи\" бигӯяд, гуноҳонаш омӯрзида мешавад, агарчи ба андозаи кафки дарё бошад",
+          "hadeeth": "Аз Абуҳурайра (Худованд аз ӯ розӣ бод) ривоят аст, ки Паёмбар (Салому дуруди Аллоҳ бар ӯ бод) фармуданд: \"Ҳар кас дар як рӯз сад бор \"Субҳоналлоҳи ва биҳамдиҳи\" бигӯяд, гуноҳонаш омӯрзида мешавад, агарчи ба андозаи кафки дарё бошад\".",
+          "attribution": "متفق عليه",
+          "grade": "Саҳеҳ"
+        }
+      }
+    }
+  ],
+  "covers_part": {
+    "note": "HadeethEnc 65905 explains the first part (la ilaha illallah 100 times, Bukhari 3293 wording); the tasbih part is HadeethEnc 5516 (Bukhari 6405), linked as related",
+    "share": 0.98
+  }
+}
