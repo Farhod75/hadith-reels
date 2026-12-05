@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7536-kaaba2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, inside a quiet hotel room on a very high floor beside the Masjid al-Haram in Makkah at first light of dawn: a large plain prayer rug laid across most of the floor in the foreground, facing a tall floor-to-ceiling window. Through the window, looking steeply DOWN from high above: the Kaaba small in the centre of the round white marble mataf, ringed by the multi-level arcaded galleries of the mosque with rows of small domes, tall slender minarets, soft floodlights still glowing, the white marble softened by a thin pale dawn haze so no figures can be seen, city hills beyond. The Kaaba is a black cube with a thin plain gold band, too far to show any writing. On the rug lies one closed Quran (mushaf) with a plain dark green leather cover, completely blank. Calm, reverent. No visible people, no crowds, no hands, no feet, no faces, no animals, no moon, no crescent, no readable text, no letters, no calligraphy, no logos, no screens, no clock tower.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a213a4-3506-7980-827e-21cbadefa22b",
+    "submitted_utc":  "2026-11-25T16:57:38.0053644Z",
+    "completed_utc":  "2026-11-25T16:57:46.4015399Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7536-kaaba2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e85a/MPBi8UOibC8KG0uyoZDMt_CBCzMCy2.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7536-kaaba2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e85a/EyOktFISwRx_1xvPr1_4P_pXGmmvgZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7536-kaaba2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e85a/2PGkW7xMj7KG3cnzXaWGF_O98Dw3aM.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2023477157
+}

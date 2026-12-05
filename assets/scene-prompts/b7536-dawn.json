@@ -1,0 +1,18 @@
+{
+  "mode": "image-to-video",
+  "size_bytes": 24059859,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "file": "out\\backgrounds\\new\\b7536-dawn.mp4",
+  "image": "out\\refs\\b7536-dawn-1.jpg",
+  "generate_audio": null,
+  "duration_sec": 10,
+  "name": "b7536-dawn",
+  "negative_prompt": null,
+  "video_url": "https://v3b.fal.media/files/b/0ab3e84f/wnxJtAzt6LEh7sPwVo9mn_output.mp4",
+  "submitted_utc": "2026-11-25T16:49:17.6993504Z",
+  "request_id": "01a2139c-9141-7561-bc9d-934330bca153",
+  "schema": 1,
+  "prompt": "Sunrise light races fast across the wide desert valley, long golden rays sweep over the sand and the palms, the whole valley turns gold. Mercy rushing toward the one who comes. Slow push-in toward the sun. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "completed_utc": "2026-11-25T16:56:07.0145494Z",
+  "resolution": null
+}

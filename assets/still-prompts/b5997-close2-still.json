@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-close2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, still life on a palm-fibre mat: a large folded brown wool cloak with a small folded child-sized wool cloak resting on top of it, a clay oil lamp glowing beside them, warm light, soft shadows, empty room. Mood: closeness and affection between grandfather and grandson. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty room, nobody present. No people, no children, no babies, no dolls, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21900-7284-77a1-bce0-6e4e1279ed44",
+    "submitted_utc":  "2026-11-26T17:56:29.1808161Z",
+    "completed_utc":  "2026-11-26T17:56:37.5671959Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-close2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b7b/1Ryc1jQ_bvKfP210iNv7u_Mq7AyTAo.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-close2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b7b/FYUnNPSnKo6kyvqW6rluf_yGTiusXc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-close2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b7b/eBZXD_a5hygNLk8Sv2cbj_s5vmhVja.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1935453069
+}

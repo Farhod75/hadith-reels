@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7536-dawn",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, sunrise light flooding fast across a wide desert valley with date palms and mud-brick houses, long rays racing over the sand, the whole valley turning gold. Mood: if he comes walking, I come to him running - mercy rushing toward him. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. No people, no hands, no feet, no footprints of people, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2137d-413f-7361-bffc-23927fb7f31c",
+    "submitted_utc":  "2026-11-25T16:15:05.3367836Z",
+    "completed_utc":  "2026-11-25T16:15:13.5964342Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7536-dawn-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e75b/mpZRmDrfrfxDFYlO3Kidg_5Bu5dZon.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7536-dawn-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e75b/YkwdD6AdbVb_eApYJMhQZ_R3ZUaYKv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7536-dawn-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e75b/1frGy8_Wi0XMuoNbBbP1o_tCMsUkrm.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2032608856
+}

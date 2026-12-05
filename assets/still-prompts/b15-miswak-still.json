@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b15-miswak",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, on a wooden windowsill at dawn a single miswak chewing stick about 18 cm long, brown bark with one end peeled pale and frayed into soft bristle fibres, lying beside a Central Asian copper ablution ewer (obdasta) with a long curved spout, a side handle and a domed lid, engraved floral chasing, standing in a matching copper basin with a pierced drain cover, soft blue morning light. Mood: following his Sunnah. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens, no phones.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a22de9-cb5a-74e0-b849-f5798848c4b1",
+    "submitted_utc":  "2026-11-30T19:23:46.2964403Z",
+    "completed_utc":  "2026-11-30T19:23:54.8246562Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b15-miswak-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49487/TgNMtpW3HZ4Zw2CDZzw3i_voJK9cxO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b15-miswak-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49487/rUNqpE6bXEWh3bSFQoiyr_51Q95YkB.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b15-miswak-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49487/aKNy5nHwnQ9oLRvEDPg1C_9oLdpsCU.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1154780202
+}

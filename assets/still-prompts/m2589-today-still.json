@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2589-today",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, a quiet cafe table by a window at dusk, two cups of tea, one chair pushed back and empty, the other chair empty too, warm soft light, calm. Mood: before you speak about someone who is not here, ask - would I say this to his face? Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens, no phones.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21a48-c742-7a00-b11b-c27835a12acc",
+    "submitted_utc":  "2026-11-26T23:55:07.0306075Z",
+    "completed_utc":  "2026-11-26T23:55:15.2771023Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2589-today-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413e3/bf72wKQXpj2UDcwyMnSMo_DmI7FiaI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2589-today-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413e3/phIigbahRB4SR1H2Sb2nN_vSvNFSmQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2589-today-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413e3/xrW0ZF0I1m5ogPVyVuEZa_TQY5WuV4.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  203231139
+}

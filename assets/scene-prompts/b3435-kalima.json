@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab451ad/NqMkgOq6LId_XTsy1g_VJ_output.mp4",
+    "name":  "b3435-kalima",
+    "image":  "out\\refs\\b3435-kalima-text-1.jpg",
+    "file":  "out\\backgrounds\\new\\b3435-kalima.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-28T19:47:22.2770132Z",
+    "size_bytes":  22264209,
+    "negative_prompt":  null,
+    "prompt":  "The blue sheet rests still on the wooden stand, a slow faint shift of soft light passes across the paper fibre. The writing stays exactly as it is, every letter unchanged. The camera holds almost still with a very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a223b2-acd8-7863-9ed9-bc791e0e0067",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-28T19:53:30.4110818Z",
+    "mode":  "image-to-video"
+}

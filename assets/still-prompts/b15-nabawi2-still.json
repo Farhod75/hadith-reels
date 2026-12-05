@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b15-nabawi2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, elevated distant view at dawn of al-Masjid an-Nabawi in Medina: a vast white marble courtyard covered by rows of huge folding white membrane canopy umbrellas, each a large square tent-like canopy opened on top of its own tall cream-coloured stone column, the canopies touching edge to edge, several tall slender white-and-grey minarets with balconies rising into a soft blue and gold sky, the green dome visible far away at one side among many small white domes as part of the skyline, not the focus, serene. Mood: faith is complete when he is dearer to us. Courtyards empty in the early light, nobody visible. No people, no figures, no faces, no hands, no animals, no moon in the sky, no readable text, no letters, no logos, no screens, no cars.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a22e0b-17c7-7900-8d40-e60df0f242c1",
+    "submitted_utc":  "2026-11-30T20:00:08.4497603Z",
+    "completed_utc":  "2026-11-30T20:00:21.1460552Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b15-nabawi2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49561/8LJIPd_AlIZM1uYwfqsuX_cpIb5xqm.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b15-nabawi2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49561/EbVNw8IwFs4ViZO50z-oJ_qgJUPHXh.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b15-nabawi2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49561/2NlkShz195KeegVSqwkuW_cYpaS8jF.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  553937216
+}

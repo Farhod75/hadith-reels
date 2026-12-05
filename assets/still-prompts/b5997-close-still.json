@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-close",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, close view of two wool cloaks lying together on a mat, a small child-sized one tucked against a large one, warm lamp light, soft shadows. Mood: closeness and affection between grandfather and grandson. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. No people, no hands, no feet, no footprints of people, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a218fd-c111-74a2-9212-93125bb4fedf",
+    "submitted_utc":  "2026-11-26T17:53:32.7906807Z",
+    "completed_utc":  "2026-11-26T17:53:41.0608572Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-close-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b69/rnShB_49EYKAcZefxSmQf_LlDWm7eq.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-close-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b69/RZxGq06ODO6GueVl9dR-R_PL2KCFPt.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-close-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b69/uh6QidrTD0_xGQ7t9pAKR_fds3OW3s.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  886585544
+}

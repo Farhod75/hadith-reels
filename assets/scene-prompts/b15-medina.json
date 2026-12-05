@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2026-11-30T20:07:13.0750518Z",
+  "schema": 1,
+  "image": "out\\refs\\b15-medina2-1.jpg",
+  "prompt": "First light slowly spreads over the palm groves and the mud-brick houses of Medina, the palm fronds stir gently in a soft breeze, the mountain ridge glows warm on the horizon. A calm, tender morning. Slow push-in over the palms. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "mode": "image-to-video",
+  "request_id": "01a22e0d-1694-7740-9282-363babff910a",
+  "size_bytes": 17010356,
+  "submitted_utc": "2026-11-30T20:02:19.5426756Z",
+  "file": "out\\backgrounds\\new\\b15-medina.mp4",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "negative_prompt": null,
+  "video_url": "https://v3b.fal.media/files/b/0ab4958a/TBWnqncq-K7p914xHlvqi_output.mp4",
+  "generate_audio": null,
+  "duration_sec": 10,
+  "name": "b15-medina",
+  "resolution": null
+}

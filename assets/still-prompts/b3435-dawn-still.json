@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b3435-dawn",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, an open desert plain at first light, a single narrow path of footprints-free sand leading straight toward a calm glowing horizon, soft blue and gold sky, utter stillness. Mood: whoever testifies that there is no god but Allah alone. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21f64-4389-71a3-abb6-d804ebe2d6cc",
+    "submitted_utc":  "2026-11-27T23:43:13.6645701Z",
+    "completed_utc":  "2026-11-27T23:43:22.5474739Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b3435-dawn-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4355c/Oc4haBZwnLTirqF0fJ2C4_mI97sFdu.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b3435-dawn-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4355c/oJ0-CqCA9YO_S4-GS1tnH_alJuHbpy.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b3435-dawn-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4355c/HySfV4-BGjCs_rjAgX7xv_a9ehm4xu.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  831591410
+}

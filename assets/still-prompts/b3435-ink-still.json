@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b3435-ink",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a reed pen resting across a small clay inkwell beside an open old manuscript with faint illegible lines of ink, on a low wooden desk in a mud-brick room, warm lamp light. Mood: the testimony written and held. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21f65-91f5-7922-8eda-41f620040309",
+    "submitted_utc":  "2026-11-27T23:44:39.7782013Z",
+    "completed_utc":  "2026-11-27T23:45:24.8270949Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b3435-ink-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab43568/nOK-CCZbH9nssKgsYDKoK_3RUX6YlG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b3435-ink-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab43568/LOuJxtvanXyFp7HUcQevp_RfX8CBks.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b3435-ink-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab43568/Mryl_QdoPB8nXo_GV-rO8_TRa6eiwe.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  141292936
+}

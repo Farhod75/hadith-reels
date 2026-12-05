@@ -1,0 +1,18 @@
+{
+  "generate_audio": null,
+  "video_url": "https://v3b.fal.media/files/b/0ab3e84b/t8KrZVyfDeItGnDBTjClW_output.mp4",
+  "name": "b7536-sprout",
+  "file": "out\\backgrounds\\new\\b7536-sprout.mp4",
+  "resolution": null,
+  "mode": "image-to-video",
+  "completed_utc": "2026-11-25T16:55:25.8468590Z",
+  "duration_sec": 10,
+  "prompt": "The tiny date-palm seedling trembles gently in a light breeze, behind it the tall grove sways, heavy with dates, golden light shimmers through the fronds. A small deed, a far greater reward. Slow push-in toward the seedling. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "negative_prompt": null,
+  "schema": 1,
+  "image": "out\\refs\\b7536-sprout-2.jpg",
+  "submitted_utc": "2026-11-25T16:49:18.1345937Z",
+  "size_bytes": 38754549,
+  "request_id": "01a2139c-9307-75c2-ad62-01eb5eff5d64"
+}

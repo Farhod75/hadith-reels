@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6019-three",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, three small clay oil lamps in a row on a mud-brick ledge at dusk, the first burning brightly, the other two softer, palm-trunk beam above. Mood: hospitality is three days. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21ce4-75df-73c1-b3ff-c044fa7d4d97",
+    "submitted_utc":  "2026-11-27T12:04:23.7517698Z",
+    "completed_utc":  "2026-11-27T12:04:40.1122582Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6019-three-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab424fb/2WDgL-4bhhfL_gDgmmRUB_5YggUeVa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6019-three-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab424fb/nL6UM9g4hQMxauB4l24uf_jQ36Nxip.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6019-three-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab424fb/Kl7CzjmQX_9RZ5xhq-uL9_rjjoH9ct.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2074471691
+}

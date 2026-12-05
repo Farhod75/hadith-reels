@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab451b8/hzygwlSzYBFN9llepJqfR_output.mp4",
+    "name":  "b3435-ink",
+    "image":  "out\\refs\\b3435-ink-2.jpg",
+    "file":  "out\\backgrounds\\new\\b3435-ink.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-28T19:47:29.4393080Z",
+    "size_bytes":  13535019,
+    "negative_prompt":  null,
+    "prompt":  "Warm lamp light flickers softly over the open manuscript, the reed pen and the clay inkwell, fine dust floats in the light. The testimony held in writing. Slow push-in toward the inkwell. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a223b2-c8d9-7270-a51b-e1f6c094c034",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-28T19:55:12.5319048Z",
+    "mode":  "image-to-video"
+}

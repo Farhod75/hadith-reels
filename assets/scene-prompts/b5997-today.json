@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c09/TkGoqw1uB-AeJW46uDELn_output.mp4",
+    "name":  "b5997-today",
+    "image":  "out\\refs\\b5997-today2-2.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-today.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:38.2555083Z",
+    "size_bytes":  9462002,
+    "negative_prompt":  null,
+    "prompt":  "The warm bedside lamp glows softly in the quiet evening room, its light gently brightens over the soft blanket and the plush teddy bear, the crayon drawings of the sun and flowers stay still on the wall. Today, hug your child. Very slow push-in toward the bed. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-f9c3-7c62-9b71-0f27b5478a4a",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:20:54.8290882Z",
+    "mode":  "image-to-video"
+}

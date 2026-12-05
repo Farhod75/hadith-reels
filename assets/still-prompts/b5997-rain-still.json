@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-rain",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, gentle rain falling over a dry desert field at the edge of a palm grove, first green shoots rising from the dark wet earth, soft light breaking through clouds. Mood: whoever shows mercy is shown mercy. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. No people, no hands, no feet, no footprints of people, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a218fe-a326-74e3-b399-d09903031ad8",
+    "submitted_utc":  "2026-11-26T17:54:30.6630017Z",
+    "completed_utc":  "2026-11-26T17:54:38.9238277Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-rain-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b6f/dCwo48exjBoT2HuWLCm5__1qdGRO4y.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-rain-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b6f/zfggzeLQH1TqXaW_j1Z1K_9ni4TkTA.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-rain-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b6f/rwY8Ukrc_967V7Suf3mKa_zC8G9SSK.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  594190418
+}

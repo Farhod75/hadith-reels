@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c0d/zOCdJaKQus8gll7B_BSzB_output.mp4",
+    "name":  "b5997-close",
+    "image":  "out\\refs\\b5997-close2-2.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-close.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:38.6238704Z",
+    "size_bytes":  25593751,
+    "negative_prompt":  null,
+    "prompt":  "The lamp flame flickers gently beside the small folded cloak resting on the large one, warm light glows and softly pulses over the wool, shadows move slightly on the mud wall. Closeness and affection. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-fb71-7640-8c1a-895208030d0f",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:23:10.3405471Z",
+    "mode":  "image-to-video"
+}

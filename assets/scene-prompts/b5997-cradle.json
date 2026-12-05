@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c0d/iwdaDDXmcNKPzx5wUhywE_output.mp4",
+    "name":  "b5997-cradle",
+    "image":  "out\\refs\\b5997-cradle-3.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-cradle.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:37.7653738Z",
+    "size_bytes":  21639116,
+    "negative_prompt":  null,
+    "prompt":  "Warm lamp light glows softly over the empty wooden cradle and its wool blanket, the cradle rocks very gently, light flickers on the mud walls. Hold your child close. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-f821-77f1-bcec-53ff2b1317d5",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:22:38.8430023Z",
+    "mode":  "image-to-video"
+}

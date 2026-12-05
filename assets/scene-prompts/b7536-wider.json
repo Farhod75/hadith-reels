@@ -1,0 +1,18 @@
+{
+  "submitted_utc": "2026-11-25T16:49:16.1068983Z",
+  "mode": "image-to-video",
+  "video_url": "https://v3b.fal.media/files/b/0ab3e848/Mm6EQgpwqXbksIC5dDWuD_output.mp4",
+  "prompt": "A wide band of warm golden light pours down the lane toward the viewer and grows brighter, glowing dust drifts in the beams, palm fronds above sway gently. A small step met with far greater nearness. Slow push-in into the light. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "image": "out\\refs\\b7536-wider-2.jpg",
+  "name": "b7536-wider",
+  "request_id": "01a2139c-8ad4-7113-a37d-8655ce7f0866",
+  "completed_utc": "2026-11-25T16:54:49.3712543Z",
+  "size_bytes": 32116336,
+  "resolution": null,
+  "generate_audio": null,
+  "duration_sec": 10,
+  "negative_prompt": null,
+  "file": "out\\backgrounds\\new\\b7536-wider.mp4",
+  "schema": 1,
+  "model": "fal-ai/kling-video/v4/image-to-video"
+}

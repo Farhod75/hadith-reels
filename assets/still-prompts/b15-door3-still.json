@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b15-door3",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Make all four sandals plain hand-cut 7th-century leather sandals: remove the stitched welt and the visible stitching around the soles, remove every buckle, metal fastener and heel strap; each sandal is just one flat sole of rough natural tan leather with a thin leather toe thong and one narrow leather strap across the instep, tied, no hardware. Keep the adult pair and the child pair exactly where they are, each a true left and right mirror pair, same sizes. Keep exactly the same doorway, door, walls, step, camera angle and warm light. No people, no feet, no toes.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b15-door2-1.jpg",
+    "sha256": "8d6f8ce27a09435522299b575831360c5d05a9eb929de5e6813cf5387b4233fe",
+    "bytes": 981702
+  },
+  "submitted_utc": "2026-11-30T20:36:37.6261221Z",
+  "completed_utc": "2026-11-30T20:36:47.5861749Z",
+  "output": {
+    "file": "out\\refs\\b15-door3.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab4963c/volqEiAiZhWIHKu9tBsBa_d340110000e248da91ba33d59570a1be.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 3544322468
+}

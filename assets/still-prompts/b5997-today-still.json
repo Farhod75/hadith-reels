@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-today",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, a cosy child\u0027s bedroom at evening, a small bed with a soft blanket and a plush toy, a warm bedside lamp, a few colourful crayon drawings pinned to the wall with no letters, calm and loving. Mood: today, hug your child and tell them you love them. No people, no hands, no feet, no faces, no animals, no moon, no crescent, no readable text, no letters, no calligraphy, no logos, no screens.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a218ff-3acd-7e10-b027-2ba29db8509a",
+    "submitted_utc":  "2026-11-26T17:55:09.4872628Z",
+    "completed_utc":  "2026-11-26T17:55:17.7601258Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-today-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b73/05htS_mCZG-AWTmV3G780_tyarFmZx.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-today-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b73/WFjYk4ev--58YHYi6c3WE_Kew85vfl.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-today-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b73/I7L2lfl77tgoZGeAhYZKm_mHQTImuX.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2072048455
+}

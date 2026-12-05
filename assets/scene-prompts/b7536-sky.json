@@ -1,0 +1,18 @@
+{
+  "duration_sec": 10,
+  "image": "out\\refs\\b7536-sky-1.jpg",
+  "mode": "image-to-video",
+  "name": "b7536-sky",
+  "negative_prompt": null,
+  "submitted_utc": "2026-11-25T16:49:16.9428229Z",
+  "request_id": "01a2139c-8e67-77e2-9b60-3ee358eab7f6",
+  "size_bytes": 29583790,
+  "resolution": null,
+  "file": "out\\backgrounds\\new\\b7536-sky.mp4",
+  "completed_utc": "2026-11-25T16:57:29.2673019Z",
+  "generate_audio": null,
+  "schema": 1,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "video_url": "https://v3b.fal.media/files/b/0ab3e857/8PGpXbgIDk3bb89MrTA73_output.mp4",
+  "prompt": "Stars twinkle softly across the vast desert night sky, the soft glow on the horizon slowly brightens, a light breeze stirs the cloth on the ground. Words the Prophet relates from his Lord. Slow tilt up toward the stars. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text."
+}

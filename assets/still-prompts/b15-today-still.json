@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b15-today",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, a quiet modern apartment room at dawn, a prayer rug unrolled on the floor along a plain wall, a window to the side with soft blue sky, a single miswak stick resting at the top corner of the rug, a cup of tea on a low wooden table, calm light. Mood: today, bring back one Sunnah. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens, no phones.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a22dea-1a06-7f52-9ce7-81451d1e9c9d",
+    "submitted_utc":  "2026-11-30T19:24:06.4434821Z",
+    "completed_utc":  "2026-11-30T19:24:19.0237563Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b15-today-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49489/bo1hlGzwomQHBujj-Y01W_g3rEMIBi.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b15-today-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49489/xykGpewkb9i_j40q-sRIU_gEVvrEIU.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b15-today-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49489/w5hFp6N5H0roIOLGUG1Mj_qmsJ7Yl7.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1032435152
+}

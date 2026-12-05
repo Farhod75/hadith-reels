@@ -1,0 +1,18 @@
+{
+  "size_bytes": 15309262,
+  "submitted_utc": "2026-11-25T17:05:58.1431377Z",
+  "schema": 1,
+  "file": "out\\backgrounds\\new\\b7536-door.mp4",
+  "mode": "image-to-video",
+  "name": "b7536-door",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "prompt": "Warm lamp light spills steadily from the open wooden door onto the sand, the light flickers softly, dusk deepens in the sky above the mud-brick wall. The door is open; no return is too late. Slow push-in toward the open door. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "duration_sec": 10,
+  "resolution": null,
+  "completed_utc": "2026-11-25T17:11:59.0127546Z",
+  "request_id": "01a213ab-d56b-7941-be03-f526f450e4b6",
+  "negative_prompt": null,
+  "video_url": "https://v3b.fal.media/files/b/0ab3e8ad/vlywXZMQeDCZhPl6kv34G_output.mp4",
+  "image": "out\\refs\\b7536-door-3.jpg",
+  "generate_audio": null
+}

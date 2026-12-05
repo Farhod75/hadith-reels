@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab42747/JSP5euGr1LPqzVj1U-i4k_output.mp4",
+    "name":  "b6019-guest",
+    "image":  "out\\refs\\b6019-guest-3.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-guest.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:46.1378228Z",
+    "size_bytes":  26537035,
+    "negative_prompt":  null,
+    "prompt":  "Warm late-afternoon light falls through the open door onto the clean mat, the water jug and the tray of dates, fine dust drifts in the sunbeam. A guest is welcome here. Slow push-in toward the threshold. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-1bd4-7090-9d5d-fbe2d85a8a48",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:45:20.2788224Z",
+    "mode":  "image-to-video"
+}

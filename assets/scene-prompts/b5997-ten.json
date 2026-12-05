@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c0c/FG-ULzEBRkzSGsizSgf_w_output.mp4",
+    "name":  "b5997-ten",
+    "image":  "out\\refs\\b5997-ten-2.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-ten.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:38.7341068Z",
+    "size_bytes":  16879717,
+    "negative_prompt":  null,
+    "prompt":  "Cold grey morning light lies still over the rows of small sandals before the closed wooden door, a faint cold breeze lifts a little dust across the empty courtyard. Ten children, never kissed. Slow push-in toward the closed door. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-fbbe-7781-ab71-3b478cd954b8",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:21:56.6805040Z",
+    "mode":  "image-to-video"
+}

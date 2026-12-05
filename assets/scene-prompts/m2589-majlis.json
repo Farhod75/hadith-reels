@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab41466/mjD_ix9JAQUZsO_g46ZVA_output.mp4",
+    "name":  "m2589-majlis",
+    "image":  "out\\refs\\m2589-majlis-1.jpg",
+    "file":  "out\\backgrounds\\new\\m2589-majlis.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T00:11:56.5556642Z",
+    "size_bytes":  28525489,
+    "negative_prompt":  null,
+    "prompt":  "Soft morning light shifts through the palm-frond roof onto the circle of mats, palm fronds sway gently above, fine dust floats in the sunbeams. The Prophet asks his companions a question. Slow push-in toward the circle of mats. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21a58-2e12-7293-b1da-e359ccd36374",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T00:21:20.7243158Z",
+    "mode":  "image-to-video"
+}

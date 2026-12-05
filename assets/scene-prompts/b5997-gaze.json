@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c0f/kqddALPrd4eJK2kDD9uQ4_output.mp4",
+    "name":  "b5997-gaze",
+    "image":  "out\\refs\\b5997-gaze-2.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-gaze.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:38.8041540Z",
+    "size_bytes":  21002510,
+    "negative_prompt":  null,
+    "prompt":  "Warm golden lamp light inside the room grows a little brighter and spreads across the threshold toward the cold blue courtyard, the lamp flame flickers. Mercy against coldness. Slow push-in toward the doorway. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-fc23-7691-bc22-bd4701cd7393",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:23:10.0875634Z",
+    "mode":  "image-to-video"
+}

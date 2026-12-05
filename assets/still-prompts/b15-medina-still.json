@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b15-medina",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, wide view of 7th-century Medina at first light: dense groves of date palms, low flat-roofed mud-brick houses, dark volcanic lava rocks in the foreground, the long reddish-brown granite ridge of Mount Uhud on the horizon, soft gold and blue sky, calm. Mood: Anas ibn Malik narrated. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal, no domes, no minarets.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a22de8-61cf-7542-bdb5-e272693928ee",
+    "submitted_utc":  "2026-11-30T19:22:13.3879961Z",
+    "completed_utc":  "2026-11-30T19:22:26.4414221Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b15-medina-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4947e/8x5fbUX76Irf61GVZ_Uwv_ehcX9meY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b15-medina-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4947e/hcegepNNRzY3Yx51b_Nt0_lDvq25e2.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b15-medina-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4947e/4KyjFKa4yDIJlz2QP2Kem_4hDZzGOM.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  686357256
+}

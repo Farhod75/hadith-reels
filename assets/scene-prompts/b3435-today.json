@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab451b5/Cs8Wq5i2oXq1P6JcrjGmW_output.mp4",
+    "name":  "b3435-today",
+    "image":  "out\\refs\\b3435-today-2.jpg",
+    "file":  "out\\backgrounds\\new\\b3435-today.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-28T19:47:31.9357178Z",
+    "size_bytes":  8202687,
+    "negative_prompt":  null,
+    "prompt":  "Present day, soft blue dawn light slowly brightens through the window onto the folded prayer rug and the prayer beads on the sill, calm and quiet. Renew the testimony today. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a223b2-d298-76f2-a1bf-cf9e7e0815f4",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-28T19:53:46.1878167Z",
+    "mode":  "image-to-video"
+}

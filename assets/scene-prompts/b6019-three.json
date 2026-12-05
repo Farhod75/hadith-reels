@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab42743/akFWk-Jp1p93ic3KdxjK-_output.mp4",
+    "name":  "b6019-three",
+    "image":  "out\\refs\\b6019-three-1.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-three.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:45.3099247Z",
+    "size_bytes":  11274658,
+    "negative_prompt":  null,
+    "prompt":  "At dusk the three small clay lamps burn on the ledge, their flames flicker gently, the sky slowly darkens behind the palms. Hospitality is three days. Slow lateral move along the row of lamps. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-18b3-70e1-8656-44b561cfd76c",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:43:35.3578765Z",
+    "mode":  "image-to-video"
+}

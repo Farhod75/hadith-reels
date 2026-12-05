@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c07/rvRvSf9-K2aeDdRmUcO_a_output.mp4",
+    "name":  "b5997-home",
+    "image":  "out\\refs\\b5997-home-3.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-home.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:38.7487294Z",
+    "size_bytes":  14017527,
+    "negative_prompt":  null,
+    "prompt":  "The flame of the clay oil lamp flickers softly, warm light breathes over the folded wool cloak and the little wooden toy camel, dust motes drift slowly in the lamplight. Tenderness in a simple home. Slow push-in toward the lamp. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-fbef-73f2-b697-5e1e262bd925",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:20:38.0125429Z",
+    "mode":  "image-to-video"
+}

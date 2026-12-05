@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab4273d/r2MYhG2s4KwKBwST7XuXW_output.mp4",
+    "name":  "b6019-today",
+    "image":  "out\\refs\\b6019-today-3.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-today.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:46.2246504Z",
+    "size_bytes":  9276638,
+    "negative_prompt":  null,
+    "prompt":  "Present day, a calm apartment hallway, warm soft light on the plate of fresh pastries under the cloth napkin on the doormat, the light from a nearby window shifts very slowly. Share something from your table with your neighbour. Very slow push-in toward the plate. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-1c3b-7973-98ef-d344d745209a",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:42:03.7774246Z",
+    "mode":  "image-to-video"
+}

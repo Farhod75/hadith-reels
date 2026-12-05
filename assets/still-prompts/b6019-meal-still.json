@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6019-meal",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a low leather food mat spread on the floor of a mud-brick room, flat bread, a clay bowl of stew and a clay cup of milk laid out generously, a clay lamp glowing on the wall shelf. Mood: the guest\u0027s due - a day and a night of best hospitality. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21ce4-021f-7611-ae52-e87934d624be",
+    "submitted_utc":  "2026-11-27T12:03:54.1152141Z",
+    "completed_utc":  "2026-11-27T12:04:02.3868779Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6019-meal-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab424f8/9TOqO3h_GMwT6lHqO6IuR_lZaa9jMN.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6019-meal-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab424f8/-Cn5k9wWCNQWZGS77B79a_APTjGBfy.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6019-meal-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab424f8/32WM4bCeHv14IR9ZnyRum_YmLivNgd.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1478984689
+}

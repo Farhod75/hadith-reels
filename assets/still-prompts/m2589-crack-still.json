@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2589-crack",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a large clay water jar with a long crack, water slowly leaking out and darkening the sand beneath it, dim light. Mood: a false word is slander - it spoils what it touches. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21a47-ce6c-7723-b9dd-8087178ccebd",
+    "submitted_utc":  "2026-11-26T23:54:03.3036662Z",
+    "completed_utc":  "2026-11-26T23:54:15.6441967Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2589-crack-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413dd/qeCDHyNUyax3o7I_p1VBq_YfsXoRBi.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2589-crack-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413dd/8n9MXQkt77ch3g8HeAxbZ_V1C0cHsB.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2589-crack-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413dd/1dJI4_J87V9nmYeLj-mD1_iGxrY5vJ.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  56602965
+}

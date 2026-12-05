@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab4273a/iDtbYqFI-uY-qP4s9yjlH_output.mp4",
+    "name":  "b6019-sadaqa",
+    "image":  "out\\refs\\b6019-sadaqa-2.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-sadaqa.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:44.6482001Z",
+    "size_bytes":  14491753,
+    "negative_prompt":  null,
+    "prompt":  "Soft dawn light grows over the wrapped bundle of food on the doorstep, long shadows slowly shorten, a light breeze stirs the edge of the cloth. Whatever is beyond that is charity. Slow push-in toward the bundle. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-15c1-7261-a21b-d013626bf693",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:41:43.6019659Z",
+    "mode":  "image-to-video"
+}

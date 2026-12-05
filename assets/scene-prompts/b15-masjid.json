@@ -1,0 +1,18 @@
+{
+  "prompt": "Soft dawn light grows through the palm-frond roof onto the sandy courtyard, thin beams of light fall between the palm-trunk pillars, the rows of sandals rest at the entrance. Many people gathered in one love. Slow push-in through the entrance. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "negative_prompt": null,
+  "file": "out\\backgrounds\\new\\b15-masjid.mp4",
+  "mode": "image-to-video",
+  "generate_audio": null,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "request_id": "01a22e1e-d780-77f0-bbe1-e1e18b3769d9",
+  "schema": 1,
+  "duration_sec": 10,
+  "resolution": null,
+  "completed_utc": "2026-11-30T20:28:25.7445675Z",
+  "size_bytes": 27463900,
+  "submitted_utc": "2026-11-30T20:21:43.0334354Z",
+  "name": "b15-masjid",
+  "video_url": "https://v3b.fal.media/files/b/0ab49609/wIWr03OGrdY8nA3AjfF7__output.mp4",
+  "image": "out\\refs\\b15-masjid2-2.jpg"
+}

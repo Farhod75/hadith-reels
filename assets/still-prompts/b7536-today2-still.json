@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7536-today2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, inside a quiet hotel room in Makkah at dawn: a large plain prayer rug laid across most of the floor in the foreground, facing a tall floor-to-ceiling window; through the window the Makkah Royal Clock Tower rises in the soft first light over the city. On the rug lies one closed Quran (mushaf) with a plain dark green leather cover, completely blank, no lettering, no gold text, no ornament with letters. Calm, clean, reverent. No people, no hands, no feet, no faces, no animals, no moon, no crescent, no readable text, no letters, no calligraphy anywhere including the clock face, no logos, no screens.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a213a1-eb8b-7621-8778-ba3a91144251",
+    "submitted_utc":  "2026-11-25T16:55:08.0491073Z",
+    "completed_utc":  "2026-11-25T16:55:16.5041400Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7536-today2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e84b/yqamHX2S-pxbvP0zwqSHY_pSEc6hBz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7536-today2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e84b/ecE11JC7sZWhQuw4P1lz0_LUrKwRbl.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7536-today2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e84b/IFkqyOCZyU3x9h-ulpwhX_mLfGsfyK.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1493385539
+}

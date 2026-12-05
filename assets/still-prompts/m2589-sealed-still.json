@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2589-sealed",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a small clay jar with its mouth tied shut with a strip of wool cloth and cord, standing on a palm-fibre mat in calm golden light. Mood: guard your tongue, keep silent. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21a48-4fda-75c1-8384-7a65b183704e",
+    "submitted_utc":  "2026-11-26T23:54:36.3217265Z",
+    "completed_utc":  "2026-11-26T23:54:44.8807874Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2589-sealed-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413e0/3o3KrE-TRvcli4ssVTddt_pebrlNz5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2589-sealed-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413e0/IkgArUJGuwBGBs-gtvxGi_sHLAmBc2.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2589-sealed-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413e0/KH4JLOdPbD3L7yuFDDTKB_ohgArjf6.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1433438626
+}

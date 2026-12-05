@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-ten",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, ten pairs of small children\u0027s leather sandals in a neat row outside a closed wooden door of a mud-brick house, cold grey morning light, no warmth, empty courtyard. Mood: I have ten children and have never kissed one of them. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. No people, no hands, no feet, no footprints of people, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a218fe-0a04-7480-8a3f-5a93a238033b",
+    "submitted_utc":  "2026-11-26T17:53:51.4665482Z",
+    "completed_utc":  "2026-11-26T17:53:59.7325337Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-ten-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b6b/pTh9DJCD6IdUlxDcW8Our_RiLbgbGM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-ten-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b6b/8CBS0Bn84CzKAnkxhqAfE_ELA49Ym5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-ten-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b6b/Iq96Wqr08W-3kf_eGMpFk_oZ7i1ORU.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  498565698
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7536-kaaba",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, inside a quiet high-floor hotel room in Makkah at the very first light of dawn: a large plain prayer rug laid across most of the floor in the foreground, facing a tall floor-to-ceiling window; far below through the window, small in the distance, the Kaaba in the middle of the white marble courtyard of the Masjid al-Haram, the courtyard empty and calm in soft blue dawn haze, the Kaaba seen only as a black cube with a thin plain gold band, no readable writing. On the rug lies one closed Quran (mushaf) with a plain dark green leather cover, completely blank, no lettering. Calm, clean, reverent. No people anywhere, no crowds, no hands, no feet, no faces, no animals, no moon, no crescent, no readable text, no letters, no calligraphy, no logos, no screens, no clock tower.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a213a2-ef0e-7f21-96d5-c3aa09bd7d5a",
+    "submitted_utc":  "2026-11-25T16:56:14.5208620Z",
+    "completed_utc":  "2026-11-25T16:56:23.0675459Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7536-kaaba-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e852/ja39Z0UwOKKgCxeS94T_g_cGPijnWz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7536-kaaba-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e852/bAT3ytq7hB9FRIFrp0LoZ_hEFPZztG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7536-kaaba-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e852/dIDZQMMIMGf-0IcXu6czh_DeroyaAL.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  999233022
+}

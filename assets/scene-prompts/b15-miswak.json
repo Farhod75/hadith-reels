@@ -1,0 +1,18 @@
+{
+  "mode": "image-to-video",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "schema": 1,
+  "submitted_utc": "2026-11-30T20:02:18.2573677Z",
+  "generate_audio": null,
+  "file": "out\\backgrounds\\new\\b15-miswak.mp4",
+  "duration_sec": 10,
+  "request_id": "01a22e0d-1193-7381-8252-8af301178ad0",
+  "completed_utc": "2026-11-30T20:08:03.8430780Z",
+  "name": "b15-miswak",
+  "size_bytes": 5696338,
+  "video_url": "https://v3b.fal.media/files/b/0ab4958f/KDfISvdckPR8PW12eHpND_output.mp4",
+  "image": "out\\refs\\b15-miswak2-2.jpg",
+  "resolution": null,
+  "negative_prompt": null,
+  "prompt": "Present day, soft blue morning light slowly brightens on the windowsill where the single miswak stick rests, a quiet, simple sunnah. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text."
+}

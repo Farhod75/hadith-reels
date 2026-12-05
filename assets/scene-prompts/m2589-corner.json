@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab41465/9WfYVCNCki34sivmVMc3K_output.mp4",
+    "name":  "m2589-corner",
+    "image":  "out\\refs\\m2589-corner-2.jpg",
+    "file":  "out\\backgrounds\\new\\m2589-corner.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T00:11:56.6943840Z",
+    "size_bytes":  20733537,
+    "negative_prompt":  null,
+    "prompt":  "The clay lamp flame flickers in the dim corner, the half-drawn curtain sways slightly, shadows move over the two cushions. Words spoken behind a back. Very slow push-in into the shadowed corner. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21a58-2ead-70b0-b43a-f6f76d9979ee",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T00:19:55.2527325Z",
+    "mode":  "image-to-video"
+}

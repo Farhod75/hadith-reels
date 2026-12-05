@@ -1,0 +1,18 @@
+{
+  "submitted_utc": "2026-11-25T17:05:57.709977Z",
+  "file": "out\\backgrounds\\new\\b7536-today.mp4",
+  "size_bytes": 19034419,
+  "completed_utc": "2026-11-25T17:11:22.3640839Z",
+  "name": "b7536-today",
+  "resolution": null,
+  "schema": 1,
+  "image": "out\\refs\\b7536-kaaba2-3b.jpg",
+  "video_url": "https://v3b.fal.media/files/b/0ab3e8ab/DPf2EXAOsj2XHUMHYUK4y_output.mp4",
+  "duration_sec": 10,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "request_id": "01a213ab-d3b7-7403-88a3-ab128093666d",
+  "mode": "image-to-video",
+  "generate_audio": null,
+  "prompt": "Soft warm dawn light slowly brightens over the Masjid al-Haram far below the window, the floodlights around the courtyard glow and gently fade as the sky turns golden, the closed Quran rests still on the prayer rug. Today, take one small step. Very slow push-in toward the window. Keep the Kaaba exactly as in the image, no writing appears anywhere. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "negative_prompt": null
+}

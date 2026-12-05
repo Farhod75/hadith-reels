@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-home",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, inside a simple Medina home in the evening, a clay oil lamp glowing on a palm-fibre mat, a small child\u0027s wool cloak and a little wooden toy camel resting beside a larger folded adult cloak. Mood: tenderness, the Prophet kissing his grandson. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. No people, no hands, no feet, no footprints of people, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a218fd-7a46-7731-b7a8-53da44639343",
+    "submitted_utc":  "2026-11-26T17:53:14.3434435Z",
+    "completed_utc":  "2026-11-26T17:53:22.9320390Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-home-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b68/7fEbdnJ3J6qOv7Z0132e0_mYLc88em.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-home-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b68/W-NR6K7ZU4WWzvK3vHnv9_SKNXCvLQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-home-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b68/ohPka_Q3NzTFrxNm1BBeQ_co2rqcOM.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1409320030
+}

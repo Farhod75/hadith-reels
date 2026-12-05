@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6019-today",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, a clean apartment hallway, a plate of fresh homemade pastries covered with a cloth napkin left on a doormat in front of a neighbour\u0027s closed door, warm soft light, calm. Mood: share something from your table with your neighbour today. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens, no phones.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21ce5-e57e-7113-a194-06c7c4c74464",
+    "submitted_utc":  "2026-11-27T12:05:57.8549466Z",
+    "completed_utc":  "2026-11-27T12:06:06.1434267Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6019-today-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab42504/Toxe2H4BJhrZQ0tS-FS8a_HHzs98kU.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6019-today-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab42504/T5aYRsE7fHaGB8BmIuBo7_78qNEyFG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6019-today-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab42504/yyWC5XWPHVhcs2eWZomXZ_APYyPeWd.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1043144111
+}

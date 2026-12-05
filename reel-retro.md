@@ -1931,3 +1931,90 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **The finding:** a scene's subject must stay in frame for the words it carries - a push-in past the key object (the phone) leaves the moral's image empty; aim the camera move at the object, not beyond it.
 
 ---
+
+## R302-R305 - Sahih al-Bukhari #7536 - 2026-11-25
+
+**Shipped:** EN, RU, UZ, TJ - TG / IG+FB / YT Shorts on 2026-11-25; TikTok later by hand from the phone (RU, UZ, TJ 11-29..12-01; EN re-uploaded 2026-12-04).
+
+**Caught before publish**
+
+- TJ narration redone and the TJ leg re-rendered before publish (narrate7536tj / render7536tj).
+
+**After publish**
+
+- TikTok: the EN leg uploaded by browser automation stayed at 1 view; RU posted from the phone got 96 in an hour. EN deleted and re-uploaded from the phone on 2026-12-04: 133 views. TikTok is now posted by hand from the phone only (P453 context; ways-of-working).
+
+---
+
+## R306-R309 - Sahih al-Bukhari #5997 - 2026-11-26
+
+**Shipped:** EN, RU, UZ, TJ - TG / IG+FB / YT Shorts on 2026-11-26; TikTok by hand from the phone on 2026-12-04 (RU 66, EN 37, TJ 19, UZ 8 views in the first ten minutes).
+
+**Caught before publish**
+
+- RU and TJ legs re-rendered (redo5997ru / redo5997tj) before publish.
+
+**Prevention**
+
+- None new.
+
+---
+
+## R310-R313 - Sahih Muslim #2589 - 2026-11-26
+
+**Shipped:** EN, RU, UZ, TJ - TG / IG+FB / YT Shorts on 2026-11-26; TikTok by hand from the phone on 2026-12-04.
+
+**Caught before publish**
+
+- Nothing logged beyond the standard gates.
+
+**Prevention**
+
+- None new.
+
+---
+
+## R314-R317 - Sahih al-Bukhari #6019 - 2026-11-27
+
+**Shipped:** EN, RU, UZ, TJ - TG / IG+FB / YT Shorts on 2026-11-27; TikTok by hand from the phone on 2026-12-04.
+
+**Caught before publish**
+
+- Nothing logged beyond the standard gates.
+
+**Prevention**
+
+- None new.
+
+---
+
+## R318-R321 - Sahih al-Bukhari #3435 - 2026-11-28
+
+**Shipped:** EN, RU, UZ, TJ - TG / IG+FB / YT Shorts on 2026-11-28; TikTok by hand from the phone on 2026-12-05.
+
+**Caught before publish**
+
+- Translations went through three verify passes (verify3435, b, c) before the drafts were written.
+- Isa and Maryam are never depicted; no frame shows either.
+
+**Prevention**
+
+- None new.
+
+---
+
+## R322-R325 - Sahih al-Bukhari #15 - 2026-11-30
+
+**Shipped:** EN, RU, UZ, TJ - TG 373-376 / IG+FB / YT Shorts on 2026-11-30; TikTok by hand from the phone on 2026-12-05. The YT TJ upload stalled at the Visibility step and was finished by hand; all four checked Public.
+
+**Caught before publish**
+
+- Stills redone from real references: al-Masjid an-Nabawi's funnel umbrellas and plain hand-cut sandals as a true left/right pair (operator: 'это все делается вовремя промта') - P454, now step 4 of the flow ('REAL REFERENCE FIRST').
+- UZ word order put the scenes on the wrong words: per-language align in the render plan (P455).
+- The miswak and the obdasta kept in separate frames.
+
+**Prevention**
+
+- P454 (real references in the first prompt), P455 (langs.<lang>.align).
+
+---

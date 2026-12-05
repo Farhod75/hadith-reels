@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6019-silence",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a quiet courtyard of a mud-brick house at night, a closed clay water jar and a shallow clay bowl of perfectly still water reflecting a faint lamp glow, deep calm. Mood: speak good or keep silent. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21ce5-8603-7560-948a-87026675352d",
+    "submitted_utc":  "2026-11-27T12:05:33.4193451Z",
+    "completed_utc":  "2026-11-27T12:05:41.7462525Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6019-silence-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab42502/ht903KeG7xtjPKSGEcJwN_pQBCWtIO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6019-silence-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab42502/7zVXURfHpExXQTCb6cuj5_waFqZtsK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6019-silence-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab42502/jz1HC4aWeCtECdn-DC6yK_z3yftInh.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  244658631
+}

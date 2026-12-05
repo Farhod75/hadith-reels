@@ -1,0 +1,18 @@
+{
+  "request_id": "01a22e2c-f5fa-7f03-8dc4-41e07fe9b88d",
+  "duration_sec": 10,
+  "generate_audio": null,
+  "submitted_utc": "2026-11-30T20:37:08.293268Z",
+  "completed_utc": "2026-11-30T20:42:44.1576431Z",
+  "size_bytes": 16836824,
+  "negative_prompt": null,
+  "file": "out\\backgrounds\\new\\b15-door.mp4",
+  "name": "b15-door",
+  "prompt": "Warm morning light slowly moves across the doorstep, the large leather sandals and the tiny child sandals side by side, fine dust floats in the light, the wooden door stays still. Tender and quiet, the love of a home. Very slow push-in toward the sandals. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "schema": 1,
+  "mode": "image-to-video",
+  "video_url": "https://v3b.fal.media/files/b/0ab4965f/OM6pxzWcJM5rLRomDtFY__output.mp4",
+  "image": "out\\refs\\b15-door3.jpg",
+  "resolution": null
+}

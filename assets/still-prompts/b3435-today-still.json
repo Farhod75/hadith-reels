@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b3435-today",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, a quiet room at dawn, a folded prayer rug and a string of prayer beads resting on a windowsill, soft blue morning light through the window, calm. Mood: renew your testimony today. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens, no phones.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21f69-f5a2-7293-b849-e4b473300b0f",
+    "submitted_utc":  "2026-11-27T23:49:27.4480583Z",
+    "completed_utc":  "2026-11-27T23:49:39.7928059Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b3435-today-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab43581/UpSe7YTBLgz3nMSVlu0Jh_CqxWv3lO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b3435-today-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab43581/Ggd10XGXcD9CYEfXdrlHB_Pbx7ZIJI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b3435-today-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab43581/eeM-hn6juXBS0jBWRPY_y_Dse9PkHg.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  527595401
+}

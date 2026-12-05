@@ -1,0 +1,18 @@
+{
+  "generate_audio": null,
+  "request_id": "01a22e1e-d644-7ab3-84f1-02492973dce7",
+  "completed_utc": "2026-11-30T20:27:35.5631922Z",
+  "file": "out\\backgrounds\\new\\b15-nabawi.mp4",
+  "image": "out\\refs\\b15-nabawi3-3.jpg",
+  "mode": "image-to-video",
+  "resolution": null,
+  "submitted_utc": "2026-11-30T20:21:42.7763094Z",
+  "size_bytes": 18290601,
+  "duration_sec": 10,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "video_url": "https://v3b.fal.media/files/b/0ab49604/cLB_b3m9LiZhs39v5AoAq_output.mp4",
+  "schema": 1,
+  "prompt": "Present day, dawn light slowly brightens over the giant white umbrella canopies with blue patterns beneath and the minarets of the Prophet mosque in Medina, the canopies stay open and still, soft clouds drift across the sky, serene and full of longing. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "name": "b15-nabawi",
+  "negative_prompt": null
+}

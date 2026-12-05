@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5997-today2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, a cosy empty child\u0027s bedroom at evening, a small bed with a soft blanket and a plush teddy bear, a warm bedside lamp, a few crayon drawings of only a sun, flowers and a little house pinned to the wall, calm and loving. Empty room, nobody present. No people, no children, no figures, no faces, no drawings of people or animals, no hands, no moon, no crescent, no readable text, no letters, no words, no calligraphy, no logos, no screens.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21900-b9d2-7a40-8d50-fd3033792524",
+    "submitted_utc":  "2026-11-26T17:56:47.5456784Z",
+    "completed_utc":  "2026-11-26T17:56:55.8244380Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5997-today2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b7d/dtKDVVJ_lb5Sx0_nl4Tov_Ab5giQeh.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5997-today2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b7d/5HMk9Abh8r-fcxoWT38X4_bmzIihvb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5997-today2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab40b7d/EBxAysDvQA7PhA1yfc2pr_ipA3p8T3.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  873649290
+}

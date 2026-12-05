@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab4273d/iYPgnUD3EXeoFqIwFoIno_output.mp4",
+    "name":  "b6019-meal",
+    "image":  "out\\refs\\b6019-meal-1.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-meal.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:45.5942770Z",
+    "size_bytes":  17983315,
+    "negative_prompt":  null,
+    "prompt":  "Steam rises slowly from the clay bowl of stew beside the flat bread and the cup of milk, the clay lamp on the shelf flickers softly. The guest is honoured for a day and a night. Slow push-in toward the meal. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-19b2-7691-9593-5f55994f4993",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:43:03.2056127Z",
+    "mode":  "image-to-video"
+}

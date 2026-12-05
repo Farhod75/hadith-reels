@@ -202,6 +202,12 @@ this one wins.
   still and the Kling prompt (light, weather, camera), and take objects from internet references. First used on #31.
 - **Bukhari #31 - PUBLISHED 2026-11-15 (R238-R241, TG 257-260); library c1e0da62.** Listen for #31 PUBLISHED
   2026-11-15 (4 clips; line found stale 2026-11-21). Listen for #91 PUBLISHED 2026-11-15 (4 clips).
+- **al-Bukhari #15 - PUBLISHED 2026-11-30 (R322-R325, TG 373-376); library 480b31c5.** TikTok posted by hand from the phone.
+- **al-Bukhari #3435 - PUBLISHED 2026-11-28 (R318-R321, TG 365-372); library 29685204.** TikTok posted by hand from the phone.
+- **al-Bukhari #6019 - PUBLISHED 2026-11-27 (R314-R317, TG 357-364); library 0258a8cd.** TikTok posted by hand from the phone.
+- **Muslim #2589 - PUBLISHED 2026-11-26 (R310-R313, TG 349-356); library c978f80c.** TikTok posted by hand from the phone.
+- **al-Bukhari #5997 - PUBLISHED 2026-11-26 (R306-R309, TG 341-348); library 620cbbf4.** TikTok posted by hand from the phone.
+- **al-Bukhari #7536 - PUBLISHED 2026-11-25 (R302-R305, TG 333-340); library bc0728b6.** TikTok posted by hand from the phone.
 - **Tirmidhi #3479 - PUBLISHED 2026-11-25 (R298-R301, TG 329-332); library c0d58e8c.** No HadeethEnc
   explanation yet. Listen PUBLISHED 2026-11-25 (index 163). First set with the Al-Mudarris line (P433).
 - **Bukhari #6306 - PUBLISHED 2026-11-24 (R294-R297, TG 321-328); library 1e8f5019.** Explanation page

@@ -1,0 +1,18 @@
+{
+  "submitted_utc": "2026-11-30T20:02:18.690683Z",
+  "completed_utc": "2026-11-30T20:07:55.8329696Z",
+  "size_bytes": 11179622,
+  "schema": 1,
+  "prompt": "Present day, soft dawn light slowly fills the quiet room, steam rises gently from the cup of tea, the prayer rug lies ready along the wall. A new day to bring back one sunnah. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+  "duration_sec": 10,
+  "generate_audio": null,
+  "mode": "image-to-video",
+  "image": "out\\refs\\b15-today-2.jpg",
+  "video_url": "https://v3b.fal.media/files/b/0ab4958c/WzfBNrKB5nu1eZcFhlzaL_output.mp4",
+  "file": "out\\backgrounds\\new\\b15-today.mp4",
+  "name": "b15-today",
+  "resolution": null,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "request_id": "01a22e0d-1346-7463-89e1-7f177ba46669",
+  "negative_prompt": null
+}

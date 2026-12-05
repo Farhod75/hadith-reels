@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab4273f/qwzKXI3j8ovWspZBhIyu9_output.mp4",
+    "name":  "b6019-silence",
+    "image":  "out\\refs\\b6019-silence-2.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-silence.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:46.4109008Z",
+    "size_bytes":  9431980,
+    "negative_prompt":  null,
+    "prompt":  "A quiet courtyard at night, the water in the shallow clay bowl stays perfectly still, a faint lamp glow trembles on its surface, palm fronds barely move. Speak good or keep silent. Very slow push-in toward the still water. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-1d0c-7372-afc4-bca9088c834c",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:42:34.7248227Z",
+    "mode":  "image-to-video"
+}

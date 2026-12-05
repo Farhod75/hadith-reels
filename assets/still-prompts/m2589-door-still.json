@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2589-door",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a closed wooden door of a mud-brick house in a quiet lane, one pair of leather sandals left beside the threshold, late afternoon light. Mood: your brother is not here to hear what is said about him. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21a46-60c5-7442-bcdf-2a06306e8aa1",
+    "submitted_utc":  "2026-11-26T23:52:29.6896565Z",
+    "completed_utc":  "2026-11-26T23:52:37.9594409Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2589-door-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413d3/njOa3Opap_ptHL11f1NyC_WH9uYLfY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2589-door-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413d3/s7h0VB5qoeVM69_H9EvCA_mQCDyRQ3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2589-door-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413d3/C8xl6Ch0QOEpV8FA_5p1t_3rujYKrE.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1681995186
+}

@@ -1,3 +1,75 @@
+## [2026-11-30] - Sahih al-Bukhari #15 published (R322-R325)
+
+### Added
+
+- **Sahih al-Bukhari #15 assets:** scenes b15-medina, door, masjid, nabawi, miswak, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R322-R325), reel-retro, OPEN_ITEMS.
+
+---
+
+## [2026-11-28] - Sahih al-Bukhari #3435 published (R318-R321)
+
+### Added
+
+- **Sahih al-Bukhari #3435 assets:** scenes b3435-dawn, ink, palm, garden, embers, kalima, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R318-R321), reel-retro, OPEN_ITEMS.
+
+---
+
+## [2026-11-27] - Sahih al-Bukhari #6019 published (R314-R317)
+
+### Added
+
+- **Sahih al-Bukhari #6019 assets:** scenes b6019-doors, guest, meal, three, sadaqa, silence, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R314-R317), reel-retro, OPEN_ITEMS.
+
+---
+
+## [2026-11-26] - Sahih Muslim #2589 published (R310-R313)
+
+### Added
+
+- **Sahih Muslim #2589 assets:** scenes m2589-majlis, door, corner, scale, crack, sealed, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R310-R313), reel-retro, OPEN_ITEMS.
+
+---
+
+## [2026-11-26] - Sahih al-Bukhari #5997 published (R306-R309)
+
+### Added
+
+- **Sahih al-Bukhari #5997 assets:** scenes b5997-home, close, ten, gaze, rain, cradle, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R306-R309), reel-retro, OPEN_ITEMS.
+
+---
+
+## [2026-11-25] - Sahih al-Bukhari #7536 published (R302-R305)
+
+### Added
+
+- **Sahih al-Bukhari #7536 assets:** scenes b7536-sky, span, wider, dawn, sprout, door, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R302-R305), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-11-30b] - P455: per-language align in render plans
 
 ### Fixed

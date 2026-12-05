@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab40c10/QScsjsAf_QtWy4s-bb7Ql_output.mp4",
+    "name":  "b5997-rain",
+    "image":  "out\\refs\\b5997-rain-2.jpg",
+    "file":  "out\\backgrounds\\new\\b5997-rain.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-26T18:15:38.4539554Z",
+    "size_bytes":  27125647,
+    "negative_prompt":  null,
+    "prompt":  "Gentle rain falls on the dark wet earth, raindrops ripple in small puddles, the young green shoots tremble, soft light breaks through the clouds over the palm grove. Whoever shows mercy is shown mercy. Slow push-in toward the shoots. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21911-fad3-7f33-9ef4-b23ed3ba6af2",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-26T18:23:46.1307368Z",
+    "mode":  "image-to-video"
+}

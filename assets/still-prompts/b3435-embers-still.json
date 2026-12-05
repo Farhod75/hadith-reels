@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b3435-embers",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, glowing embers in a low clay brazier in a dark courtyard at night, a faint red glow and thin rising smoke, restrained and solemn, no tall flames. Mood: the Fire is true. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21f69-9d21-7a63-8f7e-3ee0ea8d8c24",
+    "submitted_utc":  "2026-11-27T23:49:04.7907336Z",
+    "completed_utc":  "2026-11-27T23:49:13.0600977Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b3435-embers-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4357f/ODpdXmhkDMDf8zNIE7DIx_7dCOFo3l.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b3435-embers-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4357f/2wHirTAL5i_kEV8KDmlrb_tlz1VrxQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b3435-embers-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab4357f/rIyctCuZeFKtJleEdTw5E_ZHh8YbTH.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1718415432
+}

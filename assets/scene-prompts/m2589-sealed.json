@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab41468/qMasswfctWKAosT5gizVe_output.mp4",
+    "name":  "m2589-sealed",
+    "image":  "out\\refs\\m2589-sealed-2.jpg",
+    "file":  "out\\backgrounds\\new\\m2589-sealed.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T00:11:57.0631070Z",
+    "size_bytes":  14358598,
+    "negative_prompt":  null,
+    "prompt":  "Calm golden light rests on the small clay jar tied shut with wool cloth, the loose end of the cloth stirs gently in a breeze, dust floats in the light. Guard your tongue. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21a58-3049-7921-9e97-cac0861a4d65",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T00:19:23.0612669Z",
+    "mode":  "image-to-video"
+}

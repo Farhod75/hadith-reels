@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2589-corner",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a dim corner of a mud-brick room, two wool cushions pulled close together on a mat, a half-drawn wool curtain, a single clay lamp, deep shadows. Mood: words spoken behind a brother\u0027s back. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a21a46-e214-7030-a014-63c190c3208d",
+    "submitted_utc":  "2026-11-26T23:53:02.7954842Z",
+    "completed_utc":  "2026-11-26T23:53:11.0657497Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2589-corner-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413d6/nShqbfBpSq1WGhy1JkUh0_KotH5jxG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2589-corner-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413d6/J4Pub1AyvOuVQR8JXIIrE_uWupHKv7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2589-corner-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab413d6/lkkCv3Ny9afdcDSQJb5B-_Xf66y39O.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2134647902
+}

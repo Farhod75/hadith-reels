@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b15-door2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, close view of the threshold of a mud-brick house with a simple wooden plank door half open, on the packed-earth step one pair of adult leather sandals and right beside it one tiny pair of child leather sandals of the same make, warm morning light, shallow depth of field. Each sandal: a flat sole cut from thick natural tan leather, shaped like a foot, with one thin leather thong rising between the big toe and the second toe and joining a single narrow leather strap across the instep. Every pair is a true left and right pair, mirror images of each other, the toe thongs on the inner sides, toes pointing the same way, set neatly side by side. Not flip-flops with wide bands, not modern slides, no buckles, no rubber. Mood: dearer than his father and his child.  7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal, no domes, no minarets.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a22e15-e3b3-7163-bb78-4f0057a8eebf",
+    "submitted_utc":  "2026-11-30T20:11:55.6255858Z",
+    "completed_utc":  "2026-11-30T20:12:08.6269113Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b15-door2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab495a8/S18saSeTQQUOVkg9C2lcu_xjNUz70g.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b15-door2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab495a8/vIu6Mb7f_P6PEgV2jOzD2_sZCmtlEz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b15-door2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab495a8/9YIQnOfKAgosfJ6vI57XG_TjSt5IOf.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b15-door2-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab495a8/RcRtLn1OlvAkY9Z-eC927_SXQu19KJ.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2087931589
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b15-nabawi",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, present day, elevated distant view at dawn of al-Masjid an-Nabawi in Medina: vast white marble courtyards with rows of large open white canopy umbrellas, several tall slender white-and-grey minarets with balconies rising into a soft blue and gold sky, the green dome visible far away among many small white domes as part of the skyline, not the focus, serene. Mood: faith is complete when he is dearer to us. Courtyards empty in the early light, nobody visible. No people, no figures, no faces, no hands, no animals, no moon in the sky, no readable text, no letters, no logos, no screens, no cars.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a22de9-770d-7370-9fc4-333d651b4199",
+    "submitted_utc":  "2026-11-30T19:23:24.7422423Z",
+    "completed_utc":  "2026-11-30T19:23:33.2140387Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b15-nabawi-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49485/XXX6K2f11UGb_QUgo6D3V_QWyC9BHx.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b15-nabawi-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49485/h4sLQ4orrLklepPuuvvfS_CVqL66tR.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b15-nabawi-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab49485/ntu1l6VJwEtlK0dYglUls_DPfOE2HA.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1239687242
+}

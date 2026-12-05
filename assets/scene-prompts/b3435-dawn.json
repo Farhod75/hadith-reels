@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab451b4/khgc6E6e69Uaq36_ICfQq_output.mp4",
+    "name":  "b3435-dawn",
+    "image":  "out\\refs\\b3435-dawn-3.jpg",
+    "file":  "out\\backgrounds\\new\\b3435-dawn.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-28T19:47:27.8165006Z",
+    "size_bytes":  16630540,
+    "negative_prompt":  null,
+    "prompt":  "First light slowly rises over the open desert, the sky warms from blue to gold, fine sand drifts gently across the path toward the horizon. Whoever testifies that there is no god but Allah. Slow push-in along the path. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a223b2-c26f-7a62-87e0-23ccc1b21e58",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-28T19:54:43.9765206Z",
+    "mode":  "image-to-video"
+}

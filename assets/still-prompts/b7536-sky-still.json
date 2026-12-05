@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7536-sky",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, a vast desert night sky thick with stars above low dunes and a few distant mud-brick houses, a soft glow on the horizon. Mood: words the Prophet relates from his Lord, the heavens open. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth. No people, no hands, no feet, no footprints of people, no faces, no animals, no blood, no moon, no crescent, no text, no calligraphy, no modern objects, no glass, no metal.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2137c-24e3-76a2-838d-787dddfe3fc1",
+    "submitted_utc":  "2026-11-25T16:13:52.2872399Z",
+    "completed_utc":  "2026-11-25T16:14:13.0594155Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7536-sky-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e754/dcnsuS3G1MfNpo9aXj_AS_7IZDI8Yx.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7536-sky-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e754/1vT-yaXEQ2ERlcPTpTFdE_GtcBM6GP.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7536-sky-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab3e754/Wa2KZCn9xjHbirSkrPlGk_96RYnOJ3.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1312126756
+}

@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab4273d/wIWe9ncS_9kf4TnTeiDeb_output.mp4",
+    "name":  "b6019-doors",
+    "image":  "out\\refs\\b6019-doors-1.jpg",
+    "file":  "out\\backgrounds\\new\\b6019-doors.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2026-11-27T13:35:45.6608027Z",
+    "size_bytes":  19312089,
+    "negative_prompt":  null,
+    "prompt":  "Soft evening light over two neighbouring mud-brick houses, the clay lamp flame in the wall niche between the doors flickers gently, palm fronds sway above the roofs. Honour your neighbour. Slow push-in toward the lamp between the two doors. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no moon, no text.",
+    "request_id":  "01a21d38-19ee-75e1-966e-d7f0161a9436",
+    "model":  "fal-ai/kling-video/v4/image-to-video",
+    "schema":  1,
+    "generate_audio":  null,
+    "duration_sec":  10,
+    "completed_utc":  "2026-11-27T13:43:11.5123047Z",
+    "mode":  "image-to-video"
+}
