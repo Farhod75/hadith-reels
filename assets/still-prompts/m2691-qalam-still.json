@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-qalam",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, close view on a low wooden board: a sheet of cream parchment (prepared animal skin) with soft uneven edges, completely blank, beside it a reed pen (qalam) cut from a dried hollow reed with an angled nib, and a small round unglazed clay inkwell filled with black soot ink, warm side light through a doorway. Mood: good deeds being recorded, hope. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24802-94df-74f0-aae3-39f01907cb4d",
+    "submitted_utc":  "2026-12-05T21:00:58.3062579Z",
+    "completed_utc":  "2026-12-05T21:01:10.8330322Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-qalam-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f8f/woGMRfkEewb1-2ojlwfTy_9aQMuqIk.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-qalam-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f8f/P1slel5_PMhO9qvNp8K_J_uPnk5cBp.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-qalam-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f8f/yo-qRTYNukk1EJ2I5ji7N_tO353c3k.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1874712646
+}

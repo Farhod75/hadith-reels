@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-foam",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, low close view at the waterline of a pale coral-sand beach on the Red Sea: a thin sheet of white sea foam with fine bubbles slowly thinning and vanishing into the wet sand as the wave draws back, the sand left smooth and clean, soft golden evening light, turquoise water behind. Mood: relief, sins washed away and gone. Untouched natural landscape, no buildings, no boats, no piers, no umbrellas, no footprints. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24803-841f-7883-8520-917075589301",
+    "submitted_utc":  "2026-12-05T21:01:59.5282441Z",
+    "completed_utc":  "2026-12-05T21:02:12.0780858Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-foam-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f94/8RZM4z22R2Gtgt_AgqWTj_6xxUH4ts.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-foam-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f94/geZV6yGONOXFKrQZeNgvh_BkAq65hp.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-foam-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f94/klQeKqvZPdnnhhZVRCWsp_nixggB6r.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2000132168
+}

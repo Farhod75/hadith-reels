@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2691-lamp2b",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Keep exactly the same room, door, window, niche, light and flame. Reshape only the clay lamp: remove the tall raised fin at its back and make the body a low, flat, symmetrical almond shape, evenly rounded on all sides, with a round filling hole on top and just a tiny low knob at the back; it must not look like a boot or a shoe. No people, no hands, no text.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2691-lamp2-1.jpg",
+    "sha256": "88072d48ea340aae6983dc2a3517dcbe22e5a9513e4ac333988249db04441607",
+    "bytes": 1047936
+  },
+  "submitted_utc": "2026-12-05T21:35:35.0372885Z",
+  "completed_utc": "2026-12-05T21:35:47.0483186Z",
+  "output": {
+    "file": "out\\refs\\m2691-lamp2b.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab5405e/4IQIebn8bVIeVr8Z849W8_bed97541c2b24eb2bc86646aa191db7c.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 1065683500
+}

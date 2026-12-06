@@ -1,0 +1,18 @@
+{
+  "negative_prompt": null,
+  "name": "m2691-foam",
+  "file": "out\\backgrounds\\new\\m2691-foam.mp4",
+  "image": "out\\refs\\m2691-foam-2.jpg",
+  "size_bytes": 19489289,
+  "duration_sec": 10,
+  "submitted_utc": "2026-12-05T21:41:42.2195089Z",
+  "generate_audio": null,
+  "mode": "image-to-video",
+  "completed_utc": "2026-12-05T21:46:53.0009481Z",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "schema": 1,
+  "resolution": null,
+  "video_url": "https://v3b.fal.media/files/b/0ab5409f/gNstOTTm6asHjjbAtsdpD_output.mp4",
+  "request_id": "01a24827-de64-7f30-b3b8-b437fd0de39f",
+  "prompt": "The thin white sea foam slowly fizzes, thins and vanishes into the wet sand as the wave draws back, leaving the sand smooth and clean, soft golden light. Sins washed away. Very slow push-in at the waterline. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text."
+}

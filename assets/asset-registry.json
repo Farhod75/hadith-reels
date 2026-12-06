@@ -4850,6 +4850,132 @@
       "verified": true,
       "notes": "Present day (P434): a prayer rug along the wall, tea steaming, a miswak at the rug's corner - 'today, bring back one Sunnah'. Slow copy (setpts 1.4, ~0.71x) of b15-today.mp4 (P386). Sahih al-Bukhari #15 (Anas ibn Malik: none of you believes until I am more beloved to him than his father, his child and all people). MODE B, no people, no hands, no faces; the Prophet is never depicted. Stills picked 2026-11-30 by the operator (door3 = door2-1 Kontext-edited to plain hand-cut leather, masjid2-2, medina2-1, nabawi3-3, miswak2-2, today-2; the obdasta was taken out of the miswak frame at his request; door/masjid/nabawi redone after his review - same-foot and modern sandals, umbrellas not like the real ones, P454). Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
       "prompt_sidecar": "assets/scene-prompts/b15-today.json"
+    },
+    "m2691-dawn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medina oasis at first light, palm groves, mud-brick houses, lava rock - the lead-in and 'there is no god but Allah'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-dawn.json"
+    },
+    "m2691-dawn-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medina oasis at first light, palm groves, mud-brick houses, lava rock - the lead-in and 'there is no god but Allah'. Slow copy (setpts 1.4, ~0.71x) of m2691-dawn.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-dawn.json"
+    },
+    "m2691-fetters.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Hand-forged iron fetters lying open on a palm mat before a wide-open door - 'the equivalent of freeing ten slaves'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-fetters.json"
+    },
+    "m2691-fetters-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Hand-forged iron fetters lying open on a palm mat before a wide-open door - 'the equivalent of freeing ten slaves'. Slow copy (setpts 1.4, ~0.71x) of m2691-fetters.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-fetters.json"
+    },
+    "m2691-qalam.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Blank parchment, a reed qalam and a clay inkwell - 'a hundred good deeds recorded, a hundred bad deeds effaced'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-qalam.json"
+    },
+    "m2691-qalam-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Blank parchment, a reed qalam and a clay inkwell - 'a hundred good deeds recorded, a hundred bad deeds effaced'. Slow copy (setpts 1.4, ~0.71x) of m2691-qalam.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-qalam.json"
+    },
+    "m2691-lamp.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "An early Islamic clay oil lamp burning in a niche, the door bolted at dusk - 'a protection from Satan that day until evening'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-lamp.json"
+    },
+    "m2691-lamp-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "An early Islamic clay oil lamp burning in a niche, the door bolted at dusk - 'a protection from Satan that day until evening'. Slow copy (setpts 1.4, ~0.71x) of m2691-lamp.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-lamp.json"
+    },
+    "m2691-sea.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The Red Sea coast of the Hejaz, waves breaking into white foam on coral sand - 'SubhanAllahi wa bihamdihi, a hundred times'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-sea.json"
+    },
+    "m2691-sea-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The Red Sea coast of the Hejaz, waves breaking into white foam on coral sand - 'SubhanAllahi wa bihamdihi, a hundred times'. Slow copy (setpts 1.4, ~0.71x) of m2691-sea.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-sea.json"
+    },
+    "m2691-foam.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Sea foam thinning and vanishing into the wet sand - 'even if they were like the foam of the sea'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-foam.json"
+    },
+    "m2691-foam-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Sea foam thinning and vanishing into the wet sand - 'even if they were like the foam of the sea'. Slow copy (setpts 1.4, ~0.71x) of m2691-foam.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-foam.json"
+    },
+    "m2691-today.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): tasbih and tea on a windowsill at sunrise, one prayer rug along the wall - 'start tomorrow morning'. Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-today.json"
+    },
+    "m2691-today-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): tasbih and tea on a windowsill at sunrise, one prayer rug along the wall - 'start tomorrow morning'. Slow copy (setpts 1.4, ~0.71x) of m2691-today.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2691-today.json"
     }
   }
 }

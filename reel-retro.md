@@ -2018,3 +2018,25 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - P454 (real references in the first prompt), P455 (langs.<lang>.align).
 
 ---
+
+## R326-R329 - Sahih Muslim #2691 - 2026-12-05
+
+**Shipped:** EN, RU, UZ, TJ - TG 381-388 / IG+FB / YT Shorts on 2026-12-05; TikTok by hand from the phone the same evening.
+
+**Caught before publish**
+
+- Zoomed still checks (P454): the qalam came out as a Chinese brush and as a metal nib with a feather, the lamp as a tall jug, the fetters as modern hinged handcuffs - all three redone with explicit NOT-lists in the prompt.
+- Operator review: the lamp still looked like a boot (tall fin at the back) - Kontext edit to a low symmetric almond body; the modern room had two prayer rugs one behind the other - Kontext edit to one rug, then the tasbih put back (the first edit dropped it).
+- ElevenLabs credits ran out at the RU/UZ/TJ Scribe step (4 left, 12-14 needed); the operator upgraded to Creator and the set went on.
+- Scene timing set from scribe word times per language (story:F anchors); UZ needed the foam slot moved to its last words so foam + today fit two 14 s slow copies.
+- RU cover moved from the lamp (hidden under the title) to the qalam.
+
+**After review**
+
+- TJ voice judged quieter than UZ: bed lowered (gain 1.30) and the TJ leg raised +3 dB to -25 LUFS.
+
+**Prevention**
+
+- Watch the ElevenLabs balance before a set's narration and Scribe steps.
+
+---

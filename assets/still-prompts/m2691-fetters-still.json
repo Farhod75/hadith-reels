@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-fetters",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, inside a dim mud-brick room, on a woven palm-fibre mat a pair of hand-forged dark iron leg fetters lying OPEN and empty: two thick iron rings, each split open at its hinge, joined by a short heavy iron bar of rough links, rust and hammer marks; beyond them a plain wooden plank door stands wide open onto bright morning light and palm trees. Mood: release, freedom, relief. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, palm-fibre mats, no glass.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24802-25a2-7b62-b32c-0960e0ca5a90",
+    "submitted_utc":  "2026-12-05T21:00:29.8182301Z",
+    "completed_utc":  "2026-12-05T21:00:46.5119204Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-fetters-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f8c/I-04OvQzqHmlV6HTNB2Jf_bfr539K7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-fetters-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f8c/I3y8xirG926_72KXXfj35_TDvSEYQ8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-fetters-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f8c/gtBOnjYbbpn1evdS8MIt6_fyXe9g0v.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  602112466
+}

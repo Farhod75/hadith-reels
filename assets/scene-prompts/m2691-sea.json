@@ -1,0 +1,18 @@
+{
+  "duration_sec": 10,
+  "resolution": null,
+  "size_bytes": 27386071,
+  "name": "m2691-sea",
+  "completed_utc": "2026-12-05T21:46:54.4746150Z",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "file": "out\\backgrounds\\new\\m2691-sea.mp4",
+  "image": "out\\refs\\m2691-sea-2.jpg",
+  "mode": "image-to-video",
+  "request_id": "01a24827-d9c6-7e93-a776-b9ada6b9ef4f",
+  "video_url": "https://v3b.fal.media/files/b/0ab540a0/WD6tGS2NW5I9MCw1HMnyb_output.mp4",
+  "generate_audio": null,
+  "submitted_utc": "2026-12-05T21:41:41.0066709Z",
+  "schema": 1,
+  "negative_prompt": null,
+  "prompt": "Long low waves of the Red Sea roll in and break into thick white foam that spreads across the pale coral sand and slides back, again and again, the golden evening light shimmers on the turquoise water. The vastness of the sea foam. Slow aerial drift along the shore. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text."
+}

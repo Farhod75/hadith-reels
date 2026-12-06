@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2691-today2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Keep exactly the same room, window, light, tea glass and prayer beads. On the floor there must be only ONE prayer rug, lying flat along the plain side wall; remove the second rug completely so the floor there is bare. No people, no hands, no text.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2691-today-1.jpg",
+    "sha256": "4168cd78f6e884bb32eb0395fdd5e349745deb89149302da88bebd59bf1e825a",
+    "bytes": 822810
+  },
+  "submitted_utc": "2026-12-05T21:33:56.7223048Z",
+  "completed_utc": "2026-12-05T21:34:04.2608134Z",
+  "output": {
+    "file": "out\\refs\\m2691-today2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54054/X_WOrzI6H6ZKqEswIVKrr_df54fee8420d4feab9aba3fe9447360a.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2623607037
+}

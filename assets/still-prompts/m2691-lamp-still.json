@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-lamp",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, dusk inside a closed mud-brick room, a wooden plank door shut with a wooden bolt across it, in a wall niche an early Islamic terracotta oil lamp: reddish clay, pointed oval almond-shaped body, a large filling hole with a raised rim, a short conical stub handle at the back, a small flame burning at the nozzle, simple raised geometric pattern on the shoulders, warm amber glow against deep blue evening light from a small high window. Mood: protection, safety until evening. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24802-eaf6-71d1-a359-389f8963c73a",
+    "submitted_utc":  "2026-12-05T21:01:20.3257799Z",
+    "completed_utc":  "2026-12-05T21:01:28.7570662Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-lamp-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f90/5-FlEJ8ZeYRwWgNriFmuc_f2lpLjvd.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-lamp-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f90/Kya9tkhMJheMxctmmkyPI_Ydn1kgWK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-lamp-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53f90/yG_huBWGTLqDFQuTPqJLg_B5MX3wia.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  512846751
+}

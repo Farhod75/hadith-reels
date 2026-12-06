@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "prompt": "First light slowly spreads over the date palm groves and the low mud-brick houses of the oasis, palm fronds stir gently in a soft breeze, the sky warms from blue to gold. Calm remembrance, peace. Slow push-in over the palms. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "request_id": "01a24827-daba-7a83-8ef1-20a09b69fc83",
+  "name": "m2691-dawn",
+  "size_bytes": 23331528,
+  "completed_utc": "2026-12-05T21:48:27.4698975Z",
+  "video_url": "https://v3b.fal.media/files/b/0ab540a7/F_0fhwStcCZz3339_JaJD_output.mp4",
+  "image": "out\\refs\\m2691-dawn-2.jpg",
+  "resolution": null,
+  "duration_sec": 10,
+  "submitted_utc": "2026-12-05T21:41:41.2490058Z",
+  "file": "out\\backgrounds\\new\\m2691-dawn.mp4",
+  "negative_prompt": null,
+  "mode": "image-to-video",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "generate_audio": null
+}

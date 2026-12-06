@@ -1,0 +1,18 @@
+{
+  "video_url": "https://v3b.fal.media/files/b/0ab540ab/s-fNYd_SS9-GPv-dS7eI__output.mp4",
+  "negative_prompt": null,
+  "image": "out\\refs\\m2691-lamp2b.jpg",
+  "schema": 1,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "completed_utc": "2026-12-05T21:48:42.8260885Z",
+  "mode": "image-to-video",
+  "request_id": "01a24827-d48f-7d71-9bd6-41763632529c",
+  "prompt": "The small flame of the clay oil lamp flickers softly in the niche, its warm glow breathing on the mud walls, the bolted wooden door stays shut, the evening sky in the small window deepens to night blue. Safety and protection until evening. Very slow push-in toward the lamp. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "generate_audio": null,
+  "file": "out\\backgrounds\\new\\m2691-lamp.mp4",
+  "submitted_utc": "2026-12-05T21:41:39.7303553Z",
+  "duration_sec": 10,
+  "size_bytes": 20145509,
+  "name": "m2691-lamp",
+  "resolution": null
+}

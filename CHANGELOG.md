@@ -1,3 +1,15 @@
+## [2026-12-05] - Sahih Muslim #2691 published (R326-R329)
+
+### Added
+
+- **Muslim #2691 assets:** scenes m2691-dawn, fetters, qalam, lamp, sea, foam, today with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R326-R329), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-11-30] - Sahih al-Bukhari #15 published (R322-R325)
 
 ### Added

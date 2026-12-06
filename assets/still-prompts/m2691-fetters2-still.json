@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-fetters2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, inside a dim mud-brick room, on a woven palm-fibre mat a pair of crude hand-forged iron leg fetters lying OPEN and empty: two thick round iron bands, each bent wide open with a clear gap, joined by three heavy hand-forged oval links, dark iron with rust and hammer marks, NOT modern handcuffs, NO hinges, NO locks, NO keyholes, NO polished steel; beyond them a plain wooden plank door stands wide open onto bright morning light and palm trees. Mood: release, freedom, relief. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, palm-fibre mats. Empty, nobody present. No people, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no glass.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24806-988e-7cf3-8f3c-2b2d3ac0e19e",
+    "submitted_utc":  "2026-12-05T21:05:21.3786788Z",
+    "completed_utc":  "2026-12-05T21:06:31.4381372Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-fetters2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fae/ygEoi_xpRzza6acU8K4h7_iQGHHwTZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-fetters2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fae/C2C_sUAi_qxwLlt7Ejia9_bkwRJYFS.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-fetters2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fae/kcoQrOO0LNquHrAMDrmtn_MnTyBKsF.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  562816951
+}

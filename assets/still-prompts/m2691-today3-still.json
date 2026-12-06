@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2691-today3",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Keep exactly the same room, window, light, tea glass and the single prayer rug. Add a string of 33 olive-wood prayer beads (tasbih) with a short tassel lying on the white windowsill beside the tea glass, a little of it hanging over the edge. No people, no hands, no text.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2691-today2.jpg",
+    "sha256": "3e11e8bdec5b3b766caf180d7ad640cedb5fc617b9a33e045bc2c2cd9bfa3bb5",
+    "bytes": 264283
+  },
+  "submitted_utc": "2026-12-05T21:35:26.0178447Z",
+  "completed_utc": "2026-12-05T21:35:33.4872726Z",
+  "output": {
+    "file": "out\\refs\\m2691-today3.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab5405d/bxelGkMs15_N13Pheh72g_d0923405643c4f6db03dde53e68c656a.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2970420764
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2691-saucer",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, dusk inside a closed mud-brick room, a wooden plank door shut with a wooden bolt, a small wall niche at eye level; in the niche a simple ancient clay saucer lamp: a shallow open round dish of reddish unglazed clay about 10 cm across, its rim pinched at one side into a single small spout, a little olive oil inside, a twisted wick lying in the spout with one small flame burning; no handle, no lid, no neck. NOT a teapot, NOT a jug, NOT a genie lamp. Warm amber glow on the niche walls, deep blue evening light from a small high window. Mood: protection, safety until evening. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, palm-fibre mats. Empty, nobody present. No people, no figures, no hands, no feet, no faces, no animals, no moon, no crescent, no text, no letters, no modern objects, no glass.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24822-7a4f-7960-86c9-fe3a2a2a19ee",
+  "submitted_utc": "2026-12-05T21:35:48.5750226Z",
+  "completed_utc": "2026-12-05T21:35:57.3504904Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2691-saucer-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab5405f/GQjZTwE7RehGKue4a7Mrz_9a2l3XWz.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2691-saucer-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab5405f/2ZovLseitDOpi3zgGr2g1_HKRT45Zv.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2691-saucer-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab5405f/mCGi_xxJzNqs40bGLf_af_7fxCzp0J.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 167934048
+}

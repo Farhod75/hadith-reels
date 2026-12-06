@@ -1,0 +1,18 @@
+{
+  "request_id": "01a24827-d4de-7fa2-99fa-c75d7de4da57",
+  "file": "out\\backgrounds\\new\\m2691-today.mp4",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "submitted_utc": "2026-12-05T21:41:39.7812806Z",
+  "negative_prompt": null,
+  "mode": "image-to-video",
+  "size_bytes": 7500874,
+  "video_url": "https://v3b.fal.media/files/b/0ab5409f/FMXfFXKLWZUsNYnuHTHx9_output.mp4",
+  "schema": 1,
+  "name": "m2691-today",
+  "image": "out\\refs\\m2691-today3.jpg",
+  "completed_utc": "2026-12-05T21:46:45.8247070Z",
+  "prompt": "Present day, soft sunrise light slowly fills the quiet room, steam rises gently from the glass of tea beside the prayer beads on the windowsill, the single prayer rug lies ready along the wall. Start tomorrow morning. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "resolution": null,
+  "duration_sec": 10,
+  "generate_audio": null
+}

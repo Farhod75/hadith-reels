@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-lamp2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, dusk inside a closed mud-brick room, a wooden plank door shut with a wooden bolt, a small wall niche; in the niche, lying FLAT on its base, a small early Islamic slipper oil lamp of reddish terracotta, about 10 cm long and only 4 cm high, seen from a slight angle: a flat closed body shaped like an almond or teardrop seen from above, a round filling hole with a raised rim in the middle of the top, a small conical stub handle at the wide back end, and at the pointed front nozzle a single small flame; raised geometric dots on the shoulders. The lamp is NOT a vase, NOT a jug, NOT a bottle, NOT a tall vessel, has NO neck and NO flame on top of a neck. Warm amber glow, deep blue evening light from a small high window. Mood: protection, safety until evening. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, palm-fibre mats. Empty, nobody present. No people, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no glass.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24806-4695-7443-bf0e-7c3539ef04ca",
+    "submitted_utc":  "2026-12-05T21:05:00.3933080Z",
+    "completed_utc":  "2026-12-05T21:05:08.8028988Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-lamp2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fa6/H7WibowdQvfo8zksMTG5v_5PLVeHRv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-lamp2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fa6/QSBV-yngZDxLqyOPmgzRM_cdnQsggv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-lamp2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fa6/s8JtxL8kRe8fn5wtxHleQ_8dxIxbMX.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  496816774
+}

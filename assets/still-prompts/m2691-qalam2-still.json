@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2691-qalam2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photoreal cinematic, close view on a low rough wooden board: a sheet of cream parchment with soft uneven edges, completely blank; lying beside it a reed pen (qalam): ONE plain hollow dried reed stem, pale straw-yellow with natural joints, about 20 cm long and as thick as a finger, its writing end carved by knife into a slanted chisel point with a short slit, the point made of the same reed, stained black at the tip; next to it a small round unglazed clay inkwell with black soot ink. The pen is NOT a brush, has NO bristles, NO hair tip, NO feather, NO quill, NO metal nib, NO ferrule. Warm side light through a doorway. Mood: good deeds being recorded, hope. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, palm-fibre mats. Empty, nobody present. No people, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no glass.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a24805-de31-7e81-9dda-8aa53812b6ba",
+    "submitted_utc":  "2026-12-05T21:04:33.4767479Z",
+    "completed_utc":  "2026-12-05T21:04:46.1914343Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2691-qalam2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fa4/K7uTy350OQdcNgspFuy44_DbnKPZQK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2691-qalam2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fa4/9uIMKn52hpGm1Tm79HTAE_klaIl6GJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2691-qalam2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab53fa4/woxCJbLN2ehr_UpeUjB0__QT6oba3t.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1312739534
+}

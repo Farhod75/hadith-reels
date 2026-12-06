@@ -1,0 +1,18 @@
+{
+  "mode": "image-to-video",
+  "generate_audio": null,
+  "image": "out\\refs\\m2691-fetters2-1.jpg",
+  "completed_utc": "2026-12-05T21:46:34.5915259Z",
+  "size_bytes": 26535266,
+  "video_url": "https://v3b.fal.media/files/b/0ab5409e/KEBrjbyqAHmyYnd0DFB4Q_output.mp4",
+  "schema": 1,
+  "file": "out\\backgrounds\\new\\m2691-fetters.mp4",
+  "submitted_utc": "2026-12-05T21:41:42.1429221Z",
+  "request_id": "01a24827-de0f-7fd1-b5f2-556b04fd3560",
+  "prompt": "Bright morning light slowly pours in through the wide open wooden door across the floor and onto the open iron fetters lying empty on the palm mat, fine dust floats in the sunbeam, palm leaves move gently outside. Release and freedom. Very slow push-in toward the open door. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "name": "m2691-fetters",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "resolution": null,
+  "duration_sec": 10,
+  "negative_prompt": null
+}
