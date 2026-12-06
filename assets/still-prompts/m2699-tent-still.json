@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-tent",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, night in a 7th-century Medina oasis, the entrance of a low black goat-hair Bedouin tent with its flap half open, on the sand right at the threshold someone has quietly left a full leather water skin (goatskin, tied at the neck) and a bundle of flat round bread wrapped in a plain undyed cloth, a small reddish terracotta oil lamp with an almond-shaped body glowing beside them, date palms dark against a starry deep-blue sky. Mood: a hardship lifted in secret, relief. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass, no metal teapots, no candles. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bb-c42b-7621-af11-e05453e699fd",
+  "submitted_utc": "2026-12-06T05:02:51.5518389Z",
+  "completed_utc": "2026-12-06T05:03:00.7325277Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-tent-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ad9/9gY9B0yTDKCa3oF-fIxXn_feysTbfV.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-tent-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ad9/BJogeffst1cOwnHqZo8qK_wniAF6dv.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-tent-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ad9/Nyp6THz6ZVClI3SSkC7rc_vueX40ya.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 681444674
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih Muslim #2699",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "Аллах облегчит ему путь в Рай",
+              "why": "Не передано بِهِ («посредством этого»): в арабском облегчение пути в Рай прямо связано с упомянутым поиском знания."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "error",
+          "issues": [],
+          "confidence": "low",
+          "raw": ""
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "Аллоҳ барои ӯ роҳи биҳиштро осон мегардонад",
+              "why": "The Arabic بِهِ (‘through it’ / ‘thereby’) explicitly links making the path to Paradise easy to the preceding pursuit of knowledge. This link is omitted."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "incomplete"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "46e299fe8cf5a771181c0c3dc5df5068e6aef6cda8df6488d077812c1e27336b",
+      "text_english": "18071ee69a879771b4cee2d609fcc4648f279f93a3fe7055738bac9c5da7964a",
+      "text_russian": "17dea27ab63f0d651c413e757ead6460898f5e4567b3d0bb3db6b7782df88b98",
+      "text_uzbek_cyrillic": "86e9e651883432207d8d21030f4cd16dd603813cff8df247b8cc3d54bc04ed22",
+      "text_tajik": "1d1a802eaee8b6fd82fccd8e7941d7ed7da02a68ebc8078e103a502f59ea7046"
+    },
+    "checked_at": "2026-12-06T04:44:50+00:00"
+  }
+]

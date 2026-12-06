@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2699-tentd",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Replace the round leather water bag with legs by a round woven palm-leaf basket full of fresh brown dates, sitting upright on the sand. Keep exactly the same black tent, open flap, bread on the cloth, campfire, palms, starry sky, camera angle and light. No animals, no animal parts, no people, no hands.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2699-tentc-2.jpg",
+    "sha256": "dbb2db2d168ad83957206dbbc5ef52279f90d5b41518ea39fd71c4755cfbe304",
+    "bytes": 1038560
+  },
+  "submitted_utc": "2026-12-06T05:12:19.9427211Z",
+  "completed_utc": "2026-12-06T05:12:43.1887345Z",
+  "output": {
+    "file": "out\\refs\\m2699-tentd.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54b14/cvvcIIwGdDFLt9tpHfopC_38a209b02ddc45cdbce666bea11b3eb9.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 1739464138
+}

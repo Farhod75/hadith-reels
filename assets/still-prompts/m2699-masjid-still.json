@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-masjid",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, interior of the earliest Medina mosque as it was in the 7th century: low walls of sun-dried mud brick, rows of rough date-palm trunks as pillars holding a flat roof of palm fronds and mud, on the packed sandy floor a few plain woven palm-fibre mats laid in a circle, soft dusty shafts of warm light falling through gaps in the frond roof onto the empty circle, deep calm. Mood: tranquility descending, mercy covering, a gathering for the Book of Allah. 7th-century setting, no carpets, no chandeliers, no arches, no tiles, no books, no lamps hanging.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bc-eb1a-7c82-b9a1-33810547fdd2",
+  "submitted_utc": "2026-12-06T05:04:07.2652167Z",
+  "completed_utc": "2026-12-06T05:04:16.1038888Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-masjid-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae1/mqTjjeC1tVMWiAoi4w6ck_a2ozopDI.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-masjid-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae1/JZbyE1Z_e9e5C44u6_oND_HDGYVNJy.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-masjid-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae1/zmEF_GGZBLdpLHEuQVZkK_lnfKtMJn.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 166591323
+}

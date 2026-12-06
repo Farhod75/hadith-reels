@@ -1,3 +1,19 @@
+## [2026-12-06] - Sahih Muslim #2699 published (R330-R333)
+
+### Changed
+
+- **Library row Sahih Muslim #2699** now carries the full matn in all four languages (was the knowledge clause only), from HadeethEnc 4801; signed and applied by translate-candidates.py; Uzbek Latin derived; Stage 3 A/B pass, UZ satr wording by operator ruling.
+
+### Added
+
+- **Muslim #2699 assets:** scenes m2699-tent, debt, veil, wood, path, masjid, masjid2, lineage, door, circle with x1.4 slow copies, prompt and still sidecars, registry entries.
+
+### Docs
+
+- reel-tracker (R330-R333), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-05] - Sahih Muslim #2691 published (R326-R329)
 
 ### Added

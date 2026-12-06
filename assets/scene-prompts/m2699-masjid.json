@@ -1,0 +1,18 @@
+{
+  "file": "out\\backgrounds\\new\\m2699-masjid.mp4",
+  "image": "out\\refs\\m2699-masjid-2.jpg",
+  "submitted_utc": "2026-12-06T16:24:30.3933872Z",
+  "resolution": null,
+  "size_bytes": 24922932,
+  "name": "m2699-masjid",
+  "negative_prompt": null,
+  "completed_utc": "2026-12-06T16:29:58.7442923Z",
+  "mode": "image-to-video",
+  "generate_audio": null,
+  "request_id": "01a24c2b-cdc6-7ee3-b364-47d851b70655",
+  "duration_sec": 10,
+  "prompt": "Inside the early mosque, shafts of warm light pour down through the palm frond roof onto the empty circle of palm mats, fine dust drifts slowly in the beams, the light softly brightens and settles. Tranquility descending, mercy covering. Very slow push-in toward the circle. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "schema": 1,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "video_url": "https://v3b.fal.media/files/b/0ab55aef/2Q7FvfZZ_JXg26vqW3jQp_output.mp4"
+}

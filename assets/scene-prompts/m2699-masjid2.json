@@ -1,0 +1,18 @@
+{
+  "prompt": "Inside the early mosque, warm shafts of light fall through the gaps in the palm frond roof onto the palm mats on the sandy floor between the palm trunk pillars, fine dust drifts slowly in the beams, the light gently breathes. Mercy covering, the gathering remembered. Very slow sideways drift between the pillars. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "resolution": null,
+  "schema": 1,
+  "size_bytes": 27158132,
+  "mode": "image-to-video",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "image": "out\\refs\\m2699-masjid-3.jpg",
+  "negative_prompt": null,
+  "request_id": "01a24c32-0443-7672-b1db-5ac68ea582f1",
+  "duration_sec": 10,
+  "submitted_utc": "2026-12-06T16:31:17.2590028Z",
+  "file": "out\\backgrounds\\new\\m2699-masjid2.mp4",
+  "name": "m2699-masjid2",
+  "video_url": "https://v3b.fal.media/files/b/0ab55b1c/-DBBHKa9CN6rbb7HQVYHC_output.mp4",
+  "completed_utc": "2026-12-06T16:36:51.2212846Z",
+  "generate_audio": null
+}

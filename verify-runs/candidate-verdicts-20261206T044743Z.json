@@ -1,0 +1,73 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih Muslim #2699",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "46e299fe8cf5a771181c0c3dc5df5068e6aef6cda8df6488d077812c1e27336b",
+      "text_english": "18071ee69a879771b4cee2d609fcc4648f279f93a3fe7055738bac9c5da7964a",
+      "text_russian": "cd1b814aa296b66344307e59d16a173a58124ed056c7bb829ba158a09a7e7c4a",
+      "text_uzbek_cyrillic": "86e9e651883432207d8d21030f4cd16dd603813cff8df247b8cc3d54bc04ed22",
+      "text_tajik": "8f35b6a53de7aa778bfdbffa507a60c3b1bb7e346f4c0ab63094fbd56a78e6ea"
+    },
+    "checked_at": "2026-12-06T04:48:52+00:00"
+  }
+]

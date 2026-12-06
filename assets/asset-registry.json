@@ -4976,6 +4976,186 @@
       "verified": true,
       "notes": "Present day (P434): tasbih and tea on a windowsill at sunrise, one prayer rug along the wall - 'start tomorrow morning'. Slow copy (setpts 1.4, ~0.71x) of m2691-today.mp4 (P386). Sahih Muslim #2691 (Abu Hurairah: La ilaha illallah wahdahu la sharika lah... a hundred times a day; SubhanAllahi wa bihamdihi a hundred times - sins wiped away even if like the foam of the sea). MODE B, no people, no hands, no faces. Stills from real references (P454): early Islamic terracotta lamp, reed qalam, hand-forged fetters, Red Sea Hejaz coast. Picked 2026-12-05; qalam (brush/metal nib), lamp (jug, then boot-shaped fin) and fetters (modern handcuffs) redone after zoomed checks; lamp2b and today3 are Kontext edits after the operator's review (boot-shaped lamp; two prayer rugs). Present-day frame on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
       "prompt_sidecar": "assets/scene-prompts/m2691-today.json"
+    },
+    "m2699-tent.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A black goat-hair tent at night, dates and bread left at its entrance by a campfire - 'whoever relieves a believer of a hardship'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-tent.json"
+    },
+    "m2699-tent-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A black goat-hair tent at night, dates and bread left at its entrance by a campfire - 'whoever relieves a believer of a hardship'. Slow copy (setpts 1.4, ~0.71x) of m2699-tent.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-tent.json"
+    },
+    "m2699-debt.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A tied-up parchment debt record set aside beside a pouch of coins and a reed pen - 'whoever eases one in difficulty'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-debt.json"
+    },
+    "m2699-debt-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A tied-up parchment debt record set aside beside a pouch of coins and a reed pen - 'whoever eases one in difficulty'. Slow copy (setpts 1.4, ~0.71x) of m2699-debt.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-debt.json"
+    },
+    "m2699-veil.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A coarse wool curtain closing a mud-brick doorway at night - 'whoever covers a Muslim'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-veil.json"
+    },
+    "m2699-veil-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A coarse wool curtain closing a mud-brick doorway at night - 'whoever covers a Muslim'. Slow copy (setpts 1.4, ~0.71x) of m2699-veil.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-veil.json"
+    },
+    "m2699-wood.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two bundles of firewood bound together with one rope by a hearth - 'Allah aids the servant while he aids his brother'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-wood.json"
+    },
+    "m2699-wood-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two bundles of firewood bound together with one rope by a hearth - 'Allah aids the servant while he aids his brother'. Slow copy (setpts 1.4, ~0.71x) of m2699-wood.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-wood.json"
+    },
+    "m2699-path.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A caravan track at sunrise toward an oasis, a leather bag of scrolls at a stone cairn - 'whoever travels a path seeking knowledge'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-path.json"
+    },
+    "m2699-path-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A caravan track at sunrise toward an oasis, a leather bag of scrolls at a stone cairn - 'whoever travels a path seeking knowledge'. Slow copy (setpts 1.4, ~0.71x) of m2699-path.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-path.json"
+    },
+    "m2699-masjid.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The palm-trunk mosque of Medina, light falling on a circle of palm mats - 'tranquility descends upon them'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-masjid.json"
+    },
+    "m2699-masjid-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The palm-trunk mosque of Medina, light falling on a circle of palm mats - 'tranquility descends upon them'. Slow copy (setpts 1.4, ~0.71x) of m2699-masjid.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-masjid.json"
+    },
+    "m2699-masjid2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The same early mosque between its palm-trunk pillars, light on the mats - 'mercy covers them... Allah mentions them'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-masjid2.json"
+    },
+    "m2699-masjid2-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The same early mosque between its palm-trunk pillars, light on the mats - 'mercy covers them... Allah mentions them'. Slow copy (setpts 1.4, ~0.71x) of m2699-masjid2.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-masjid2.json"
+    },
+    "m2699-lineage.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A lineage scroll left in the dust while a sunbeam falls on a worn prayer mat - 'whoever is slowed by his deeds, his lineage will not hasten him'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-lineage.json"
+    },
+    "m2699-lineage-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A lineage scroll left in the dust while a sunbeam falls on a worn prayer mat - 'whoever is slowed by his deeds, his lineage will not hasten him'. Slow copy (setpts 1.4, ~0.71x) of m2699-lineage.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-lineage.json"
+    },
+    "m2699-door.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): a grocery bag left at an apartment door - 'lighten a burden this week'. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-door.json"
+    },
+    "m2699-door-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): a grocery bag left at an apartment door - 'lighten a burden this week'. Slow copy (setpts 1.4, ~0.71x) of m2699-door.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-door.json"
+    },
+    "m2699-circle.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): a circle of rihal book stands in a modern mosque - the study gathering today. Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-circle.json"
+    },
+    "m2699-circle-s.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): a circle of rihal book stands in a modern mosque - the study gathering today. Slow copy (setpts 1.4, ~0.71x) of m2699-circle.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
+      "prompt_sidecar": "assets/scene-prompts/m2699-circle.json"
     }
   }
 }

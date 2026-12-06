@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2026-12-06T16:30:28.4680664Z",
+  "prompt": "Sunrise over the caravan track, golden light slowly spreads across the sand and black volcanic stones toward the green oasis on the horizon, fine sand drifts gently along the track past the stone cairn and the leather bag of scrolls, long shadows shorten. The road to knowledge made easy. Slow push-in along the track. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "resolution": null,
+  "file": "out\\backgrounds\\new\\m2699-path.mp4",
+  "video_url": "https://v3b.fal.media/files/b/0ab55af5/Gb6WKp_4WZ228MjmiEQHa_output.mp4",
+  "duration_sec": 10,
+  "image": "out\\refs\\m2699-path2b.jpg",
+  "submitted_utc": "2026-12-06T16:24:29.5083391Z",
+  "generate_audio": null,
+  "request_id": "01a24c2b-cb70-7df1-8e93-abbcc56a5803",
+  "schema": 1,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "size_bytes": 18832002,
+  "name": "m2699-path",
+  "mode": "image-to-video",
+  "negative_prompt": null
+}

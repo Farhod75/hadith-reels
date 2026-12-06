@@ -1,0 +1,18 @@
+{
+  "mode": "image-to-video",
+  "image": "out\\refs\\m2699-door-1.jpg",
+  "negative_prompt": null,
+  "duration_sec": 10,
+  "prompt": "Present day, the quiet apartment hallway in warm evening light, the brown paper grocery bag with bread and fruit rests on the doormat before the closed wooden door, the light softly shifts. A burden lightened quietly. Very slow push-in toward the bag. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "size_bytes": 10860456,
+  "submitted_utc": "2026-12-06T16:24:29.3647337Z",
+  "completed_utc": "2026-12-06T16:29:45.8031340Z",
+  "video_url": "https://v3b.fal.media/files/b/0ab55af1/8oTgQJSyd5ragzZ5Zsrw7_output.mp4",
+  "name": "m2699-door",
+  "resolution": null,
+  "schema": 1,
+  "file": "out\\backgrounds\\new\\m2699-door.mp4",
+  "generate_audio": null,
+  "request_id": "01a24c2b-ca8d-7d20-93ab-c859af7aa8a5",
+  "model": "fal-ai/kling-video/v4/image-to-video"
+}

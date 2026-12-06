@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih Muslim #2699",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "айби мусулмонеро бипӯшонад",
+              "why": "Arabic says 'من ستر مسلما' (whoever conceals/covers a Muslim), without the word 'fault' (айб); the translation adds 'fault' which is not explicitly in the Arabic text."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "46e299fe8cf5a771181c0c3dc5df5068e6aef6cda8df6488d077812c1e27336b",
+      "text_english": "18071ee69a879771b4cee2d609fcc4648f279f93a3fe7055738bac9c5da7964a",
+      "text_russian": "cd1b814aa296b66344307e59d16a173a58124ed056c7bb829ba158a09a7e7c4a",
+      "text_uzbek_cyrillic": "1ea5eba6649ca85d0f9116ff171ee1d95f7a08180624876c43bbb22f7d454d74",
+      "text_tajik": "8f35b6a53de7aa778bfdbffa507a60c3b1bb7e346f4c0ab63094fbd56a78e6ea"
+    },
+    "checked_at": "2026-12-06T21:03:16+00:00"
+  }
+]

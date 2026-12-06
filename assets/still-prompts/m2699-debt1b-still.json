@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2699-debt1b",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Make the rolled parchment completely blank and plain cream with no writing, no marks, no letters at all. Make the coins rough hand-struck irregular silver coins, thin and uneven, no faces, no modern edges. Keep exactly the same board, pouch, reed pen, clay pot, mats, room, camera angle and light. No people, no hands.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2699-debt-1.jpg",
+    "sha256": "549e7c289af886437a45a5fd380c616ef7becf35c4435c5054d06b38a9f77604",
+    "bytes": 845422
+  },
+  "submitted_utc": "2026-12-06T05:08:49.6256690Z",
+  "completed_utc": "2026-12-06T05:08:58.6742339Z",
+  "output": {
+    "file": "out\\refs\\m2699-debt1b.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54afd/38L1lGpw743-DYilXzM2I_15ba72bb39c04bd09033d2e2f49ea9bf.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2694035173
+}

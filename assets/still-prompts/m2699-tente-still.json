@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2699-tente",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Make the fruit in the basket real Medina dates: elongated oval dates about 4 cm long, wrinkled glossy skin, dark brown and amber colour, not round, not red, not berries. Make the basket a low hand-woven basket of dried pale palm-leaf strips. Keep exactly the same tent, bread, cloth, campfire, palms, sky, camera angle and light. No people, no hands, no animals.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2699-tentd.jpg",
+    "sha256": "699f566f6d41d9545a9915d07458fc2a40190bf1c12b795cd921648cc203040d",
+    "bytes": 340709
+  },
+  "submitted_utc": "2026-12-06T05:13:25.3386362Z",
+  "completed_utc": "2026-12-06T05:13:32.4621042Z",
+  "output": {
+    "file": "out\\refs\\m2699-tente.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54b19/dZoY-0uZJBX8iornL-9By_d66fe2fab53b4c1382dfd8366661b724.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2304248954
+}

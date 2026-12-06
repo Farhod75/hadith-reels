@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-tentc",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, night in a 7th-century Hejaz oasis, the entrance of a low black goat-hair Bedouin tent with its flap half open, warm firelight glowing from a small campfire of embers just to the side. On the sand right at the threshold someone has quietly left a traditional Arab qirba: a whole goatskin water bag, dark brown hairless leather, swollen round with water, the stumps of its four legs tied off with cord, lying on its side; next to it a stack of flat round bread on a plain undyed cloth. Date palms dark against a starry deep-blue sky. Mood: a hardship lifted in secret, relief. No jugs, no pots, no jars, no vases, no bottles, no lanterns, no glass lamps, no candles. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no modern objects, no domes, no minarets.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249c2-d170-7513-8538-b8bf2ca492e3",
+  "submitted_utc": "2026-12-06T05:10:33.5730738Z",
+  "completed_utc": "2026-12-06T05:10:43.0708970Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-tentc-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54b08/Oc4TYQf7u48c-Fnul3AmG_SgODKEJD.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-tentc-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54b08/miMKwzudWNjJEVGzBe-rl_XM4ZETDN.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-tentc-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54b08/wARWWA-0W6dltEXnmQVOZ_a3NJ6xmR.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 148405426
+}

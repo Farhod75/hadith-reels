@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "d9c8c3fd70a1e44042f36e728d2aa040f588471874b3960dfabb95bd181791f0",
+  "signed_at": "2026-12-06T04:55:13+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "Sahih Muslim #2699"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "prompt": "Warm morning light slowly brightens through the doorway across the low wooden board, the rolled parchment tied with its cord, the open leather pouch with silver coins and the reed pen, fine dust floats in the sunbeam. A debt eased with mercy. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "video_url": "https://v3b.fal.media/files/b/0ab55af2/XDCyiEooLhEJp6NHGspF9_output.mp4",
+  "schema": 1,
+  "request_id": "01a24c2b-c3b1-7633-836e-b5f26d648895",
+  "submitted_utc": "2026-12-06T16:24:27.4216251Z",
+  "name": "m2699-debt",
+  "generate_audio": null,
+  "size_bytes": 10670444,
+  "image": "out\\refs\\m2699-debt1b.jpg",
+  "file": "out\\backgrounds\\new\\m2699-debt.mp4",
+  "negative_prompt": null,
+  "mode": "image-to-video",
+  "completed_utc": "2026-12-06T16:29:50.4506009Z",
+  "duration_sec": 10,
+  "resolution": null,
+  "model": "fal-ai/kling-video/v4/image-to-video"
+}

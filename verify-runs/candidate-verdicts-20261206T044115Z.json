@@ -1,0 +1,85 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih Muslim #2699",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "несостоятельного должника",
+              "why": "Arabic 'معسر' means a person in hardship/difficulty in general; it does not specify a debtor. The addition of 'должника' narrows the meaning beyond the source text."
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "Ким бир мусулмоннинг айбини яширса, Аллоҳ унинг айбини дунёю охиратда яширади",
+              "why": "Arabic says 'man satara musliman satarahu Allah' (whoever conceals a Muslim, Allah will conceal him) without explicitly mentioning 'ayb' (fault); the translation adds the word 'айбини' (his fault) twice, which is not stated in the Arabic text."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "46e299fe8cf5a771181c0c3dc5df5068e6aef6cda8df6488d077812c1e27336b",
+      "text_english": "18071ee69a879771b4cee2d609fcc4648f279f93a3fe7055738bac9c5da7964a",
+      "text_russian": "905d09380eb85df96af58eb0c5632fd9dbd65ef8ae5a274bd7c518f080a25152",
+      "text_uzbek_cyrillic": "08dea9b3770999f66adc5576b1ab692380e5d647186853426aecec41b8d500d1",
+      "text_tajik": "1d1a802eaee8b6fd82fccd8e7941d7ed7da02a68ebc8078e103a502f59ea7046"
+    },
+    "checked_at": "2026-12-06T04:42:29+00:00"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-door",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, present day, a quiet apartment building hallway in the early evening, in front of a closed plain wooden apartment door a brown paper grocery bag filled with bread, fruit and vegetables has been left on the doormat, warm hallway light, calm. Mood: a burden lightened quietly, a good deed this week. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens, no phones.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bd-5284-70e2-9ee9-12dca7b886e5",
+  "submitted_utc": "2026-12-06T05:04:33.6528507Z",
+  "completed_utc": "2026-12-06T05:04:42.6567221Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-door-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae4/Rk0psok6U98P_EvYppXdW_SWLmxyhy.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-door-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae4/fT3K31obnqGr6aY2PDfsK_fdtybDm2.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-door-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae4/1VRzYMV6gl7yuXNFokhQt_8aLhhgLa.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1902315925
+}

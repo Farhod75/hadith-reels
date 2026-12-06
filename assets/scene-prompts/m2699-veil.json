@@ -1,0 +1,18 @@
+{
+  "name": "m2699-veil",
+  "request_id": "01a24c2b-c6ce-7580-8643-13814251311e",
+  "file": "out\\backgrounds\\new\\m2699-veil.mp4",
+  "generate_audio": null,
+  "negative_prompt": null,
+  "mode": "image-to-video",
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "schema": 1,
+  "prompt": "Night in the old lane, the coarse wool curtain hangs closed over the doorway and sways very gently in a soft breeze, warm amber lamp light glows faintly along its edges from inside, palm fronds move slowly against the night sky. A fault kept covered. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "size_bytes": 16379476,
+  "submitted_utc": "2026-12-06T16:24:28.2989469Z",
+  "completed_utc": "2026-12-06T16:29:40.9142962Z",
+  "video_url": "https://v3b.fal.media/files/b/0ab55af0/fbP4ty3VmhKuhem8lJITO_output.mp4",
+  "resolution": null,
+  "duration_sec": 10,
+  "image": "out\\refs\\m2699-veil-2.jpg"
+}

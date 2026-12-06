@@ -202,6 +202,7 @@ this one wins.
   still and the Kling prompt (light, weather, camera), and take objects from internet references. First used on #31.
 - **Bukhari #31 - PUBLISHED 2026-11-15 (R238-R241, TG 257-260); library c1e0da62.** Listen for #31 PUBLISHED
   2026-11-15 (4 clips; line found stale 2026-11-21). Listen for #91 PUBLISHED 2026-11-15 (4 clips).
+- **Muslim #2699 - PUBLISHED 2026-12-06 (R330-R333, TG 389-396); library b91dc905, full matn.** TikTok scheduled from TikTok Studio for 20:00 ET - compare views with phone uploads.
 - **Muslim #2691 - PUBLISHED 2026-12-05 (R326-R329, TG 381-388); library 3dc5a3a5.** HadeethEnc explanation page a421ac3. TikTok posted by hand from the phone.
 - **al-Bukhari #15 - PUBLISHED 2026-11-30 (R322-R325, TG 373-376); library 480b31c5.** TikTok posted by hand from the phone.
 - **al-Bukhari #3435 - PUBLISHED 2026-11-28 (R318-R321, TG 365-372); library 29685204.** TikTok posted by hand from the phone.

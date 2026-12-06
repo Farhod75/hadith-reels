@@ -1,0 +1,18 @@
+{
+  "name": "m2699-circle",
+  "mode": "image-to-video",
+  "video_url": "https://v3b.fal.media/files/b/0ab55af2/o6YZqxZRYqdLUeWCsD5uv_output.mp4",
+  "image": "out\\refs\\m2699-circle-2.jpg",
+  "duration_sec": 10,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "file": "out\\backgrounds\\new\\m2699-circle.mp4",
+  "prompt": "Present day, the quiet modern mosque in the evening, warm lamp light softly glows over the circle of wooden book stands with closed books and cushions on the green carpet, the light gently brightens. Gathering to study, tranquility. Very slow push-in toward the circle. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "resolution": null,
+  "submitted_utc": "2026-12-06T16:24:27.9687687Z",
+  "size_bytes": 9942292,
+  "completed_utc": "2026-12-06T16:30:15.2833194Z",
+  "generate_audio": null,
+  "schema": 1,
+  "request_id": "01a24c2b-c583-7f90-b716-dcc280ca26b4",
+  "negative_prompt": null
+}

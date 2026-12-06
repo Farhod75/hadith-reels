@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-wood",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, a courtyard of a mud-brick house at dusk, two bundles of dry acacia firewood lying side by side on the packed earth, bound together as one with a single rope of twisted palm fibre, next to a small stone hearth ring with glowing embers and a plain clay cooking pot. Mood: brotherhood, carrying each other, help given and help received. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass, no metal teapots, no candles. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bc-85b4-7451-a472-5cfa4536064b",
+  "submitted_utc": "2026-12-06T05:03:41.2962845Z",
+  "completed_utc": "2026-12-06T05:03:50.1721067Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-wood-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ade/KpvJmg-Va51nba82_D-GK_Rmn01pWS.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-wood-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ade/_l-m7HkWrKCeeggHqdssB_olMErWWX.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-wood-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ade/6N7ZhqLm7oAPdeWWl3eg__H3uKrKor.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1650271978
+}

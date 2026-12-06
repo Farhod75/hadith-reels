@@ -2040,3 +2040,28 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Watch the ElevenLabs balance before a set's narration and Scribe steps.
 
 ---
+
+## R330-R333 - Sahih Muslim #2699 - 2026-12-06
+
+**Shipped:** EN, RU, UZ, TJ - TG 389-396 / IG+FB / YT Shorts on 2026-12-06; TikTok uploaded from TikTok Studio on the PC and scheduled for 20:00 ET (06:00 Dushanbe/Tashkent) - a test of automated uploads against the phone.
+
+**Library**
+
+- The library row held only the knowledge fragment; the full matn (HadeethEnc 4801) was signed and applied in all four languages after the operator's yes; Stage 3 A/B passed after A's and B's notes (RU mu'sir not 'debtor'; bihi rendered in RU/UZ/TJ).
+- Operator review of the UZ reel: аритса -> кетказса, and the satr clause as айбини беркитса / айбини беркитади - a human ruling over Stage 3 A, which reads the word ayb as an addition; recorded in the row note.
+
+**Caught before publish**
+
+- Zoomed still checks (P454): glass hurricane lamps and a clay jug at the tent; a goatskin qirba that read as an animal carcass (replaced by dates and bread); pseudo-writing on the debt and lineage parchments; a modern buckled satchel on the path - all fixed by Kontext edits.
+- The full matn ran 57-67 s, so 7 story scenes + 2 moral scenes, plus m2691-dawn for the lead-in and a second mosque clip so no slot passes 14 s.
+- Scribe returns UZ in Latin and TJ in Persian script; TJ anchors came from the aligned SRT cues.
+
+**After review**
+
+- TJ nasheed lowered (gain 1.30), leg +3 dB.
+
+**Prevention**
+
+- For a library excerpt, propose the full matn before drafting: make-drafts reads the matn live from the row.
+
+---

@@ -4,7 +4,7 @@
   "library_id": "b91dc905-ff3d-4140-9d65-49d45e7148cb",
   "collection": "Sahih Muslim",
   "hadith_number": "2699",
-  "library_is_excerpt": true,
+  "library_is_excerpt": false,
   "occasion": null,
   "commentaries": [
     {
@@ -12,7 +12,7 @@
       "source_id": "4801",
       "publisher": "HadeethEnc.com",
       "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
-      "fetched_at": "2026-11-10",
+      "fetched_at": "2026-12-05",
       "references_ar": "صحيح مسلم (4/ 2074) (2699).\nالتحفة الربانية، لإسماعيل الأنصاري (ص82).\nالأحاديث الأربعون النووية وعليها الشرح الموجز المفيد، لعبد الله المحسن (ص69).\nشرح الأربعين النووية ، لابن عثيمين (ص355).",
       "langs": {
         "ar": {
@@ -128,7 +128,7 @@
       "source": "hadeethenc",
       "source_id": "65557",
       "publisher": "HadeethEnc.com",
-      "fetched_at": "2026-11-10",
+      "fetched_at": "2026-12-05",
       "see_also": "«Лучший пример», т. 1, с. 282",
       "langs": {
         "ar": {

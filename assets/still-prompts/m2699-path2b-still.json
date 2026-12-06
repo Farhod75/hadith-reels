@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2699-path2b",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Replace the modern leather satchel with a simple ancient soft leather shoulder bag: one piece of worn brown leather folded and tied with a leather thong, no buckles, no metal rings, no straps with hardware, no stitching seams visible. Keep the rolled parchment scrolls showing at the top. Keep exactly the same stone cairn, sand, black stones, palms, sky, camera angle and light. No people.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2699-path-2.jpg",
+    "sha256": "ed804f0fe10e90c6fc748f77ea961c4808d16a399a601da98943d1204c7c9577",
+    "bytes": 1095179
+  },
+  "submitted_utc": "2026-12-06T05:08:59.9048288Z",
+  "completed_utc": "2026-12-06T05:09:09.8735373Z",
+  "output": {
+    "file": "out\\refs\\m2699-path2b.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54afe/ZQp5WXYgKhSz0NaHfvq0U_a46d67db754c44ed8905c761882c8b86.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2647498855
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2699-tent1b",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Replace the round clay jug with a soft leather water skin made from a whole goatskin, dark brown, bulging with water, its neck tied with a cord. Replace the red lamp with a small early Islamic terracotta oil lamp: low reddish clay, pointed almond-shaped body, a small flame at the nozzle, no glass, no chimney. Keep exactly the same tent, bread, sand, palms, sky, camera angle and light. No people, no hands.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2699-tent-1.jpg",
+    "sha256": "d8c780e1303506359d2c5bf187795bfa973463c65399b803cb632552b3cc7aee",
+    "bytes": 1037874
+  },
+  "submitted_utc": "2026-12-06T05:08:27.2095758Z",
+  "completed_utc": "2026-12-06T05:08:47.9332920Z",
+  "output": {
+    "file": "out\\refs\\m2699-tent1b.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54afc/sNUpZU8EsQZJpSWMo-8Xi_946c82271af5463fb465912509f26290.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2070145769
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-veil",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, night, the doorway of a flat-roofed sun-dried mud-brick house in an old Medina lane, a heavy curtain of coarse undyed brown wool cloth hanging down and fully closing the doorway, softly lit from inside by a faint amber lamp glow along its edges, the lane quiet and dark with palm-trunk beams overhead. Mood: concealment, a fault kept covered, dignity protected. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass, no metal teapots, no candles. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bc-4353-7a43-867f-a76f614d0551",
+  "submitted_utc": "2026-12-06T05:03:24.2857367Z",
+  "completed_utc": "2026-12-06T05:03:37.4759086Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-veil-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54add/lKCAdDx-LCja9B45yMRCX_kAuGZBKC.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-veil-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54add/D0vuXjhlRqt0xLntc9Vyv_tNhSaCjD.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-veil-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54add/yrjGDs4UyhxfL5QNzya4G_IyjjrW9Q.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 537224909
+}

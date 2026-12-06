@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-debt",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, warm morning light through a doorway onto a low wooden board in a mud-brick room: a rolled cream parchment debt record tied shut with a thin leather cord and set aside, beside it a small open leather pouch with a few worn silver coins spilling out, a reed pen (qalam) cut from a dried reed and a small unglazed clay inkwell. Mood: a debt eased, mercy, ease. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass, no metal teapots, no candles. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bb-fb93-7622-b20d-68b7a19d64cb",
+  "submitted_utc": "2026-12-06T05:03:05.8476880Z",
+  "completed_utc": "2026-12-06T05:03:19.1640978Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-debt-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54adb/Cdl3QbPLpNy3_lIkd-q6B_zDsFhlEF.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-debt-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54adb/xSkZfYGe1lfxt5BYbf1tU_Mdv1DZg9.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-debt-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54adb/Y9Wyd9LCkF3NlLTVqsug__2gUVQtU3.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 895474836
+}

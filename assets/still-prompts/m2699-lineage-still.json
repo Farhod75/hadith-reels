@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2699-lineage",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, inside a plain mud-brick room, a long old rolled parchment scroll (a family lineage record) lying discarded in the dust at the foot of the wall, faded and closed, while a single warm beam of sunlight from a small high window falls instead on a well-worn simple prayer mat of woven palm fibre in the centre of the floor, frayed at the edges from long use. Mood: deeds carry a person forward, not lineage. 7th-century Arabian setting: mud-brick walls, palm-trunk beams, plain clay vessels, palm-fibre mats, wool cloth, no glass, no metal teapots, no candles. Empty, nobody present. No people, no children, no figures, no hands, no feet, no faces, no animals, no blood, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a249bd-1dbf-7e33-9f9b-f819c4692bd4",
+  "submitted_utc": "2026-12-06T05:04:20.2222356Z",
+  "completed_utc": "2026-12-06T05:04:29.3905757Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2699-lineage-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae2/o1MMv3C8unQ8AARoCNxjB_yUrR8mYq.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2699-lineage-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae2/GvqCAchDZijXSaCLNY6jS_aHNKNLSF.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2699-lineage-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab54ae2/Nlr6jOSEKfFxRnP2P90M6_LREThJvX.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 142495449
+}

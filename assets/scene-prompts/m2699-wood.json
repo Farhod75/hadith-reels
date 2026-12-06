@@ -1,0 +1,18 @@
+{
+  "video_url": "https://v3b.fal.media/files/b/0ab55af5/mAk457S_iMJgLsI15A6pe_output.mp4",
+  "name": "m2699-wood",
+  "image": "out\\refs\\m2699-wood-2.jpg",
+  "file": "out\\backgrounds\\new\\m2699-wood.mp4",
+  "schema": 1,
+  "request_id": "01a24c2b-c949-79d1-9d91-c0124c4eed20",
+  "negative_prompt": null,
+  "completed_utc": "2026-12-06T16:30:25.2490552Z",
+  "resolution": null,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "prompt": "Dusk in the mud-brick courtyard, embers glow and pulse in the small stone hearth beneath the clay pot, a thin wisp of smoke rises, the two bundles of firewood bound together with one rope lie side by side, the sky fades from violet to blue. Brothers helping each other. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "mode": "image-to-video",
+  "size_bytes": 17775473,
+  "submitted_utc": "2026-12-06T16:24:28.9732862Z",
+  "generate_audio": null,
+  "duration_sec": 10
+}

@@ -1,0 +1,18 @@
+{
+  "video_url": "https://v3b.fal.media/files/b/0ab55af4/Qcc447Cnn-CqE56bZWHCb_output.mp4",
+  "mode": "image-to-video",
+  "completed_utc": "2026-12-06T16:30:26.3080422Z",
+  "name": "m2699-tent",
+  "file": "out\\backgrounds\\new\\m2699-tent.mp4",
+  "negative_prompt": null,
+  "image": "out\\refs\\m2699-tente.jpg",
+  "duration_sec": 10,
+  "schema": 1,
+  "generate_audio": null,
+  "model": "fal-ai/kling-video/v4/image-to-video",
+  "submitted_utc": "2026-12-06T16:24:27.6251527Z",
+  "request_id": "01a24c2b-c454-7560-ad2a-ba55714ad91b",
+  "prompt": "Night in the oasis, the small campfire beside the black tent flickers and breathes warm light across the sand, the basket of dates and the stack of bread on the cloth at the tent entrance glow softly, the half-open tent flap stirs slightly in the breeze, stars twinkle above the dark palms. A hardship quietly lifted. Very slow push-in. Keep every object exactly as in the image, nothing added or removed. No people, no hands, no feet, no faces, no creatures, no boats, no moon, no text.",
+  "size_bytes": 18715649,
+  "resolution": null
+}

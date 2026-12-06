@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "m2699-lineage3b",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Make the rolled scroll on the floor closed and plain, old faded parchment with no writing, no marks, no letters at all. Make the patch of sunlight on the mat plain warm light with no marks or writing in it. Keep exactly the same room, window, sunbeam, mat, clay pots, camera angle and light. No people, no hands.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\m2699-lineage-3.jpg",
+    "sha256": "f72606e65ccc0bb4d2ed6f2e283c72e7aed953d59bbbf17530a2fc826b5eca79",
+    "bytes": 1164696
+  },
+  "submitted_utc": "2026-12-06T05:14:53.8712377Z",
+  "completed_utc": "2026-12-06T05:15:01.5166155Z",
+  "output": {
+    "file": "out\\refs\\m2699-lineage3b.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab54b22/rardpJUErPBRx4-JWPgrB_7c68004584f44a6facba80683b5061a1.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 1634002910
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih Muslim #2699",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "Аллоҳ унга жаннатга йўлни осонлаштиради",
+              "why": "The Arabic includes بِهِ ('by means of it'), linking the easing of the path to Paradise to the preceding pursuit of knowledge. This instrumental phrase is omitted."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "46e299fe8cf5a771181c0c3dc5df5068e6aef6cda8df6488d077812c1e27336b",
+      "text_english": "18071ee69a879771b4cee2d609fcc4648f279f93a3fe7055738bac9c5da7964a",
+      "text_russian": "cd1b814aa296b66344307e59d16a173a58124ed056c7bb829ba158a09a7e7c4a",
+      "text_uzbek_cyrillic": "dcd0838d8b0f5e3da8d9bc5529de641575a18eee9dfe6eb668ea41916bf88332",
+      "text_tajik": "8f35b6a53de7aa778bfdbffa507a60c3b1bb7e346f4c0ab63094fbd56a78e6ea"
+    },
+    "checked_at": "2026-12-06T21:00:46+00:00"
+  }
+]
