@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b10-redsea",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, an empty shore of the Red Sea at dawn in the 7th century: calm turquoise water, a long beach of pale sand and dark coral rock, a single small wooden sewn-plank boat with a furled square sail of palm-mat drawn up on the sand, a low line of arid mountains on the far shore, soft pink and gold sky. Mood: leaving everything behind, setting out for a safer place. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no crosses, no electric lights, no glass windows, no roads, no power lines.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a25220-8b44-7860-94c6-e81dfddfca5a",
+  "submitted_utc": "2026-12-07T20:09:53.9076118Z",
+  "completed_utc": "2026-12-07T20:10:19.2930025Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b10-redsea-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581dd/ez3SQ0-nIX_XHWZHeYojR_6s5XHEJj.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b10-redsea-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581dd/s-C020qfpMJJEkrrUWUKO_oRFUE3R1.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b10-redsea-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581dd/q_L7Xpw2k152QVt_oNtOM_Oq95rXjE.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 763794942
+}

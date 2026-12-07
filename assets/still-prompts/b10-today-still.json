@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b10-today",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, present day, a quiet wooden desk by a window in the evening: a silver laptop with its lid almost closed (only a thin line of soft light at the edge, no screen visible), beside it a closed paper notebook and a pen, a small potted green plant, warm desk lamp light and blue dusk outside, shallow depth of field. Mood: pausing before you type, guarding your words online. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no visible screen, no phone, no tea, no prayer beads.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a25221-8acf-7ca2-ae82-40da452af291",
+  "submitted_utc": "2026-12-07T20:10:59.3367569Z",
+  "completed_utc": "2026-12-07T20:11:28.7324963Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b10-today-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581e4/dXc-n2LWtP2DMbuGuj-Qn_FKSgT4HB.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b10-today-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581e4/-uk84LtgMzsy4IwOr7Je9_PU9Iq7pQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b10-today-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581e4/SHZIt3mp9PB7Bs0gwsU6s_DKmrLZlA.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 676400943
+}

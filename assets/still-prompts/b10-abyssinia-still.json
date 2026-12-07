@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b10-abyssinia",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, the northern highlands of Abyssinia (Aksum region, Ethiopia) in the early 7th century, morning: green rolling plateau and deep valleys with flat-topped mesas (ambas) and steep cliffs, a few humble round houses of stone and mud with conical thatched roofs dotting the slope, small terraced fields of grain, wild olive and acacia trees, soft clouds, golden light. Mood: refuge and safety, a land of peace for those who emigrated. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no crosses, no electric lights, no glass windows, no roads, no power lines.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2521f-e786-79b0-9c5b-323a60715ef0",
+  "submitted_utc": "2026-12-07T20:09:12.0030783Z",
+  "completed_utc": "2026-12-07T20:09:49.9183700Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b10-abyssinia-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581da/tsOX2B8614ss9OueCBu0l_LrcwG98w.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b10-abyssinia-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581da/ATf1wwGY0_jijjMnAEQ6b_aTeZI6kj.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b10-abyssinia-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581da/6JXFcB60HFERFxyDdkEhn_DeOC799D.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 546314912
+}

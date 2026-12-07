@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b10-threshold",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, the view from inside a dark narrow passage of rough mud-brick walls toward its open end, where warm bright morning light floods in from a sunlit courtyard with a single green date palm, a clear contrast of deep shadow and light, dust in the beams. Mood: leaving behind what is forbidden and walking toward the light. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no crosses, no electric lights, no glass windows, no roads, no power lines.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a25220-fb45-7090-a938-2fe55bd89647",
+  "submitted_utc": "2026-12-07T20:10:22.5880091Z",
+  "completed_utc": "2026-12-07T20:10:56.2259013Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b10-threshold-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581e1/aSgrwqP6rvGg5DDG017kX_Q2aazF1x.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b10-threshold-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581e1/NNPMYKRTXhLrOmRAOM-Co_j4JLvR1w.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b10-threshold-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581e1/HWV-xE0gz5NVfdmcKM1dj_PFBvJm7b.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 274785338
+}

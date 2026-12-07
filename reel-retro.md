@@ -2121,3 +2121,25 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - When two collections carry the same report, translate the cited collection's wording only.
 
 ---
+
+## R346-R349 - Sahih al-Bukhari #10 - 2026-12-07
+
+**Shipped:** EN, RU, UZ, TJ - TG 417-420 / IG+FB / YT Shorts on 2026-12-07; TikTok by hand from the phone (P467).
+
+**Library**
+
+- Bukhari #10 was already in the library and complete: no candidate run needed.
+
+**Caught before publish**
+
+- Operator asked for scenes from other lands and new modern objects (tea and prayer beads had been used); standing soft rule: no repeated places/objects within 5-6 hadiths.
+- Operator asked for a gate of the Haram toward the Kaaba in place of the plain 'threshold' frame. FLUX drew tiny distant pilgrims on the mataf; a crop did not hide them - removed with FLUX Kontext (edit-still.ps1). Gold band checked zoomed: no pseudo-letters.
+- TJ cover: the title box sat over the Kaaba - moved to the laptop frame.
+- Books map: Usvai Hasana t.2 p.350 (the true muhajir leaves sins, Bukhari, Iman 4) and Ar-Raheeq EN p.120 (among the first teachings in Medina) - context only, not narrated.
+
+**Prevention**
+
+- Keep a list of places/objects used per set and check it at the scene-plan step.
+- Fix the narrator table for Abdullah ibn Amr (anhuma) in a separate task.
+
+---

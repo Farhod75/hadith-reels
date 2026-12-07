@@ -5273,6 +5273,51 @@
       "verified": true,
       "notes": "Present day (P434): dates and a glass of water on a windowsill at sunset - begin voluntary fasts in Sha'ban. Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b1969-today-still.json"
+    },
+    "b10-taif.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Taif highlands (Sarawat): granite fieldstone houses, stone stairways, terraced vines and figs - neighbours living close together. No roses (later crop). Sahih al-Bukhari #10 (Abdullah ibn Amr: the Muslim is one from whose tongue and hand the Muslims are safe; the muhajir is one who leaves what Allah forbade). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (out/motion10.py), no Kling. Places varied on the operator's request (2026-12-07): not the same places/objects within 5-6 hadiths. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b10-taif-still.json"
+    },
+    "b10-abyssinia.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Aksum-region highlands, early 7th c.: ambas, humble round stone-and-mud houses with thatch, grain terraces, olive/acacia (no eucalyptus) - the land of the first hijra (Met Museum Aksum essay; Wikipedia Aksumite architecture). Sahih al-Bukhari #10 (Abdullah ibn Amr: the Muslim is one from whose tongue and hand the Muslims are safe; the muhajir is one who leaves what Allah forbade). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (out/motion10.py), no Kling. Places varied on the operator's request (2026-12-07): not the same places/objects within 5-6 hadiths. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b10-abyssinia-still.json"
+    },
+    "b10-today.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: a closed laptop, notebook and pen on a desk at dusk - guarding words online. New object (no phone/tea/beads). Sahih al-Bukhari #10 (Abdullah ibn Amr: the Muslim is one from whose tongue and hand the Muslims are safe; the muhajir is one who leaves what Allah forbade). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (out/motion10.py), no Kling. Places varied on the operator's request (2026-12-07): not the same places/objects within 5-6 hadiths. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b10-today-still.json"
+    },
+    "b10-redsea.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty Red Sea shore at dawn, a small sewn-plank boat with a palm-mat sail - the emigrants' crossing to Abyssinia. Sahih al-Bukhari #10 (Abdullah ibn Amr: the Muslim is one from whose tongue and hand the Muslims are safe; the muhajir is one who leaves what Allah forbade). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (out/motion10.py), no Kling. Places varied on the operator's request (2026-12-07): not the same places/objects within 5-6 hadiths. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b10-redsea-still.json"
+    },
+    "b10-haram.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: from the shaded historic portico of al-Masjid al-Haram through an arch to the sunlit mataf and the Kaaba (operator request). Gold band checked zoomed: pattern, no pseudo-letters. Tiny distant pilgrims on the mataf removed with FLUX Kontext (b10-haram-empty, edit-still.ps1); a crop alone did not hide them. Sahih al-Bukhari #10 (Abdullah ibn Amr: the Muslim is one from whose tongue and hand the Muslims are safe; the muhajir is one who leaves what Allah forbade). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (out/motion10.py), no Kling. Places varied on the operator's request (2026-12-07): not the same places/objects within 5-6 hadiths. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b10-haram-empty-still.json"
     }
   }
 }

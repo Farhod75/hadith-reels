@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b10-taif",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, the highlands of Taif in the Hejaz (Sarawat mountains) in the 7th century, early morning: a small village of flat-roofed houses built of rough grey granite fieldstone stacked on a steep slope, narrow stone stairways between them, terraced fields held by dry-stone walls with grapevines and fig trees, rugged granite peaks with juniper bushes behind, soft mist in the valley, cool clear light. Mood: a community of neighbours living close together. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no crosses, no electric lights, no glass windows, no roads, no power lines.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2521f-72d9-7453-b54e-b930b14312a5",
+  "submitted_utc": "2026-12-07T20:08:41.9530647Z",
+  "completed_utc": "2026-12-07T20:09:07.5234155Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b10-taif-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581d6/pelxuWl0NuA2zH8typc_n_rNER7KJI.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b10-taif-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581d6/90lUhKYMlM5x4-1TaNxz-_k6kFLsCH.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b10-taif-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab581d6/kCla5VoIc-k7_nCNCOtvT_eTq8Y8KX.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 391732306
+}

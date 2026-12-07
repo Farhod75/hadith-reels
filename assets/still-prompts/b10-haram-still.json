@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b10-haram",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, present day, early morning, view from inside the shaded historic portico (riwaq) of al-Masjid al-Haram in Mecca looking out through a tall pointed stone arch: in the foreground the cool shadowed arcade with grey stone columns and the arch frame, and beyond it the bright sunlit open courtyard of polished white marble, and in the middle distance the Kaaba, a simple tall cube draped in plain black cloth with a thin gold band near the top seen only from far away as a soft gold line, warm golden light flooding the white marble, strong contrast between the dark arcade and the light outside. Mood: walking out of the shade toward the House of Allah, leaving behind what He forbade. Empty, nobody present. No people, no pilgrims, no figures, no hands, no faces, no birds, no moon, no crescent, no readable text, no letters, no signs, no lamps on poles, no clock tower, no cranes, no skyscrapers.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a25227-066f-7a12-b22b-f9d17186ed1a",
+  "submitted_utc": "2026-12-07T20:16:58.4651979Z",
+  "completed_utc": "2026-12-07T20:17:15.7022815Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b10-haram-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab58207/CTYcAIR15GcKqGY41xKYt_qWsXCsEg.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b10-haram-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab58207/VP5t617DMUIqqw7BYXQ7r_SYk6VG4A.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b10-haram-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab58207/EG7fnVKORyAQGEfRlhNi5_p0iDc5jZ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1755151439
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b10-haram-empty",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove every tiny distant person and figure from the white marble courtyard around the Kaaba, leaving the marble floor completely empty. Keep exactly the same camera angle, arches, columns, Kaaba, gold band, buildings, sky and light. No people.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b10-haram-1.jpg",
+    "sha256": "ec289ccd95965bb054ca864f32147c7010950b2b47902b0b30edea71bb376599",
+    "bytes": 914408
+  },
+  "submitted_utc": "2026-12-07T20:56:04.2614079Z",
+  "completed_utc": "2026-12-07T20:56:12.8935470Z",
+  "output": {
+    "file": "out\\refs\\b10-haram-empty.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab582f1/pkh6QoareoDtRW100yr4v_90df159967624028951fc09d7b37a4dd.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 54252957
+}

@@ -1,3 +1,15 @@
+## [2026-12-07b] - Sahih al-Bukhari #10 published (R346-R349)
+
+### Added
+
+- **Bukhari #10 assets:** scenes b10-taif, abyssinia, today, redsea, haram - FLUX stills with code motion; b10-haram-empty edited with FLUX Kontext; registry entries.
+
+### Docs
+
+- reel-tracker (R346-R349), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-07] - Sahih al-Bukhari #1969 published (R342-R345); P468
 
 ### Added
