@@ -1,3 +1,8 @@
+## [2026-12-07e] - Next.js 16.4.5 -> 16.5.1
+
+- next and eslint-config-next 16.5.1 (exact). next build, tsc and the pre-push checks pass; local next start smoke: /, /books, /hadith/abudawud/1479 and /4811 return 200.
+- npm audit: 6 transitive findings (cross-spawn, ws, terser, Remotion chain), none in next; left for a separate audit pass.
+
 ## [2026-12-07d] - scripts/motion-stills.py: stills -> code-motion clips
 
 ### Added
