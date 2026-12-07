@@ -17528,8 +17528,9 @@ same list. tiktok.com/upload opens the same Studio uploader, so "the plain site"
 
 **Fix.** TikTok goes back to the phone: the pipeline prepares the reel, cover and a TikTok caption without the
 long Dorar link (links are not clickable there); the operator posts by hand. The HV short R338-R341 went out
-this way. Not yet known whether the PC posts are only delayed by review - re-check on 2026-12-07 before
-deleting and re-posting them. Automation option kept open: drive the phone over adb + scrcpy.
+this way. Within 30 minutes three of its four phone posts had 86-99 views while the PC posts, 2-3 hours
+old, still read 0 - so the 8 PC posts were deleted (restorable for 30 days) and re-posted from the phone the
+same night. Automation option kept open: drive the phone over adb + scrcpy.
 
 **Tripwire:** a TikTok post at 0 views two hours after it went public.
 

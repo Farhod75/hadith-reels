@@ -11,6 +11,7 @@
 ### Docs
 
 - fix_patterns P467 (TikTok Studio PC uploads get zero views); reel-tracker R338-R341, reel-retro, OPEN_ITEMS.
+- TikTok: the 8 zero-view PC posts of #2699 and #3197 deleted and re-posted from the phone (P467).
 
 ---
 ## [2026-12-06b] - Sahih al-Bukhari #3197 published (R334-R337); first set without Kling
