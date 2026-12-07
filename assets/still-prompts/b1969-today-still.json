@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1969-today",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, present day, a wide windowsill by an open window at sunset, warm orange light: a small ceramic plate with five dark dates and a clear glass of water, a folded white cloth, a calm city skyline far away out of focus with no signs, shallow depth of field. Mood: a simple intention to begin voluntary fasts before Ramadan. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no screens.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24f03-d683-7800-a000-279f3e187b5b",
+  "submitted_utc": "2026-12-07T05:39:40.5579066Z",
+  "completed_utc": "2026-12-07T05:39:53.9555470Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1969-today-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d77/uG_0TsI9N8amVvrXm71oX_J0tkKjU5.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1969-today-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d77/LnqQD2qad_lUMFv5aGjGr_IkIdL0C8.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1969-today-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d77/Y2dGEVXM8Yga0ZJw-xD9p_ZggsMj96.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1628486733
+}

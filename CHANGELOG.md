@@ -1,3 +1,16 @@
+## [2026-12-07] - Sahih al-Bukhari #1969 published (R342-R345); P468
+
+### Added
+
+- **Library row Sahih al-Bukhari #1969** (84ca5f07) through the candidate pipeline; Stage 3 A/B pass after a wording fix (Muslim's fi shahr removed); operator approved. UZ/TJ suffix moved before the salawat (P468).
+- **Bukhari #1969 assets:** scenes b1969-palms, suhoor, masjid, iftar, crescent-dawn, crescent-dusk, today - FLUX stills with code motion; registry entries; Arabic month overlay.
+
+### Docs
+
+- fix_patterns P468 (suffix after the salawat); reel-tracker (R342-R345), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-06c] - HV short: fabricated «Rajab is the month of Allah» (R338-R341); P467
 
 ### Added

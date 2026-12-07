@@ -2100,3 +2100,24 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Caught on the first render: the CTA overlapped the authentic card (moved down); the HV logo is a crescent - replaced by a check badge (no moon or crescent).
 - TikTok: every PC-uploaded post of the day (#2699 x4, #3197 x4) sat at 0 views, as did the Nov 19/23 PC posts, while phone posts of Dec 5 had 53-303 (P467). The HV short went out from the phone.
 
+## R342-R345 - Sahih al-Bukhari #1969 - 2026-12-07
+
+**Shipped:** EN, RU, UZ, TJ - TG 409-416 / IG+FB / YT Shorts on 2026-12-07; TikTok by hand from the phone (P467).
+
+**Library**
+
+- Bukhari #1969 added through the candidate pipeline (sunnah.com + tohed.com agree word for word). Stage 3 model A caught MY error: I had added 'in any month' (fi shahr) to RU/UZ - that is Muslim #1156's wording, not Bukhari's. Reverted to literal; re-verified pass.
+- platform-texts caught mixed-script words: UZ 'Расули ﷺни' and TJ 'Аллоҳ ﷺ-ро' - the TTS read the suffix after the salawat. Fixed in the library (signed path) and in the UZ moral; UZ and TJ re-narrated and re-rendered before any publish (P468).
+
+**Caught before publish**
+
+- First drafts opened 'the Prophet said' - but this is Aisha's own report: leadin 'report' (P418).
+- Books map: Usvai Hasana t.1 p.229 - Umm Salama (Tirmidhi, Saum 37 = #736), used in the moral after checking the grade; Ar-Raheeq p.130 and Ibn Hisham p.281 - qibla change in Sha'ban 2 AH ('it is said', no graded source) - not used.
+- Full moon in the mid-Sha'ban frame declined: it would read as a nod to the weak 'night of Bara'at' reports.
+
+**Prevention**
+
+- Put the Arabic suffix before ﷺ in UZ/TJ translations (P468).
+- When two collections carry the same report, translate the cited collection's wording only.
+
+---

@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-386 patterns in 399 entries, frontier **P467**. The P-sequence is shared with
+387 patterns in 400 entries, frontier **P468**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -447,5 +447,6 @@ BEFORE changing it.
 - **P465** - TikTok Studio's "Music copyright check" switch was off at the Post button
 - **P466** - the Tier 1 page we copied the matn from had dropped a word
 - **P467** - TikTok Studio uploads from the PC got zero views
+- **P468** - a Cyrillic case suffix glued to ﷺ - the narration read it after the salawat
 
-<!-- pattern-index-stamp entries=399 patterns=386 frontier=467 sha1=39e31408ac769eff1e5bb283830df1b4f1e573ba -->
+<!-- pattern-index-stamp entries=400 patterns=387 frontier=468 sha1=c9c5efe0c8dd0e800f99c113ae603a616a2575f2 -->

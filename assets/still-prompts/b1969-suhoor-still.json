@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1969-suhoor",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, interior of a simple 7th-century Medina room of unplastered sun-dried mud brick in the last hour before dawn, lit ONLY by the cool deep-blue pre-dawn light coming through an open doorway, soft and dim: on a low earthen ledge a shallow plain reddish clay bowl heaped with dark dates and beside it a small closed unglazed clay water jug with a narrow neck, a woven palm-fibre mat on the earthen floor, gentle blue light on the textured mud-brick walls, the doorway showing a deep blue sky with the faintest hint of pale light at the horizon. Mood: quiet devotion, the meal before the fast. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no electric lights, no glass, no candles, no lamps, no fire, no flames, no teapot, no cups, no open vessels, no liquid visible.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24f15-b544-7ae0-a379-82278d8a2c22",
+  "submitted_utc": "2026-12-07T05:59:11.4207636Z",
+  "completed_utc": "2026-12-07T05:59:20.8371048Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1969-suhoor-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56deb/0aaXPXPz6rPqzpy5HbH9Z_rs3V4PL8.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1969-suhoor-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56deb/BizF9vfEdIfHlVyYPnQDo_kLJxwCj2.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1969-suhoor-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56deb/CSdas0qQbVo1NIUlJjU-b_rPgMrhck.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 829212547
+}

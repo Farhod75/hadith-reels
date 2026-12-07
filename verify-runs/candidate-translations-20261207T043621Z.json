@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "5ae4e8d0-e0b7-4508-833d-d9a44fad707a",
+    "ref": "bukhari #1969",
+    "text_arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ حَتَّى نَقُولَ لاَ يُفْطِرُ، وَيُفْطِرُ حَتَّى نَقُولَ لاَ يَصُومُ، فَمَا رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم اسْتَكْمَلَ صِيَامَ شَهْرٍ إِلاَّ رَمَضَانَ، وَمَا رَأَيْتُهُ أَكْثَرَ صِيَامًا مِنْهُ فِي شَعْبَانَ",
+    "proposed": {
+      "text_english": "The Messenger of Allah ﷺ would fast until we said he would not break the fast, and he would break the fast until we said he would not fast. I never saw the Messenger of Allah ﷺ complete the fasting of a month except Ramadan, and I never saw him fast more in any month than in Sha‘ban.",
+      "text_russian": "Посланник Аллаха ﷺ постился так, что мы говорили: «Он не прекратит поститься», и прекращал поститься так, что мы говорили: «Он не будет поститься». И я не видела, чтобы Посланник Аллаха ﷺ полностью постился целый месяц, кроме Рамадана, и не видела, чтобы он постился больше, чем в Шаабане.",
+      "text_uzbek_cyrillic": "Аллоҳнинг Расули ﷺ рўза тутар эдилар, ҳатто биз: \"Рўзани тарк этмайдилар\", дердик, ва рўзани тарк этардилар, ҳатто биз: \"Рўза тутмайдилар\", дердик. Мен Аллоҳнинг Расули ﷺни Рамазондан бошқа бирон ойнинг рўзасини тўлиқ тутганларини кўрмадим ва у кишини Шаъбон ойидагидан кўра кўпроқ рўза тутганларини кўрмадим.",
+      "text_tajik": "Расули Аллоҳ ﷺ рӯза медоштанд, то он ҷо ки мегуфтем: рӯзаро тарк намекунанд, ва рӯзаро тарк мекарданд, то он ҷо ки мегуфтем: рӯза намедоранд. Ман Расули Аллоҳ ﷺ-ро надидам, ки рӯзаи моҳеро пурра ба ҷо оваранд, ҷуз рамазон, ва надидам, ки дар ягон моҳ бештар аз шаъбон рӯза гиранд."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-07T04:36:06+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-07T04:36:09+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-07T04:36:14+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-07T04:36:20+00:00"
+      }
+    }
+  }
+]

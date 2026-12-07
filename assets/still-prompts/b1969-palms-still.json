@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1969-palms",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, a date palm grove of Medina in the 7th century on a hot late afternoon: tall date palms with heavy green fronds, clusters of ripening yellow-orange dates hanging under the crowns, a low wall of sun-dried mud bricks, packed dry earth with a narrow irrigation channel, dark volcanic hills of the harra far behind under a hazy pale sky, warm golden light and long shadows. Mood: patience and quiet endurance on a long fasting day. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no electric lights, no glass.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24f02-509f-7231-aa30-0dc97fe59dab",
+  "submitted_utc": "2026-12-07T05:38:00.5217764Z",
+  "completed_utc": "2026-12-07T05:38:10.0502817Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1969-palms-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d6c/Ddsc3fXNcnE8NQ1Smlh14_Cg89DcjZ.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1969-palms-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d6c/2c533t7cK4l3lJ548BHKV_hXt5RzUg.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1969-palms-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d6c/9Wxtq4t-aOg7DsUERzzKs_gcMzZ2Pm.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 884045860
+}

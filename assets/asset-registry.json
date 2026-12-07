@@ -5210,6 +5210,69 @@
       "verified": true,
       "notes": "Present day (P434): a phone face down beside a glass of tea - 'check before you share'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b3197-check-still.json"
+    },
+    "b1969-palms.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medina date palm grove on a hot afternoon, mud-brick wall and irrigation channel - a fasting day. Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-palms-still.json"
+    },
+    "b1969-suhoor.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "7th-century mud-brick room before dawn, lit only by blue light from the door; dates and a closed clay jug - suhoor. (Two lamp attempts rejected: FLUX drew candle/teapot lamps.) Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-suhoor-still.json"
+    },
+    "b1969-masjid.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The first Mosque of the Prophet (622): mud-brick walls on stone footing, palm-trunk pillars, frond-and-clay roof, pebbled floor (refs: Wikipedia Prophet's Mosque, Archnet 3789, IslamWeb). Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-masjid-still.json"
+    },
+    "b1969-iftar.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Dates and a closed, condensation-beaded clay jug on a palm-leaf mat at sunset - iftar. (Open-cup attempts rejected: water read as milk/tea.) Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-iftar-still.json"
+    },
+    "b1969-crescent-dawn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Old waning crescent low in the east before dawn, lit limb toward the rising sun - the last days of Sha'ban. MOON ALLOWED by the operator for this set only (2026-12-07). Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-crescent-dawn-still.json"
+    },
+    "b1969-crescent-dusk.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Young crescent (hilal) in the west after sunset, lit limb down - Ramadan sighted; Arabic overlay 'shaban <- ramadan' rendered via Chromium (Amiri). MOON ALLOWED by the operator for this set only (2026-12-07). Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-crescent-dusk-still.json"
+    },
+    "b1969-today.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): dates and a glass of water on a windowsill at sunset - begin voluntary fasts in Sha'ban. Sahih al-Bukhari #1969 (Aisha: he fasted until we said he would not break it... I never saw him complete a month's fast except Ramadan, nor fast more than in Sha'ban). MODE B, no people, no hands, no faces. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion1969.py), no Kling. Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1969-today-still.json"
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1969-iftar",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic close view at sunset: on a round woven palm-leaf mat on the ground, a small heap of soft ripe dark-brown Medina dates (ajwa) and beside them a small closed unglazed reddish clay water jug with a narrow neck and a small handle, beads of condensation on the clay, warm orange evening light from a low sun out of frame, long soft shadows, a mud-brick wall blurred behind, shallow depth of field. Mood: gratitude and relief at breaking the fast. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no electric lights, no glass, no candles, no lamps, no fire, no flames, no teapot, no cups, no open vessels, no liquid visible.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24f15-f197-77b3-ac14-6ccbbe19e145",
+  "submitted_utc": "2026-12-07T05:59:27.1055947Z",
+  "completed_utc": "2026-12-07T05:59:36.3377270Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1969-iftar-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56ded/57vZPtmqA1uGFDRZ4ETua_sWW3eOop.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1969-iftar-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56ded/DTucZAVP1MncWf_opEcJJ_cuQ6bmC8.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1969-iftar-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56ded/F4t26zeW4JS9mNEfRKe3o_USIX3GhN.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1196265052
+}

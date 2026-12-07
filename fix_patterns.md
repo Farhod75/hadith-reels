@@ -17536,3 +17536,21 @@ same night. Automation option kept open: drive the phone over adb + scrcpy.
 
 **Status:** OPEN - PC upload route paused
 
+---
+## PATTERN 468: a Cyrillic case suffix glued to ﷺ - the narration read it after the salawat
+
+**Date:** 2026-12-07  **Repo:** hadith-reels  **Severity:** content (wrong grammar in the narrated matn)
+
+**What happened.** Bukhari #1969. The machine translations wrote the accusative suffix after the salawat sign:
+UZ «Аллоҳнинг Расули ﷺни», TJ «Расули Аллоҳ ﷺ-ро», and the UZ moral «Пайғамбар ﷺни». The TTS expands ﷺ
+into the full salawat, so the reels said '...алайҳи васаллам-ни'. Lint and Stage 3 passed it; the render was
+done. platform-texts.py's mixed-script check (P375) caught it at the caption step.
+
+**Fix.** The suffix goes on the noun, the salawat after it: «Расулини ﷺ», «Аллоҳро ﷺ», «Пайғамбарни ﷺ».
+Library row corrected through the signed path (P391), UZ moral corrected in the set file, UZ and TJ re-narrated
+and re-rendered before anything was published.
+
+**Tripwire:** a word of Cyrillic letters touching ﷺ (ﷺни, ﷺ-ро, ﷺга...) in a draft or a library row.
+
+**Status:** FIXED for #1969 - OPEN: run the mixed-script check on drafts before narration, not only on captions
+

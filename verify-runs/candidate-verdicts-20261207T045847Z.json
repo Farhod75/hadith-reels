@@ -1,0 +1,73 @@
+[
+  {
+    "candidate_id": "5ae4e8d0-e0b7-4508-833d-d9a44fad707a",
+    "ref": "bukhari #1969",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "00230d3aca1a53b2e72acc709d908ea3b8b595f2f5bbad74a5de4d20c0e5119f",
+      "text_english": "ca43642a6cbb654487f9f231acaf079602afe64d42b64d1c7fc0d75e0e356424",
+      "text_russian": "5b8e60eee7592e080d7479afa08070712764b10c62a6fff6a4ff727eeb2f2613",
+      "text_uzbek_cyrillic": "b2d0660447ca99f225ef518e3f476d51f25205c615b0c3ee4c28df86c6e47fe0",
+      "text_tajik": "e2c1aa9ac259e670168c7adfbc1a9a7a750c85fcd5579b9bdf7d295ac61b2f61"
+    },
+    "checked_at": "2026-12-07T04:59:25+00:00"
+  }
+]

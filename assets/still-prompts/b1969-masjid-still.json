@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1969-masjid",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, the first Mosque of the Prophet in Medina as built in 622: a rectangular open courtyard enclosed by plain walls of unbaked mud brick on a low stone foundation, along one side a shaded portico whose roof of palm fronds and beaten clay rests on wooden cross beams carried by rows of rough unworked date-palm trunks used as pillars, thin shafts of sunlight falling through gaps in the frond roof onto a sandy floor strewn with small pebbles, plain and modest, about 3.5 metres high. Mood: humility and simple worship. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no domes, no minarets, no electric lights, no glass.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24f02-c837-7252-8d1f-eac2ff70b708",
+  "submitted_utc": "2026-12-07T05:38:31.2066307Z",
+  "completed_utc": "2026-12-07T05:38:40.4381166Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1969-masjid-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d6f/4RGg2QEdmg79bCjhCXOcw_ds2uHwWm.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1969-masjid-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d6f/2TYlyac-AHQaj5MdtFfmQ_cfQi3p6U.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1969-masjid-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d6f/I3Ehw8H_OmMI2GP3SQLOG_3ckxVPCp.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1056553029
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1969-crescent-dusk",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, the Hejaz desert of Arabia just after sunset, looking WEST: a wide dry valley and low dark mountain silhouettes, the western sky glowing deep orange and rose at the horizon fading upward to dusky blue, and low above the horizon a very thin young crescent moon (the new hilal), a fine bright sliver, its lit curved edge on the LOWER side facing the set sun, horns pointing upward, the first faint stars appearing. Mood: anticipation, the new month of Ramadan has been sighted. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no text, no letters, no calligraphy, no buildings, no domes, no minarets, no roads, no lights of cities, no stars brighter than the crescent, only ONE thin crescent in the whole sky, no full moon, no second moon.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24f03-7e38-7de3-8cc2-3c8be3aea86c",
+  "submitted_utc": "2026-12-07T05:39:17.9521374Z",
+  "completed_utc": "2026-12-07T05:39:35.9430173Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1969-crescent-dusk-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d75/zc3_FlFz15kmhV5xyZTvb_ilenKcK4.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1969-crescent-dusk-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d75/_WqoGVkEQiWpB4XFbRx05_he2k0ivQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1969-crescent-dusk-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab56d75/KYwbvfFGE3NeFDFlAsJRH_sg95MJYT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 2110923587
+}
