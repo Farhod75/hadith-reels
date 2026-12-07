@@ -17552,5 +17552,8 @@ and re-rendered before anything was published.
 
 **Tripwire:** a word of Cyrillic letters touching ﷺ (ﷺни, ﷺ-ро, ﷺга...) in a draft or a library row.
 
-**Status:** FIXED for #1969 - OPEN: run the mixed-script check on drafts before narration, not only on captions
+**Prevention (2026-12-07):** make-drafts.py runs the same mixed-script check on every draft line and refuses
+--write while one is found (mixed_in_drafts; tests in scripts/lib/test_make_drafts.py).
+
+**Status:** FIXED
 

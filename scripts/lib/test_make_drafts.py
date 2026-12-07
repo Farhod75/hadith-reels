@@ -95,3 +95,16 @@ def test_caption_quotes_each_speaker_in_guillemets_p415():
     assert blocks["langs"]["en"]["matn_quoted"] == out
     assert "matn_quoted" not in md.caption_blocks({"number": "1", "library_id": "x",
                                                    "langs": {"en": BLOCK}}, {"text_english": "x."})["langs"]["en"]
+
+
+def test_p468_suffix_glued_to_the_salawat_is_caught():
+    drafts = {"uz": ["S: Мен Аллоҳнинг Расули ﷺни кўрмадим.", "M: m", "H: h", "C: c"],
+              "tj": ["S: Ман Расули Аллоҳ ﷺ-ро надидам.", "M: m", "H: h", "C: c"]}
+    words = [(l, w) for l, w, _ in md.mixed_in_drafts(drafts)]
+    assert ("uz", "ﷺни") in words and ("tj", "ﷺ-ро") in words
+
+
+def test_p468_salawat_after_the_noun_passes():
+    drafts = {"uz": ["S: Мен Аллоҳнинг Расулини ﷺ кўрмадим.", "M: Пайғамбарни ﷺ", "H: h", "C: c"],
+              "tj": ["S: Ман Расули Аллоҳро ﷺ надидам.", "M: m", "H: h", "C: c"]}
+    assert md.mixed_in_drafts(drafts) == []

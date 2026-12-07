@@ -139,6 +139,27 @@ def _row(library_id):
     return rows[0]
 
 
+def mixed_in_drafts(drafts):
+    """P468: [(lang, word, scripts)] - words in the drafts that mix Cyrillic, Arabic and Latin
+    letters, e.g. a case suffix glued to the salawat ('Расули ﷺни', 'Аллоҳ ﷺ-ро'). The TTS
+    expands the sign into the full salawat and reads the suffix after it. Until #1969 only the
+    caption step (platform-texts.py, P375) caught this - after narration and render. Pure."""
+    out = []
+    for lang, lines in drafts.items():
+        for line in lines:
+            for word, scripts in _pt().mixed_script_words(line[3:] if line[1:3] == ': ' else line):
+                out.append((lang, word, scripts))
+    return out
+
+
+def _pt():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('platform_texts', os.path.join(HERE, 'platform-texts.py'))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description='Set file -> draft.txt x4 + caption blocks (dry run unless --write).')
     ap.add_argument('--set', required=True, help='out/set-<n>.json')
@@ -162,6 +183,12 @@ def main(argv=None):
         drafts[lang] = build_draft(lead, row[COLS[lang]], s['langs'][lang], lang)
         print('=== %s' % lang)
         print('\n'.join(drafts[lang]))
+    mixed = mixed_in_drafts(drafts)
+    for lang, word, scripts in mixed:
+        print('MIXED SCRIPT  %s  %s  (%s) - put the suffix on the noun, the salawat after it (P468)' % (lang, word, ' + '.join(scripts)))
+    if mixed and args.write:
+        print('REFUSED - fix the set file or the library row first; nothing written.')
+        return 1
     if not args.write:
         print('\nDRY RUN - nothing written. Add --write.')
         return 0

@@ -1,3 +1,22 @@
+## [2026-12-07c] - P468 prevention: the mixed-script check runs on drafts
+
+### Changed
+
+- **make-drafts.py** checks every draft line for words that mix Cyrillic, Arabic and Latin letters (platform-texts.py's P375 check) and refuses --write while one is found - a suffix glued to the salawat is now caught before narration, not after render.
+
+### Tests
+
+- scripts/lib/test_make_drafts.py: two P468 cases (caught / passes).
+
+### Fixed
+
+- **lib/refs.ts:** Abdullah ibn Amr takes h:'pair' - lead-ins now say 'radiyallahu anhuma' (him and his father), as sunnah.com's رضى الله عنهما for Bukhari #10; same form as Ibn Umar and Ibn Abbas.
+
+### Docs
+
+- fix_patterns P468 prevention, OPEN_ITEMS.
+
+---
 ## [2026-12-07b] - Sahih al-Bukhari #10 published (R346-R349)
 
 ### Added
