@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-383 patterns in 396 entries, frontier **P455**. The P-sequence is shared with
+385 patterns in 398 entries, frontier **P466**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -444,5 +444,7 @@ BEFORE changing it.
 - **P453** - a dropped Meta session showed up only as a 30 s file-chooser timeout
 - **P454** - stills prompted from memory, not from a real reference - the operator caught it twice
 - **P455** - one align for four languages put the scenes on the wrong words in UZ
+- **P465** - TikTok Studio's "Music copyright check" switch was off at the Post button
+- **P466** - the Tier 1 page we copied the matn from had dropped a word
 
-<!-- pattern-index-stamp entries=396 patterns=383 frontier=455 sha1=587de7f9bf981f4c2853c9243c3ec8e4b64647df -->
+<!-- pattern-index-stamp entries=398 patterns=385 frontier=466 sha1=300ebcfd87ec0697584a70669214433b052011c3 -->

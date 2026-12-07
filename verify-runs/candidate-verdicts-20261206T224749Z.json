@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #3197",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "ки Аллоҳ осмонҳо ва заминро офарид",
+              "why": "Arabic verb 'خَلَقَ' (He created) does not explicitly name 'Allah' as subject; the translation adds an explicit attribution not present in the source text."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "24a309d34ea3985a8f13281442e5d07981eb32a5cc0cde7aec867c5fa6a31ca3",
+      "text_english": "881cec1755330ec270abc671cb759d65a1d006066830c2fa490a48b5020e7a35",
+      "text_russian": "919f814b90be2e262646ebcc6bca12ee4e7ab7e6188531248587643108007576",
+      "text_uzbek_cyrillic": "4293cad4810192604efe34488589f0a41e1817d83063d869a500a1175acc355b",
+      "text_tajik": "18683b5c93f51d593a94b5c8864407468de778e61d45076dc534974882d71394"
+    },
+    "checked_at": "2026-12-06T22:48:16+00:00"
+  }
+]

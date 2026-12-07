@@ -202,6 +202,7 @@ this one wins.
   still and the Kling prompt (light, weather, camera), and take objects from internet references. First used on #31.
 - **Bukhari #31 - PUBLISHED 2026-11-15 (R238-R241, TG 257-260); library c1e0da62.** Listen for #31 PUBLISHED
   2026-11-15 (4 clips; line found stale 2026-11-21). Listen for #91 PUBLISHED 2026-11-15 (4 clips).
+- **Bukhari #3197 - PUBLISHED 2026-12-06 (R334-R337, TG 397-404); library cb60ed97.** First set without Kling - compare views after a week. OPEN: explanation page (HadeethEnc 10104 is the long sermon version; fetch-explanation refuses the 2-word spelling variant); fold out/motion3197.py into scripts/ and the TikTok Studio upload/cover/schedule/read-back steps into publish-js.py (P465); HV short on the fabricated 'Rajab is the month of Allah' (Dorar: mawdu').
 - **Muslim #2699 - PUBLISHED 2026-12-06 (R330-R333, TG 389-396); library b91dc905, full matn.** TikTok scheduled from TikTok Studio for 20:00 ET - compare views with phone uploads.
 - **Muslim #2691 - PUBLISHED 2026-12-05 (R326-R329, TG 381-388); library 3dc5a3a5.** HadeethEnc explanation page a421ac3. TikTok posted by hand from the phone.
 - **al-Bukhari #15 - PUBLISHED 2026-11-30 (R322-R325, TG 373-376); library 480b31c5.** TikTok posted by hand from the phone.

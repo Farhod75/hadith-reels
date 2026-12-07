@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "f9b7e98995e69f3dc52c4a802f94148ff7ab844e71179261c475b3b7ec232b07",
+  "signed_at": "2026-12-06T23:51:03+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "Sahih al-Bukhari #3197"
+  ]
+}

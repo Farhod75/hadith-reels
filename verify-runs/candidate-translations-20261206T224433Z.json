@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "3897d463-24c1-4ce4-899b-ddd05ff4580e",
+    "ref": "bukhari #3197",
+    "text_arabic": "الزَّمَانُ قَدِ اسْتَدَارَ كَهَيْئَتِهِ يَوْمَ خَلَقَ السَّمَوَاتِ وَالأَرْضَ، السَّنَةُ اثْنَا عَشَرَ شَهْرًا، مِنْهَا أَرْبَعَةٌ حُرُمٌ، ثَلاَثَةٌ مُتَوَالِيَاتٌ ذُو الْقَعْدَةِ وَذُو الْحِجَّةِ وَالْمُحَرَّمُ، وَرَجَبُ مُضَرَ الَّذِي بَيْنَ جُمَادَى وَشَعْبَانَ",
+    "proposed": {
+      "text_english": "Time has completed its cycle and returned to its form on the day Allah created the heavens and the earth. The year is twelve months, of which four are sacred: three consecutive—Dhul-Qa'dah, Dhul-Hijjah, and Muharram—and Rajab of Mudar, which is between Jumada and Sha'ban.",
+      "text_russian": "Время вернулось в своё течение, каким оно было в тот день, когда Аллах создал небеса и землю. Год — двенадцать месяцев, из них четыре запретных: три подряд — Зуль-Каада, Зуль-Хиджжа и Мухаррам, и Раджаб Мудар, который между Джумадой и Шаабаном.",
+      "text_uzbek_cyrillic": "Замон Аллоҳ осмонлару ерни яратган кундаги ҳолига қайтиб айланди. Йил ўн икки ойдир, улардан тўрттаси ҳаромдир: учтаси кетма-кет — Зул-қаъда, Зул-ҳижжа ва Муҳаррам, ва Мударнинг Ражаби — у Жумода билан Шаъбон орасидадир.",
+      "text_tajik": "Замон ба ҳамон ҳолате баргашт, ки дар рӯзе буд, ки Аллоҳ осмонҳо ва заминро офарид. Сол дувоздаҳ моҳ аст, ки аз он чаҳор моҳ ҳаром аст: се моҳи паёпай — Зулқаъда, Зулҳиҷҷа ва Муҳаррам, ва Раҷаби Музар, ки миёни Ҷумодо ва Шаъбон аст."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-06T22:44:18+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-06T22:44:21+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-06T22:44:26+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-06T22:44:32+00:00"
+      }
+    }
+  }
+]

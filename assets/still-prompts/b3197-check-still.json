@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b3197-check",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, present day, close view on a light wooden table by a window in the evening: a smartphone lying face down (only its plain dark back visible), beside it a clear glass of hot black tea with rising steam on a small saucer, soft warm lamp light, shallow depth of field. Mood: pause and check before you share. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no open book pages.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24db6-415e-79d1-bb20-f5d6b96b12f5",
+  "submitted_utc": "2026-12-06T23:35:19.1252707Z",
+  "completed_utc": "2026-12-06T23:35:32.4873732Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b3197-check-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564ec/2R45-oZNd2QgriO8tTr98_HvXTqQgH.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b3197-check-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564ec/D2y9zC2VPYQZp5TnryafO_91AC3SeL.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b3197-check-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564ec/5OFvFw2PIIQigyIMCp-Ox_QH5ronhc.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1572968799
+}

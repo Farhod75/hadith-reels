@@ -17472,3 +17472,46 @@ own word timings before --render.
 **Status:** FIXED
 
 ---
+
+---
+## PATTERN 465: TikTok Studio's "Music copyright check" switch was off at the Post button
+
+**Date:** 2026-12-06  **Repo:** hadith-reels  **Severity:** process (a reel could go out unchecked)
+
+**What happened.** First browser-scheduled TikTok sets (#2699, #3197). The `tt<N>-<lang>.js` script
+(publish-js.py TT template) turns Reuse off and AI-generated and Music copyright check on, and reported all
+three as set. After the cover upload (Edit cover -> Upload cover -> Save), the switch read back OFF on TJ
+#2699 and on EN/UZ #3197; a follow-up click by an xpath "following input" locator turned it off once more
+instead of on. Posting in that state would have stopped the copyright check.
+
+**Fix.** Before every Post/Schedule the switches are read back from the DOM by their label and the button is
+pressed only when Music check = on, AI-generated = on, Reuse = off, the cover modal is closed and the page
+shows "Music copyright check / No issues found". Content check lite is also waited for (posting early stops
+it). Scheduling needs TikTok's one-time "Allow" for server-side storage. The upload, cover, schedule and
+read-back steps are still ad-hoc Playwright calls - OPEN_ITEMS: fold them into publish-js.py.
+
+**Tripwire:** a TikTok post whose Music check row is not "No issues found" at publish time.
+
+**Status:** MITIGATED (manual gate) - script fold-in open
+
+---
+## PATTERN 466: the Tier 1 page we copied the matn from had dropped a word
+
+**Date:** 2026-12-06  **Repo:** hadith-reels  **Severity:** content (matn and translations)
+
+**What happened.** Bukhari #3197 was added to the library from sunnah.com (no API key, so typed from the
+page and shown to the operator). sunnah.com reads «يَوْمَ خَلَقَ السَّمَوَاتِ», so all four translations
+were made impersonal ("the day the heavens and the earth were created"). render-reel's matn-vs-number gate
+(P319) blocked the render: tohed.com/bukhari/3197 reads «يَوْمَ خَلَقَ اللَّهُ السَّمَوَاتِ», and so do
+hadithprophet.com and the long Abu Bakra version (HadeethEnc 10104, Abu Dawud 1947).
+
+**Fix.** P391 path: the word two independent sources agree on was added through the signed library path
+(proposed text_arabic + translations "Allah created", Stage 3 A/B pass, operator yes); gate MATCH; the four
+legs re-narrated before render.
+
+**Lesson:** a candidate typed from one page is checked against a second Tier 1 page before translation,
+not after - the gate caught it, but only after the translations, the Stage 3 runs and the narration were done.
+
+**Tripwire:** a new candidate whose text_arabic was read from a single site.
+
+**Status:** FIXED

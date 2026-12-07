@@ -1,3 +1,16 @@
+## [2026-12-06b] - Sahih al-Bukhari #3197 published (R334-R337); first set without Kling
+
+### Added
+
+- **Library row Sahih al-Bukhari #3197** (cb60ed97) through the candidate pipeline; matn corrected to tohed/hadithprophet ('Allah' after khalaqa, P466); Stage 3 A/B pass; operator approved.
+- **Bukhari #3197 assets:** scenes b3197-sky, dawn, mina, oasis, today, check - FLUX stills with code motion (no Kling), still sidecars, registry entries.
+
+### Docs
+
+- fix_patterns P465 (TikTok Music check switch), P466 (single-page matn); reel-tracker (R334-R337), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-06] - Sahih Muslim #2699 published (R330-R333)
 
 ### Changed

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b3197-today",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, present day, a quiet room at dawn, beside a large window with soft blue and gold first light: a single prayer rug laid on a carpet, and at its head a wooden folding book stand (rihal) holding a closed Quran with a plain dark green cover, a calm empty room. Mood: guarding oneself from wrongdoing, devotion in the sacred month. Empty, nobody present. No people, no figures, no faces, no hands, no animals, no moon, no crescent, no readable text, no letters, no logos, no open book pages.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24db5-f16b-7180-a249-b0ac1bdf88de",
+  "submitted_utc": "2026-12-06T23:34:58.6243560Z",
+  "completed_utc": "2026-12-06T23:35:15.9787691Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b3197-today-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564eb/Fp1pUl8WYgA0185jDRWCo_2yF6AqE1.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b3197-today-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564eb/gog5WZAqI7daKZV-O8nDg_nCzR7QRV.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b3197-today-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564eb/pBfimYgfg8q4wXnYfCK0t_b8420vFx.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1282834910
+}

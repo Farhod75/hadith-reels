@@ -5156,6 +5156,60 @@
       "verified": true,
       "notes": "Present day (P434): a circle of rihal book stands in a modern mosque - the study gathering today. Slow copy (setpts 1.4, ~0.71x) of m2699-circle.mp4 (P386). Sahih Muslim #2699 (Abu Hurairah: whoever relieves a believer's hardship, eases one in difficulty, covers a Muslim; Allah aids the servant while he aids his brother; the path of knowledge; the gathering in a house of Allah; deeds, not lineage). MODE B, no people, no hands, no faces. Stills from real references (P454): Bedouin goat-hair tent, early Islamic parchment and reed qalam, hand-struck coins, palm-trunk mosque of Medina. Picked 2026-12-06; zoomed checks redid: glass lamps and a jug (tent), a goatskin that read as an animal carcass (tent - dates and bread instead), pseudo-writing on parchment (debt, lineage), a modern buckled satchel (path) - all Kontext edits. Present-day frames on the moral only (P434). FLUX 2 still -> Kling 4.0 i2v 10s (P421).",
       "prompt_sidecar": "assets/scene-prompts/m2699-circle.json"
+    },
+    "b3197-sky.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moonless Hejaz night, Milky Way over granite ridges - 'the day the heavens and the earth were created'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b3197-sky-still.json"
+    },
+    "b3197-dawn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Sunrise over a Hejaz valley - 'the year is twelve months'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b3197-dawn-still.json"
+    },
+    "b3197-mina.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Mina in the 7th century: goat-hair tents between bare granite hills - 'three consecutive: Dhul-Qa'dah, Dhul-Hijjah, Muharram'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b3197-mina-still.json"
+    },
+    "b3197-oasis.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medina date palms in winter, a mud-brick wall and a water channel - 'Rajab of Mudar, between Jumada and Sha'ban'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b3197-oasis-still.json"
+    },
+    "b3197-today.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): prayer rug and a closed Quran on a rihal at dawn - 'do not wrong yourselves in them'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b3197-today-still.json"
+    },
+    "b3197-check.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day (P434): a phone face down beside a glass of tea - 'check before you share'. Sahih al-Bukhari #3197 (Abu Bakra: time has turned round to its form of the day the heavens and the earth were created; twelve months, four sacred - Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab of Mudar). MODE B, no people, no hands, no faces, no moon or crescent. FLUX 2 still -> CODE MOTION (ffmpeg zoompan + breathing light + film grain, out/motion3197.py), no Kling - the cost test agreed 2026-12-06. Picked 2026-12-06 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b3197-check-still.json"
     }
   }
 }

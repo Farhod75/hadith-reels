@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b3197-mina",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, the valley of Mina near Mecca as in the 7th century, early morning: a broad dry valley floor of sand and gravel between steep bare rocky granite hills, a scattering of low simple black goat-hair Bedouin tents pitched on the valley floor with ropes and wooden poles, a few small cold campfire rings of stones, soft golden light and long shadows, dust in the air. Mood: the sacred months of pilgrimage, reverence and peace. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no buildings with domes, no minarets, no roads, no lights of cities.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24db5-5aef-7502-865c-129de9557c16",
+  "submitted_utc": "2026-12-06T23:34:20.1072804Z",
+  "completed_utc": "2026-12-06T23:34:29.0452521Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b3197-mina-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e6/xRbqPcFkQ4IqaYt8BOKJ5_fmxjMqAk.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b3197-mina-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e6/l_O9I1amxPT_fcs9tcFj__8P1pIzi8.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b3197-mina-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e6/PFRAqjZf7HQU_ZGRrURYC_BGJg2bDj.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1430676794
+}

@@ -2065,3 +2065,28 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - For a library excerpt, propose the full matn before drafting: make-drafts reads the matn live from the row.
 
 ---
+
+## R334-R337 - Sahih al-Bukhari #3197 - 2026-12-06
+
+**Shipped:** EN, RU, UZ, TJ - TG 397-404 / IG+FB / YT Shorts on 2026-12-06; TikTok from TikTok Studio on the PC: EN/RU/UZ at once, TJ scheduled for 20:00 ET.
+
+**Library**
+
+- Bukhari #3197 was not in the library: added through the candidate pipeline (typed from sunnah.com - no API key; upload -> translate -> Stage 3 -> operator approve -> promote). Narrator key 'Abu Bakra' (lib/refs.ts).
+- The matn gate blocked the render: sunnah.com drops 'Allah' after khalaqa; tohed.com and hadithprophet.com have it (P466). Corrected via the P391 signed path; translations back to 'Allah created'; re-narrated.
+
+**Caught before publish**
+
+- Moral: 'the scholars say a sin weighs heavier...' failed lint (unnamed authority) and could not be sourced in time - removed; only at-Tawba 9:36 kept.
+- Books map: Usvai Hasana t.1 p.229 (fasting in the sacred months, Abu Dawud - weak, not used), pp.236-238 farewell hajj (not this wording); Ar-Raheeq: the Nakhla raid in Rajab and 2:217 (no graded primary source yet).
+- TikTok: the Music copyright check switch was off at the Post button on EN/UZ (P465) - turned on and waited for 'No issues found'.
+
+**Cost test**
+
+- No Kling: compare views with #2691/#2699 after a week.
+
+**Prevention**
+
+- Check a new candidate's Arabic against a second Tier 1 page before translating (P466).
+
+---

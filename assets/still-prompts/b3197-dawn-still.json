@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b3197-dawn",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, first light over a wide Hejaz desert valley: layered ranges of bare granite mountains fading into haze, the sun just rising as a soft golden disc low on the horizon, long shadows across pale sand and black volcanic stones, a calm clear sky shading from rose to pale blue. Mood: the steady turning of days and months, the year in its order. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no buildings with domes, no minarets, no roads, no lights of cities.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24db5-290b-7d23-8ba1-6925dce33431",
+  "submitted_utc": "2026-12-06T23:34:07.3167113Z",
+  "completed_utc": "2026-12-06T23:34:16.2166980Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b3197-dawn-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e5/2ZbSaO5Qx20yThezoUuaE_LarA2rMm.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b3197-dawn-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e5/agfR4MUgqgGy1vCrWaQ97_aHFIl3mj.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b3197-dawn-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e5/79bAQ6Qsp9sBx35xYHUWB_tBmwus4c.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1511314039
+}

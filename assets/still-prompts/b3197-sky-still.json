@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b3197-sky",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, a clear moonless night over the Hejaz desert of Arabia: rugged dark granite and basalt mountain ridges in silhouette, a dry sandy valley floor in front, a vast sky dense with stars and the soft band of the Milky Way rising diagonally, deep blue-black sky, faint warm glow at the horizon. Mood: awe at the order of creation, the heavens and the earth. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no buildings with domes, no minarets, no roads, no lights of cities.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24db4-f6db-78a2-b577-a4efa903db23",
+  "submitted_utc": "2026-12-06T23:33:54.1777492Z",
+  "completed_utc": "2026-12-06T23:34:03.4210035Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b3197-sky-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e4/EVFh_DAycD6m1dFV6Zy4m_9rhaHNPp.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b3197-sky-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e4/BS9CUG1SmcGjatkv7PDsb_85mZfDsh.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b3197-sky-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e4/KAzW8q1Wv0G-JQ1KoD3pK_8LR07Wec.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1190405979
+}

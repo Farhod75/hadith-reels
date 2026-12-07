@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b3197-oasis",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photoreal cinematic, a date palm oasis of Medina in winter, cool soft morning light: rows of tall date palms with green fronds, a low mud-brick garden wall, a small irrigation channel of clear water on the packed earth, dark volcanic hills of Uhud far behind under a pale sky with thin high clouds. Mood: a quiet sacred month between seasons, stillness. Empty, nobody present. No people, no figures, no hands, no faces, no animals, no moon, no crescent, no planets, no text, no letters, no calligraphy, no modern objects, no buildings with domes, no minarets, no roads, no lights of cities.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a24db5-8c8c-71e1-a2ec-33fb4713694b",
+  "submitted_utc": "2026-12-06T23:34:32.7962595Z",
+  "completed_utc": "2026-12-06T23:34:54.5597492Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b3197-oasis-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e9/gletkruFB-N82JkKz2VAD_bZYrZC6N.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b3197-oasis-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e9/6lybJKTKonASBJTrvOXDE_hhPyeQ2Z.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b3197-oasis-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab564e9/nYKaTnSPIdKl4_5V_bICy_c3u27lfe.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 890254898
+}
