@@ -2090,3 +2090,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Check a new candidate's Arabic against a second Tier 1 page before translating (P466).
 
 ---
+
+## R338-R341 - HV short: fabricated «Rajab is the month of Allah» - 2026-12-06
+
+**Shipped:** EN, RU, UZ, TJ - TG 405-408 / IG+FB / YT Shorts; TikTok posted by hand from the phone.
+
+- Asked by the operator after #3197: the popular «Rajab is the month of Allah, Sha'ban my month, Ramadan the month of my ummah» is mawdu' on Dorar. The short answers it with #3197 (the four sacred months) as what is authentic.
+- Visuals drawn in HTML and recorded by Playwright - no FLUX, no Kling. Loudness EN -24.5, RU -23.9, UZ -24.2, TJ -24.8 LUFS, so no TJ boost was needed.
+- Caught on the first render: the CTA overlapped the authentic card (moved down); the HV logo is a crescent - replaced by a check badge (no moon or crescent).
+- TikTok: every PC-uploaded post of the day (#2699 x4, #3197 x4) sat at 0 views, as did the Nov 19/23 PC posts, while phone posts of Dec 5 had 53-303 (P467). The HV short went out from the phone.
+

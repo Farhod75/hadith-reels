@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Amiri;src:url('AMIRI_URL')}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#032b22;font-family:'Segoe UI',Arial,sans-serif}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,#0b6b4f 0%,#043d2f 45%,#021d17 100%)}
+#pat{position:absolute;inset:-200px;opacity:.07;background-image:repeating-linear-gradient(45deg,#fff 0 2px,transparent 2px 60px),repeating-linear-gradient(-45deg,#fff 0 2px,transparent 2px 60px)}
+#brand{position:absolute;top:70px;width:100%;text-align:center;color:#d1fae5;font-size:38px;letter-spacing:2px;font-weight:600}
+#brand .badge{display:inline-block;line-height:64px;text-align:center;background:#10b981;color:#fff;font-weight:900;font-size:40px;width:64px;height:64px;vertical-align:middle;border-radius:14px;margin-right:16px}
+.card{position:absolute;left:80px;right:80px;border-radius:36px;padding:56px 56px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#claim{top:300px;background:#fff;color:#111}
+#kicker{font-size:40px;color:#6b7280;margin-bottom:28px;display:flex;align-items:center;gap:18px}
+#kicker .dot{width:64px;height:64px;border-radius:50%;background:#e5e7eb}
+#ar{font-family:Amiri;font-size:72px;line-height:1.6;direction:rtl;text-align:center;color:#111;margin:10px 0 26px}
+#tr{font-size:46px;line-height:1.35;color:#1f2937;text-align:center;font-style:italic}
+#stamp{position:absolute;top:640px;left:50%;transform:translate(-50%,-50%) rotate(-14deg);border:14px solid #dc2626;color:#dc2626;font-size:120px;font-weight:900;padding:10px 50px;border-radius:24px;background:rgba(255,255,255,.88);letter-spacing:6px;white-space:nowrap}
+#dorar{position:absolute;top:1060px;width:100%;text-align:center;color:#fecaca;font-size:46px}
+#dorar b{font-family:Amiri;font-size:60px;color:#fff}
+#auth{top:1120px;background:#ecfdf5;color:#064e3b;border:6px solid #10b981}
+#authh{font-size:56px;font-weight:800;color:#047857;margin-bottom:20px}
+#autht{font-size:48px;line-height:1.38}
+#ref{font-size:40px;color:#047857;margin-top:22px;font-weight:600}
+#cta{position:absolute;top:1660px;width:100%;text-align:center;color:#fff}
+#cta1{font-size:58px;font-weight:700}
+#cta2{font-size:64px;font-weight:800;color:#6ee7b7;margin-top:18px}
+</style></head><body>
+<div id="bg"></div><div id="pat"></div>
+<div id="brand"><span class="badge">&#10003;</span>HADITH VERIFIER</div>
+<div class="card" id="claim"><div id="kicker"><span class="dot"></span><span id="k"></span></div><div id="ar">رجبُ شهرُ اللهِ، وشعبانُ شهري، ورمضانُ شهرُ أمتي</div><div id="tr"></div></div>
+<div id="stamp"></div><div id="dorar"></div>
+<div class="card" id="auth"><div id="authh"></div><div id="autht"></div><div id="ref"></div></div>
+<div id="cta"><div id="cta1"></div><div id="cta2">hadithverifier.com</div></div>
+<script>
+const L=window.L; const P=window.P; // P = [t1,t2,t3] phase starts (s)
+for (const k of ['k','tr','authh','autht','ref','cta1']) document.getElementById(k).textContent=L[k];
+document.getElementById('stamp').textContent=L.stamp;
+document.getElementById('dorar').innerHTML='Dorar.net: <b>موضوع</b> — '+L.dorarw;
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const el=id=>document.getElementById(id);
+window.render=function(t){
+  el('pat').style.transform=`translate(${(t*8)%60}px,${(t*5)%60}px)`;
+  const a=ease(t/0.8); el('claim').style.opacity=a; el('claim').style.transform=`translateY(${(1-a)*80}px) scale(${1+0.01*Math.min(t,P[0])})`;
+  el('brand').style.opacity=ease(t/0.6);
+  // stamp
+  const s=(t-P[0])/0.35; const sc= s<0?3: s<1? 3-2.1*ease(s) : 0.9+0.1*Math.min(1,(t-P[0]-0.35)/0.25);
+  el('stamp').style.opacity= s<0?0:Math.min(1,s*2);
+  el('stamp').style.transform=`translate(-50%,-50%) rotate(-14deg) scale(${sc})`;
+  el('dorar').style.opacity=ease((t-P[0]-0.5)/0.5);
+  // phase 3: shift claim up & dim, show auth
+  const c=ease((t-P[1])/0.7);
+  el('claim').style.filter=`grayscale(${c}) brightness(${1-0.35*c})`;
+  el('stamp').style.top=(640-0*c)+'px';
+  el('dorar').style.opacity=Math.min(el('dorar').style.opacity, 1-c);
+  el('auth').style.opacity=c; el('auth').style.transform=`translateY(${(1-c)*120}px)`;
+  const d=ease((t-P[2])/0.7);
+  el('cta').style.opacity=d; el('cta').style.transform=`translateY(${(1-d)*60}px)`;
+  el('cta2').style.transform=`scale(${1+0.04*Math.sin(Math.max(0,t-P[2])*3)})`;
+};
+</script></body></html>

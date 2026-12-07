@@ -358,6 +358,10 @@
 | R335 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih | Sacred Months / Rajab | #sacredmonths #rajab #calendar #hadith | RU | Adults | bukhari-3197 | adults-ru-bukhari-3197-story.mp3 | adults-ru-bukhari-3197-moral.mp3 | adults-ru-bukhari-3197-narration.mp3 | b3197-sky.mp4, b3197-dawn.mp4, b3197-mina.mp4, b3197-oasis.mp4, b3197-today.mp4, b3197-check.mp4 | adults-ru-bukhari-3197-bg-mixed.mp4 | aswati-Gentle-Reflection.mp3 | YES - scribe-srt.py (P423, P425); stt-validate clean | adults-ru-bukhari-3197-reel.mp4 | 48.0s | 12.8 MB | TG 399 (+400 reply). NasheedGain auto. Cover on b3197-mina. YouTube https://youtube.com/shorts/vX2GVcoKpOk. |
 | R336 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih | Sacred Months / Rajab | #sacredmonths #rajab #calendar #hadith | UZ | Adults | bukhari-3197 | adults-uz-bukhari-3197-story.mp3 | adults-uz-bukhari-3197-moral.mp3 | adults-uz-bukhari-3197-narration.mp3 | b3197-sky.mp4, b3197-dawn.mp4, b3197-mina.mp4, b3197-oasis.mp4, b3197-today.mp4, b3197-check.mp4 | adults-uz-bukhari-3197-bg-mixed.mp4 | vocal-nasheed-04.mp3 | YES - scribe-srt.py (P422); stt-validate clean | adults-uz-bukhari-3197-reel.mp4 | 55.3s | 14.8 MB | TG 401 (+402 reply). NasheedGain 2.00 (cap). Cover on b3197-oasis. YouTube https://youtube.com/shorts/tOpx_KHyCdk. |
 | R337 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih | Sacred Months / Rajab | #sacredmonths #rajab #calendar #hadith | TJ | Adults | bukhari-3197 | adults-tj-bukhari-3197-story.mp3 | adults-tj-bukhari-3197-moral.mp3 | adults-tj-bukhari-3197-narration.mp3 | b3197-sky.mp4, b3197-dawn.mp4, b3197-mina.mp4, b3197-oasis.mp4, b3197-today.mp4, b3197-check.mp4 | adults-tj-bukhari-3197-bg-mixed.mp4 | aswati-Morning-Serenity.mp3 | YES - scribe-srt.py (P422); stt-validate clean | adults-tj-bukhari-3197-reel.mp4 | 46.2s | 12.7 MB | TG 403 (+404 reply). Closes the set. TJ leg +3 dB (voice -19.1 vs UZ -16.7 LUFS); the -28 LUFS master kept as reel-28lufs. TikTok scheduled 20:00 ET; EN/RU/UZ posted at once. Cover on b3197-dawn. YouTube https://youtube.com/shorts/wa6nCuIkzXE. |
+| R338 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih (shown against the mawdu «Rajab is the month of Allah», Dorar) | HV short: fabricated hadith / Rajab | #hadith #rajab #fabricatedhadith #hadithverifier | EN | HV | hv-rajab-fake | adults-en-hv-rajab-fake-story.mp3 | - | - | HTML cards (scripts/hv-short), no AI imagery | - | aswati-Gentle-Reflection.mp3 | NO | adults-en-hv-rajab-fake-reel.mp4 | 30.2s | - | TG 405. TikTok posted from the phone (P467). Cover on the stamp frame. YouTube https://youtube.com/shorts/DcOCr1U-Tpw. |
+| R339 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih (shown against the mawdu «Rajab is the month of Allah», Dorar) | HV short: fabricated hadith / Rajab | #hadith #rajab #fabricatedhadith #hadithverifier | RU | HV | hv-rajab-fake | adults-ru-hv-rajab-fake-story.mp3 | - | - | HTML cards (scripts/hv-short), no AI imagery | - | aswati-Gentle-Reflection.mp3 | NO | adults-ru-hv-rajab-fake-reel.mp4 | 28.3s | - | TG 406. TikTok posted from the phone (P467). Cover on the stamp frame. YouTube https://youtube.com/shorts/tEM41M-1Uxc. |
+| R340 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih (shown against the mawdu «Rajab is the month of Allah», Dorar) | HV short: fabricated hadith / Rajab | #hadith #rajab #fabricatedhadith #hadithverifier | UZ | HV | hv-rajab-fake | adults-uz-hv-rajab-fake-story.mp3 | - | - | HTML cards (scripts/hv-short), no AI imagery | - | aswati-Gentle-Reflection.mp3 | NO | adults-uz-hv-rajab-fake-reel.mp4 | 31.5s | - | TG 407. TikTok posted from the phone (P467). Cover on the stamp frame. YouTube https://youtube.com/shorts/Klm33t3CLNo. |
+| R341 | 2026-12-06 | Sahih al-Bukhari #3197 | Abu Bakra | Sahih (shown against the mawdu «Rajab is the month of Allah», Dorar) | HV short: fabricated hadith / Rajab | #hadith #rajab #fabricatedhadith #hadithverifier | TJ | HV | hv-rajab-fake | adults-tj-hv-rajab-fake-story.mp3 | - | - | HTML cards (scripts/hv-short), no AI imagery | - | aswati-Gentle-Reflection.mp3 | NO | adults-tj-hv-rajab-fake-reel.mp4 | 27.1s | - | TG 408. TikTok posted from the phone (P467). Cover on the stamp frame. YouTube https://youtube.com/shorts/zkbsUNe1U-s. |
 
 *Approximate dates for R001-R003 — confirm via Telegram channel history post-Hajj.
 
@@ -526,6 +530,7 @@
 | Dhikr / Tasbih | 12 | R174-R177, R218-R221, R326-R329 | EN, RU, UZ, TJ |
 | Brotherhood / Knowledge | 4 | R330-R333 | EN, RU, UZ, TJ |
 | Sacred Months / Rajab | 4 | R334-R337 | EN, RU, UZ, TJ |
+| HV short: fabricated hadith / Rajab | 4 | R338-R341 | EN, RU, UZ, TJ |
 | Sincerity / Heart | 4 | R222-R225 | EN, RU, UZ, TJ |
 
 **Coverage gaps to consider for upcoming reels:**
@@ -570,7 +575,7 @@
 | path-to-jannah-bg.mp3 | 18 | R322 | R004, R023, R095, R103, R128, R135, R189, R195, R208, R222, R243, R251, R258, R275, R295, R310, R320, R322 |
 | ramadan-1-bg.mp3 | 1 | R026 | R026 |
 | aswati-Peaceful-Contemplation.mp3 | 23 | R324 | R114, R120, R138, R143, R148, R150, R163, R169, R170, R176, R178, R184, R203, R213, R219, R233, R237, R266, R271, R283, R297, R309, R324 |
-| aswati-Gentle-Reflection.mp3 | 27 | R335 | R115, R121, R139, R142, R156, R165, R168, R171, R174, R179, R182, R193, R205, R212, R230, R234, R250, R255, R267, R278, R290, R300, R308, R321, R327, R332, R335 |
+| aswati-Gentle-Reflection.mp3 | 31 | R341 | R115, R121, R139, R142, R156, R165, R168, R171, R174, R179, R182, R193, R205, R212, R230, R234, R250, R255, R267, R278, R290, R300, R308, R321, R327, R332, R335, R338, R339, R340, R341 |
 | aswati-Morning-Serenity.mp3 | 25 | R337 | R116, R124, R154, R162, R167, R172, R177, R180, R185, R190, R199, R202, R211, R221, R231, R235, R263, R279, R291, R301, R313, R328, R331, R334, R337 |
 | aswati-Heartfelt-Gratitude.mp3 | 8 | R181 | R117, R123, R152, R164, R166, R173, R175, R181. RETIRED 2026-11-02 (operator): `lanes: []`, out of rotation; file kept on disk (P141). |
 | aswati-Rising-Hope.mp3 | 16 | R315 | R118, R125, R149, R157, R183, R188, R197, R204, R210, R227, R239, R247, R274, R282, R303, R315 |
@@ -749,7 +754,7 @@ clips themselves need `-Duration 10` on generate-scene.ps1, which defaults to 5.
 
 | Metric | Value |
 |---|---|
-| Total reels posted | 337 |
+| Total reels posted | 341 |
 | Languages active | 4 (EN, RU, UZ, TJ) |
 | Adults reels | 285 |
 | Kids reels | 52 |
@@ -757,10 +762,10 @@ clips themselves need `-Duration 10` on generate-scene.ps1, which defaults to 5.
 | Avg file size | ~13 MB |
 | Hadiths used (unique) | 85 |
 | Library rows | 101 (85 used, 16 unused - 2026-12-06) |
-| Hadith collections used | 6 (Sahih al-Bukhari ×167, Sahih Muslim ×112, Jami at-Tirmidhi ×26, Sunan Abu Dawud ×16, Sunan Ibn Majah ×8, Sunan an-Nasai ×8) |
-| Companions cited | 28 (Abu Hurairah ×155, Ubadah ibn as-Samit ×4, Abu Shuraih al-Adawi ×4, Anas ibn Malik ×40, Abu Musa al-Ashari ×12, Abdullah ibn Amr ×8, Abdullah ibn Masud ×12, Suhaib ×8, Abu Dharr ×5, Aisha ×5, Abu Bakra ×12, Abu Darda ×4, Abu Malik al-Ashari ×4, Adiy ibn Hatim ×4, Hudhayfah ibn al-Yaman ×8, Ibn Abbas ×4, Ibn Umar ×4, Itban ibn Malik ×4, Jabir ibn Abdullah ×4, Jarir ibn Abdullah ×4, Jubayr ibn Mut'im ×4, Mu'awiyah ibn Jahimah ×4, Nu'man ibn Bashir ×4, Salman al-Farisi ×4, Umar ibn al-Khattab ×4, Umm Salamah ×4, Uthman ibn Affan ×4, Shaddad ibn Aws ×4) |
+| Hadith collections used | 6 (Sahih al-Bukhari ×171, Sahih Muslim ×112, Jami at-Tirmidhi ×26, Sunan Abu Dawud ×16, Sunan Ibn Majah ×8, Sunan an-Nasai ×8) |
+| Companions cited | 28 (Abu Hurairah ×155, Ubadah ibn as-Samit ×4, Abu Shuraih al-Adawi ×4, Anas ibn Malik ×40, Abu Musa al-Ashari ×12, Abdullah ibn Amr ×8, Abdullah ibn Masud ×12, Suhaib ×8, Abu Dharr ×5, Aisha ×5, Abu Bakra ×16, Abu Darda ×4, Abu Malik al-Ashari ×4, Adiy ibn Hatim ×4, Hudhayfah ibn al-Yaman ×8, Ibn Abbas ×4, Ibn Umar ×4, Itban ibn Malik ×4, Jabir ibn Abdullah ×4, Jarir ibn Abdullah ×4, Jubayr ibn Mut'im ×4, Mu'awiyah ibn Jahimah ×4, Nu'man ibn Bashir ×4, Salman al-Farisi ×4, Umar ibn al-Khattab ×4, Umm Salamah ×4, Uthman ibn Affan ×4, Shaddad ibn Aws ×4) |
 
-**337 reels (285 adults) from 85 hadiths.** 85 of 102 library rows have been used (20 added 2026-11-18, two duplicates removed 2026-11-22, #6938 added 2026-11-23);
+**341 reels (285 adults, 4 HV shorts) from 85 hadiths.** 85 of 102 library rows have been used (20 added 2026-11-18, two duplicates removed 2026-11-22, #6938 added 2026-11-23);
 17 remain. Stage 0 is no longer blocked: the Sunnah API dependency (#3675) was
 routed around on 2026-09-25 using HadeethEnc for discovery and the Arabic matn,
 with Dorar supplying the citation and grade (P172–P175). The first five hadiths

@@ -17515,3 +17515,23 @@ not after - the gate caught it, but only after the translations, the Stage 3 run
 **Tripwire:** a new candidate whose text_arabic was read from a single site.
 
 **Status:** FIXED
+
+---
+## PATTERN 467: TikTok Studio uploads from the PC got zero views
+
+**Date:** 2026-12-06  **Repo:** hadith-reels  **Severity:** reach (a published reel is not shown)
+
+**What happened.** #2699 (4 posts, scheduled 20:00 ET) and #3197 (EN/RU/UZ posted at once, TJ scheduled) were
+uploaded through TikTok Studio in the PC browser (P465 flow). At 21:07 ET every one of the 8 read 0 views; the
+PC posts of Nov 19 and Nov 23 also still read 0. Posts made from the phone app on Dec 5 read 53-303 in the
+same list. tiktok.com/upload opens the same Studio uploader, so "the plain site" is not a different route.
+
+**Fix.** TikTok goes back to the phone: the pipeline prepares the reel, cover and a TikTok caption without the
+long Dorar link (links are not clickable there); the operator posts by hand. The HV short R338-R341 went out
+this way. Not yet known whether the PC posts are only delayed by review - re-check on 2026-12-07 before
+deleting and re-posting them. Automation option kept open: drive the phone over adb + scrcpy.
+
+**Tripwire:** a TikTok post at 0 views two hours after it went public.
+
+**Status:** OPEN - PC upload route paused
+

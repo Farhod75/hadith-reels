@@ -1,3 +1,18 @@
+## [2026-12-06c] - HV short: fabricated «Rajab is the month of Allah» (R338-R341); P467
+
+### Added
+
+- **scripts/hv-short/** - HV "fabricated vs authentic" short rendered from HTML (Playwright frames + ffmpeg), no image/video AI. First short: Dorar mawdu' «رجب شهر الله وشعبان شهري ورمضان شهر أمتي» -> Sahih al-Bukhari #3197.
+
+### Published
+
+- EN, RU, UZ, TJ: TG 405-408, IG+FB, YT (DcOCr1U-Tpw, tEM41M-1Uxc, Klm33t3CLNo, zkbsUNe1U-s), TikTok from the phone.
+
+### Docs
+
+- fix_patterns P467 (TikTok Studio PC uploads get zero views); reel-tracker R338-R341, reel-retro, OPEN_ITEMS.
+
+---
 ## [2026-12-06b] - Sahih al-Bukhari #3197 published (R334-R337); first set without Kling
 
 ### Added
