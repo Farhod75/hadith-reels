@@ -1,3 +1,15 @@
+## [2026-12-07d] - scripts/motion-stills.py: stills -> code-motion clips
+
+### Added
+
+- **scripts/motion-stills.py** - one script for the no-Kling scene clips (replaces the per-set out/motion3197.py, motion1969.py, motion10.py). A plan file (out/motion-<n>.json) names each scene's still and motion (in / up / left / right, optional zoom and focus_y) and an optional Arabic overlay drawn by Chromium. Dry run by default; --render writes out/backgrounds/new/<name>.mp4; --only for one clip.
+- Plan files for #3197, #1969, #10 reproduce the published clips' settings.
+
+### Tests
+
+- scripts/lib/test_motion_stills.py: filters, overlay command, plan check.
+
+---
 ## [2026-12-07c] - P468 prevention: the mixed-script check runs on drafts
 
 ### Changed
