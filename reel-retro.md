@@ -2167,3 +2167,20 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Keep the platform-by-platform publish order.
 
 ---
+
+## R354-R357 - HV short: first night of Rajab (Bukhari #1145) - 2026-12-08
+
+**Shipped:** EN, RU, UZ, TJ - TG 425-431 / IG+FB / YT Shorts / TikTok (phone) on 2026-12-08. A viral post (1.2K likes in two hours) claimed du'a is never turned away on the first night of Rajab.
+
+**Caught before or during publish**
+
+- The first render still carried the Arabic of the previous short («Rajab is the month of Allah») on the claim card - page.html hardcodes it; replaced with «خمس ليال لا ترد فيهن الدعوة...» and re-rendered all four.
+- Two render loops ran at once after a kill; all four re-rendered cleanly in one loop.
+- YouTube: the UZ upload was lost to a beforeunload dialog while the next script started; TJ finished by hand; UZ re-uploaded.
+- The Android tester links had been agreed in an earlier, compacted part of the chat and were not in the repo; the operator had to give them again (P472).
+
+**Prevention**
+
+- hv-short: generalise page.html (the claim's Arabic from the config) - OPEN.
+- Run YouTube uploads one at a time and confirm each link before the next.
+- SHORT FACTS block in CLAUDE.md; hv_android.py puts the tester line into every new text (P472).
