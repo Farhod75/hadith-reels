@@ -2108,6 +2108,16 @@ to `v2\.6`) and P215 (no clip's prompt was ever stored).
 
 **Facebook Page** — avatar, bio, cross-post toggle still unset.
 
+**Agent #15 (comment triage) - NEXT after the Bukhari #1145 set (operator 2026-12-08: "доделай ролик а потом агент. не забудь").**
+All platforms: FB, IG, YouTube, TikTok (+ Telegram if comments are on). Plan agreed:
+(1) browser collector now, no API - Meta Business Suite comment inbox, YouTube Studio comments, TikTok Studio
+comments (READ only; TikTok uploads stay on the phone, P467) -> one out/comments-<date>.json, questions and
+objections flagged, a draft reply per comment in the commenter's language; replies posted only on the operator's "да";
+(2) YouTube Data API (Google Cloud project + operator OAuth) to replace the browser for YT;
+(3) Graph API for FB/IG once the developer account is unblocked;
+(4) a daily scheduled run with a report (needs the PC on).
+Trigger case: IG comments on the hv-five-nights short (2026-12-08) asking "тўқимами?" - answered by hand.
+
 **Agent #15 (comment triage), step 1: the Meta app.** BLOCKED behind the
 Facebook account appeal. The account was disabled after being created and
 registered as a developer the same day.
