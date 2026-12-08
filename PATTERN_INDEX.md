@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-390 patterns in 403 entries, frontier **P471**. The P-sequence is shared with
+391 patterns in 404 entries, frontier **P472**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -451,5 +451,6 @@ BEFORE changing it.
 - **P469** - motion-stills.py could not draw the Arabic overlay - node did not find playwright
 - **P470** - YouTube Studio's hashtag dropdown blocked the upload script; Escape closed the upload
 - **P471** - an English matn stored in its own quotes printed as «"..."» in the captions
+- **P472** - links agreed in chat were lost when the chat was compacted
 
-<!-- pattern-index-stamp entries=403 patterns=390 frontier=471 sha1=879f693b726752d05a19471f2c1fd4dc72429443 -->
+<!-- pattern-index-stamp entries=404 patterns=391 frontier=472 sha1=762e3a8b54383b04e20c9f7af825ce532a3fc23e -->

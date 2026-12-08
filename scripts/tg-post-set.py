@@ -36,6 +36,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lib'))
 import al_mudarris as am  # noqa: E402  P433
+import hv_android as ha  # noqa: E402  P472
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -76,6 +77,7 @@ def plan_language(number, slug, lang, root=REPO, reel_id=None):
     full = io.open(full_p, encoding='utf-8-sig').read().strip()
     if reel_id:
         full = am.apply(full, 'telegram', lang, reel_id)
+        full = ha.apply(full, 'telegram', lang)  # P472
     if len(full) > MESSAGE_LIMIT:
         return {'lang': lang, 'error': 'caption %d chars - over even the 4096 message limit' % len(full)}
     p = {'lang': lang, 'reel': reel, 'full': full, 'split': needs_split(full)}

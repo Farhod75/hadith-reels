@@ -17603,3 +17603,25 @@ hand before publish.
 **Tripwire:** `«"` or `"»` in a caption file.
 
 **Status:** FIXED
+
+---
+## PATTERN 472: links agreed in chat were lost when the chat was compacted
+
+**Date:** 2026-12-08  **Repo:** hadith-reels  **Severity:** process (operator had to supply a link twice)
+
+**What happened.** The HV Android tester Google Group and opt-in link were set up and written into a
+recruitment text in an earlier part of the session. They were never written to the repo; after the
+chat was compacted the next session searched docs and past chats, found nothing, and asked the operator
+for a link he already had.
+
+**Fix.** CLAUDE.md gets a short "SHORT FACTS - links and accounts" block at the top (read before
+asking); the tester links are in it and in KEY URLS. scripts/lib/hv_android.py puts the tester line
+into every new Telegram and YouTube text (after the Al-Mudarris line); tests in
+scripts/lib/test_hv_android.py.
+
+**Rule.** A link, account or key location the operator gives once goes into SHORT FACTS in the same
+session.
+
+**Tripwire:** none - a process rule, not a text pattern; the operator saying he already gave something is the signal.
+
+**Status:** FIXED

@@ -13,6 +13,26 @@
 **Sister project to:** hadithverifier.com
 **Built as:** sadaqah jariyah — daily authentic hadith reels for social media
 ---
+## 📌 SHORT FACTS — links and accounts (check HERE before asking the operator)
+
+Kept short on purpose (operator 2026-12-08): chat history gets compacted and links agreed in
+chat are lost. Anything the operator gives once - a link, an account, a key's location - is
+written here in the same session.
+
+- **HV Android (Google Play, closed test):** package `com.hadithverifier.app`. Testers join the
+  Google Group https://groups.google.com/g/hadithverifier-testers then opt in at
+  https://play.google.com/apps/testing/com.hadithverifier.app (12 testers x 14 days before
+  production). Every new reel's Telegram/YouTube text carries the tester line
+  (scripts/lib/hv_android.py, P472). Public store link only after production.
+- **HV public contact:** hadithverifier@gmail.com (the operator's personal email stays private).
+- **Sunnah.com API key:** received 2026-12-07, in `.env.local` as `SUNNAH_API_KEY` (HR only;
+  never in a client bundle). Limits 5 req/s, 5,000/day. Muslim numbering on sunnah.com differs
+  from the printed one for some hadiths (1156 -> 404).
+- **Telegram bot for users:** @HadithVerifierBot. Channel: @SahihHadithReels.
+- **Al-Mudarris line:** scripts/lib/al_mudarris.py (P433), wording from HR-handoff-al-mudarris-link.md.
+
+---
+
 ## 🔎 START OF SESSION — READ THE REPO, NOT A COPY OF IT
 
 **The docs attached to the Claude project are stale snapshots.** On 2026-10-01
@@ -1022,7 +1042,8 @@ entry said STILL OPEN until 2026-11-04 (P367).
 - CI: https://github.com/Farhod75/hadith-reels/actions
 - Upstream API: https://hadithverifier.com
 - Sources: Sunnah.com (primary), Dorar.net, HadeethEnc.com
-- Sunnah.com API access request: github.com/sunnah-com/api/issues/3675 (open)
+- Sunnah.com API: key received 2026-12-07 (issue #3675), `SUNNAH_API_KEY` in .env.local
+- HV Android testers: https://groups.google.com/g/hadithverifier-testers -> https://play.google.com/apps/testing/com.hadithverifier.app
 - TTS: ElevenLabs `eleven_v3`, all four languages
 
 ---

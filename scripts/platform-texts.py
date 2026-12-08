@@ -33,6 +33,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lib'))
 import al_mudarris as am  # noqa: E402  P433
+import hv_android as ha  # noqa: E402  P472
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -111,6 +112,7 @@ def build(caption, lang, reel_id=None):
     insta = caption.strip()
     if reel_id:
         yt_desc = am.apply(yt_desc, 'youtube', lang, reel_id)
+        yt_desc = ha.apply(yt_desc, 'youtube', lang)  # P472
         insta = am.apply(insta, 'instagram', lang)
         fb_desc = am.apply(fb_desc, 'instagram', lang)
         tiktok = am.apply(tiktok, 'tiktok', lang)

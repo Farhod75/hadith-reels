@@ -1,3 +1,11 @@
+## [2026-12-08] - HV short "first night of Rajab" (R354-R357); HV Android tester line (P472)
+
+### Added
+
+- scripts/lib/hv_android.py + test: the HV Android tester line (Google Group + opt-in link) after the Al-Mudarris line in every Telegram and YouTube text (P472).
+- CLAUDE.md: SHORT FACTS block (links, accounts) at the top; KEY URLS updated (Sunnah.com key, tester links).
+- HV short hv-five-nights: the fabricated "five nights" report (first night of Rajab) against Bukhari #1145 / Muslim #758; TG 425-431, Meta, YouTube.
+
 ## [2026-12-07f] - Sahih Muslim #2956 published (R350-R353); P469-P471
 
 ### Added
