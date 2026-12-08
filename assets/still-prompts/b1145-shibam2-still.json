@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-shibam2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Shibam, Hadramaut, Yemen - the walled city of mud-brick skyscrapers - at blue hour just before dawn, seen from the wadi floor: dozens of tall sheer rectangular tower houses, five to eight storeys, packed tightly together on a low mound behind a mud wall, flat roofs, the upper storeys and rooftops whitewashed with white lime, the lower walls bare brown mud, rows of small square windows with a few glowing warm amber, the steep orange-brown cliffs of the Hadramaut canyon wall rising directly behind the city, a strip of date palms in front, sky deep blue turning pale at the horizon. No battlements, no crenellations, no Moroccan kasbah style. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no animals, no text, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2566d-e1fa-71c1-9c7b-c3952ca4a9d3",
+    "submitted_utc":  "2026-12-08T16:12:51.2314606Z",
+    "completed_utc":  "2026-12-08T16:12:59.6117743Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-shibam2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e0d/ngyA2ZoAQGSEQF_2qaJUN_dFCzdCu6.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-shibam2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e0d/y7f0cUHs_INWWIx3NzX3Q_62csapY8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-shibam2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e0d/PSIF2gIECix6DFQUuSqyS_AaTBJiBl.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1833852935
+}

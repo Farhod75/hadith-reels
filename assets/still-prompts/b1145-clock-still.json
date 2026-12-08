@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-clock",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Close-up of a small modern bedside alarm clock glowing softly on a wooden nightstand in a dark bedroom, its display showing 4:30, beside a glass of water, a soft warm lamp just switched on, the window behind still dark blue before dawn, the feeling of waking up quietly for something important. Clock digits must read 4:30 clearly. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2566b-9bf4-7660-b2a1-a0e470db2255",
+    "submitted_utc":  "2026-12-08T16:10:22.2053144Z",
+    "completed_utc":  "2026-12-08T16:10:46.8911098Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-clock-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e00/IFtA73yeOc9LeZzkO9FzH_ilV45ewF.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-clock-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e00/RhQvBtVAC_ajxm0cFNHvg_jlzlaqHv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-clock-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e00/xi12qRs8GYW1cDMogioO1_jsAeTbmb.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  764738518
+}

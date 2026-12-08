@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-shibam",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The old mud-brick tower houses of Shibam, Hadramaut, Yemen, at blue hour just before dawn: tall clay towers crowded together, a few small windows glowing warm amber from inside, the sky deep blue turning pale at the horizon, the palm groves of the wadi dark below, calm and hopeful. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2566c-2a43-7a20-aba0-bed76440e878",
+    "submitted_utc":  "2026-12-08T16:10:58.6491784Z",
+    "completed_utc":  "2026-12-08T16:11:23.3802076Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-shibam-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e04/2wpacN7pcUxXgEty6pGVX_73RQstSj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-shibam-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e04/s6OoXvWzKPxTCVrFn1V78_H10HzZol.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-shibam-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e04/atG27UAb26RDVYx_CX6fZ_0fTJRcjm.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  56430097
+}

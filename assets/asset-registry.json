@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5354,6 +5354,51 @@
       "verified": true,
       "notes": "Present day: empty airport departure hall at sunrise, glass wall onto the runway - the journey ahead. Sahih Muslim #2956 (Abu Hurairah: the world is a prison for the believer and a paradise for the disbeliever). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2956.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-07 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/m2956-depart-still.json"
+    },
+    "b1145-tianshan.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Pre-dawn last hour over the Tian Shan (Kyrgyzstan): stars fading, a thin band of blue light behind snow peaks, a still lake; Arabic overlay of the matn in the sky. Sahih al-Bukhari #1145 (Abu Hurairah: our Lord descends every night in the last third - who calls on Me, who asks, who seeks forgiveness). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1145.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-08 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1145-tianshan-still.json"
+    },
+    "b1145-window.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A dark room before dawn: open carved shutters onto a starry pre-dawn sky, an empty prayer rug on the floor - the door that is open every night. Sahih al-Bukhari #1145 (Abu Hurairah: our Lord descends every night in the last third - who calls on Me, who asks, who seeks forgiveness). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1145.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-08 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1145-window-still.json"
+    },
+    "b1145-clock.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: bedside alarm clock reading 4:30, a glass of water, a lamp just switched on, window still dark blue - waking before Fajr (new modern object). Sahih al-Bukhari #1145 (Abu Hurairah: our Lord descends every night in the last third - who calls on Me, who asks, who seeks forgiveness). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1145.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-08 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1145-clock-still.json"
+    },
+    "b1145-shibam.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Shibam, Hadramaut (Yemen): whitewashed tops of the mud-brick tower houses under the canyon wall at blue hour, a few windows lit, palms in front (regenerated from references: no kasbah crenellations). Sahih al-Bukhari #1145 (Abu Hurairah: our Lord descends every night in the last third - who calls on Me, who asks, who seeks forgiveness). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1145.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-08 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1145-shibam2-still.json"
+    },
+    "b1145-tent.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Wadi Rum (Jordan) before dawn: a Bedouin beit al-shaar (long low black goat-hair tent on poles, regenerated from references after a pyramid-tent first try), front open with lamplight inside - the door open every night. Sahih al-Bukhari #1145 (Abu Hurairah: our Lord descends every night in the last third - who calls on Me, who asks, who seeks forgiveness). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1145.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-08 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1145-tent2-still.json"
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-tent2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A traditional Bedouin beit al-shaar tent in the Wadi Rum desert, Jordan - long, low and rectangular, a flat sagging roof of black woven goat-hair strips held up by several wooden poles in a row, the long front side propped open on poles, guy ropes staked into the sand, NOT a pyramid or cone tent - in the last hour of the night before dawn: the front of the tent open with warm amber lamplight glowing inside on woven rugs, red sandstone cliffs and sand dunes around, a vast sky of fading stars turning deep blue at the horizon, quiet and welcoming, the feeling of an open door. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no animals, no text, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25680-0b42-7c50-ad78-8b915286984c",
+    "submitted_utc":  "2026-12-08T16:32:41.4375667Z",
+    "completed_utc":  "2026-12-08T16:32:49.8080806Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-tent2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e84/XEO1n2UwV6SXyP9rv7biJ_6VRT7qbI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-tent2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e84/v1RlrNjRcpx5KsQDNgdMo_eek0IVFe.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-tent2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e84/aBiXete-oo_3Eo2iwAvWa_7uzVYwjG.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1804575526
+}

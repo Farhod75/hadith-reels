@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-window",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Inside a dark simple room before dawn: an open wooden window with carved shutters, cool starlight and the first blue light of pre-dawn falling across a plain prayer rug laid out on a wooden floor, the rug empty and waiting, a few stars visible through the window, quiet, intimate, calm. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2566b-31cf-7970-968c-a007b17e6ad1",
+    "submitted_utc":  "2026-12-08T16:09:55.0475483Z",
+    "completed_utc":  "2026-12-08T16:10:11.5688509Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-window-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59dfc/HiOKkvbFjaJHIfQWQS1we_ww18LmOi.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-window-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59dfc/sgT8-_awzQYAlukNJAsU8_qkrDOTPF.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-window-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59dfc/1Xv2wQAGhVUp8eUATtNcq_JxQpt6FI.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1633194654
+}

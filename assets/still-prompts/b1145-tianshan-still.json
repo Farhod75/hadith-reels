@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-tianshan",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The last hour of night before dawn over the snow-capped Tian Shan mountains in Kyrgyzstan: deep indigo sky full of fading stars, a thin band of pale blue light rising behind the jagged peaks, a still alpine lake below reflecting the stars, silent and vast, a feeling of being called in the quiet of the night. Upper third of the frame is open dark sky left empty for an overlay. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2566a-de17-7a60-b0ae-fa7d9595b5db",
+    "submitted_utc":  "2026-12-08T16:09:33.4200564Z",
+    "completed_utc":  "2026-12-08T16:09:42.1174123Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-tianshan-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59dfa/cSbH7cNb7c1sWZnars7Xa_12qNdIjj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-tianshan-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59dfa/cF7wndnyLkG2YAxkGGfw0_Y6mYHU46.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-tianshan-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59dfa/i7Wgr5ftDyKXB0g3Hzcy4_EpLNlotx.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1248031076
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1145-tent",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A traditional Bedouin black goat-hair tent in the Wadi Rum desert, Jordan, in the last hour of the night before dawn: the front of the tent open with warm amber lamplight glowing inside on woven rugs, red sandstone cliffs and sand dunes around, a vast sky of fading stars turning deep blue at the horizon, quiet and welcoming, the feeling of an open door. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no animals, no text, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2567e-b5d0-7dd0-8d07-b7e9eeeeb110",
+    "submitted_utc":  "2026-12-08T16:31:13.8438051Z",
+    "completed_utc":  "2026-12-08T16:31:22.4236733Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1145-tent-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e7c/97ZXLIO2Y7L0pNum9kPK5_uHN9nDkc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1145-tent-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e7c/JXBt145WPYRtNu3Uwgz1r_CuWkitol.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1145-tent-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab59e7c/NDAfYx0dPmvCYfgEzaq5M_J1aTh2nD.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1634357136
+}
