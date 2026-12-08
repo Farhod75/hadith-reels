@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-11-03",
+  "updated": "2026-12-07",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5318,6 +5318,42 @@
       "verified": true,
       "notes": "Present day: from the shaded historic portico of al-Masjid al-Haram through an arch to the sunlit mataf and the Kaaba (operator request). Gold band checked zoomed: pattern, no pseudo-letters. Tiny distant pilgrims on the mataf removed with FLUX Kontext (b10-haram-empty, edit-still.ps1); a crop alone did not hide them. Sahih al-Bukhari #10 (Abdullah ibn Amr: the Muslim is one from whose tongue and hand the Muslims are safe; the muhajir is one who leaves what Allah forbade). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (out/motion10.py), no Kling. Places varied on the operator's request (2026-12-07): not the same places/objects within 5-6 hadiths. Picked 2026-12-07 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b10-haram-empty-still.json"
+    },
+    "m2956-cell.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty stone cell, plank door half open onto a dawn over the Ethiopian (Simien) highlands; Arabic overlay of the matn on the upper wall. Sahih Muslim #2956 (Abu Hurairah: the world is a prison for the believer and a paradise for the disbeliever). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2956.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2956-cell-still.json"
+    },
+    "m2956-acacia.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Nubian desert: lone umbrella Acacia tortilis, dark granite hills, a traveller's footprints passing the tree - the traveller resting in a tree's shade. Sahih Muslim #2956 (Abu Hurairah: the world is a prison for the believer and a paradise for the disbeliever). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2956.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2956-acacia-still.json"
+    },
+    "m2956-palace.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Night: Hijazi palace courtyard in Taif in the style of Shubra Palace, lit latticed rawashin, fountain, Damask roses - passing comfort, empty. Sahih Muslim #2956 (Abu Hurairah: the world is a prison for the believer and a paradise for the disbeliever). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2956.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2956-palace-still.json"
+    },
+    "m2956-depart.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: empty airport departure hall at sunrise, glass wall onto the runway - the journey ahead. Sahih Muslim #2956 (Abu Hurairah: the world is a prison for the believer and a paradise for the disbeliever). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2956.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-07 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2956-depart-still.json"
     }
   }
 }

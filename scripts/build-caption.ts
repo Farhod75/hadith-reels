@@ -123,6 +123,8 @@ async function main() {
     // so buildCaptionBody uses it as is (P180). Refused unless it is the stored matn letter for
     // letter - only the quotation marks may differ.
     let quoted = matn
+    // P471: a matn stored inside its own straight quotes would print as «"..."» - drop the outer pair
+    { const m = /^\s*["\u201C]([\s\S]*)["\u201D]\s*$/.exec(quoted); if (m && !/["\u201C\u201D]/.test(m[1])) quoted = m[1] }
     if (blocks.matn_quoted) {
       const letters = (x: string) => x.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase()
       if (letters(blocks.matn_quoted) !== letters(matn)) {

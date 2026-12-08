@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2956-cell",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Inside a small empty stone cell with rough hand-cut grey basalt walls and a low wooden plank door standing half open; through the door a bright dawn over the Ethiopian highlands: green Simien plateau, steep layered escarpment cliffs, mist in deep valleys, golden sunrise light pouring across the stone floor. Dim cool interior, warm hopeful light outside, quiet longing. Upper third of the frame is plain dark stone wall left empty for an overlay. Vertical 9:16 photorealistic cinematic still, natural light, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25303-7ce0-7c81-baa9-e0fa1ae511f7",
+    "submitted_utc":  "2026-12-08T00:17:46.6393997Z",
+    "completed_utc":  "2026-12-08T00:17:55.1908503Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2956-cell-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587ab/A1ePGY1oNTtNAKDXDBJSl_4qGDDKjn.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2956-cell-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587ab/lKG7TU1DLtsac1BW6U8Ie_f83ia1Cj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2956-cell-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587ab/u0uue3-QHLJeKXkojOEOb_CgKM4voU.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1877032752
+}

@@ -2143,3 +2143,27 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Fix the narrator table for Abdullah ibn Amr (anhuma) in a separate task.
 
 ---
+
+## R350-R353 - Sahih Muslim #2956 - 2026-12-07
+
+**Shipped:** EN, RU, UZ, TJ - TG 421-424 / IG+FB / YT Shorts on 2026-12-07; TikTok by hand from the phone (P467).
+
+**Library**
+
+- Muslim #2956 was already in the library and complete. Candidates rejected at selection: Bukhari #6056 (= Muslim #105, shipped R250-R253), Tirmidhi #1988 (= Bukhari #6724), and disputed grades (Tirmidhi #2396, Ibn Majah #4250, Ahmad #6576, #6626).
+
+**Caught before or during publish**
+
+- motion-stills.py could not draw the Arabic overlay: node did not find playwright from a temp folder (P469).
+- Arabic overlay first sat on the door frame - moved up the wall.
+- EN caption printed «"..."» (P471): TG 421 went out like that; Meta and YT fixed before publish.
+- YT hashtag dropdown blocked the upload script; Escape closed the dialog and left the RU short as a draft (P470).
+- Publish order slipped: EN went to TikTok before Meta RU/UZ/TJ. The order is platform by platform: TG, then Meta (all four), then YouTube (all four), then TikTok.
+- Books map: Usvai Hasana t.1 pp.354-355 (the Prophet on a plain mat: 'I am in this world like a traveller resting in a tree's shade'; Umar sees the mat's marks) - context only, not narrated.
+
+**Prevention**
+
+- publish-js.py closes the hashtag dropdown by clicking the title (P470); build-caption.ts drops an outer quote pair (P471); motion-stills.py passes NODE_PATH (P469).
+- Keep the platform-by-platform publish order.
+
+---

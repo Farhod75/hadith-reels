@@ -17557,3 +17557,49 @@ and re-rendered before anything was published.
 
 **Status:** FIXED
 
+
+---
+## PATTERN 469: motion-stills.py could not draw the Arabic overlay - node did not find playwright
+
+**Date:** 2026-12-07  **Repo:** hadith-reels  **Severity:** tooling (render stopped, nothing published)
+
+**What happened.** First real run of scripts/motion-stills.py (Muslim #2956). overlay_png() writes ov.js to a temp
+folder and runs `node ov.js`; node resolves `require('playwright')` next to the script, not from the cwd, so it
+failed with MODULE_NOT_FOUND. The fold's tests and the dry run never start node, so they passed.
+
+**Fix.** overlay_png() passes NODE_PATH=<repo>/node_modules to node.
+
+**Tripwire:** `Cannot find module 'playwright'` from a script under %TEMP%.
+
+**Status:** FIXED
+
+---
+## PATTERN 470: YouTube Studio's hashtag dropdown blocked the upload script; Escape closed the upload
+
+**Date:** 2026-12-07  **Repo:** hadith-reels  **Severity:** publishing (stalled upload, a stray draft)
+
+**What happened.** Muslim #2956. The description ends with a #tag, so Studio opened its hashtag suggestions over the
+made-for-kids radio and yt<N>-<lang>.js timed out on the click. Pressing Escape to close the list closed the whole
+upload dialog: the RU short was left as a draft without cover, audience or tags, finished by hand from Edit draft.
+
+**Fix.** publish-js.py clicks the title box after typing the description, which closes the dropdown and keeps the
+dialog open. Never press Escape inside the upload dialog.
+
+**Tripwire:** `ytcp-hashtag-suggestion ... intercepts pointer events` in a Playwright timeout.
+
+**Status:** FIXED
+
+---
+## PATTERN 471: an English matn stored in its own quotes printed as «"..."» in the captions
+
+**Date:** 2026-12-07  **Repo:** hadith-reels  **Severity:** cosmetic (published once, TG 421)
+
+**What happened.** Muslim #2956's text_english is stored as "The world is a prison ...". build-caption.ts wraps the
+matn in « », so the EN caption read «"The world ..."». It went out on Telegram (421); Meta and YouTube were fixed by
+hand before publish.
+
+**Fix.** build-caption.ts drops one outer pair of straight or curly double quotes when the matn holds no other quote.
+
+**Tripwire:** `«"` or `"»` in a caption file.
+
+**Status:** FIXED

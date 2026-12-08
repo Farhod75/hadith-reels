@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2956-palace",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Night view of a historic four-story Hijazi palace in Taif, Saudi Arabia, in the style of Shubra Palace: pale stone and white marble facade, rows of carved wooden latticed rawashin window screens glowing warm amber from inside, arched doorways, a lit courtyard with a still fountain and Damask rose bushes, dark mountain silhouette behind. Rich and comfortable but strangely empty and silent, a feeling of passing luxury. Vertical 9:16 photorealistic cinematic still, natural light, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25304-2542-71f1-8195-dd08a210a481",
+    "submitted_utc":  "2026-12-08T00:18:29.9125383Z",
+    "completed_utc":  "2026-12-08T00:18:38.2842997Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2956-palace-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587af/VEXyZYG2LWB_Q_sz_VVAn_35JPjX0G.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2956-palace-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587af/egXHtfKvkV1zgg2RgL8mK_oLRpw0kM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2956-palace-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587af/akAlc0d-ZilBcNsYCVYs5_dkdTb0kK.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  954718135
+}

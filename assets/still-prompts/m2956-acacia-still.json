@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2956-acacia",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Nubian desert in northern Sudan at late afternoon: a single umbrella-shaped Acacia tortilis tree with a flat thorny crown standing on pale golden sand, dark weathered granite hills behind, a faint traveller\u0027s trail of old footprints leading past the tree and on toward the horizon, long soft shadow of the acacia under it. Vast, sparse, calm, the feeling of a short rest on a long journey. Vertical 9:16 photorealistic cinematic still, natural light, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25303-c934-7c53-8d3e-9df9f258ef81",
+    "submitted_utc":  "2026-12-08T00:18:06.3277106Z",
+    "completed_utc":  "2026-12-08T00:18:18.8509527Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2956-acacia-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587ad/LpBogFnhI5CLccm1z5yXJ_oyj1QUih.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2956-acacia-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587ad/TBZhn-4DmPUUG5oK_nS78_pzsTU94a.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2956-acacia-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587ad/2afq6NcrtbTQ7KGADbbS5_dChOzXFv.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  444182872
+}

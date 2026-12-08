@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-387 patterns in 400 entries, frontier **P468**. The P-sequence is shared with
+390 patterns in 403 entries, frontier **P471**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -448,5 +448,8 @@ BEFORE changing it.
 - **P466** - the Tier 1 page we copied the matn from had dropped a word
 - **P467** - TikTok Studio uploads from the PC got zero views
 - **P468** - a Cyrillic case suffix glued to ﷺ - the narration read it after the salawat
+- **P469** - motion-stills.py could not draw the Arabic overlay - node did not find playwright
+- **P470** - YouTube Studio's hashtag dropdown blocked the upload script; Escape closed the upload
+- **P471** - an English matn stored in its own quotes printed as «"..."» in the captions
 
-<!-- pattern-index-stamp entries=400 patterns=387 frontier=468 sha1=c9c5efe0c8dd0e800f99c113ae603a616a2575f2 -->
+<!-- pattern-index-stamp entries=403 patterns=390 frontier=471 sha1=879f693b726752d05a19471f2c1fd4dc72429443 -->

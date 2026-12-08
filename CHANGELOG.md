@@ -1,3 +1,21 @@
+## [2026-12-07f] - Sahih Muslim #2956 published (R350-R353); P469-P471
+
+### Added
+
+- **Muslim #2956 assets:** scenes m2956-cell, acacia, palace, depart - FLUX stills with code motion (out/motion-2956.json); registry entries.
+
+### Fixed
+
+- scripts/motion-stills.py: NODE_PATH for the overlay renderer (P469).
+- scripts/publish-js.py: close YouTube's hashtag dropdown by clicking the title, never Escape (P470).
+- scripts/build-caption.ts: drop an outer quote pair from the matn (P471).
+
+### Docs
+
+- reel-tracker (R350-R353), reel-retro, OPEN_ITEMS, fix_patterns P469-P471.
+
+---
+
 ## [2026-12-07e] - Next.js 16.4.5 -> 16.5.1
 
 - next and eslint-config-next 16.5.1 (exact). next build, tsc and the pre-push checks pass; local next start smoke: /, /books, /hadith/abudawud/1479 and /4811 return 200.

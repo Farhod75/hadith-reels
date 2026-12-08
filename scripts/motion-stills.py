@@ -118,7 +118,9 @@ def overlay_png(name, ov, tmp):
     png = os.path.join(REPO, 'out', name + '-overlay.png')
     io.open(hp, 'w', encoding='utf-8').write(html)
     io.open(js, 'w', encoding='utf-8').write(OVERLAY_JS)
-    subprocess.run(['node', js, hp, png], check=True, cwd=REPO, shell=(os.name == 'nt'))
+    # ov.js lives in a temp dir, so node would look for playwright next to it; point it at the repo
+    env = dict(os.environ, NODE_PATH=os.path.join(REPO, 'node_modules'))
+    subprocess.run(['node', js, hp, png], check=True, cwd=REPO, env=env, shell=(os.name == 'nt'))
     return png
 
 

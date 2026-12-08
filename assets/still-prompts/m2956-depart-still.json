@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2956-depart",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Empty modern airport departure hall at sunrise, floor-to-ceiling glass wall, polished stone floor reflecting the light, rows of empty seats, beyond the glass a long runway with edge lights fading into a bright golden horizon, no aircraft markings, no signage. Calm, open, hopeful, the feeling that the real journey is just ahead. Vertical 9:16 photorealistic cinematic still, natural light, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25304-7add-7473-9e65-8b15c9ccf8a8",
+    "submitted_utc":  "2026-12-08T00:18:51.8286164Z",
+    "completed_utc":  "2026-12-08T00:19:00.2053786Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2956-depart-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587b1/C_MdDGAXKxojPVInxzoB__u5BBM8GZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2956-depart-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587b1/Gw-67dYtNIL1FzsWyuJU-_IkAIsa8R.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2956-depart-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab587b1/1oTBbke6A3pZQpd66azso_goPsZKjh.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1456654708
+}
