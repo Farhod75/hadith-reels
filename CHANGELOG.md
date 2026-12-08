@@ -2,7 +2,7 @@
 
 ### Added
 
-- scripts/lib/hv_android.py + test: the HV Android tester line (Google Group + opt-in link) after the Al-Mudarris line in every Telegram and YouTube text (P472).
+- scripts/lib/hv_android.py + test: the HV Android tester line (Google Group + opt-in link) after the Al-Mudarris line in every Telegram, YouTube, Instagram/Facebook and TikTok text (operator: on IG/TikTok too, links copyable) (P472).
 - CLAUDE.md: SHORT FACTS block (links, accounts) at the top; KEY URLS updated (Sunnah.com key, tester links).
 - HV short hv-five-nights: the fabricated "five nights" report (first night of Rajab) against Bukhari #1145 / Muslim #758; TG 425-431, Meta, YouTube.
 

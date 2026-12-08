@@ -18,9 +18,9 @@ def test_once_only():
     once = ha.apply(BASE, 'telegram', 'uz')
     assert ha.apply(once, 'telegram', 'uz') == once
 
-def test_off_where_links_are_dead():
-    assert ha.apply(BASE, 'instagram', 'tj') == BASE
-    assert ha.apply(BASE, 'tiktok', 'tj') == BASE
+def test_on_everywhere():
+    for p in ('telegram', 'youtube', 'instagram', 'tiktok'):
+        assert ha.LINE['tj'] in ha.apply(BASE, p, 'tj')
 
 def test_both_links_every_lang():
     for l in ('en', 'ru', 'uz', 'tj'):

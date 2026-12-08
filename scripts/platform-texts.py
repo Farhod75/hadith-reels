@@ -116,6 +116,9 @@ def build(caption, lang, reel_id=None):
         insta = am.apply(insta, 'instagram', lang)
         fb_desc = am.apply(fb_desc, 'instagram', lang)
         tiktok = am.apply(tiktok, 'tiktok', lang)
+        insta = ha.apply(insta, 'instagram', lang)  # P472
+        fb_desc = ha.apply(fb_desc, 'instagram', lang)
+        tiktok = ha.apply(tiktok, 'tiktok', lang)
     return {
         'instagram': insta,
         'facebook_title': yt_title,

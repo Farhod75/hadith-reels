@@ -8,8 +8,8 @@ Operator 2026-12-08: HV for Android is in Google Play closed testing and needs 1
   2) the opt-in page   https://play.google.com/apps/testing/com.hadithverifier.app
 The line goes straight after the Al-Mudarris line (or after the 🔍 HV line if there is none).
 
-Only where a link is clickable: Telegram and YouTube. Instagram/Facebook/TikTok captions do not
-make links clickable, so they are OFF.
+All platforms (operator 2026-12-08): Instagram/Facebook/TikTok do not make caption links
+clickable, but viewers can copy them, so the line goes there too.
 WHEN HV GOES TO PRODUCTION: replace the line with the public store link
 https://play.google.com/store/apps/details?id=com.hadithverifier.app and update the test.
 """
@@ -24,7 +24,7 @@ LINE = {
     'uz': u'📱 HV Android учун синовда — тестчи бўлинг: гуруҳ %s, кейин %s' % (GROUP, OPTIN),
     'tj': u'📱 HV барои Android дар санҷиш аст — санҷанда шавед: гурӯҳ %s, баъд %s' % (GROUP, OPTIN),
 }
-ENABLED = {'telegram': True, 'youtube': True, 'instagram': False, 'tiktok': False}
+ENABLED = {'telegram': True, 'youtube': True, 'instagram': True, 'tiktok': True}
 
 
 def line_for(platform, lang):
