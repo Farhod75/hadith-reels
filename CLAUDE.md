@@ -892,6 +892,9 @@ and reading the four languages side by side against the Arabic (Workflow I, 3a).
    permitted, and when they are not), drawn from settings the
    matn implies — never from imagery it does not contain (P111 rule 14):
    `.\scripts\generate-image.ps1 -Name "<prefix><number>-<scene>" -Count 3 -Prompt "..."`
+   BEFORE writing the prompts: `python scripts/used-scenes.py` (places/objects of the last 6 sets)
+   and `python scripts/used-scenes.py --check "<planned places, objects>"` - exit 1 = a repeat;
+   pick another place/object (operator, soft rule: distinct across 5-6 hadiths).
    (prefix = the collection: b Bukhari, m Muslim, t Tirmidhi, ad Abu Dawud, ij Ibn Majah, n Nasai,
    ah Ahmad - e.g. t1987-sand. P412: all three generators check it against the library and refuse a
    wrong one.) A still that is right but for one thing (footprints, a stray object) is EDITED, not

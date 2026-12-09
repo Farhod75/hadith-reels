@@ -1,3 +1,16 @@
+## [2026-12-09] - scripts/used-scenes.py: no repeated places/objects across the last sets
+
+### Added
+
+- scripts/used-scenes.py: lists the places/objects of the last N scene sets (reel-tracker scene table + each still prompt's main subject) and prints an AVOID list; `--check "a, b"` exits 1 when a planned place/object repeats one of them. scripts/test_used_scenes.py (5 tests).
+- CLAUDE.md: run it before writing still prompts.
+
+### Notes
+
+- First run shows the tent repeat it would have caught: m2699-tent (2026-12-06) and b1145-tent (2026-12-08).
+
+---
+
 ## [2026-12-08b] - Sahih al-Bukhari #1145 published (R358-R361); agent #15 collector
 
 ### Added
