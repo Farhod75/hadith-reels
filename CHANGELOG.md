@@ -1,3 +1,16 @@
+## [2026-12-08b] - Sahih al-Bukhari #1145 published (R358-R361); agent #15 collector
+
+### Added
+
+- **Bukhari #1145 assets:** scenes b1145-tianshan, window, tent, clock, shibam - FLUX stills with code motion (out/motion-1145.json); registry entries.
+- scripts/comments/collect.js: read-only comment collector for TikTok Studio, YouTube Studio and Meta Business Suite (v2: nested IG replies, noise filter, answered flag); daily scheduled digest at 7:47 ET.
+
+### Docs
+
+- reel-tracker (R358-R361), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-08] - HV short "first night of Rajab" (R354-R357); HV Android tester line (P472)
 
 ### Added

@@ -2184,3 +2184,29 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - hv-short: generalise page.html (the claim's Arabic from the config) - OPEN.
 - Run YouTube uploads one at a time and confirm each link before the next.
 - SHORT FACTS block in CLAUDE.md; hv_android.py puts the tester line into every new text (P472).
+
+## R358-R361 - Sahih al-Bukhari #1145 - 2026-12-08
+
+**Shipped:** EN, RU, UZ, TJ - TG 436-443 / IG+FB / YT Shorts on 2026-12-08; TikTok by hand from the phone (P467).
+
+**Library**
+
+- New row from the sunnah.com API: the body carried the isnad - stripped to the matn by PATCH on hadith_candidates (PK candidate_id, not id). Dorar first showed unconfirmed; a short matn query confirmed sahih (score 1.0) before promote. Muslim numbering differs from sunnah.com (Muslim 1156 returned 404).
+
+**Caught before or during publish**
+
+- render-set stopped at 4 scenes (one clip over 20 s, P386) - added a 5th scene (tent).
+- Tent first came out as a pyramid and Shibam as a kasbah - regenerated from reference descriptions (P454).
+- A foreground render-set run was killed by the PowerShell timeout - rerun detached with Start-Process.
+- Books map: no Seerah passage narrated; the reel stays on the hadith text.
+
+**Comments (agent #15 started)**
+
+- The HV short and this set drew an aqeedah objection to 'descends' (IG, RU): answered once with the hadith text and 42:11, no further debate. A sectarian TikTok comment was auto-hidden by TikTok and deleted by hand; Studio does not show auto-hidden comments.
+
+**Prevention**
+
+- Plan 5 scenes for a long matn from the start (P386).
+- Daily comment digest (scheduled, read only) with ready replies.
+
+---

@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "e4927722-176e-4bb5-9379-3694c3870f5f",
+    "ref": "bukhari #1145",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "унинг дуосини ижобат қилай",
+              "why": "Arabic only says 'فأستجيب له' (I respond to him); the Uzbek adds the explicit noun 'дуосини' (his prayer) not present in the source."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "e92c9b1bc0ac90ca8e9720bff9181eb69eb29412dfa26b0e2f0fbbad96e3feef",
+      "text_english": "233944a16eb99107896b359d0ac1a246cb2b93c59f7fcc9b60b6eb88b49d9e6d",
+      "text_russian": "a7f723b7ee67ba4f64ed724a4d5b2fd67e656c05d6220d97963492ba2a8ff973",
+      "text_uzbek_cyrillic": "a77a31f3be4bb8b23f37b4d6f73cd86f86295036fcfb2264d68cbbcd4ff7a38e",
+      "text_tajik": "1c34188740d48a940313f410359b76d0e5d34b8ab1d1e4fdd2e6a8f6b7ef9f4e"
+    },
+    "checked_at": "2026-12-08T13:47:39+00:00"
+  }
+]
