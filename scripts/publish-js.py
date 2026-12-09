@@ -74,7 +74,13 @@ META_UP = '''async (page) => {
 
 META_COVER = '''async (page) => {
   const C=%s;
-  await page.getByText('Загрузить изображение').first().waitFor({timeout:90000});
+  // P473: the caption's last #tag opens Meta's hashtag list over the Thumbnail block, and the thumbnails
+  // take up to ~2 min to load - close the list, scroll the block into view, then wait
+  await page.getByText('Сведения о видео Reels').first().click().catch(()=>{});
+  for (let i = 0; i < 36 && !(await page.getByText('Загрузить изображение').count()); i++) {
+    await page.getByText('Миниатюра', {exact:true}).first().scrollIntoViewIfNeeded().catch(()=>{});
+    await page.waitForTimeout(5000); }
+  await page.getByText('Загрузить изображение').first().waitFor({timeout:30000});
   await page.getByText('Загрузить изображение').first().click(); await page.waitForTimeout(1500);
   const [fc] = await Promise.all([page.waitForEvent('filechooser'), page.getByText('Загрузить изображение').last().click()]);
   await fc.setFiles(C);

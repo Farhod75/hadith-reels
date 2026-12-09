@@ -1,3 +1,11 @@
+## [2026-12-09c] - Meta cover step waits for the thumbnails (P473)
+
+### Fixed
+
+- scripts/publish-js.py: metacover<N>-<l>.js closes Meta's hashtag list, scrolls to 'Миниатюра' and waits up to 3 min for 'Загрузить изображение' (P473).
+
+---
+
 ## [2026-12-09b] - narrators: Jabir ibn Abdullah and Nu'man ibn Bashir take anhuma
 
 ### Changed

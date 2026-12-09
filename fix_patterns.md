@@ -17625,3 +17625,22 @@ session.
 **Tripwire:** none - a process rule, not a text pattern; the operator saying he already gave something is the signal.
 
 **Status:** FIXED
+
+---
+## PATTERN 473: Meta cover step - the hashtag list and slow thumbnails hid 'Загрузить изображение'
+
+**Date:** 2026-12-09  **Repo:** hadith-reels  **Severity:** publish delay (caught by a guard, nothing wrong went out)
+
+**What happened.** Bukhari #1419, Meta upload, all four languages: metacover<N>-<l>.js timed out
+after 90 s waiting for 'Загрузить изображение'. metashare.js then stopped on its own guard
+('no cover - never publish without one'), so no reel went out without its cover.
+
+**Cause.** Inserting the caption leaves Meta's hashtag suggestion list open over the Thumbnail block,
+and the thumbnail strip itself took 80-150 s to load.
+
+**Fix.** scripts/publish-js.py: the generated metacover script clicks the 'Сведения о видео Reels'
+heading to close the list, scrolls 'Миниатюра' into view and waits up to 3 min before the upload click.
+
+**Tripwire:** metashare.js refuses to share without 'Изменить изображение' (the guard that caught it).
+
+**Status:** FIXED
