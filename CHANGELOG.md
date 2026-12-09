@@ -1,3 +1,11 @@
+## [2026-12-09d] - npm audit fix: prod audit 0
+
+### Security
+
+- package-lock.json: `npm audit fix` (no --force) - cross-spawn (critical), ws via @remotion/renderer (high), terser (moderate); remotion 4.0.549. Prod audit 0; tsc, pytest 358, Playwright 50 passed.
+
+---
+
 ## [2026-12-09c] - Meta cover step waits for the thumbnails (P473)
 
 ### Fixed
