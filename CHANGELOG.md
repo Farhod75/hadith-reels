@@ -1,3 +1,11 @@
+## [2026-12-09b] - narrators: Jabir ibn Abdullah and Nu'man ibn Bashir take anhuma
+
+### Changed
+
+- lib/refs.ts: Jabir ibn Abdullah and Nu'man ibn Bashir now h:'pair' - their fathers (Abdullah ibn Amr ibn Haram, Bashir ibn Sa'd) were Companions too, so the lead-in says анҳумо / 'them' (P337 path; same as Ibn Umar, Ibn Abbas, Abdullah ibn Amr). Already-published reels are unchanged.
+
+---
+
 ## [2026-12-09] - scripts/used-scenes.py: no repeated places/objects across the last sets
 
 ### Added
