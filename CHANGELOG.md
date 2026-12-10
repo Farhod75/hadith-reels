@@ -1,3 +1,11 @@
+## [2026-12-09e] - HV short: any fabricated hadith from one config
+
+### Changed
+
+- scripts/hv-short: one driver `hv_short.py <config> tts|cfg|render` and one config per short (`shorts/hv-rajab-fake.json`, `shorts/hv-five-nights.json`, migrated from cfg.py/tts.py and out/hv5.py). page.html takes the claim's Arabic and the grade from the config (it was hard-coded per short); render.js takes slug and language. Old cfg.py, tts.py and hv-rajab-fake.json removed. test_hv_short.py (5 tests). Checked: hv-five-nights TJ frame renders as published.
+
+---
+
 ## [2026-12-09d] - npm audit fix: prod audit 0
 
 ### Security

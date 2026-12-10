@@ -24,7 +24,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#032b22
 </style></head><body>
 <div id="bg"></div><div id="pat"></div>
 <div id="brand"><span class="badge">&#10003;</span>HADITH VERIFIER</div>
-<div class="card" id="claim"><div id="kicker"><span class="dot"></span><span id="k"></span></div><div id="ar">رجبُ شهرُ اللهِ، وشعبانُ شهري، ورمضانُ شهرُ أمتي</div><div id="tr"></div></div>
+<div class="card" id="claim"><div id="kicker"><span class="dot"></span><span id="k"></span></div><div id="ar"></div><div id="tr"></div></div>
 <div id="stamp"></div><div id="dorar"></div>
 <div class="card" id="auth"><div id="authh"></div><div id="autht"></div><div id="ref"></div></div>
 <div id="cta"><div id="cta1"></div><div id="cta2">hadithverifier.com</div></div>
@@ -32,7 +32,9 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#032b22
 const L=window.L; const P=window.P; // P = [t1,t2,t3] phase starts (s)
 for (const k of ['k','tr','authh','autht','ref','cta1']) document.getElementById(k).textContent=L[k];
 document.getElementById('stamp').textContent=L.stamp;
-document.getElementById('dorar').innerHTML='Dorar.net: <b>موضوع</b> — '+L.dorarw;
+const C=window.C; document.getElementById('ar').textContent=C.claim_ar;
+const esc=s=>s.replace(/[&<>]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]));
+document.getElementById('dorar').innerHTML=esc(L.src)+'<b>'+esc(C.grade_ar)+'</b> — '+esc(L.dorarw);
 const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
 const el=id=>document.getElementById(id);
 window.render=function(t){
