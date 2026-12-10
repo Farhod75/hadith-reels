@@ -1,3 +1,15 @@
+## [2026-12-09g] - Sahih al-Bukhari #1419 published (R362-R365)
+
+### Added
+
+- **Bukhari #1419 assets:** scenes b1419-dome, grain, bed, bundles, sebil - FLUX stills with code motion (out/motion-1419.json); registry entries.
+
+### Docs
+
+- reel-tracker (R362-R365), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-09f] - agent #15 step 2: YouTube comments via the Data API (read only)
 
 ### Added

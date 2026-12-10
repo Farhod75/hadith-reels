@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1419-dome",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Inside the Toki Sarrafon trading dome in old Bukhara, Uzbekistan, early morning: a round brick dome with a central oculus letting in a shaft of warm sunlight, empty arched merchant niches around the walls, worn brick floor, dust in the light, quiet before the market opens, the feeling of trade and wealth. Upper third of the frame left calm for an overlay. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25c53-3267-7393-ac7f-f0412ae1f90a",
+    "submitted_utc":  "2026-12-09T19:41:25.3169183Z",
+    "completed_utc":  "2026-12-09T19:41:37.9402664Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1419-dome-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4b1/Z6GcyKiM4wpAWExUzQ0oG_9MOs5ljG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1419-dome-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4b1/cK_n5L2T_506oFjgg5AqP_B2y0UoUY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1419-dome-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4b1/Rb_LiDsOzac5PL-f5oXGr_SVNXZQIM.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1695715614
+}

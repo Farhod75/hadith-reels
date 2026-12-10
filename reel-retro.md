@@ -2210,3 +2210,27 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Daily comment digest (scheduled, read only) with ready replies.
 
 ---
+
+## R362-R365 - Sahih al-Bukhari #1419 - 2026-12-09
+
+**Shipped:** EN, RU, UZ, TJ - TG 444-451 / IG+FB / YT Shorts / TikTok, all on 2026-12-09 (TikTok from the phone, the same evening by the operator's choice).
+
+**Library**
+
+- Bukhari #1419 was already complete in the library; matn-number gate PASS.
+
+**Caught before or during publish**
+
+- Lead-in first came out as 'narrated that the Prophet said: "A man came to the Prophet..."' - switched to report mode (P418).
+- Six scenes left two clips under 3 s (one 1.6 s) - dropped the caravanserai, five scenes.
+- Sebil stills had tiny pedestrians in the background - regenerated with a close frame and an empty lane (no people in frames).
+- Meta cover step timed out: Meta's hashtag list covered the Thumbnail block and thumbnails loaded slowly; metashare's guard stopped every share without a cover (P473, fixed in publish-js.py).
+- The desktop app restarted mid-upload twice: TJ Meta re-uploaded (no duplicate), TJ YouTube finished from Edit draft.
+- Dev server was down after a PC restart - narration aborted cleanly until it was started.
+- Books map: Usvai Hasana t.3 (the old man's heart stays young in love of long life and wealth, Muslim, Zakat 113) - context only, not narrated.
+
+**Prevention**
+
+- used-scenes.py before still prompts (new step in CLAUDE.md); P473 in publish-js.py.
+
+---

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1419-sebil",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An Ottoman sebil, a public charity water fountain kiosk in Istanbul, in clear morning light: ornate bronze grilles and carved marble, brass cups resting on the sill, clean water ready for any passer-by, the street around it empty and fresh, the feeling of giving freely today. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25c55-fe7f-7df2-adbe-3dc802e1083e",
+    "submitted_utc":  "2026-12-09T19:44:28.7795416Z",
+    "completed_utc":  "2026-12-09T19:44:41.2730633Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1419-sebil-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4c4/-amp9Y7yU0MA23RYPgPQf_qp8xtXZl.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1419-sebil-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4c4/TfPdfQIc2UfanULFHkri1_NacOdnc3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1419-sebil-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4c4/8DHZNVE5ncSBhyITdkscx_iJ2Iijb3.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  443848641
+}

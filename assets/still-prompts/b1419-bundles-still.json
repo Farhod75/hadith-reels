@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1419-bundles",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A closed traditional market stall at the end of the day: bolts and bundles of colourful cloth divided into separate neat piles on a wooden counter, each pile tied with a different coloured cord, wooden shutters half drawn, long warm shadows, the feeling of goods already set aside for others. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25c55-69ad-7b52-bb9e-aab2159b8996",
+    "submitted_utc":  "2026-12-09T19:43:50.6487228Z",
+    "completed_utc":  "2026-12-09T19:44:03.2077179Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1419-bundles-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4c0/7gy7UjkUMaF_3RTs8oAGl_mbz78YOY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1419-bundles-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4c0/gjZLFJQF_YdwvVtZRrDYr_Zi7GF9aX.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1419-bundles-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4c0/q48x8Qo2Fy7S0-RUiinXr_PoJ0ryHn.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1107132735
+}

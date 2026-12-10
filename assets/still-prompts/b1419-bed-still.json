@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1419-bed",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A quiet simple room in an old house: an empty low wooden bed with plain white bedding, a folded blanket at its foot, soft fading afternoon light across the wall, a small closed wooden chest beside the bed, silence, the feeling that time has run out. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25c54-df34-71f1-b5cb-f74257159f89",
+    "submitted_utc":  "2026-12-09T19:43:15.2343574Z",
+    "completed_utc":  "2026-12-09T19:43:27.8084816Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1419-bed-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4bc/o_D6ECSsZApu6CjnSnjkm_yAfcVmT5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1419-bed-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4bc/EgkKmxgfaKVmourcQClVx_F2nB6Cud.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1419-bed-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4bc/NO7_1NRHHs2uunTvL_Ehw_9XuRjlWS.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1137524929
+}

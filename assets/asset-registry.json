@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5399,6 +5399,51 @@
       "verified": true,
       "notes": "Wadi Rum (Jordan) before dawn: a Bedouin beit al-shaar (long low black goat-hair tent on poles, regenerated from references after a pyramid-tent first try), front open with lamplight inside - the door open every night. Sahih al-Bukhari #1145 (Abu Hurairah: our Lord descends every night in the last third - who calls on Me, who asks, who seeks forgiveness). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1145.json), no Kling. Places varied (operator 2026-12-07). Picked 2026-12-08 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b1145-tent2-still.json"
+    },
+    "b1419-dome.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Inside the Toki Sarrafon trading dome, Bukhara, morning: shaft of light through the oculus, empty merchant niches - trade and wealth; Arabic overlay of the matn. Sahih al-Bukhari #1419 (Abu Hurairah: the best charity is given while healthy and stingy). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1419.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-09 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1419-dome-still.json"
+    },
+    "b1419-grain.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Mud-brick storeroom full of grain sacks, door barred - holding on to what one has (healthy and stingy, fearing poverty). Sahih al-Bukhari #1419 (Abu Hurairah: the best charity is given while healthy and stingy). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1419.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-09 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1419-grain-still.json"
+    },
+    "b1419-bed.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Quiet room, an empty low wooden bed with white bedding, light fading - when the soul reaches the throat. Sahih al-Bukhari #1419 (Abu Hurairah: the best charity is given while healthy and stingy). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1419.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-09 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1419-bed-still.json"
+    },
+    "b1419-bundles.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Closed market stall at day's end, cloth divided into separate tied piles - to so-and-so this much. Sahih al-Bukhari #1419 (Abu Hurairah: the best charity is given while healthy and stingy). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1419.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-09 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1419-bundles-still.json"
+    },
+    "b1419-sebil.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Ottoman sebil (public charity water kiosk), Istanbul: gilded grilles, carved marble, brass cups on the sill, empty lane - give today. Sahih al-Bukhari #1419 (Abu Hurairah: the best charity is given while healthy and stingy). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1419.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-09 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1419-sebil2-still.json"
     }
   }
 }

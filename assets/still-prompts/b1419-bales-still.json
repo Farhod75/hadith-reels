@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1419-bales",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The ruined portal and inner yard of the Rabati Malik caravanserai on the Silk Road in Uzbekistan in late morning light: large wrapped bales of cloth and goods tied with rope stacked by the brick walls, waiting to travel, wide sky, the feeling of hoping for future profit. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25c54-6cb5-7b10-9684-83d734f50e2d",
+    "submitted_utc":  "2026-12-09T19:42:45.9385401Z",
+    "completed_utc":  "2026-12-09T19:42:58.4200622Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1419-bales-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4b9/4r3pK-O7vm_8eqBuBWE6A_maEdCFO1.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1419-bales-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4b9/Bh0OTD1IPpCl3Nc1c5PQR_YTCFP0tv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1419-bales-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4b9/n3JlvWA9UnrPzZnaaKXhL_sP9060KK.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  986736116
+}

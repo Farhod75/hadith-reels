@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1419-sebil2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Close frontal view of an Ottoman sebil, a public charity water kiosk in Istanbul, filling the frame: ornate gilded bronze window grilles set in carved white marble, a row of small brass cups resting on the marble sill, clean water in a stone basin below, soft clear early-morning light, the background only a plain old stone wall and a narrow empty paved lane at dawn with nobody in it, the feeling of giving freely today. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no pedestrians, no silhouettes, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a25c57-b795-7172-a1e7-a8fafe1a7aa9",
+    "submitted_utc":  "2026-12-09T19:46:21.7415811Z",
+    "completed_utc":  "2026-12-09T19:46:38.2549777Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1419-sebil2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4cf/_HFx-DTFMk7N2PQOGud4f_v8nSAwAp.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1419-sebil2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4cf/dyeFJXWrxC5DMqWEafxML_E1QXKot5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1419-sebil2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5c4cf/88FKV8_iNTktt9mMKC80S_3gQ1z3SY.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  51181389
+}
