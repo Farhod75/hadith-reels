@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-newhome",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A neat new family house with warm lights glowing in the windows, a clean modern car parked in the driveway, a small green lawn, early morning soft golden light, a calm suburban street, comfortable but not luxurious, the feeling of sufficiency after patience. Camera at a low three-quarter angle from the street. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no license plates, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2611d-335f-7302-b628-79f99ea4d342",
+    "submitted_utc":  "2026-12-10T18:00:33.2266442Z",
+    "completed_utc":  "2026-12-10T18:00:49.7367053Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-newhome-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e414/jX1p9mhGBX923KJMqdSX-_nNY0XUl8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-newhome-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e414/jU-U52hmk8gK2DeHpYR3G_nI7jY6iz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-newhome-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e414/z9H_hUCyCuDvkkuqf1zic_D2jXa8gm.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1810916333
+}

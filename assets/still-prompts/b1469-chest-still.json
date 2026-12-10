@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-chest",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An old carved wooden chest standing open and completely empty on a worn stone floor, its lid thrown back, a few loose threads of cloth in the corner, a soft shaft of light falling into it, the feeling that everything inside has already been given away. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a260f9-dff6-7fe0-8a99-c444813cf93a",
+    "submitted_utc":  "2026-12-10T17:21:58.0955274Z",
+    "completed_utc":  "2026-12-10T17:22:14.6603602Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-chest-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32d/1vj_e0Oimuo77Q7PfqPFB_uFMXNqbY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-chest-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32d/8C0txqH4xahShlZbtqgeL_jUvchaFy.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-chest-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32d/gobh01jQuZP0z80bBaA86_pzwOCybX.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1115314051
+}

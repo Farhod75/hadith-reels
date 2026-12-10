@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-well",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An ancient stone well in a quiet farm courtyard of an old oasis town, soft morning light: a round well of rough-cut stone blocks, a wooden beam with a rope and a leather bucket resting on the rim, damp stones, green fields beyond a low mud wall, the feeling of a people who give water to others. Upper third of the frame left calm and plain for an overlay. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a260f9-7dc0-75a0-8278-73415d0eedb5",
+    "submitted_utc":  "2026-12-10T17:21:32.7062201Z",
+    "completed_utc":  "2026-12-10T17:21:45.4357859Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-well-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32a/83YQpaZI-QEKBksL51x_T_RWAtNcnD.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-well-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32a/p9LmhbW0CenPBjq1wTQd4_mJckmG0O.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-well-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32a/G5Gh8rxBBudPN5-UUudLp_pcUCbmZA.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  785362453
+}

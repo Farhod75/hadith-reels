@@ -1,0 +1,179 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih al-Bukhari #1469",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "Whoever refrains from asking, Allah will keep him from need",
+              "why": "يعفه الله means Allah will grant him chastity/contentment (عفة), not specifically 'keep him from need' which duplicates the following clause's meaning (يغنيه الله)."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "Allah will keep him from need",
+              "why": "يُعِفَّهُ اللَّهُ means Allah will enable him to refrain from asking or grant him self-restraint, not keep him from need."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "fail"
+      },
+      "ru": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "кто довольствуется малым — того Аллах обогатит",
+              "why": "يستغني means 'seeks to be self-sufficient/independent of others', not 'is content with little'; this shifts the meaning of the clause"
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "того Аллах избавит от нужды просить",
+              "why": "«يُعِفَّهُ اللَّهُ» означает, что Аллах поможет ему воздерживаться от просьб, а не что Он устранит саму нужду просить."
+            },
+            {
+              "type": "changed",
+              "quote": "кто довольствуется малым",
+              "why": "«مَنْ يَسْتَغْنِ» означает того, кто стремится обходиться без чужой помощи; довольство именно малым в арабском не указано."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "fail"
+      },
+      "uz": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "тиланчиликдан ўзини тийса",
+              "why": "Arabic 'يَسْتَعْفِفْ' means 'seeks self-restraint/chastity' without specifying 'begging'; the translation adds 'from begging' which is not explicit in the Arabic text."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "e93df409204f5393aba41bbe7e4fc3edd9e6e954c96c8b3d92958f37fd3656b7",
+      "text_english": "1d2a7bd41b5c638c201c3d29161a2f9d9a0ff8c125c4eb796714066e1298affe",
+      "text_russian": "07b8ca926f2315f28a17b9f86addfc49230a6079e51915fb9cb01f121c10c132",
+      "text_uzbek_cyrillic": "9ecea3774407fa4511fe9c0c63a22887d0b32d5badf9cbb3522430e56351007c",
+      "text_tajik": "4d95de45179478f10385fc5038c41b8b02202aa025d0cc16e8a48b74a19cca70"
+    },
+    "checked_at": "2026-12-10T16:59:13+00:00"
+  },
+  {
+    "candidate_id": null,
+    "ref": "Sahih al-Bukhari #1469",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "490bd8d7fb1dc2a5e2bc8fa55e4514454c879367c9b4be99f9945589a6359906",
+      "text_english": "3b77ee014f4dcc553f849cb21f09c3bff152e8e54b3b3feb193f32000a5fc045",
+      "text_russian": "bba0178437859b039abf7902f7926ec6d0f6297b5ae616cd49d8c48e58342568",
+      "text_uzbek_cyrillic": "2fe4ed6c8d120969011cc787a0dd605fb6267265ed954c77c8e63cf19d1ec56a",
+      "text_tajik": "67eced6d83bfd2c815e2cf2ef8e343fbba05fc9d70770f768a1748425a6664d9"
+    },
+    "checked_at": "2026-12-10T16:59:41+00:00"
+  }
+]

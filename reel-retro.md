@@ -2234,3 +2234,29 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - used-scenes.py before still prompts (new step in CLAUDE.md); P473 in publish-js.py.
 
 ---
+
+## R366-R369 - Sahih al-Bukhari #1469 - 2026-12-10
+
+**Shipped:** EN, RU, UZ, TJ - TG 452-459 / IG+FB / YT Shorts / TikTok, all on 2026-12-10 (TikTok from the phone).
+
+**Library**
+
+- Bukhari #1469 was stored as two excerpts. The full matn was fetched from sunnah.com, Dorar confirmed sahih (Muslim 1053). The first PATCH dropped one of the repeated 'ثُمَّ سَأَلُوهُ فَأَعْطَاهُمْ' - the matn-number gate caught it; fixed.
+- Translations: first wording ('refrains from asking', 'content with little') was flagged as added meaning by both checkers - rewritten literal (chaste / free of need / patient); pass on all four.
+- The excerpt row 833a2647 blocked narration (P337) and render (P282) - removed with the operator's approval after an archive copy (P474).
+
+**Caught before or during publish**
+
+- UZ mixed script 'ﷺдан' (P468) - fixed in the library through the signed path.
+- Six scenes with 5 anchors failed P386 (7 anchors for 6 scenes) - the last scene starts at the moral.
+- The old-car still read as a Lada to CIS viewers - replaced by a wooden cart (operator).
+
+**Books map**
+
+- Usvai Hasana v1-3 checked: no narration of this hadith; v1 has the 'patience and gratitude are the believer's marks' passage - context only, not narrated.
+
+**Prevention**
+
+- P474: narrator lookup tolerates same-narrator duplicates; #2616 still has two rows.
+
+---

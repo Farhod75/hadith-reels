@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "5d93489c481e94146ceaecfcbfccfe0c23534817b1ac54c3f21810eee49846d1",
+  "signed_at": "2026-12-10T16:57:58+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "Sahih al-Bukhari #1469"
+  ]
+}

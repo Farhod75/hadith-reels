@@ -17644,3 +17644,25 @@ heading to close the list, scrolls 'Миниатюра' into view and waits up t
 **Tripwire:** metashare.js refuses to share without 'Изменить изображение' (the guard that caught it).
 
 **Status:** FIXED
+
+## PATTERN 474: Two library rows under one hadith number blocked narration and render
+
+**Date:** 2026-12-10  **Repo:** hadith-reels  **Severity:** set blocked (caught by gates, nothing wrong went out)
+
+**What happened.** Bukhari #1469 had two hadith_library rows: the full matn (5ccdd3a6) and an excerpt of
+its last part (833a2647, «مَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ»). narrate-reel.py stopped in P337 ('2 rows
+for Sahih al-Bukhari #1469'), and render-set.py picked the excerpt row and stopped in P282 (draft S block
+does not quote text_english, similarity 0.19). The first PATCH of the full matn also dropped one of the
+two repeated «ثُمَّ سَأَلُوهُ فَأَعْطَاهُمْ» - verify-matn-number.py --gate caught it (not contiguous on the page).
+
+**Cause.** The two-row collision was a known deferred item in OPEN_ITEMS (#1469 and #2616). Lookups by
+(collection, number) assume one row.
+
+**Fix.** scripts/lib/narrator_leadin.py db_narrator: several rows are accepted only when every row names
+the same narrator (the lead-in is the same); otherwise it still raises. For the render, the excerpt row
+was removed with the operator's approval after an archive copy
+(out/_archive/library-removed/2026-12-10-1469-excerpt.json); the full row carries its text.
+
+**Tripwire:** P337 (narrator), P282 (draft vs row), P319 matn-number gate - all three held.
+
+**Status:** FIXED for #1469; #2616 still carries two rows (OPEN_ITEMS).

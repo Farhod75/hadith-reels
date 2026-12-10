@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5444,6 +5444,60 @@
       "verified": true,
       "notes": "Ottoman sebil (public charity water kiosk), Istanbul: gilded grilles, carved marble, brass cups on the sill, empty lane - give today. Sahih al-Bukhari #1419 (Abu Hurairah: the best charity is given while healthy and stingy). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1419.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-09 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b1419-sebil2-still.json"
+    },
+    "b1469-well.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Ancient stone well with rope and bucket in an oasis farm courtyard, green fields - the Ansar asking and being given; Arabic overlay of the matn. Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-well-still.json"
+    },
+    "b1469-chest.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Old carved wooden chest standing open and empty in a shaft of light - until all he had was used up. Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-chest-still.json"
+    },
+    "b1469-newhome.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Neat new family house with warm windows and a clean car in the driveway at dawn - Allah makes him free of need (modern, sufficiency not luxury). Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-newhome-still.json"
+    },
+    "b1469-cave.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Limestone cave, a drop falling from a stalactite into a still pool - whoever strives to be patient. Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-cave-still.json"
+    },
+    "b1469-steppe.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Vast Central Asian spring steppe with red poppies under a wide sky - no gift better and vaster than patience. Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-steppe-still.json"
+    },
+    "b1469-cart.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Old worn wooden two-wheeled cart with sacks beside a modest mud-brick house on a dirt lane at dawn - need carried with patience (before the modern sufficiency scene). Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-cart-still.json"
     }
   }
 }

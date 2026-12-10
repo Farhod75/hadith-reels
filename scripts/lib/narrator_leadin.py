@@ -139,6 +139,10 @@ def db_narrator(slug):
     req = urllib.request.Request('%s/rest/v1/hadith_library?%s' % (base.rstrip('/'), q),
                                  headers={'apikey': key, 'Authorization': 'Bearer ' + key})
     rows = json.loads(urllib.request.urlopen(req, timeout=30).read().decode('utf-8'))
-    if len(rows) != 1:
-        raise ValueError('%d rows for %s #%s' % (len(rows), collection, number))
+    # P474: a full matn and an excerpt of it can share one number. That is fine
+    # here as long as every row names the same narrator - the lead-in is the same.
+    names = {r['narrator'] for r in rows}
+    if not rows or len(names) != 1:
+        raise ValueError('%d rows for %s #%s (narrators: %s)' % (
+            len(rows), collection, number, sorted(n or '' for n in names)))
     return rows[0]['narrator']

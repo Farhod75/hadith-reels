@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-copper",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A traditional coppersmith workshop in old Bukhara, Uzbekistan: hammers, punches and chisels neatly laid out on a worn wooden bench, a half-finished hand-engraved copper jug on a small anvil, copper plates hanging on a brick wall, warm side light, the feeling of earning by one\u0027s own work and needing no one. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a260fa-4ef3-75d2-ae88-890333040fd6",
+    "submitted_utc":  "2026-12-10T17:22:26.5561335Z",
+    "completed_utc":  "2026-12-10T17:22:43.0749160Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-copper-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32f/eebgLjS__wEmpeAdcR5PO_h6GSPdmR.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-copper-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32f/tUWjU2uBQAYbJgZcmUz19_W31eCSAD.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-copper-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e32f/AviNWYuqLohd4A3cnAGQd_GqwjkNRY.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1500104814
+}

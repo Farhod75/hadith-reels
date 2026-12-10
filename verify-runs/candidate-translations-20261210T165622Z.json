@@ -1,0 +1,76 @@
+[
+  {
+    "candidate_id": "5ccdd3a6-e331-4a7b-8f34-be3fb4b58d33",
+    "ref": "Sahih al-Bukhari #1469",
+    "text_arabic": "أَنَّ نَاسًا مِنَ الأَنْصَارِ سَأَلُوا رَسُولَ اللَّهِ صلى الله عليه وسلم فَأَعْطَاهُمْ، ثُمَّ سَأَلُوهُ فَأَعْطَاهُمْ، حَتَّى نَفِدَ مَا عِنْدَهُ فَقَالَ: مَا يَكُونُ عِنْدِي مِنْ خَيْرٍ فَلَنْ أَدَّخِرَهُ عَنْكُمْ، وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ، وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ",
+    "proposed": {
+      "text_english": "Some people of the Ansar asked the Messenger of Allah ﷺ, and he gave them. Then they asked him, and he gave them, until what he had was exhausted. Then he said: Whatever good I have, I will not withhold it from you. Whoever abstains, Allah will make him abstain; whoever seeks self-sufficiency, Allah will make him self-sufficient; whoever seeks patience, Allah will make him patient. No one has been given a gift better and more abundant than patience.",
+      "text_russian": "Люди из числа ансаров попросили Посланника Аллаха ﷺ, и он дал им. Затем они снова попросили его, и он дал им, пока не иссякло то, что у него было. Тогда он сказал: «Какое бы благо у меня ни было, я никогда не стану хранить его от вас. Кто проявляет воздержанность — того Аллах избавит от нужды просить, кто довольствуется малым — того Аллах обогатит, а кто проявляет терпение — тому Аллах дарует терпение. И никому не было даровано дара лучшего и более обширного, чем терпение».",
+      "text_uzbek_cyrillic": "Ансорийлардан баъзи одамлар Расулуллоҳдан ﷺ сўрадилар, у зот уларга берди, сўнгра яна сўрадилар, у зот яна берди, то ҳузуридаги нарса тугагунча. Сўнгра деди: \"Менинг ҳузуримда бўлган яхшиликни сизлардан аслo асирамон қилмайман. Ким иффат сақласа, Аллоҳ уни иффатли қилур, ким беҳожат бўлишга интилса, Аллоҳ уни беҳожат қилур, ким сабр қилишга интилса, Аллоҳ унга сабр берур. Ва ҳеч кимга сабрдан яхшироқ ва кенгроқ ато этилмагандир\".",
+      "text_tajik": "Гурӯҳе аз ансор аз Расули Аллоҳ ﷺ дархост карданд ва ӯ ба онҳо бахшид, боз дархост карданд ва боз бахшид, то он чи назди ӯ буд, тамом шуд. Он гоҳ фармуд: «Ҳар чӣ назди ман аз неъмат бошад, ҳаргиз онро аз шумо пинҳон нахоҳам дошт. Ва ҳар кӣ худдорӣ кунад, Аллоҳ ӯро худдор мегардонад; ва ҳар кӣ бениёзӣ ҷӯяд, Аллоҳ ӯро бениёз мегардонад; ва ҳар кӣ сабр пеша кунад, Аллоҳ ба ӯ сабр ато мекунад. Ва ба ҳеҷ кас атоияе беҳтар ва фарохтар аз сабр дода нашудааст»."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:55:54+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:55:58+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:56:06+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:56:15+00:00"
+      }
+    }
+  },
+  {
+    "candidate_id": "833a2647-aaa9-4265-8969-6e2d9a3fe936",
+    "ref": "Sahih al-Bukhari #1469",
+    "text_arabic": "مَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ",
+    "proposed": {
+      "text_english": "Whoever seeks to be patient, Allah will make him patient.",
+      "text_russian": "Кто стремится к терпению, тому Аллах дарует терпение.",
+      "text_uzbek_cyrillic": "Ким сабр қилишга тиришса, Аллоҳ унга сабр ато қилур.",
+      "text_tajik": "Ҳар кас сабр кунад, Аллоҳ ӯро сабр мебахшад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:56:16+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:56:18+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:56:20+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-10T16:56:22+00:00"
+      }
+    }
+  }
+]

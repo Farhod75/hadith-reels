@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-steppe",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A vast open green steppe in spring in Central Asia, wildflowers and red poppies stretching to the horizon, a huge clear sky with soft high clouds, gentle golden light, the feeling of a gift that is wide and without end. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a260fb-16fc-7f92-a6e5-cc1e9f9d8619",
+    "submitted_utc":  "2026-12-10T17:23:17.7113162Z",
+    "completed_utc":  "2026-12-10T17:23:34.2604741Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-steppe-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e335/zXey9iJ7LmVe0dIZa2-b5_13M1YBjh.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-steppe-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e335/aBlofVJIdaVJiiz_srPLX_jzLRD6Kv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-steppe-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e335/NBmRRAkI6vE1LMkigGSFU_X7OThwBO.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1505134855
+}

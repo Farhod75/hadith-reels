@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-cart",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An old worn wooden two-wheeled cart with cracked spoked wheels and a few empty sacks in it, standing alone on a dirt lane beside a modest small mud-brick house with a plain wooden gate, early morning soft light, a few puddles on the ground, simple and humble life, the feeling of need carried with patience. Camera at a low three-quarter angle from the lane. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no horse, no donkey, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26130-9701-7680-8c05-5c14365b622b",
+    "submitted_utc":  "2026-12-10T18:21:43.8629496Z",
+    "completed_utc":  "2026-12-10T18:21:56.3446321Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-cart-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e493/zeA8mqFQ6tYU3L86iLfP5_11E7ei0w.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-cart-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e493/rdjk92WgGrXUIjqA0bLHb_QIU3Y2go.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-cart-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e493/5j0aEP-WGlHDSeGXnrY7H_FpWQ6s49.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  874535234
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1469-today",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A quiet modern hospital waiting area late in the evening: a row of empty seats along a clean corridor, one seat with a folded jacket and a paper cup of tea left on it, soft cool lights, a large window wall showing the blurred lights of a city, stillness, the feeling of waiting patiently today. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no screens with writing, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26116-32e3-78b0-a51f-83f3423c0d39",
+    "submitted_utc":  "2026-12-10T17:52:54.2604620Z",
+    "completed_utc":  "2026-12-10T17:53:06.7983907Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1469-today-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e3e6/EIgzNTPL9F-IcXd7_70Tf_8F2Lr8Oh.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1469-today-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e3e6/SNtzPNLFquerbHznA64jS_hRYHwovw.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1469-today-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5e3e6/uzN4oKpoNxPA8KqMlVbfT_sRRRN9pk.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  16768840
+}

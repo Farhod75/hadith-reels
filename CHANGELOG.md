@@ -1,3 +1,23 @@
+## [2026-12-10a] - Sahih al-Bukhari #1469 published (R366-R369)
+
+### Fixed
+
+- **P474:** scripts/lib/narrator_leadin.py - db_narrator accepts several rows for one number only when they name the same narrator.
+
+### Added
+
+- **Bukhari #1469 assets:** scenes b1469-well, chest, cart, newhome, cave, steppe - FLUX stills with code motion (out/motion-1469.json); registry entries.
+
+### Data
+
+- hadith_library: #1469 full matn + four translations; excerpt row 833a2647 removed (archived in out/_archive/library-removed/).
+
+### Docs
+
+- reel-tracker (R366-R369), reel-retro, OPEN_ITEMS, fix_patterns P474.
+
+---
+
 ## [2026-12-09g] - Sahih al-Bukhari #1419 published (R362-R365)
 
 ### Added
