@@ -2115,7 +2115,7 @@ All platforms: FB, IG, YouTube, TikTok (+ Telegram if comments are on). Plan agr
 (1) DONE 2026-12-08 v1: scripts/comments/collect.js (TikTok Studio, YouTube Studio inbox, Business Suite IG/FB inbox; read only; first run 74 comments). v2 TODO: TikTok auto-hides some comments (hateful; not in Studio list or search) - also open hidden/filtered; expand nested IG replies (View replies); IG parse picks up View-replies/likes lines as author/when. Was: browser collector, no API - Meta Business Suite comment inbox, YouTube Studio comments, TikTok Studio
 comments (READ only; TikTok uploads stay on the phone, P467) -> one out/comments-<date>.json, questions and
 objections flagged, a draft reply per comment in the commenter's language; replies posted only on the operator's "да";
-(2) YouTube Data API (Google Cloud project + operator OAuth) to replace the browser for YT;
+(2) YouTube Data API - CODE READY 2026-12-09: scripts/comments/yt_api.py (read only, API key, commentThreads.list allThreadsRelatedToChannelId, answered flag, 3 tests); WAITING for the operator to put YOUTUBE_API_KEY in .env.local, then the daily digest uses it for YT; replying needs OAuth (later);
 (3) Graph API for FB/IG once the developer account is unblocked;
 (4) a daily scheduled run with a report (needs the PC on).
 Trigger case: IG comments on the hv-five-nights short (2026-12-08) asking "тўқимами?" - answered by hand.

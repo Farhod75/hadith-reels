@@ -1,3 +1,11 @@
+## [2026-12-09f] - agent #15 step 2: YouTube comments via the Data API (read only)
+
+### Added
+
+- scripts/comments/yt_api.py: YouTube comments through commentThreads.list (allThreadsRelatedToChannelId) with an API key; same item shape as collect.js plus id/video_id; skips our own comments, flags threads we already answered; 1 quota unit per call. Without YOUTUBE_API_KEY it says so and exits 2 (collect.js stays the fallback). scripts/comments/test_yt_api.py (3 tests).
+
+---
+
 ## [2026-12-09e] - HV short: any fabricated hadith from one config
 
 ### Changed
