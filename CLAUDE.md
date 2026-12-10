@@ -28,6 +28,7 @@ written here in the same session.
 - **Sunnah.com API key:** received 2026-12-07, in `.env.local` as `SUNNAH_API_KEY` (HR only;
   never in a client bundle). Limits 5 req/s, 5,000/day. Muslim numbering on sunnah.com differs
   from the printed one for some hadiths (1156 -> 404).
+- **YouTube Data API key:** created 2026-12-09 in Google Cloud project "My Project 2200" (modular-hulling-490008-s4), key "HR comments YT" restricted to YouTube Data API v3; in `.env.local` as `YOUTUBE_API_KEY`. Used by scripts/comments/yt_api.py (read only; replying needs OAuth).
 - **Telegram bot for users:** @HadithVerifierBot. Channel: @SahihHadithReels.
 - **Al-Mudarris line:** scripts/lib/al_mudarris.py (P433), wording from HR-handoff-al-mudarris-link.md.
 
