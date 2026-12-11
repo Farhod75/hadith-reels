@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-394 patterns in 407 entries, frontier **P477**. The P-sequence is shared with
+395 patterns in 408 entries, frontier **P478**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -455,5 +455,6 @@ BEFORE changing it.
 - **P473** - Meta cover step - the hashtag list and slow thumbnails hid 'Загрузить изображение'
 - **P474** - Two library rows under one hadith number blocked narration and render
 - **P477** - Meta share stuck - the cover upload hung, and a 3-minute cover wait outlived the tool call
+- **P478** - Matn gate failed on a full hadith because tohed inserts Qur'an citations into the matn
 
-<!-- pattern-index-stamp entries=407 patterns=394 frontier=477 sha1=48367169428652ba7a1b3e2cbb4a504ca49de81a -->
+<!-- pattern-index-stamp entries=408 patterns=395 frontier=478 sha1=5f6d2ab9f5159bda893db88a5641a713c4eb925a -->

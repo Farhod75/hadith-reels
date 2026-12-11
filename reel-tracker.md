@@ -483,7 +483,7 @@
 | Sahih Muslim #1005 | EN, RU, UZ, TJ | Kids | R090, R091, R092, R093 |
 | Sahih al-Bukhari #6018 (honor his neighbor) | — | — | UNUSED — same number, DIFFERENT hadith. hadith_number is not unique (P147): match the wording, not just the number. |
 | Jami at-Tirmidhi #1899 | — | — | REVIEWED 2026-10-09, row is CLEAN and available to produce. audit-library flags tj-no-diacritics on it, which is a HEURISTIC FALSE POSITIVE: the Tajik is correct and the sentence simply contains none of ӣүҳқғҷ — «хушнудии Парвардигор дар хушнудии падар аст» uses the izofat form of хушнудӣ correctly, and падар/хашм/аст are Tajik, not Russian. The real defect was elsewhere: text_english and text_russian rendered الوالد as “parent” / «родителя» while the Arabic, Uzbek and Tajik all say FATHER. EN and RU corrected to father / отца so all five columns agree with the matn. |
-| Jami at-Tirmidhi #2616 | — | — | TWO ROWS under this number, each holding a DIFFERENT CLAUSE of Mu'adh's long narration — one is «charity extinguishes sin as water extinguishes fire», the other «the head of the matter is Islam, its pillar is the prayer». Found 2026-10-09 by the new duplicate-number check, not by reading. Producing one makes the other read as already done. Decide which clause the set is about BEFORE selecting. |
+| Jami at-Tirmidhi #2616 | — | — | FULL matn since 2026-12-10 (Mu'adh ibn Jabal: the deed that admits to Paradise, the gates of good, the head of the matter, 'restrain this' - the tongue). The two excerpt rows were merged into row 690858b0; excerpt 9fe9a007 removed (archive out/_archive/library-removed/2026-12-10-2616-excerpts.json). Translations signed and applied, verify-candidates pass on all four; matn_verified_at waits for the operator's reading. Long - a candidate for a longer format, not a 60 s reel. |
 | Sahih al-Bukhari #1469 | — | — | TWO ROWS under this number, each a different clause of the patience narration — «no one has been given a gift better and more comprehensive than patience» and «whoever tries to be patient, Allah will grant him patience». Same exposure as #2616. Found 2026-10-09. |
 | Sahih al-Bukhari #6675 | EN, RU, UZ, TJ | Adults | R194-R197. Narrated by Abdullah ibn Amr, sahih, the Book of Oaths and Vows. 'The major sins are: associating partners with Allah, disobedience to parents, killing a soul, and the false oath.' SAME SUBJECT as #2654 (R094-R097, Abu Bakra, the long 'shall I not inform you of the greatest of the major sins'): different number, so the index does not flag the pair and NO automated check covers it (a similarity check scored the pair 0.16 and was removed, P205). Cited as #6871 until 2026-10-30 (P328). Shipped 2026-11-05, 37 days after #2654. H cites #6920 for the definition of al-yamin al-ghamus. Library id 6f794f00. |
 | Sahih al-Bukhari #2654 | EN, RU, UZ, TJ | Adults | R094, R095, R096, R097 |
@@ -812,12 +812,12 @@ clips themselves need `-Duration 10` on generate-scene.ps1, which defaults to 5.
 | Avg duration | ~40s |
 | Avg file size | ~13 MB |
 | Hadiths used (unique) | 92 |
-| Library rows | 101 (92 used, 9 unused - 2026-12-10) |
+| Library rows | 100 (92 used, 8 unused - 2026-12-10) |
 | Hadith collections used | 6 (Sahih al-Bukhari ×199, Sahih Muslim ×116, Jami at-Tirmidhi ×26, Sunan Abu Dawud ×16, Sunan Ibn Majah ×8, Sunan an-Nasai ×8) |
 | Companions cited | 29 (Abu Hurairah ×175, Ubadah ibn as-Samit ×4, Abu Shuraih al-Adawi ×4, Anas ibn Malik ×40, Abu Musa al-Ashari ×12, Abdullah ibn Amr ×12, Abdullah ibn Masud ×12, Suhaib ×8, Abu Dharr ×5, Aisha ×9, Abu Bakra ×16, Abu Darda ×4, Abu Malik al-Ashari ×4, Adiy ibn Hatim ×4, Hudhayfah ibn al-Yaman ×8, Ibn Abbas ×4, Ibn Umar ×4, Itban ibn Malik ×4, Jabir ibn Abdullah ×4, Jarir ibn Abdullah ×4, Jubayr ibn Mut'im ×4, Mu'awiyah ibn Jahimah ×4, Nu'man ibn Bashir ×4, Salman al-Farisi ×4, Umar ibn al-Khattab ×4, Umm Salamah ×4, Uthman ibn Affan ×4, Shaddad ibn Aws ×4, Abu Said al-Khudri ×4) |
 
-**373 reels (313 adults) from 92 hadiths.** 92 of 102 library rows have been used (20 added 2026-11-18, two duplicates removed 2026-11-22, #6938 added 2026-11-23, #1145 added 2026-12-08, #1469 excerpt removed 2026-12-10);
-10 remain. Stage 0 is no longer blocked: the Sunnah API dependency (#3675) was
+**373 reels (313 adults) from 92 hadiths.** 92 of 101 library rows have been used (20 added 2026-11-18, two duplicates removed 2026-11-22, #6938 added 2026-11-23, #1145 added 2026-12-08, #1469 excerpt removed 2026-12-10, #2616 excerpt removed 2026-12-10);
+9 remain. Stage 0 is no longer blocked: the Sunnah API dependency (#3675) was
 routed around on 2026-09-25 using HadeethEnc for discovery and the Arabic matn,
 with Dorar supplying the citation and grade (P172–P175). The first five hadiths
 sourced that way entered the library on 2026-09-27, and #2654 and #6857 are the

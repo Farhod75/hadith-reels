@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "91a5ffe90c89b3b89f761bf80aa8aeaaf4e65fbb15eb995ddbf787f177bd1763",
+  "signed_at": "2026-12-11T04:10:20+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "Jami at-Tirmidhi #2616"
+  ]
+}

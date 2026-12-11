@@ -1,0 +1,97 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Jami at-Tirmidhi #2616",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "the head of the matter, its pillar, and the top of its hump",
+              "why": "The Arabic includes كُلِّهِ, meaning 'all of it' or 'the whole,' qualifying 'the matter'; this qualification is omitted."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "когда мы ехали",
+              "why": "В арабском «ونحن نسير» сказано лишь, что они передвигались; передвижение верхом или на транспорте, подразумеваемое словом «ехали», не уточняется."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "Сенга ишнинг боши, устуни ва ўркачининг чўққиси ҳақида хабар берайми?",
+              "why": "Арабчадаги «بِرَأْسِ الْأَمْرِ كُلِّهِ» иборасида «ишнинг барчаси» дейилган. Таржимада «كُلِّهِ» («барчаси», «бутуни») маъноси тушириб қолдирилган."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "Рӯзе ба Эшон наздик будам",
+              "why": "The Arabic فَأَصْبَحْتُ يَوْمًا قَرِيبًا مِنْهُ specifies that this occurred one morning; the translation says only that it was one day, omitting the morning setting."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "b42a0254a21f0d9567836f141a2b34af2a0e1c76b80a22076ba22e6f879d07d5",
+      "text_english": "74e45b8d7eaac8403284defa07bff9c9bf31a82ad5468e6bb5145356820484fa",
+      "text_russian": "86eada5b25b86bd3fdc6c525f5f2cdb2092612bfb3cab5035661ce1966abe9a5",
+      "text_uzbek_cyrillic": "de951ffbcb2447e351cec244a7b286606b6764388096af7eb584b71b0391036a",
+      "text_tajik": "53539b08966374631d67c9b737792d6ca2dc782d0f3ac096849f5b531a689187"
+    },
+    "checked_at": "2026-12-11T04:12:08+00:00"
+  }
+]

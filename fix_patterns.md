@@ -17686,3 +17686,19 @@ enabled and otherwise stops with 'cover upload stalled - run metacover again', a
 **Tripwire:** metashare's cover guard (P473) and the audience check; both held.
 
 **Status:** FIXED
+
+## PATTERN 478: Matn gate failed on a full hadith because tohed inserts Qur'an citations into the matn
+
+**Date:** 2026-12-10  **Repo:** hadith-reels  **Severity:** minor (gate false negative)
+
+**What happened.** Rebuilding Tirmidhi #2616 with the full matn, the text without the citations did not match the
+tohed page: tohed writes "تَتَجَافَى جُنُوبُهُمْ عَنِ الْمَضَاجِعِ سورة السجدة آية 16 حَتَّى بَلَغَ يَعْمَلُونَ سورة السجدة آية 19"
+inside the hadith. sunnah.com (local hadith-json mirror) has no such insertion. Keeping the citation in the library
+would have put a website's annotation into captions and narration.
+
+**Fix.** scripts/verify-matn-number.py strip_html drops "سورة <name> آية <n>" from the page before normalising.
+Full run before and after: the same 90 MATCH / 10 MISMATCH (the 10 are older review items), so nothing else moved.
+
+**Tripwire:** none - the gate itself is the check; a new editorial insertion on tohed would show up as a MISMATCH to review.
+
+**Status:** FIXED

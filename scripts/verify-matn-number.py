@@ -99,9 +99,14 @@ def norm(s):
     return NOT_ARABIC.sub('', s)
 
 
+# P478: tohed inserts editorial Qur'an citations inside the matn ("سورة السجدة آية 16"); sunnah.com
+# has none. They are not hadith text, so they are dropped from the page before matching.
+QURAN_REF = re.compile(r'سورة\s+\S+(?:\s+\S+)?\s+آية\s+\d+')
+
+
 def strip_html(html):
     html = re.sub(r'(?is)<(script|style)[^>]*>.*?</\1>', ' ', html)
-    return re.sub(r'\s+', ' ', TAG.sub(' ', html))
+    return QURAN_REF.sub(' ', re.sub(r'\s+', ' ', TAG.sub(' ', html)))
 
 
 def fetch(url, use_cache=True):
