@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "ah6576-coins",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A huge heap of ancient gold coins, jewels and gold vessels piled in a dim underground treasure vault, cold dusty light from above, heavy and lifeless, the feeling of wealth that keeps one busy. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a265ac-9e15-7e51-a713-a87d012ab3ce",
+    "submitted_utc":  "2026-12-11T15:15:39.9658950Z",
+    "completed_utc":  "2026-12-11T15:15:52.5876072Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\ah6576-coins-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f7/pW3JvZTX8qsk3qh2t8Meg_hkP1Wmkb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\ah6576-coins-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f7/9zu4DkuOgOyg3KEzj9s1v_esFLE5J0.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\ah6576-coins-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f7/tHBylXva8mj7F8PzH1hb4_uUZD2f30.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1149598446
+}

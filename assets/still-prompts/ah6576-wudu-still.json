@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "ah6576-wudu",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A row of brass ablution taps along a carved white marble basin in a quiet open courtyard, clear water running from one tap, wet marble glistening, soft clean morning light, calm and pure, the feeling of preparing for prayer. Upper third of the frame left calm and plain for an overlay. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a265aa-e92e-7642-b62c-0cba2db7e0ae",
+    "submitted_utc":  "2026-12-11T15:13:47.9439508Z",
+    "completed_utc":  "2026-12-11T15:14:12.9067178Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\ah6576-wudu-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601ed/Uzq2vLz2S8nhRdFgk41U1_NUhXkOpb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\ah6576-wudu-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601ed/caIevci5V1LQf9rdE_mqp_zaqzZSQi.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\ah6576-wudu-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601ed/wuvTjx_wXokSu8Ogs86UP_rJm17mLO.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  503372386
+}

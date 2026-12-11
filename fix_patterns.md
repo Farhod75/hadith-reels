@@ -17702,3 +17702,22 @@ Full run before and after: the same 90 MATCH / 10 MISMATCH (the 10 are older rev
 **Tripwire:** none - the gate itself is the check; a new editorial insertion on tohed would show up as a MISMATCH to review.
 
 **Status:** FIXED
+
+## PATTERN 481: Comment collector reported our answered Instagram comments as unanswered
+
+**Date:** 2026-12-11  **Repo:** hadith-reels  **Severity:** minor (duplicate-reply risk)
+
+**What happened.** The comments check listed dilarom102 and kadirovmi (UZ Rajab warning reel) as needing a reply.
+Opening the thread before posting showed both already answered - dilarom102 even twice. collect.js had not
+returned a single creator item for Instagram.
+
+**Why.** Business Suite shows our own comments with 'Ответить' + 'Параметры' but no 'Отправить сообщение' button.
+collect.js split comments on 'Ответить\nОтправить сообщение\nПараметры', so our replies were glued to the next
+chunk and dropped; answered (= a creator reply mentions @author) was therefore always false on Instagram.
+
+**Fix.** scripts/comments/collect.js: the 'Отправить сообщение' / 'Send message' line is optional in the split.
+Re-run: 10 creator items on Instagram; dilarom102, kadirovmi, ummmmmuaz, e797kx77, abdumali1kovv all answered=true.
+
+**Tripwire:** before posting a reply, open the thread and check that no sahihhadithreels reply to @author is there.
+
+**Status:** FIXED

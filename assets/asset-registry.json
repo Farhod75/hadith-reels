@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5543,6 +5543,78 @@
       "verified": true,
       "notes": "Empty modern bus stop shelter on a rainy overcast afternoon, wet asphalt, blurred traffic lights - say them on the way, in a queue (modern scene). Sahih al-Bukhari #7563 (Abu Hurairah: two words light on the tongue, heavy in the Balance). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b7563-busstop-still.json"
+    },
+    "ah6576-wudu.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Row of brass ablution taps over a carved white marble basin in a quiet courtyard, water running - guarding the prayer; Arabic overlay of the matn. Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-wudu-still.json"
+    },
+    "ah6576-lanterns.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Stone path at night lit by a long row of brass lanterns - light, proof and rescue on the Day of Resurrection. Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-lanterns-still.json"
+    },
+    "ah6576-smoke.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Clay oil lamp just extinguished on a dark ledge, thin smoke rising - whoever does not guard it has no light. Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-smoke-still.json"
+    },
+    "ah6576-coins.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Heap of ancient gold coins and vessels in a dim underground vault - kept from prayer by wealth: with Qarun (Ibn al-Qayyim). Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-coins-still.json"
+    },
+    "ah6576-throne.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty gold-and-granite throne with plain geometric patterns in a dim columned hall (first stills had a pharaoh head - regenerated) - by power: with Pharaoh. Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-throne-still.json"
+    },
+    "ah6576-office.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty modern office desk at night: laptop, phone, contracts, cold coffee, city lights - by office and trade: with Haman and Ubayy ibn Khalaf (modern scene). Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-office-still.json"
+    },
+    "ah6576-storm.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Cracked scorched black plain under a dark storm sky with a faint red glow - on the Day of Resurrection with Qarun, Pharaoh, Haman and Ubayy ibn Khalaf (added after the operator saw the extinguished lamp run on over that line). Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-storm-still.json"
+    },
+    "ah6576-wudu2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Close view of a single brass ablution tap with water running into a marble basin - Guard your prayer (the moral opens; operator: the gold must not stand under these words). Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/ah6576-wudu-still.json"
     }
   }
 }

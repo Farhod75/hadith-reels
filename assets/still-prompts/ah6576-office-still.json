@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "ah6576-office",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A modern executive office desk at night: a glowing laptop, a smartphone face up with a lit blank screen, stacks of contracts and a cup of cold coffee, city lights blurred through a glass wall behind, no one at the desk, the feeling of business and position that crowd out everything else. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a265ae-dce9-7de3-9a4d-e38f0089b419",
+    "submitted_utc":  "2026-12-11T15:18:07.1809687Z",
+    "completed_utc":  "2026-12-11T15:18:19.7137364Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\ah6576-office-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab60205/sEOoNlB5tNGRbhsuVnb81_DSFQLdgn.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\ah6576-office-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab60205/C8k0U1EaZQHUyYeAagD3u_45e98FYS.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\ah6576-office-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab60205/6RTEmq0zaxktpQ_QeLV3y_3cd7YZsY.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  302365918
+}

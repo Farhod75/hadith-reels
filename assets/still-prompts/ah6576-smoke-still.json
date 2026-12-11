@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "ah6576-smoke",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A single old clay oil lamp on a dark stone ledge, its flame just extinguished, a thin curl of grey smoke rising into total darkness, cold blue tones, the feeling of no light left. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a265ac-2df4-7b73-82a0-1a3abb73ab40",
+    "submitted_utc":  "2026-12-11T15:15:11.2618196Z",
+    "completed_utc":  "2026-12-11T15:15:23.8727358Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\ah6576-smoke-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f4/h7WPjuvpCxt9TD0zvssaE_jyJ5nW5L.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\ah6576-smoke-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f4/xHxZTFjmcgDlf-0R9znV3_YwNvumoa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\ah6576-smoke-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f4/9ZVrVY7p6bPFMPviSHkjI_MuCtQ4Jk.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1342809316
+}

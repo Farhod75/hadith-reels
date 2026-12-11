@@ -641,6 +641,10 @@ If you add or remove a route or module, change this list in the same commit.
   transcript) and run `platform-texts.py --number <n> --check-sent <file>` - every ```
   block must be a block of platform-<n>.md (NFC). A block is retyped by the model on its
   way to the chat; on #2581 one Cyrillic letter changed inside the TikTok TJ Arabic.
+- **Facebook AI label (operator, 2026-12-11):** Facebook flags our reels as 'unlabeled realistic AI
+  content'. Every Meta reel must carry the AI label. The Business Suite reels composer, the edit
+  composer and the reel '...' menu have no such option (checked 2026-12-11), so after each Meta
+  publish remind the operator to set it via Take action; TikTok keeps 'AI label ON' in its block.
 - `make-covers.py` — `--number <n>` -> `cover-<n>-uz.jpg` and `-tj.jpg` in each language's reel
   folder (P376): a YouTube cover per UZ/TJ leg, each on a different scene of the set, title in
   that language (P374). Run it

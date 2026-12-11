@@ -2284,3 +2284,26 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - P477 in publish-js.py.
 
 ---
+
+## R374-R377 - Musnad Ahmad #6576 - 2026-12-11
+
+**Shipped:** EN, RU, UZ, TJ - TG 464-471 (video + full-text reply) / IG+FB / YT Shorts / TikTok, all on 2026-12-11 (TikTok from the phone).
+
+**Caught before or during publish**
+
+- lint-content FAIL on an unnamed authority ('scholars explained') - the moral now names Ibn al-Qayyim, verified in Kitab as-Salat.
+- generate-image.ps1 rejected the 'a' prefix - stills renamed ah6576-* (P412).
+- Throne still showed a pharaoh head - regenerated empty.
+- Operator: the dark-lamp line continued into another sentence - storm scene added; pictures did not match words (gold under 'Guard your prayer', throne under Haman, office under Ubayy) - re-anchored with moral:F keys.
+- Facebook flags reels as 'unlabeled realistic AI content'; no AI-label option in the Business Suite reels composer, the edit composer or the reel menu - the operator labels them via Take action (open).
+- Comments: collect.js missed our own IG replies, so answered comments came back as new (P481, fixed).
+
+**Books map**
+
+- Usvai Hasana v1-3 checked: no narration of this hadith.
+
+**Prevention**
+
+- P481 in scripts/comments/collect.js.
+
+---

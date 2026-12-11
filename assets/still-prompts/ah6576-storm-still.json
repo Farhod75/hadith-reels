@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "ah6576-storm",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A vast plain of cracked, scorched black earth under a heavy dark storm sky with a faint red glow on the horizon, wisps of smoke drifting low, utterly empty and silent, the feeling of a terrible day and a bad end. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no faces, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a265c1-a782-7690-868d-89116f2a3d99",
+    "submitted_utc":  "2026-12-11T15:38:38.5349013Z",
+    "completed_utc":  "2026-12-11T15:38:51.2743591Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\ah6576-storm-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab60281/Y-1tdbVtNsxZHxS_SqG3T_GONiGEAr.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\ah6576-storm-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab60281/ewpr7HhS19ebuYVSqVWVe_sZn8FEl3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\ah6576-storm-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab60281/C9gjqlmUK-26u0PAAdxuC_OfhRQWug.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1296226044
+}

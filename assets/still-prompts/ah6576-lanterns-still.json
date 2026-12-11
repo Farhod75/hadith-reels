@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "ah6576-lanterns",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A narrow stone path at night lit by a long row of glowing brass lanterns leading forward into darkness, warm golden light pooling on the stones, a sense of a road made bright, the feeling of light that guides and rescues. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a265ab-a607-78f1-869c-139f864e4e2d",
+    "submitted_utc":  "2026-12-11T15:14:36.4781002Z",
+    "completed_utc":  "2026-12-11T15:14:49.0664759Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\ah6576-lanterns-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f0/xDzuT6O7Go30Jgtr__a0T_TU8b1luI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\ah6576-lanterns-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f0/vnPN9JiTy-UTqKnWXXsGx_bmZOkUXO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\ah6576-lanterns-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab601f0/GhZmVOBZb3XqaWtbs0Wss_6fdEMWqa.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  390327634
+}

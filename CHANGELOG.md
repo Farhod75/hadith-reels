@@ -1,3 +1,19 @@
+## [2026-12-11] - Musnad Ahmad #6576 published (R374-R377)
+
+### Fixed
+
+- **P481:** scripts/comments/collect.js - our own Instagram replies have no 'Send message' button, so the chunk splitter dropped them and every answered comment came back as unanswered; the button is now optional in the split.
+
+### Added
+
+- **Ahmad #6576 assets:** scenes ah6576-wudu, lanterns, smoke, storm, wudu2, coins, throne, office - FLUX stills with code motion (out/motion-6576.json); still prompts; registry entries.
+
+### Docs
+
+- reel-tracker (R374-R377), reel-retro, OPEN_ITEMS, fix_patterns P481.
+
+---
+
 ## [2026-12-10b] - Sahih al-Bukhari #7563 published (R370-R373)
 
 ### Fixed

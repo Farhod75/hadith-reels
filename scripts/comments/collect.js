@@ -1,4 +1,4 @@
-// scripts/comments/collect.js - agent #15 (browser collector, READ ONLY). v2: nested IG replies, noise filter.
+// scripts/comments/collect.js - agent #15 (browser collector, READ ONLY). v2: nested IG replies, noise filter. v3: own replies counted (P481).
 // TikTok: Studio does NOT show comments TikTok auto-filtered/hid (only All/Not replied/Replied) - check those on the phone.
 // Run in the Playwright browser that is signed in to Meta Business Suite, YouTube Studio and TikTok Studio:
 //   browser_run_code_unsafe  filename=.playwright-mcp/comments-collect.js
@@ -60,7 +60,8 @@ async (page) => {
         }
         const body = await page.locator('body').innerText();
         const cap = body.lastIndexOf('\nsahihhadithreels'); const video = clip(cap >= 0 ? body.slice(cap + 17, cap + 200) : '');
-        const chunks = body.split(/\nОтветить\nОтправить сообщение\nПараметры|\nReply\nSend message\nOptions/);
+        // P481: our own replies have no 'Отправить сообщение' button - make it optional, or they are never seen and answered stays false
+        const chunks = body.split(/\nОтветить\n(?:Отправить сообщение\n)?Параметры|\nReply\n(?:Send message\n)?Options/);
         for (let c = 0; c < chunks.length - 1; c++) {
           const L = chunks[c].split('\n'); let s = L.length - 1; while (s > 0 && L[s].trim() !== '​' && L[s].trim() !== '') s--;
           const NOISE = /^(Посмотреть ответы|Показать ответы|Скрыть ответы|View replies|Hide replies|View \d+ repl|Отметки .Нравится.|\d+ (likes?|отмет)|Изменено|Edited)/i;
