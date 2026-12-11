@@ -492,6 +492,9 @@ Generate short-form video reels (15-60s) with authentic hadiths for Instagram/Ti
   `claude-sonnet-4-5` and will fail if run — TODO.
 
 ### 8. Explanation pages quote sources, never our words (P387)
+- **Long hadith (operator, 2026-12-11):** a hadith whose full matn does not fit a 60 s reel is NOT
+  cut into an excerpt and NOT made a reel - it goes to the main site, hadithreels.com/hadith/<collection>/<number>,
+  full matn in all four languages (e.g. Tirmidhi #2616).
 - `hadithreels.com/hadith/<collection>/<number>` is what sets HR apart from the sites it
   draws on: the viewer follows the reel's link and reads the hadith fully - the matn, the
   translation the reel narrated, and what named scholars said about it (operator, 2026-11-10).
