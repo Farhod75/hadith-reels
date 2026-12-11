@@ -2260,3 +2260,27 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - P474: narrator lookup tolerates same-narrator duplicates; #2616 still has two rows.
 
 ---
+
+## R370-R373 - Sahih al-Bukhari #7563 - 2026-12-10
+
+**Shipped:** EN, RU, UZ, TJ - TG 460-463 / IG+FB / YT Shorts / TikTok, all on 2026-12-10 (TikTok from the phone).
+
+**Library**
+
+- Bukhari #7563 was already the full hadith in the library; matn-number gate PASS; both translation checks pass on all four.
+
+**Caught before or during publish**
+
+- Book stills came out open with pseudo-Arabic 'script' resembling a mushaf - regenerated closed (no text in frames).
+- Short matn: feather and scale got 1.5-2 s - the scale moved to the moral ('heavy on the Scale') with a moral:F anchor; RU feather anchor moved earlier.
+- Meta: app update moved the .playwright-mcp folder; the cover step outlived the tool call and the browser restarted (draft lost, guard held); then the cover upload hung on RU/UZ/TJ - re-picked through 'Изменить изображение' (P477, fixed in publish-js.py).
+
+**Books map**
+
+- Usvai Hasana v1-3 checked: no narration of this hadith.
+
+**Prevention**
+
+- P477 in publish-js.py.
+
+---

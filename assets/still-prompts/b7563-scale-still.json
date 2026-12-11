@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7563-scale",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An antique brass balance scale standing on a dark carved wooden table in a quiet old room, soft warm side light, one pan resting low as if holding something very heavy, the other high and empty, dust in the light, the feeling of the Scale on the Day of Judgement. Upper third of the frame left calm and dark for an overlay. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26249-8b2d-7ec1-9ef3-32be4ac9e2b6",
+    "submitted_utc":  "2026-12-10T23:28:36.1185680Z",
+    "completed_utc":  "2026-12-10T23:28:52.8518760Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7563-scale-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebc5/bc-KljQ2tpxgdmU8f_FSC_uJklmhmH.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7563-scale-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebc5/oKC8FVFEk03s-srm9G2I5_OfuwNysa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7563-scale-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebc5/GAXZH2l-Y1BRXwUMvrqJu_ZWBet6Vb.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  88273935
+}

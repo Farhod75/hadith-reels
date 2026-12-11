@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7563-beads",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A string of polished wooden prayer beads (tasbih) with a small tassel resting on a smooth stone ledge in a quiet courtyard, soft diffused light, shallow depth of field, calm and peaceful, the feeling of remembrance. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2624a-5d10-71c1-9517-3a9ea7818824",
+    "submitted_utc":  "2026-12-10T23:29:29.9891806Z",
+    "completed_utc":  "2026-12-10T23:29:42.5194310Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7563-beads-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebca/n8kNtbOPcxnhzOyJE2-02_Q5ngae0p.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7563-beads-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebca/AJlmZbJX8fzF0HnjXnODS_EZ8BY3Tz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7563-beads-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebca/OuzYy5QIGu66z49GluA9k_3wNGs1ii.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1678964582
+}

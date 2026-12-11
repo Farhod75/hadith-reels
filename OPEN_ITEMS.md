@@ -203,6 +203,7 @@ this one wins.
 - **Bukhari #31 - PUBLISHED 2026-11-15 (R238-R241, TG 257-260); library c1e0da62.** Listen for #31 PUBLISHED
   2026-11-15 (4 clips; line found stale 2026-11-21). Listen for #91 PUBLISHED 2026-11-15 (4 clips).
 - **Bukhari #3197 - PUBLISHED 2026-12-06 (R334-R337, TG 397-404); library cb60ed97.** First set without Kling - compare views after a week. OPEN: explanation page (HadeethEnc 10104 is the long sermon version; fetch-explanation refuses the 2-word spelling variant); fold out/motion3197.py into scripts/ - DONE 2026-12-07 (scripts/motion-stills.py) and the TikTok Studio upload/cover/schedule/read-back steps into publish-js.py (P465); HV short - DONE (R338-R341).
+- **Bukhari #7563 - PUBLISHED 2026-12-10 (R370-R373, TG 460-463, YT y4Z_c1JOLwo / jyj1io3ssaw / Rw-FAgW9ciE / 6Ac93xVlATg, TikTok all four from the phone); library 7e877eee.**
 - **Bukhari #1469 - PUBLISHED 2026-12-10 (R366-R369, TG 452-459, YT d0_qPfie2xM / QgwLiUJKn3I / fhKWRsqOeAE / uHuRFNmgFzc, TikTok all four from the phone); library 5ccdd3a6, excerpt row removed (P474). Scene idea kept: hospital waiting room (b1469-today stills) for an illness/loss hadith.**
 - **Bukhari #1419 - PUBLISHED 2026-12-09 (R362-R365, TG 444-451, YT dRN_MLXwLME / EFCEXeYqNw4 / 88mAAvRcGQs / dOU1VN6-8lE, TikTok all four from the phone); library e70e6a3a.**
 - **Bukhari #1145 - PUBLISHED 2026-12-08 (R358-R361, TG 436-443, YT svn5FRjkUa0 / WAiPCP2452o / eQX0Uphx0-c / FQnUsocgzuA); library bafac251.** TikTok posted from the phone 2026-12-09 (all four).

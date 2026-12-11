@@ -17666,3 +17666,23 @@ was removed with the operator's approval after an archive copy
 **Tripwire:** P337 (narrator), P282 (draft vs row), P319 matn-number gate - all three held.
 
 **Status:** FIXED for #1469; #2616 still carries two rows (OPEN_ITEMS).
+## PATTERN 477: Meta share stuck - the cover upload hung, and a 3-minute cover wait outlived the tool call
+
+**Date:** 2026-12-10  **Repo:** hadith-reels  **Severity:** publish delay (guards held, nothing wrong went out)
+
+**What happened.** Bukhari #7563, Meta upload. The desktop app had updated (app-18.57950.2 -> app-19.9903.0), so the
+generated .js files had to be copied to the new .playwright-mcp folder. EN: metacover waited up to 3 min for the
+thumbnail strip; the tool call timed out first and the browser came back on about:blank, so the draft was lost and
+metashare stopped on its guard ('no cover'). On the re-run, and then for RU, UZ and TJ, the cover showed but its upload
+hung: 'Далее' and then 'Поделиться' stayed disabled; hovering 'Поделиться' showed 'Подождите, идет загрузка
+миниатюры'. Waiting minutes and Назад/Далее did not help. Re-picking the same cover through 'Изменить изображение'
+cleared it within seconds every time.
+
+**Fix.** scripts/publish-js.py: metacover waits at most ~100 s per call and returns {wait} instead of throwing; when a
+cover is already there it re-picks it through 'Изменить изображение'. metashare waits up to 30 s for 'Далее' to be
+enabled and otherwise stops with 'cover upload stalled - run metacover again', and refuses to click a disabled
+'Поделиться'. Recovery: run metacover<N>-<lang>.js again, clear the chooser, run metashare.js again.
+
+**Tripwire:** metashare's cover guard (P473) and the audience check; both held.
+
+**Status:** FIXED

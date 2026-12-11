@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7563-busstop",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An empty modern city bus stop shelter on a rainy overcast afternoon, wet asphalt reflecting soft lights, a glass shelter with a simple bench, blurred traffic lights in the distance, calm everyday moment of waiting, the feeling of small moments in a busy day. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2624a-bf80-7060-b528-97daaceacda3",
+    "submitted_utc":  "2026-12-10T23:29:55.2827413Z",
+    "completed_utc":  "2026-12-10T23:30:07.6888230Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7563-busstop-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebcc/nKiJKpPQpwLByFSU8a29P_2aJGXtmL.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7563-busstop-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebcc/lVB61MPkLHUoGWiscV44n_moQqea3H.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7563-busstop-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebcc/z53YjsrThgtxkV5FE4bcy_Pl1uWN0M.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1136820778
+}

@@ -1,3 +1,19 @@
+## [2026-12-10b] - Sahih al-Bukhari #7563 published (R370-R373)
+
+### Fixed
+
+- **P477:** scripts/publish-js.py - metacover returns within ~100 s and re-picks a stalled cover through 'Изменить изображение'; metashare waits for 'Далее' / 'Поделиться' to be enabled and stops instead of clicking a disabled button.
+
+### Added
+
+- **Bukhari #7563 assets:** scenes b7563-book, feather, beads, scale, busstop - FLUX stills with code motion (out/motion-7563.json); registry entries.
+
+### Docs
+
+- reel-tracker (R370-R373), reel-retro, OPEN_ITEMS, fix_patterns P477.
+
+---
+
 ## [2026-12-10a] - Sahih al-Bukhari #1469 published (R366-R369)
 
 ### Fixed

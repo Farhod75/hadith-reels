@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7563-book2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A large old leather-bound book lying fully CLOSED, front cover up, on a dark wooden table in a quiet library, only the plain tooled leather cover and gilded page edges are visible, a silk ribbon marker hanging out from the closed pages, a brass oil lamp glowing beside it, warm soft light, the feeling of a great book reaching its end. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no writing, no calligraphy, no open pages, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2624b-c732-72b2-b073-826df1d50d8a",
+    "submitted_utc":  "2026-12-10T23:31:02.7672293Z",
+    "completed_utc":  "2026-12-10T23:31:51.7586213Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7563-book2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebd7/JK6yJaS8m1U3D1loeh-Vw_YJZIaYTZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7563-book2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebd7/QoR3avnbzpSzYmzeyisXf_rypjL1dV.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7563-book2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebd7/Ieyn51MG2CqG6xfrIyRRd_0N3GVD3F.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1663885631
+}

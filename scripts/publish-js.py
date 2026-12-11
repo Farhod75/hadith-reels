@@ -76,11 +76,19 @@ META_COVER = '''async (page) => {
   const C=%s;
   // P473: the caption's last #tag opens Meta's hashtag list over the Thumbnail block, and the thumbnails
   // take up to ~2 min to load - close the list, scroll the block into view, then wait
+  // P477: a cover already picked whose upload stalled is re-picked through 'Изменить изображение'
+  if (await page.getByText('Изменить изображение').count()) {
+    const [fc] = await Promise.all([page.waitForEvent('filechooser'), page.getByText('Изменить изображение').first().click()]);
+    await fc.setFiles(C);
+    return 'cover re-picked - clear the chooser, then run metashare.js';
+  }
   await page.getByText('Сведения о видео Reels').first().click().catch(()=>{});
-  for (let i = 0; i < 36 && !(await page.getByText('Загрузить изображение').count()); i++) {
+  // P477: at most ~100 s per call - a longer call outlives the tool request and the browser was restarted
+  for (let i = 0; i < 20 && !(await page.getByText('Загрузить изображение').count()); i++) {
     await page.getByText('Миниатюра', {exact:true}).first().scrollIntoViewIfNeeded().catch(()=>{});
     await page.waitForTimeout(5000); }
-  await page.getByText('Загрузить изображение').first().waitFor({timeout:30000});
+  if (!(await page.getByText('Загрузить изображение').count()))
+    return {wait: 'thumbnails still loading - run this file again'};
   await page.getByText('Загрузить изображение').first().click(); await page.waitForTimeout(1500);
   const [fc] = await Promise.all([page.waitForEvent('filechooser'), page.getByText('Загрузить изображение').last().click()]);
   await fc.setFiles(C);
@@ -90,10 +98,16 @@ META_COVER = '''async (page) => {
 META_SHARE = '''async (page) => {
   const cov = await page.getByText('Изменить изображение').count();
   if (!cov) return {stop: 'no cover - never publish without one'};
-  await page.getByText('Нарушений авторских прав не обнаружено').first().waitFor({timeout:180000});
+  await page.getByText('Нарушений авторских прав не обнаружено').first().waitFor({timeout:90000});
+  // P477: while the cover upload hangs, Далее and Поделиться stay disabled ('Подождите, идет загрузка
+  // миниатюры') - do not press on; re-pick the cover with metacover<N>-<lang>.js and run this again
+  const enabled = async (name, s) => { for (let i = 0; i < s; i++) {
+    if ((await page.getByRole('button', {name}).last().getAttribute('aria-disabled')) !== 'true') return true;
+    await page.waitForTimeout(1000); } return false; };
+  if (!(await enabled('Далее', 30))) return {stop: 'cover upload stalled - run metacover<N>-<lang>.js again (re-picks), clear the chooser, then this file (P477)'};
   const next = () => page.getByRole('button', {name:'Далее'}).last().click();
-  await next(); await page.waitForTimeout(2500);
-  await next(); await page.waitForTimeout(2500);
+  await next(); await page.waitForTimeout(3000);
+  await next(); await page.waitForTimeout(4000);
   const radios = page.locator('input[type=radio]');
   await radios.nth(2).check({force:true}); await page.waitForTimeout(800);
   const cbs = page.locator('input[type=checkbox]');
@@ -102,8 +116,9 @@ META_SHARE = '''async (page) => {
   const r = []; for (let i=0;i<await radios.count();i++) r.push(await radios.nth(i).isChecked());
   const c = []; for (let i=0;i<await cbs.count();i++) c.push(await cbs.nth(i).isChecked());
   if (JSON.stringify(r)!==%s || JSON.stringify(c)!==%s) return {stop:'audience not as expected - nothing shared', r, c};
+  if (!(await enabled('Поделиться', 30))) return {stop: 'Поделиться stays disabled - hover it to read why; nothing shared (P477)'};
   await page.getByRole('button', {name:'Поделиться'}).last().click();
-  await page.getByRole('button', {name:'Готово'}).first().waitFor({timeout:240000});
+  await page.getByRole('button', {name:'Готово'}).first().waitFor({timeout:100000});
   await page.getByRole('button', {name:'Готово'}).first().click();
   await page.waitForTimeout(3000);
   return {cov, shared: page.url()};

@@ -5498,6 +5498,51 @@
       "verified": true,
       "notes": "Old worn wooden two-wheeled cart with sacks beside a modest mud-brick house on a dirt lane at dawn - need carried with patience (before the modern sufficiency scene). Sahih al-Bukhari #1469 (Abu Said al-Khudri: no gift better and vaster than patience). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-1469.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b1469-cart-still.json"
+    },
+    "b7563-book.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A large old leather-bound book lying closed on a library table beside a brass oil lamp, ribbon marker out - the last hadith of Sahih al-Bukhari; Arabic overlay of the matn. (First stills showed an open book with pseudo-Arabic script - regenerated closed.) Sahih al-Bukhari #7563 (Abu Hurairah: two words light on the tongue, heavy in the Balance). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7563-book2-still.json"
+    },
+    "b7563-feather.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A single white feather floating in a beam of light on a dark background - light upon the tongue. Sahih al-Bukhari #7563 (Abu Hurairah: two words light on the tongue, heavy in the Balance). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7563-feather-still.json"
+    },
+    "b7563-scale.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Antique brass balance scale on a carved wooden table, one pan lower - heavy in the Balance. Sahih al-Bukhari #7563 (Abu Hurairah: two words light on the tongue, heavy in the Balance). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7563-scale-still.json"
+    },
+    "b7563-beads.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Wooden prayer beads (tasbih) with a tassel on a stone ledge in a quiet courtyard - Subhanallahi wa bihamdihi, Subhanallahil-Azim. Sahih al-Bukhari #7563 (Abu Hurairah: two words light on the tongue, heavy in the Balance). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7563-beads-still.json"
+    },
+    "b7563-busstop.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty modern bus stop shelter on a rainy overcast afternoon, wet asphalt, blurred traffic lights - say them on the way, in a queue (modern scene). Sahih al-Bukhari #7563 (Abu Hurairah: two words light on the tongue, heavy in the Balance). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7563-busstop-still.json"
     }
   }
 }

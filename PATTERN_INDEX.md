@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-393 patterns in 406 entries, frontier **P474**. The P-sequence is shared with
+394 patterns in 407 entries, frontier **P477**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -454,5 +454,6 @@ BEFORE changing it.
 - **P472** - links agreed in chat were lost when the chat was compacted
 - **P473** - Meta cover step - the hashtag list and slow thumbnails hid 'Загрузить изображение'
 - **P474** - Two library rows under one hadith number blocked narration and render
+- **P477** - Meta share stuck - the cover upload hung, and a 3-minute cover wait outlived the tool call
 
-<!-- pattern-index-stamp entries=406 patterns=393 frontier=474 sha1=f64ef3c08b449636fee5908cc3a1c2002d12f79f -->
+<!-- pattern-index-stamp entries=407 patterns=394 frontier=477 sha1=48367169428652ba7a1b3e2cbb4a504ca49de81a -->

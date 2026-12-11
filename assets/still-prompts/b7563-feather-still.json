@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7563-feather",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A single white feather floating slowly in the air in a soft beam of warm light against a deep dark background, fine detail on its vanes, gentle bokeh, the feeling of something very light. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26249-f25b-7ac0-8839-2133141fd988",
+    "submitted_utc":  "2026-12-10T23:29:02.7372131Z",
+    "completed_utc":  "2026-12-10T23:29:19.2573431Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7563-feather-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebc7/wGaqTdE3_t3QYqVRZv-Ca_aP4lJcu1.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7563-feather-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebc7/btZyoulkhu3ME_qwl5wkT_gbyf1fQH.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7563-feather-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab5ebc7/QQyTRJOLFEM1PZrbWhKOc_Kwycge7b.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1681602084
+}
