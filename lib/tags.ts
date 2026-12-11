@@ -69,6 +69,7 @@ export const TAG_CANONICAL: Record<string, string> = {
   paradise: 'jannah', jannah: 'jannah', akhirah: 'akhirah',
   afterlife: 'akhirah', qiyamah: 'qiyamah', 'judgment-day': 'qiyamah',
   accountability: 'qiyamah', intercession: 'akhirah',
+  dunya: 'dunya', 'this-world': 'dunya', zuhd: 'zuhd', asceticism: 'zuhd',   // 2026-12-11, bukhari-6416
   // hajj
   hajj: 'hajj', pilgrimage: 'hajj', mabrur: 'hajj',
   // deeds & blessing
@@ -178,6 +179,8 @@ export const TAG_FORMS: Record<string, TagForms> = {
   harm:         { en: 'harm',        ru: 'вред',         uz: 'зарар',        tj: 'зарар' },
   jannah:       { en: 'jannah',      ru: 'рай',          uz: 'жаннат',       tj: 'биҳишт' },
   akhirah:      { en: 'akhirah',     ru: 'ахира',        uz: 'охират',       tj: 'охират' },
+  dunya:        { en: 'dunya',       ru: 'дунья',        uz: 'дунё',         tj: 'дунё' },
+  zuhd:         { en: 'zuhd',        ru: 'зухд',         uz: 'зуҳд',         tj: 'зуҳд' },
   qiyamah:      { en: 'qiyamah',     ru: 'судныйдень',   uz: 'қиёмат',       tj: 'қиёмат' },
   hajj:         { en: 'hajj',        ru: 'хадж',         uz: 'ҳаж',          tj: 'ҳаҷ' },
   deeds:        { en: 'deeds',       ru: 'дела',         uz: 'амаллар',      tj: 'амалҳо' },

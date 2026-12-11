@@ -1,0 +1,85 @@
+[
+  {
+    "candidate_id": "b24ba7cd-156c-43e4-911d-1232ef3c401e",
+    "ref": "bukhari #6416",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "за плечо",
+              "why": "Arabic 'بمنكبي' in this well-known hadith is dual (my two shoulders/both shoulders), not singular 'плечо' (shoulder)."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "китфи маро гирифт",
+              "why": "Arabic has the dual form منكبيّ (my two shoulders), but the translation uses singular 'китфи' (shoulder)."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "fab38e6c6b561e5104836e20c98cfef02417be171452c2cae10b59fc55b87467",
+      "text_english": "b05888c5e44cc4dcb6b6cddb07f94ee8a2480a273f4a73133f7f0147d6c6422f",
+      "text_russian": "5a9185381fa9b993c5ea7b49c26a6de16c9cd99a504d997bb82180e6e1a89bca",
+      "text_uzbek_cyrillic": "1eaae6f465680d35786adcec08d7fdd0c67bfc0d34cf1dd4da6fb0a2c4328a2e",
+      "text_tajik": "e1b1c45c9b69b37e1e0ed96bbdcfed1463f0180106b18975980ee8d8a8fa171c"
+    },
+    "checked_at": "2026-12-11T22:29:02+00:00"
+  }
+]

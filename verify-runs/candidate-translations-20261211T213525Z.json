@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "b24ba7cd-156c-43e4-911d-1232ef3c401e",
+    "ref": "bukhari #6416",
+    "text_arabic": "أخَذَ رَسولُ اللهِ صلَّى اللهُ عليه وسلَّم بمَنكِبي، فقال: كُنْ في الدُّنيا كَأنَّكَ غَريبٌ أو عابِرُ سَبيلٍ . وكان ابنُ عُمَرَ يقولُ: إذا أمسَيتَ فلا تَنتَظِرِ الصَّباحَ، وإذا أصبَحتَ فلا تَنتَظِرِ المَساءَ، وخُذ مِن صِحَّتِكَ لمَرَضِكَ، ومِن حَياتِكَ لمَوتِكَ.",
+    "proposed": {
+      "text_english": "The Messenger of Allah ﷺ took hold of my shoulders and said: \"Be in this world as if you were a stranger or a traveler passing through.\" And Ibn 'Umar, may Allah be pleased with them both, used to say: \"When you reach evening, do not wait for the morning, and when you reach morning, do not wait for the evening. Take from your health for your illness, and from your life for your death.\"",
+      "text_russian": "Взял меня Посланник Аллаха ﷺ за плечо и сказал: «Будь в этом мире так, будто ты чужестранец или путник». И говорил Ибн Умар, да будет доволен им Аллах: «Если застанет тебя вечер, не жди утра, а если застанет тебя утро, не жди вечера; и бери от своего здоровья для своей болезни, и от своей жизни для своей смерти».",
+      "text_uzbek_cyrillic": "Расулуллоҳ соллаллоҳу алайҳи ва саллам елкамдан тутиб: «Дунёда худди бир ғариб ёки йўловчидек бўл», дедилар. Ибн Умар эса (розияллоҳу анҳумо) шундай деяр эди: «Кечга кирсанг, тонгни кутма, тонгга чиқсанг, кечни кутма. Соғлигингдан касаллигинг учун, ҳаётингдан ўлимингинг учун олиб қол».",
+      "text_tajik": "Расули Аллоҳ ﷺ китфи маро гирифт ва фармуд: «Дар дунё чунон бош, ки гӯё ғарибе ё раҳгузаре ҳастӣ». Ва Ибни Умар розияллоҳу анҳумо мегуфт: «Чун шом кардӣ, мунтазири субҳ мабош, ва чун субҳ кардӣ, мунтазири шом мабош, ва аз саломатии худ барои бемориат ва аз зиндагиат барои маргат (чизе) бигир»."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-11T21:35:09+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-11T21:35:11+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-11T21:35:18+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-11T21:35:24+00:00"
+      }
+    }
+  }
+]
