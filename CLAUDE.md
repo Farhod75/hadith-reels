@@ -764,7 +764,9 @@ existed). The checks that exist: `audit-library.py` (per-language row integrity)
 and reading the four languages side by side against the Arabic (Workflow I, 3a).
 
 ### Workflow D — Pre-publish verification
-1. authenticity-gate must pass (Sahih/Hasan only)
+1. authenticity-gate must pass (Sahih/Hasan only). Operator rule 2026-12-11: NO hasan li-ghayrihi,
+   da'if or anything graded only by support from other chains - to avoid disputes and accusations.
+   A hadith graded "hasan li-ghayrihi" (e.g. #4250) is skipped, not argued for.
 2. TTS audio generated for all 4 languages
 3. Video file: 15-60s, <50MB
 4. Subtitles: stt-validate at the render gate (Workflow F) - there is no
