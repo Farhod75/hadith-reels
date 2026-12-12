@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6416-fog",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Thin morning fog lifting from a still lake framed by dark pine trees, the water like glass, soft pale light, quiet, the feeling of a new day that will also pass. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a267d5-c545-7940-bbce-e263ea3b0381",
+    "submitted_utc":  "2026-12-12T01:19:52.1911301Z",
+    "completed_utc":  "2026-12-12T01:20:04.6087168Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6416-fog-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61020/2UrY-UCWRbtpWsAmw5Ojh_fTxithlr.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6416-fog-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61020/QOHp6Cz4a4BwRVerdYX1Y_bIGSQy3h.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6416-fog-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61020/Q4BokR6FFAsiBmIckto9c_Bsv9Y4WP.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  823668049
+}

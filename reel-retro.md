@@ -2307,3 +2307,29 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - P481 in scripts/comments/collect.js.
 
 ---
+
+## R378-R381 - Sahih al-Bukhari #6416 - 2026-12-11
+
+**Shipped:** EN, RU, UZ, TJ - TG 476-483 (video + full-text reply) / IG+FB / YT Shorts / TikTok, 2026-12-11/12 (TikTok from the phone).
+
+**Library**
+
+- The library had no usable unused rows left: #99, Muslim #28 and #6938 turned out to be the same hadiths as published #6570, #3435 and #6423; #4250 hasan li-ghayrihi (new rule: sahih/hasan only); #2616 too long (new rule: long hadiths go to hadithreels.com in full). #6416 taken from the ZAD Semester 2 Hadith list.
+- Model translations added 'may Allah be pleased with them' in all four languages - removed (not in the matn); EN 'shoulders' -> 'shoulder'; UZ spelling fixes; TJ bracketed insertion removed.
+- New tags dunya/zuhd had no localized forms - the pre-push hook blocked the push until lib/tags.ts got them.
+
+**Caught before or during publish**
+
+- Arabic overlay unreadable on the light wall - moved up onto the sky.
+- Snow scene under 2 s in the moral - swapped with the suitcase.
+- PC went offline during the TJ YouTube upload; the draft sat private at the checks step and was finished to Public the next morning (checked: one video per language).
+
+**Books map**
+
+- Usvai Hasana v2 cites this hadith (Bukhari, Riqaq) in a shorter form; v1 has a related but different saying (the traveller resting in the shade of a tree). v3: none.
+
+**Prevention**
+
+- CLAUDE.md: sahih and hasan only; long hadiths to the site; Facebook AI label via the reel's Edit video as the Page.
+
+---

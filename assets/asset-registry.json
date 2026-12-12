@@ -5615,6 +5615,78 @@
       "verified": true,
       "notes": "Close view of a single brass ablution tap with water running into a marble basin - Guard your prayer (the moral opens; operator: the gold must not stand under these words). Musnad Ahmad #6576 (Abdullah ibn Amr: whoever guards the prayer, it is light, proof and rescue). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7563.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-10 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/ah6576-wudu-still.json"
+    },
+    "b6416-caravan.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty courtyard of an old stone caravanserai, worn arches and wooden doors - be in this world as if you were a stranger; Arabic overlay of the matn. Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-caravan-still.json"
+    },
+    "b6416-satchel.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Worn leather travel satchel and wooden walking staff against an old stone wall by a dirt road - or a traveler passing through. Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-satchel-still.json"
+    },
+    "b6416-autumn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "City park in late autumn, wind tearing leaves from the trees over an empty path and bench - when evening comes, do not wait for the morning. Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-autumn-still.json"
+    },
+    "b6416-fog.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Morning fog lifting over a still lake framed by pines - when morning comes, do not wait for the evening. Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-fog-still.json"
+    },
+    "b6416-hospital.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty modern hospital corridor at night with waiting chairs, a coat and a paper cup (still b1469-today-1, unused in #1469) - take from your health for your illness. Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b1469-today-still.json"
+    },
+    "b6416-leaf.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A single dry leaf on weathered stone steps - and from your life for your death. Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-leaf-still.json"
+    },
+    "b6416-snow.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty snowy road, one line of footprints leading away - do today’s good today, while you are alive (moral). Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-snow-still.json"
+    },
+    "b6416-suitcase.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Packed closed red suitcase by the open door of a modern apartment, coat hanging - the moral opens: a stranger does not settle, a traveler does not unpack (modern scene). Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b6416-suitcase-still.json"
     }
   }
 }

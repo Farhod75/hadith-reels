@@ -1,3 +1,17 @@
+## [2026-12-11c] - Sahih al-Bukhari #6416 published (R378-R381)
+
+### Added
+
+- **Library:** Sahih al-Bukhari #6416 (Ibn Umar) sourced from Dorar, translated, signed, approved, promoted.
+- **lib/tags.ts:** dunya and zuhd with localized forms.
+- **Bukhari #6416 assets:** scenes b6416-caravan, satchel, autumn, fog, hospital, leaf, suitcase, snow - FLUX stills with code motion (out/motion-6416.json); still prompts; registry entries.
+
+### Docs
+
+- reel-tracker (R378-R381), reel-retro, OPEN_ITEMS.
+
+---
+
 ## [2026-12-11] - Musnad Ahmad #6576 published (R374-R377)
 
 ### Fixed

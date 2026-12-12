@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6416-caravan",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The empty courtyard of an old stone caravanserai on the Silk Road, worn arches and wooden doors around it, soft early light, dust on the flagstones, a place where travellers stop only for a night, the feeling of being a stranger far from home. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a267d3-8d5d-72d1-8f0c-be15b48f8f73",
+    "submitted_utc":  "2026-12-12T01:17:26.6058251Z",
+    "completed_utc":  "2026-12-12T01:17:39.3172148Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6416-caravan-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61011/hZw2zOFZx_N6NkaNmMC5F_8Pdq4tgs.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6416-caravan-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61011/ZL6MSuDJLBtXS9JBy-agR_y97kHbbm.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6416-caravan-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61011/-0BwcDoltWDuK2Tt6bJA4_1UWHCYjT.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1005062745
+}

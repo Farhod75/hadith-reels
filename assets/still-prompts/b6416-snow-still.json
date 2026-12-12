@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6416-snow",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A long empty country road covered in fresh snow, a single line of footprints leading away into the distance toward bare trees, grey winter light, the feeling of a journey that keeps going. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a267d4-bcea-7f03-b060-b66759c2762a",
+    "submitted_utc":  "2026-12-12T01:18:44.4662675Z",
+    "completed_utc":  "2026-12-12T01:18:57.0517850Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6416-snow-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61019/hOYE08FHbWf-xWEPWQvAd_Au2mZp3x.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6416-snow-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61019/EW-yThmpyoj-n3nHYMvoF_iXV30AWj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6416-snow-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61019/2YAuNfUGSXhUGe654Ymf4_j58aRPdB.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1253879593
+}

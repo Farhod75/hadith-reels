@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6416-suitcase",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A packed travel suitcase standing by the open front door of a modern apartment, a coat hanging by it, light from the corridor outside, nothing unpacked, the feeling of someone ready to leave. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a267d6-b4ca-7e13-abf3-ecc0f918a0cd",
+    "submitted_utc":  "2026-12-12T01:20:53.4867356Z",
+    "completed_utc":  "2026-12-12T01:21:05.9893604Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6416-suitcase-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61026/kOVVVE307AW4L-KWV9BIv_xscsaTzg.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6416-suitcase-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61026/m-FqKbP1UliUkliTPP4t3_mmRB169N.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6416-suitcase-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61026/co4o_ftx1JN5udVLGm0Xd_lyn1X5wt.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  33698408
+}

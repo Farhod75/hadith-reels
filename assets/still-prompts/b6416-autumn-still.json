@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6416-autumn",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A city park in late autumn afternoon, wind tearing golden and red leaves from the trees, leaves falling through the air over an empty path and bench, the feeling of time slipping away. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a267d5-4d5d-7590-a88d-937ace45603d",
+    "submitted_utc":  "2026-12-12T01:19:21.4949207Z",
+    "completed_utc":  "2026-12-12T01:19:33.9615469Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6416-autumn-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6101d/AlyZdbJGjcCstVsyORlqb_ZdnpBzKR.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6416-autumn-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6101d/3dwxouxUPXm6W336ZBkeb_LSwA8FZ4.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6416-autumn-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6101d/3EZhS9BtI26uATMFvcu9i_akwKwqxt.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  739884412
+}

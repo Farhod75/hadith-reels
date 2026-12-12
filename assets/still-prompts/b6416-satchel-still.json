@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6416-satchel",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A worn leather travel satchel and a simple wooden walking staff leaning against an old stone wall by a dirt road, ready to be picked up again, quiet light, the feeling of a traveller only passing through. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a267d4-1c00-7752-8e76-51741eee3da7",
+    "submitted_utc":  "2026-12-12T01:18:03.3173593Z",
+    "completed_utc":  "2026-12-12T01:18:15.7837750Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6416-satchel-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61015/llYW7oloB09Ie36FtZrgt_Og7vN9BH.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6416-satchel-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61015/Aah-Zi9c1tBAyNp3OoLQp_5EvyPpNz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6416-satchel-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab61015/36TqdFcXZ5GeQW493-x4X_Ts2QUZtt.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  254833498
+}
