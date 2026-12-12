@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7512-parcelb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A brown paper parcel tied with string, ready to be sent, standing alone on a plain light wooden shelf by a bare white wall in a quiet hallway, soft clean daylight, nothing written on it, the feeling of something sent ahead. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no labels, no signs, no logos, no screens, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26a85-3adf-77f1-a2b2-c7394e4b8b40",
+    "submitted_utc":  "2026-12-12T13:50:45.3356281Z",
+    "completed_utc":  "2026-12-12T13:50:58.4561786Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7512-parcelb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab621b9/_BuLRhYqNLUaNr5229xEP_0lGBGD0M.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7512-parcelb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab621b9/jK5ReFHAQOcqEyTKOCB0j_hITqcA0y.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7512-parcelb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab621b9/fFpvNSNQSlDck1VNUtGmz_4A1CHI56.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  550379975
+}

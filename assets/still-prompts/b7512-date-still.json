@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7512-date",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A single ripe brown date cut in half lying on a simple handmade clay plate on a rough wooden table, warm side light, close-up, humble and small, the feeling of giving even a little. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26a6f-d27e-74b1-b507-15613ef48554",
+    "submitted_utc":  "2026-12-12T13:27:22.5431899Z",
+    "completed_utc":  "2026-12-12T13:27:35.4832520Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7512-date-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6212d/kD_yC6R-jts7HQBM38z_7_LtF1rOmo.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7512-date-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6212d/ngTFnPeSXv-J8uB9h6j2U_SRGK8Gij.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7512-date-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6212d/AndQHo4HZjH3WlSMe0Jc1_Y6HcnAC1.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2115868827
+}

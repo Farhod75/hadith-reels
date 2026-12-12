@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5687,6 +5687,69 @@
       "verified": true,
       "notes": "Packed closed red suitcase by the open door of a modern apartment, coat hanging - the moral opens: a stranger does not settle, a traveler does not unpack (modern scene). Sahih al-Bukhari #6416 (Ibn Umar: be in this world as a stranger or a traveler). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-6416.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-11 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b6416-suitcase-still.json"
+    },
+    "b7512-salt.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Endless white salt plain under an even pale sky - his Lord will speak to him with no interpreter between them; Arabic overlay of the matn. Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-salt-still.json"
+    },
+    "b7512-fork.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty gravel road splitting right and left on a wide plain - he looks right and left and sees only what he sent forth. Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-fork-still.json"
+    },
+    "b7512-embers.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Glowing embers and flames at night, sparks rising - he looks before him and sees only the Fire. Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-embers-still.json"
+    },
+    "b7512-date.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A ripe date split in half on a clay plate - guard yourselves against the Fire even with half a date. Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-date-still.json"
+    },
+    "b7512-parcel.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Brown paper parcel tied with string on a plain shelf by a white wall (post-office stills had pseudo-text on signs - regenerated) - only what you sent ahead (moral). Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-parcelb-still.json"
+    },
+    "b7512-tea.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Glass of steaming tea on a wooden table, an empty chair - and if you have nothing, a good word (moral). Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-tea-still.json"
+    },
+    "b7512-word.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Glass of steaming tea by a window, an empty chair (still b7512-tea-1) - al-Amash: another chain adds even with a good word. Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b7512-tea-still.json"
     }
   }
 }

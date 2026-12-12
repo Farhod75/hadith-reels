@@ -107,10 +107,13 @@ await p.screenshot({path:process.argv[3],omitBackground:true});await b.close();}
 
 
 def overlay_png(name, ov, tmp):
+    # P482: the subset amiri-arabic-400.ttf lost its mark positioning - harakat floated in a row
+    # above the words (#6576, #6416 overlays). Times New Roman (Windows) places them on their letters;
+    # Amiri stays only as a fallback.
     font = 'file:///' + os.path.join(REPO, 'out', 'fonts', 'amiri-arabic-400.ttf').replace('\\', '/')
     html = ("<!doctype html><html><head><meta charset=utf-8><style>@font-face{font-family:A;src:url('%s')}"
             "html,body{margin:0;background:transparent;width:1080px;height:420px}"
-            "div{font-family:A;font-size:%dpx;color:#fff;text-align:center;direction:rtl;line-height:420px;"
+            "div{font-family:'Times New Roman',A;font-size:%dpx;color:#fff;text-align:center;direction:rtl;line-height:420px;"
             "text-shadow:0 0 30px rgba(0,0,0,.65),0 4px 14px rgba(0,0,0,.6)}</style></head>"
             "<body><div>%s</div></body></html>" % (font, ov.get('px', 150), ov['text']))
     hp = os.path.join(tmp, name + '.html')

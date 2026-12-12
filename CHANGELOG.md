@@ -1,3 +1,20 @@
+## [2026-12-12] - Sahih al-Bukhari #7512 published (R382-R385)
+
+### Added
+
+- **Library:** Sahih al-Bukhari #7512 (Adiy ibn Hatim) sourced from Dorar, translated, signed, approved, promoted.
+- **Bukhari #7512 assets:** scenes b7512-salt, fork, embers, date, word, parcel, tea - FLUX stills with code motion (out/motion-7512.json); still prompts; registry entries.
+
+### Fixed
+
+- **scripts/motion-stills.py (P482):** Arabic overlays use Times New Roman; the Amiri subset lost mark positioning and harakat floated above the words.
+
+### Docs
+
+- reel-tracker (R382-R385), reel-retro, OPEN_ITEMS, fix_patterns P482, P483.
+
+---
+
 ## [2026-12-11c] - Sahih al-Bukhari #6416 published (R378-R381)
 
 ### Added

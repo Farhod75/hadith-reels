@@ -2333,3 +2333,28 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - CLAUDE.md: sahih and hasan only; long hadiths to the site; Facebook AI label via the reel's Edit video as the Page.
 
 ---
+
+## R382-R385 - Sahih al-Bukhari #7512 - 2026-12-12
+
+**Shipped:** EN, RU, UZ, TJ - TG 484-491 (video + full-text reply) / IG+FB / YT Shorts / TikTok, 2026-12-12 (TikTok from the phone).
+
+**Library**
+
+- Second hadith from the ZAD Semester 2 Hadith list (no. 13). promote-candidates skipped it because the narrator was in Arabic - patched to 'Adiy ibn Hatim' on hadith_candidates (column candidate_id).
+- Translations: added honorifics removed, wording fixes; approved by the operator.
+
+**Caught before or during publish**
+
+- make-drafts put al-A'mash's note inside the Prophet's quote in all four drafts - moved outside by hand (P483).
+- Arabic overlay harakat floated in a row above the words: the Amiri subset font lost its mark positioning (P482). Fixed in scripts/motion-stills.py; the #6576 and #6416 overlays stay as published (operator's choice).
+- Parcel still had pseudo-text post-office signs - regenerated in a plain hallway.
+
+**Books map**
+
+- Usvai Hasana v1 has the 'even half a date' words twice, in other contexts (a sermon calling for sadaqah, and the call to help the Bedouin delegation) - not this hadith's speech without an interpreter. v2, v3: none.
+
+**Prevention**
+
+- P482 (overlay font) fixed in code; P483 recorded with a tripwire for drafts with a narrator's added chain.
+
+---

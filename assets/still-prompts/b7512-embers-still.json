@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7512-embers",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Close-up of glowing red embers and low flames spreading across dark ground at night, sparks rising, intense orange light against black, frightening and vast, the feeling of fire straight ahead. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26a6f-5bc5-7d43-ac3e-5ea668d40206",
+    "submitted_utc":  "2026-12-12T13:26:52.2066667Z",
+    "completed_utc":  "2026-12-12T13:27:09.2138184Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7512-embers-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6212a/Xd5EgyqgPcKbZzoQzsgyT_Rk1IYI1B.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7512-embers-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6212a/AaTxDLBCSabc6ZuQDRtEz_reLKQnDw.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7512-embers-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6212a/41ZomQ1noInvyaozR3cFx_FEowE0Xc.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  186218596
+}

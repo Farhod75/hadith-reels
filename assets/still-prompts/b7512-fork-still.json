@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7512-fork",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "An empty gravel road on a wide flat plain splitting into two roads, one going right and one going left, seen from above and behind at the fork, overcast soft light, the feeling of looking to the right and to the left. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26a6e-efc9-77d2-8b01-4054643d6234",
+    "submitted_utc":  "2026-12-12T13:26:24.5823571Z",
+    "completed_utc":  "2026-12-12T13:26:37.4461897Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7512-fork-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62127/XIjQhGPYo1GqpNbi2DPaq_ecTcLsYh.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7512-fork-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62127/JpiJxdJ1Ry2Z8gklGNBj6_2q8nIjiv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7512-fork-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62127/V78e8lXg_kA9PlV_l9bxO_cXHVy1Id.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  16001239
+}

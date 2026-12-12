@@ -17721,3 +17721,39 @@ Re-run: 10 creator items on Instagram; dilarom102, kadirovmi, ummmmmuaz, e797kx7
 **Tripwire:** before posting a reply, open the thread and check that no sahihhadithreels reply to @author is there.
 
 **Status:** FIXED
+
+## PATTERN 482: Arabic overlay harakat floated in a row above the words
+
+**Date:** 2026-12-12  **Repo:** hadith-reels  **Severity:** minor (visual, readable but wrong)
+
+**What happened.** On the #7512 salt-plain overlay the harakat sat in a line above the text instead of on their
+letters. Looking back, the published #6576 and #6416 overlays have the same defect.
+
+**Why.** scripts/motion-stills.py overlay_png() renders with out/fonts/amiri-arabic-400.ttf, a subset of Amiri.
+The subset kept the glyphs but lost the GPOS mark positioning, so every mark was drawn at its default offset.
+
+**Fix.** overlay_png() now uses font-family 'Times New Roman' (Windows ships it with full Arabic mark positioning);
+Amiri stays only as a fallback. Test renders out/t-amiri.png vs out/t-times.png confirmed. The #6576 and #6416
+overlays are left as published (operator's decision).
+
+**Tripwire:** zoom into the overlay frame of every new set before render (P454 zoom-check).
+
+**Status:** FIXED
+
+## PATTERN 483: make-drafts put a narrator's added chain inside the Prophet's quote
+
+**Date:** 2026-12-12  **Repo:** hadith-reels  **Severity:** major (misattribution risk)
+
+**What happened.** Bukhari #7512 ends with al-A'mash's note ('Amr ibn Murrah narrated to me ... adding: even with a
+good word'). make-drafts wrapped the whole library text in one quote, so al-A'mash's words read as the Prophet's
+in all four drafts.
+
+**Why.** make-drafts quotes the library matn as one block; it has no notion of a narrator's addition at the end.
+
+**Fix.** Hand-edited all four drafts: the Prophet's quote closes after 'half a date', al-A'mash's note follows outside
+it with its own inner quote. Not yet in code.
+
+**Tripwire:** when a matn contains قال الأعمش / a later narrator's 'said' or 'added', check that the drafts close
+the Prophet's quote before it.
+
+**Status:** OPEN (manual check)

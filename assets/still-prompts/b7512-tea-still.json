@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b7512-tea",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A glass of hot tea with steam rising on a wooden table by a window seat, an empty chair across the table, warm afternoon light, welcoming and kind, the feeling of a good word. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26a70-978a-7d13-8f1d-03cab668585a",
+    "submitted_utc":  "2026-12-12T13:28:13.0534987Z",
+    "completed_utc":  "2026-12-12T13:28:26.0251665Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b7512-tea-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62132/1NT_3CEAE5ybvN2wGtY-B_hZeKVlDm.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b7512-tea-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62132/Jt6So9YCFTVBa5_tq__cF_3LZtO6W8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b7512-tea-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62132/f8si7o2qCPS_8wTZofM9j_XDJhzofa.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  825917974
+}
