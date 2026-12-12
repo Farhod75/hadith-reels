@@ -2358,3 +2358,28 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - P482 (overlay font) fixed in code; P483 recorded with a tripwire for drafts with a narrator's added chain.
 
 ---
+
+## R386-R389 - Sahih Muslim #2822 - 2026-12-12
+
+**Shipped:** EN, RU, UZ, TJ - TG 492-495 (one video message each) / IG+FB / YT Shorts / TikTok, 2026-12-12 (TikTok from the phone).
+
+**Library**
+
+- Third hadith from the ZAD Semester 2 Hadith list (no. 10). One-sentence matn - the whole hadith fits a short reel.
+- Translations: UZ taken from the ZAD Uzbek wording (машаққатлар), RU 'неприятным' -> 'трудностями', EN 'Hellfire' -> 'the Fire'; A/B pass 4/4.
+
+**Caught before or during publish**
+
+- Operator heard a wrong 'Ж' in the UZ moral: sentence-initial 'Жаннат' read wrong in 4 plain takes while 'жаннат' mid-sentence and after « were right. First UZ pronunciation-dictionary rule (P484) - 3/3 takes right.
+- Alarm stills showed pseudo-digits on the phone screen - regenerated face down.
+- First overlay after P482: harakat sit on their letters.
+
+**Books map**
+
+- Usvai Hasana v1-v3: not cited.
+
+**Prevention**
+
+- tts/pronunciation-uz.json with the dictionary locator; the rule covers capital and lower case.
+
+---

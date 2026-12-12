@@ -1,3 +1,17 @@
+## [2026-12-12b] - Sahih Muslim #2822 published (R386-R389)
+
+### Added
+
+- **Library:** Sahih Muslim #2822 (Anas ibn Malik) sourced from Dorar, translated, signed, approved, promoted.
+- **Muslim #2822 assets:** scenes m2822-hedge, path, sweets, alarm, valley - FLUX stills with code motion (out/motion-2822.json); still prompts; registry entries.
+- **tts/pronunciation-uz.json (P484):** first Uzbek pronunciation-dictionary rule - жаннат /ʒanˈnat/; locator in tts/pronunciation-dictionaries.json.
+
+### Docs
+
+- reel-tracker (R386-R389), reel-retro, OPEN_ITEMS, fix_patterns P484.
+
+---
+
 ## [2026-12-12] - Sahih al-Bukhari #7512 published (R382-R385)
 
 ### Added

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2822-alarm",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A smartphone lying on a bedside table glowing with an alarm screen without readable text, in a dark bedroom before dawn, a folded prayer rug resting beside it, deep blue shadows, quiet and still, the feeling of getting up when it is hard. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26bb4-4ff4-7943-9bff-594fd59f871e",
+    "submitted_utc":  "2026-12-12T19:21:48.1194723Z",
+    "completed_utc":  "2026-12-12T19:22:00.9930555Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2822-alarm-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6297c/Y66dNGxQCVo-0ht1pMbIa_Nj122fz3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2822-alarm-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6297c/gkOOKAJnj9ntZsnTH-GrI_cIU95s9d.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2822-alarm-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6297c/1PRgL8cChPP0GKhrGCddi_TlWIRanr.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1820737164
+}

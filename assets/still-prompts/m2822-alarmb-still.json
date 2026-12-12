@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2822-alarmb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A smartphone lying face down on a wooden bedside table in a dark bedroom before dawn, a soft glow of light spilling from under its edges as if an alarm is ringing, a folded prayer rug with a plain geometric pattern resting beside it, deep blue shadows, quiet and still, the feeling of getting up when it is hard. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26bb5-ddd2-7560-8442-bca19d0fb406",
+    "submitted_utc":  "2026-12-12T19:23:30.0111816Z",
+    "completed_utc":  "2026-12-12T19:23:42.8316146Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2822-alarmb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62986/iJVXn4ElWCmlzrfxbsZ7f_cAp4Jtz9.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2822-alarmb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62986/Z4KnE-BRVyYwp0QYgFiAm_JJjOcp0C.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2822-alarmb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62986/L4nSJnf5dmFegGS1JWWdP_gwrwNIia.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1497628502
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2822-hedge",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A tall dense hedge of thorny bramble and wild thorn bushes forming a closed wall around a hidden enclosure, no gate and no opening, soft golden light glowing from behind and above the hedge, the feeling that something beautiful lies beyond the thorns. Upper third open bright sky, calm and plain for an overlay. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26bb3-0312-76c1-96ab-eb33806341a5",
+    "submitted_utc":  "2026-12-12T19:20:22.8372445Z",
+    "completed_utc":  "2026-12-12T19:20:39.9062806Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2822-hedge-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62973/HmOoJ-ABWbqkhcjokarql_K3GeBqsM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2822-hedge-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62973/hIsk_KHOFJpZRWYlWTKz4_gBNoECVz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2822-hedge-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab62973/kdberoQ9eSlNugAy8s2b1_kGwUZYNz.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  80764452
+}

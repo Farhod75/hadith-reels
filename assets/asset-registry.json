@@ -5750,6 +5750,51 @@
       "verified": true,
       "notes": "Glass of steaming tea by a window, an empty chair (still b7512-tea-1) - al-Amash: another chain adds even with a good word. Sahih al-Bukhari #7512 (Adiy ibn Hatim: Allah will speak to each without an interpreter; guard against the Fire even with half a date). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-7512.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b7512-tea-still.json"
+    },
+    "m2822-hedge.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Closed wall of thorny hedge with golden light behind it, open sky above - Paradise is surrounded; Arabic overlay of the matn. Sahih Muslim #2822 (Anas: Paradise is surrounded by hardships and the Fire by desires). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2822.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2822-hedge-still.json"
+    },
+    "m2822-path.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Steep rocky mountain path, wind in dry grass, heavy sky - surrounded by hardships. Sahih Muslim #2822 (Anas: Paradise is surrounded by hardships and the Fire by desires). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2822.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2822-path-still.json"
+    },
+    "m2822-sweets.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Glowing shop window of sweets seen from a dark wet street - the Fire is surrounded by desires. Sahih Muslim #2822 (Anas: Paradise is surrounded by hardships and the Fire by desires). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2822.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2822-sweets-still.json"
+    },
+    "m2822-alarm.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Phone face down glowing at its edges on a bedside table before dawn, folded prayer rug (still m2822-alarmb-3; screen-up stills had pseudo-digits) - a good deed that is hard today (moral). Sahih Muslim #2822 (Anas: Paradise is surrounded by hardships and the Fire by desires). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2822.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2822-alarmb-still.json"
+    },
+    "m2822-valley.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Narrow rocky pass opening onto a green sunlit valley with a river - push through it (moral). Sahih Muslim #2822 (Anas: Paradise is surrounded by hardships and the Fire by desires). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2822.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m2822-valley-still.json"
     }
   }
 }

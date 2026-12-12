@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2822-valley",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A narrow rocky mountain pass opening out onto a wide green sunlit valley with a river and meadows below, morning light pouring through the gap, the feeling of reaching the reward after the climb. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no animals, no text, no letters, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a26bb4-a93f-73a0-b9d2-61c256763f56",
+    "submitted_utc":  "2026-12-12T19:22:10.9680043Z",
+    "completed_utc":  "2026-12-12T19:22:23.8230658Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2822-valley-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6297e/H4ImDQA-g5DbLRcpCFFAQ_9axL7iuH.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2822-valley-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6297e/5m2Xhq5bkymWBjxunVRKt_qXojvX9y.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2822-valley-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6297e/mxFINFA9l_u5OAXKMyH2T_bqCmjpfC.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1523605165
+}

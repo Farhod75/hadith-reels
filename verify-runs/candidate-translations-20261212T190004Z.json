@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "8d590bcc-5b97-4f49-bd02-6e1c624edd0a",
+    "ref": "muslim #2822",
+    "text_arabic": "حُفَّتِ الجَنَّةُ بالمَكارِه ، وحُفَّتِ النَّارُ بالشَّهَواتِ.",
+    "proposed": {
+      "text_english": "Paradise has been surrounded by hardships, and Hellfire has been surrounded by desires.",
+      "text_russian": "Рай окружён неприятным, а Огонь окружён страстями.",
+      "text_uzbek_cyrillic": "Жаннат кароҳатлар билан ўралган, дўзах эса шаҳватлар билан ўралган.",
+      "text_tajik": "Биҳишт бо сахтиҳо печонида шудааст, ва дӯзах бо шаҳватҳо печонида шудааст."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-12T18:59:57+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-12T18:59:58+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-12T19:00:00+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-12T19:00:03+00:00"
+      }
+    }
+  }
+]

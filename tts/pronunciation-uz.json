@@ -1,0 +1,6 @@
+{
+  "_doc": "P441: words the TTS engine mispronounces, fixed by an ElevenLabs pronunciation dictionary (the text is not changed). Add a word only after an A/B the operator has listened to. Then run: python scripts/tts-dictionary.py --lang uz --apply",
+  "rules": [
+    {"word": "жаннат", "ipa": "ʒanˈnat", "note": "paradise; sentence-initial 'Жаннат' read with a dj/dzh onset (Muslim #2822 UZ moral, 2026-12-12: 0/4 plain takes correct at sentence start; mid-sentence and after « correct)"}
+  ]
+}

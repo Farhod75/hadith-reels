@@ -17757,3 +17757,22 @@ it with its own inner quote. Not yet in code.
 the Prophet's quote before it.
 
 **Status:** OPEN (manual check)
+
+## PATTERN 484: Uzbek TTS read sentence-initial 'Жаннат' with the wrong onset
+
+**Date:** 2026-12-12  **Repo:** hadith-reels  **Severity:** minor (audible mispronunciation)
+
+**What happened.** Operator heard a wrong 'Ж' at the start of the UZ moral of Muslim #2822 ('Жаннат йўли оғир').
+In the same takes 'жаннат' mid-sentence and '«Жаннат' at the start of the quote were right.
+
+**Why.** eleven_v3 (Opa Johann) is unstable on ж at the very start of a sentence. P102's Aug 2026 re-test
+covered ж words mid-sentence only.
+
+**Fix.** Order from P441: re-take first - 4 plain takes, all wrong at the start. Then the first UZ
+pronunciation-dictionary rule: tts/pronunciation-uz.json 'жаннат' /ʒanˈnat/, applied with
+scripts/tts-dictionary.py --lang uz --apply (lower- and capital-initial rules). 3/3 takes right by ear (operator).
+The approved story take was kept; only the moral was replaced, then the UZ reel re-rendered.
+
+**Tripwire:** an Uzbek block that opens with a ж word - listen to the first word before render.
+
+**Status:** FIXED
