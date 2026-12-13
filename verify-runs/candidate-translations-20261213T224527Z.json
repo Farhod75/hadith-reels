@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "2c776e85-cdd0-4bad-9429-411fc39b9ef9",
+    "ref": "muslim #233",
+    "text_arabic": "الصَّلَواتُ الخَمسُ، والجُمعةُ إلى الجُمعةِ، ورَمَضانُ إلى رَمَضانَ : مُكَفِّراتٌ ما بينَهنَّ إذا اجتَنَبَ الكَبائِرَ.",
+    "proposed": {
+      "text_english": "The five prayers, and Friday to Friday, and Ramadan to Ramadan, are expiations for what is between them, so long as the major sins are avoided.",
+      "text_russian": "Пять молитв, пятница до пятницы и Рамадан до Рамадана являются искуплением того, что между ними, если избегать больших грехов.",
+      "text_uzbek_cyrillic": "Беш вақт намоз, жума намозидан жума намозигача ва рамазондан рамазонгача — катта гуноҳлардан четланилса, улар орасида содир бўлган гуноҳларга каффоратдир.",
+      "text_tajik": "Намозҳои панҷгона ва ҷумъа то ҷумъа ва Рамазон то Рамазон, агар аз гуноҳони калон дурӣ ҷӯянд, кафоратдиҳандаи он чизе ҳастанд, ки дар байни онҳост."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-13T22:45:17+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-13T22:45:19+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-13T22:45:23+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-13T22:45:27+00:00"
+      }
+    }
+  }
+]
