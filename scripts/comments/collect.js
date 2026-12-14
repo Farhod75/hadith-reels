@@ -78,5 +78,8 @@ async (page) => {
   // v2: answered = a creator comment on the same platform mentions @author (IG/TikTok) or follows in the YT thread
   const mine = out.filter(o => o.creator || /^@?SahihHadithReels$/i.test(o.author || ''));
   for (const o of out) o.answered = !o.creator && mine.some(m => m.platform === o.platform && (m.text || '').includes('@' + (o.author || '').replace(/^@/, '')));
-  return {collected_at: new Date().toISOString(), errors, items: out};
+  const result = {collected_at: new Date().toISOString(), errors, items: out};
+  // v4: also save to the PC via scripts/comments/receive.py (silently skipped if it is not running)
+  try { await page.request.post('http://127.0.0.1:8765/', {data: result, timeout: 5000}); result.saved = true; } catch (e) { result.saved = false; }
+  return result;
 }

@@ -73,6 +73,10 @@ def collect(key, days=3, max_pages=5, opener=urllib.request.urlopen, now=None):
 
 
 def main(argv=None):
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')  # Windows cp1252 console/redirect
+    except Exception:
+        pass
     ap = argparse.ArgumentParser()
     ap.add_argument('--days', type=int, default=3)
     ap.add_argument('--out', default='')
