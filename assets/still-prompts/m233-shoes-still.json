@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m233-shoes",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Inside the entrance hall of a modern mosque at noon on Friday: long wooden shoe racks completely full of many pairs of everyday shoes and leather sandals, every pair a true left and right shoe placed side by side, more pairs lined neatly on the tiled floor, warm sunlight falling across them in soft stripes, empty shoes only. The feeling of a full weekly gathering. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a271ba-7fff-7202-9697-69d36f5e5876",
+    "submitted_utc":  "2026-12-13T23:26:17.4813071Z",
+    "completed_utc":  "2026-12-13T23:26:30.1218057Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m233-shoes-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f6/8bELaNiqC1Et9DfkaZ_gT_l1iUuyKb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m233-shoes-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f6/43dFCGCapFGqVJ3EsUeiK_Xk1vsSHx.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m233-shoes-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f6/Kbig1qs_x_Sf0uVB8Bimr_RkNrlw4G.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  609331140
+}

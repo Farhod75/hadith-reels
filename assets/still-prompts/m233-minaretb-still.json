@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m233-minaretb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The Kalyan Minaret in Bukhara, Uzbekistan, in warm late-afternoon light, seen from the far end of the paved Poi-Kalyan square so the WHOLE tower fits in frame: a very tall slender round tower of honey-colored baked brick, its height about five times its base width, towering high above the low arcaded courtyard buildings and a turquoise mosque dome at its foot, the shaft tapering gently as it rises and wrapped in many narrow horizontal bands of different geometric brick patterns, a narrow blue-glazed band just below the top, crowned by a cylindrical lantern rotunda with sixteen open arches and a stalactite muqarnas cornice above them, clear blue sky. The feeling of being called to the next prayer, resolve. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a271bd-444c-7283-8bd2-909d102a3e84",
+    "submitted_utc":  "2026-12-13T23:29:18.7599610Z",
+    "completed_utc":  "2026-12-13T23:29:51.9306644Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m233-minaretb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6510a/VNyOeW9MZ74kzvQD6iS99_RjE5WLWe.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m233-minaretb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6510a/uN9ZfrXgHhA22amcqD2p8_QhEhp1tG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m233-minaretb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6510a/Lkne_vDib6W-Nf239cozF_pRt3PfL0.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  482919608
+}

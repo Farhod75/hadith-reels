@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m233-iftar",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A low wooden table set for the Ramadan fast-breaking meal in a tiled open courtyard at sunset: ceramic bowls of thick tomato and lentil harira soup, round flatbreads, clear glasses of water and a plain clay water jug, a small bowl of olives, nothing else on the table, warm orange sunset light on the tiles, no dates, no lanterns, no candles. The feeling of mercy and quiet anticipation. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a271ba-f4f3-7741-ac24-11df48665581",
+    "submitted_utc":  "2026-12-13T23:26:47.4281709Z",
+    "completed_utc":  "2026-12-13T23:27:00.0640084Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m233-iftar-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f9/hi4ACfHZmJLcum-NCBe0o_XlhtMsxL.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m233-iftar-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f9/q_yJraCde9kX8-pth7Bdx_4TIOYFaO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m233-iftar-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f9/JjrxGuRjzuQpEY9OQ67gg_8s5JIoOz.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1630384426
+}

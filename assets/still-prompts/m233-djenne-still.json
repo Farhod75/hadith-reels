@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m233-djenne",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The Great Mosque of Djenne in Mali at clear midday: the east qibla wall of smooth sand-brown mud plaster with three large box-like towers jutting out from the wall, each tower crowned by a cone-shaped pinnacle with a single white ostrich egg on its tip, rows of engaged buttress columns with smaller cone pinnacles between them, bundles of pale palm sticks (toron) projecting about 60 cm from the walls in even rows, the empty sandy market square in front with no stalls. Seen from a low angle at a slight diagonal. Upper third deep plain blue sky, calm and empty for an overlay. The feeling of steady daily worship returning again and again. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a271b9-f941-7d51-94d8-884fc8d86d78",
+    "submitted_utc":  "2026-12-13T23:25:42.8737744Z",
+    "completed_utc":  "2026-12-13T23:25:55.9455417Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m233-djenne-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f3/kVFa3q5zXrXne8FAF8W35_Z2tVWWxJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m233-djenne-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f3/Af8_yKi_AL4wXTeC0-dCS_GlBvkfTH.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m233-djenne-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650f3/SLiGJEgD9nxjMdbs6ITJ0_F7rDcLqo.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1132761683
+}

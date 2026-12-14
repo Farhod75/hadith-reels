@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5795,6 +5795,51 @@
       "verified": true,
       "notes": "Narrow rocky pass opening onto a green sunlit valley with a river - push through it (moral). Sahih Muslim #2822 (Anas: Paradise is surrounded by hardships and the Fire by desires). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2822.json), no Kling. Places checked with scripts/used-scenes.py. Picked 2026-12-12 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/m2822-valley-still.json"
+    },
+    "m233-djenne.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Great Mosque of Djenne, Mali - east qibla wall, three box towers with cone pinnacles and ostrich eggs, toron palm sticks in even rows, plain blue sky - the five prayers and Friday to Friday; Arabic overlay of the matn. Sahih Muslim #233 (Abu Hurairah: the five prayers, Friday to Friday and Ramadan to Ramadan expiate what is between them if the major sins are avoided). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-233.json), no Kling. Places checked with scripts/used-scenes.py; Djenne and Kalyan checked against real references (P454). Picked 2026-12-13 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m233-djenne-still.json"
+    },
+    "m233-shoes.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Full wooden shoe racks and paired shoes on the tiled floor of a mosque entrance at Friday noon - the coming Friday (moral). Sahih Muslim #233 (Abu Hurairah: the five prayers, Friday to Friday and Ramadan to Ramadan expiate what is between them if the major sins are avoided). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-233.json), no Kling. Places checked with scripts/used-scenes.py; Djenne and Kalyan checked against real references (P454). Picked 2026-12-13 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m233-shoes-still.json"
+    },
+    "m233-iftar.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Low table in a tiled courtyard at sunset: harira, flatbreads, water, clay jug, olives; no dates, no lanterns - Ramadan to Ramadan. Sahih Muslim #233 (Abu Hurairah: the five prayers, Friday to Friday and Ramadan to Ramadan expiate what is between them if the major sins are avoided). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-233.json), no Kling. Places checked with scripts/used-scenes.py; Djenne and Kalyan checked against real references (P454). Picked 2026-12-13 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m233-iftar-still.json"
+    },
+    "m233-minaret.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Kalyan Minaret, Bukhara, whole tower in late-afternoon light over the Poi-Kalyan square (still m233-minaretb-2; the first three were too squat) - pray the next prayer (moral). Sahih Muslim #233 (Abu Hurairah: the five prayers, Friday to Friday and Ramadan to Ramadan expiate what is between them if the major sins are avoided). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-233.json), no Kling. Places checked with scripts/used-scenes.py; Djenne and Kalyan checked against real references (P454). Picked 2026-12-13 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m233-minaretb-still.json"
+    },
+    "m233-sea.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Calm turquoise sea over untouched pale sand at midday - keep the condition, what lies between is expiated (moral). Sahih Muslim #233 (Abu Hurairah: the five prayers, Friday to Friday and Ramadan to Ramadan expiate what is between them if the major sins are avoided). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-233.json), no Kling. Places checked with scripts/used-scenes.py; Djenne and Kalyan checked against real references (P454). Picked 2026-12-13 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/m233-sea-still.json"
     }
   }
 }

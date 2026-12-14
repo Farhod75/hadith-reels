@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m233-minaret",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The Kalyan Minaret in Bukhara, Uzbekistan, seen from the paved courtyard below in warm late-afternoon light: a thick round tower of honey-colored baked brick tapering as it rises, its shaft wrapped in horizontal bands of different geometric brick patterns, a narrow blue-glazed band near the top, crowned by a cylindrical lantern rotunda with sixteen open arches and a stalactite muqarnas cornice above them, clear sky. Low angle looking up. The feeling of being called to the next prayer, resolve. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a271bb-60c3-7a71-b628-a94050308a65",
+    "submitted_utc":  "2026-12-13T23:27:14.9694806Z",
+    "completed_utc":  "2026-12-13T23:27:27.6791727Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m233-minaret-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650fc/VJ2tIoUVIa8qZGourDxmX_49rdStI4.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m233-minaret-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650fc/DwPNEVMwzXNNri_2qNJ_r_32Vl9Yad.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m233-minaret-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650fc/U_o9ZBiKU3ukcQJgd6Gc__XXTQBo1u.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1345629149
+}

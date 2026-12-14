@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m233-sea",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A calm sea shore at bright midday: gentle clear turquoise waves sliding over smooth pale untouched sand with no footprints, wide open bright sky with a few soft white clouds, sparkles of light on the water, nothing else in frame. The feeling of relief, lightness and a clean new start. Vertical 9:16 photorealistic cinematic still, no people, no human figures, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a271bb-cc24-7901-95f1-547c26d650a0",
+    "submitted_utc":  "2026-12-13T23:27:42.4848394Z",
+    "completed_utc":  "2026-12-13T23:27:55.1743859Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m233-sea-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650ff/8N2TUhdLGvvicDKMpkm4D_HnZdNAsK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m233-sea-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650ff/wL4Yp02O69mjtWBR8rEjc_13cYDZPD.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m233-sea-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab650ff/jRNpoED8wNmAfRChuR-SY_i41ngSeZ.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1265689185
+}
