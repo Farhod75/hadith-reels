@@ -1,0 +1,41 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node 'C:\\QA\\Hadith verification AI app\\hadith-reels\\.codex\\hooks\\tripwire.js'"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node 'C:\\QA\\Hadith verification AI app\\hadith-reels\\.codex\\hooks\\session-start.js' 1"
+          },
+          {
+            "type": "command",
+            "command": "node 'C:\\QA\\Hadith verification AI app\\hadith-reels\\.codex\\hooks\\session-start.js' 2"
+          },
+          {
+            "type": "command",
+            "command": "node 'C:\\QA\\Hadith verification AI app\\hadith-reels\\.codex\\hooks\\session-start.js' 3"
+          },
+          {
+            "type": "command",
+            "command": "node 'C:\\QA\\Hadith verification AI app\\hadith-reels\\.codex\\hooks\\session-start.js' 4"
+          },
+          {
+            "type": "command",
+            "command": "node 'C:\\QA\\Hadith verification AI app\\hadith-reels\\.codex\\hooks\\session-start.js' 5"
+          }
+        ]
+      }
+    ]
+  }
+}
