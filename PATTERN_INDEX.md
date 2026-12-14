@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-399 patterns in 412 entries, frontier **P484**. The P-sequence is shared with
+400 patterns in 413 entries, frontier **P485**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -460,5 +460,6 @@ BEFORE changing it.
 - **P482** - Arabic overlay harakat floated in a row above the words
 - **P483** - make-drafts put a narrator's added chain inside the Prophet's quote
 - **P484** - Uzbek TTS read sentence-initial 'Жаннат' with the wrong onset
+- **P485** - yt<N>-<lang>.js published the video without the operator's word
 
-<!-- pattern-index-stamp entries=412 patterns=399 frontier=484 sha1=45b007a89bf8b49da3749842533928c7d226611f -->
+<!-- pattern-index-stamp entries=413 patterns=400 frontier=485 sha1=93f9c5c5e25786e9e7f829c007462193b47a0f17 -->

@@ -10,7 +10,8 @@ Reads out/set-<N>.json (slug) and out/texts-<N>.json (meta, tt, yt_title, yt_des
 language). Writes <platform><N>-<lang>.js into the Playwright MCP folder of the newest
 AnthropicClaude app-* (the folder moves on every desktop update - P-note 2026-11-17), or --dir.
 Run each file with browser_run_code_unsafe (filename). Nothing is clicked here; publishing still
-waits for the operator's "да".
+waits for the operator's "да". P485: the yt<N>-<lang>.js file stops BEFORE Done; yt-finish.js presses
+Done (publishes) and is run only after the operator's word.
 
 P445 - Meta in four files per language, run in this order (clear the file chooser with
 browser_file_upload and no paths after metaup and metacover):
@@ -161,6 +162,14 @@ YT = '''async (page) => {
   for (let i=0;i<3;i++){ await page.locator('#next-button').click(); await page.waitForTimeout(1500); }
   await page.locator('[name=PUBLIC]').click();
   await page.getByText(/Checks complete/i).first().waitFor({timeout:%d}).catch(()=>{});
+  return {ready: 'filled, PUBLIC set, NOT published - run yt-finish.js only on the operator word (P485)',
+          checks: await page.getByText(/Checks complete/i).count()};
+}'''
+
+# P485: the press of Done (= publish) is its own file, run only after the operator's word.
+YT_FINISH = '''async (page) => {
+  await page.getByText(/Checks complete/i).first().waitFor({timeout:95000}).catch(()=>{});
+  if (!(await page.getByText(/Checks complete/i).count())) return {wait: 'checks not complete - run this file again'};
   const link = await page.locator('ytcp-video-info a').first().innerText().catch(()=>null);
   await page.locator('#done-button').click();
   await page.waitForTimeout(4000);
@@ -212,8 +221,13 @@ def yt_js(texts, lang, number, slug, repo=REPO):
 
 
 def playwright_dir(base=None):
+    default = base is None
     base = base or os.path.join(os.environ.get('LOCALAPPDATA', ''), 'AnthropicClaude')
     dirs = [d for d in glob.glob(os.path.join(base, 'app-*', '.playwright-mcp')) if os.path.isdir(d)]
+    if not dirs and default:   # 2026-12-13: the desktop app now keeps it in %LOCALAPPDATA%\\Temp\\.playwright-mcp
+        t = os.path.join(os.environ.get('LOCALAPPDATA', ''), 'Temp', '.playwright-mcp')
+        if os.path.isdir(t):
+            return t
     if not dirs:
         raise SystemExit('no AnthropicClaude app-*\\.playwright-mcp folder - pass --dir')
     return max(dirs, key=os.path.getmtime)
@@ -256,6 +270,10 @@ def main(argv=None):
             out = os.path.join(d, '%s%s-%s.js' % (p, a.number, l))
             io.open(out, 'w', encoding='utf-8', newline='\n').write(js)
             print(out)
+            if p == 'yt':
+                o = os.path.join(d, 'yt-finish.js')
+                io.open(o, 'w', encoding='utf-8', newline='\n').write(YT_FINISH)
+                print(o)
     if 'meta' in a.platform:
         o = os.path.join(d, 'metashare.js')
         io.open(o, 'w', encoding='utf-8', newline='\n').write(meta_share_js())

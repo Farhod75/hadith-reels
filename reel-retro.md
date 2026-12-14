@@ -2383,3 +2383,30 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - tts/pronunciation-uz.json with the dictionary locator; the rule covers capital and lower case.
 
 ---
+
+## R390-R393 - Sahih Muslim #233 - 2026-12-13
+
+**Shipped:** EN, RU, UZ, TJ - TG 496-499 (one video message each) / IG+FB / YT Shorts / TikTok, 2026-12-13 (TikTok from the phone, FB AI label from the FB app).
+
+**Library**
+
+- Fourth hadith from the ZAD Semester 2 Hadith list (no. 6). Sourced from Dorar with one query; 14 other Dorar candidates dropped. Tag `jumuah` is not canonical in lib/tags.ts - removed from the row before the push.
+- TJ translation lacked 'аз' before ҷумъа/Рамазон (operator caught it) - fixed, re-signed, Stage 3 re-run.
+
+**Caught before or during publish**
+
+- Stills were motion-rendered before the operator saw the stills sheet - he corrected it; the order is stills sheet -> his pick -> motion -> render -> a small phone preview.
+- Kalyan minaret: first three stills too squat; regenerated from real specs (45.6 m tall, 9 m base).
+- Djenne variants 1 and 3 had broom-like toron; variant 2 matched the reference.
+- P386: slots under 1.5 s on align - matn marker moved, shoes scene reordered.
+- P485: the yt<N>-<lang>.js file pressed Done itself, so EN went public on YouTube without the operator's word. Fixed in publish-js.py: the file stops before Done, yt-finish.js publishes.
+
+**Books map**
+
+- Usvai Hasana v1 (~p.185, steps to the mosque expiate sins), Ibn Hisham (first Friday prayer in Medina), Ar-Raheeq / Ibn Hisham (Miraj, five prayers): nothing used in the narration.
+
+**Prevention**
+
+- publish-js.py: publishing is a separate file; default Playwright folder falls back to %LOCALAPPDATA%\Temp\.playwright-mcp.
+
+---

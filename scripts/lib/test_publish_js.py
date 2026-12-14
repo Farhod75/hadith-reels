@@ -74,3 +74,18 @@ def test_meta_up_stops_before_the_chooser_when_logged_out():
     js = pj.meta_up_js("V.mp4")
     assert "logged out or checkpoint" in js
     assert js.index("/login|checkpoint/i") < js.index("waitForEvent('filechooser'")
+
+
+def test_yt_file_never_presses_done_and_the_finish_file_does():
+    # P485: the generated yt file published EN on #233 without the operator's word
+    js = pj.yt_js(TEXTS, "en", "7536", "bukhari-7536", repo="R")
+    assert "done-button" not in js and "NOT published" in js
+    assert "#done-button" in pj.YT_FINISH
+
+
+def test_default_folder_falls_back_to_temp_playwright_mcp(tmp_path, monkeypatch):
+    d = tmp_path / "Temp" / ".playwright-mcp"
+    d.mkdir(parents=True)
+    monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
+    assert pj.playwright_dir() == str(d)
+

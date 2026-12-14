@@ -1,3 +1,20 @@
+## [2026-12-13] - Sahih Muslim #233 published (R390-R393)
+
+### Added
+
+- **Library:** Sahih Muslim #233 (Abu Hurairah) sourced from Dorar, translated, signed, approved, promoted.
+- **Muslim #233 assets:** scenes m233-djenne, iftar, minaret, shoes, sea - FLUX stills with code motion (out/motion-233.json); still prompts; registry entries.
+
+### Fixed
+
+- **scripts/publish-js.py (P485):** the YouTube file no longer presses Done; yt-finish.js publishes only after the operator's word. Default Playwright folder falls back to %LOCALAPPDATA%\Temp\.playwright-mcp.
+
+### Docs
+
+- reel-tracker (R390-R393), reel-retro, OPEN_ITEMS, fix_patterns P485, reel-creation-pipeline section 5.
+
+---
+
 ## [2026-12-12b] - Sahih Muslim #2822 published (R386-R389)
 
 ### Added

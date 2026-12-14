@@ -983,6 +983,8 @@ cover there first. A native file dialog must be answered with `browser_file_uplo
 (`browser_file_upload`, no paths) -> `meta<N>-<l>.js` -> `metacover<N>-<l>.js` -> clear -> `metashare.js`
 (refuses without a cover). YouTube: run the four `yt` files one after another; one that returns
 `{blocked}` met a running upload - run it again a minute later.
+**P485 (2026-12-13):** a `yt<N>-<lang>.js` file stops BEFORE Done and returns `{ready}`; the press of Done is
+`yt-finish.js`, run only after the operator's «опубликуй».
 
 **Per platform (selectors that worked on 2026-11-16):**
 

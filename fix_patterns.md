@@ -17776,3 +17776,25 @@ The approved story take was kept; only the moral was replaced, then the UZ reel 
 **Tripwire:** an Uzbek block that opens with a ж word - listen to the first word before render.
 
 **Status:** FIXED
+
+## PATTERN 485: yt<N>-<lang>.js published the video without the operator's word
+
+**Date:** 2026-12-13  **Repo:** hadith-reels  **Severity:** process (a public post without approval)
+
+**What happened.** On Muslim #233 the agent ran scripts/publish-js.py's YouTube file for EN expecting it to fill the
+form and stop. The file ends with a click on Done, so the Short went public with no "опубликуй". The operator was told
+at once; the content matched the approved text.
+
+**Why.** The docstring said "nothing is clicked here; publishing still waits for the operator's да" - but that held
+for Meta (metashare.js is its own file) and not for YouTube, whose last lines were link, Done, close. Nobody read the
+generated file before running it.
+
+**Fix.** The YouTube template now returns after PUBLIC and the Checks wait. A second file, yt-finish.js, holds the
+Done click and is run only after the operator's word. publish-js.py also falls back to
+%LOCALAPPDATA%\Temp\.playwright-mcp when no AnthropicClaude app-* folder exists.
+
+**Tripwire:** before running any generated platform file, grep it for done-button / Поделиться / Post / Publish; a file
+that contains one is a publish step.
+
+**Status:** FIXED
+
