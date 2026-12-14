@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5066-fastb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Close view of a thick plastered stone ledge along a solid mud-plaster wall under a covered porch, in deep cool shade on a hot bright summer midday in Central Asia. The wall behind the ledge is solid and continuous: no window, no opening, no aperture, no frame, no door. On the ledge stands a traditional unglazed terracotta water jug (kuza) with a round belly, short neck and one handle, tiny beads of condensation on its surface. Beside the jug a white porcelain piyala tea bowl with cobalt-blue cotton-flower pattern (Uzbek paxta pattern) is placed UPSIDE DOWN: it rests on its rim, its mouth facing the ledge, the small round foot ring pointing up, clearly empty and unused, its blue pattern visible on the outside. At the open side of the frame, beyond the edge of the porch roof, the bare earth glares white in harsh overhead sun with very short shadows and shimmering heat haze. No food, no dates, no lamps. The feeling of patient restraint: thirsty but holding back for the sake of Allah, quiet strength. Vertical 9:16 photorealistic cinematic still, bright natural colours, no people, no human figures, no faces, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a27315-e44c-7011-b982-2db712a910cb",
+    "submitted_utc":  "2026-12-14T05:45:43.6972866Z",
+    "completed_utc":  "2026-12-14T05:45:56.3718440Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5066-fastb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab659db/JaOmVyuRHrdJhDtPdTHcp_49X6a3Qa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5066-fastb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab659db/_tCIJQLdzyGdINp9j3GYF_oFC6rYnw.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5066-fastb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab659db/UI0feF2l82M2dzFWukywq_BzKnr8HW.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  143696662
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5066-suzani",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A sunlit veranda (ayvan) of a traditional Khorezm house in Khiva, Uzbekistan at bright midday: two tall slender carved wooden columns of dark elm with dense floral relief carving, tapering upward, each standing on a white carved marble pedestal base; behind them on the back wall hangs a large Nurata suzani embroidery with a white cotton ground, a central medallion and scattered red pomegranate flowers, green leaves and almond-shaped buds; on a low wooden platform in front lie neatly folded bolts of bright Margilan khan-atlas silk ikat in yellow, crimson, emerald and white with blurred zigzag patterns, and a scattering of fresh rose petals. No food, no chest, no lamps, no doors. Warm joyful colours. The feeling of a blessed, happy wedding being prepared: joy, honour, new beginning. Vertical 9:16 photorealistic cinematic still, bright natural colours, no people, no human figures, no faces, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a27264-0c49-75c0-b444-3cbac5ab431f",
+    "submitted_utc":  "2026-12-14T02:31:28.6319977Z",
+    "completed_utc":  "2026-12-14T02:31:41.3566638Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5066-suzani-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6554e/wmqVneszqvd0H8wK7jffh_j064OaQv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5066-suzani-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6554e/-meMPKkKDy-xhBtNAAfU__RH46JwMx.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5066-suzani-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6554e/dTF7v4eZhvg7eQgZnpCkU_O4DL5CKy.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1343134591
+}

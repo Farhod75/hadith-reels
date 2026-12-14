@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5840,6 +5840,60 @@
       "verified": true,
       "notes": "Calm turquoise sea over untouched pale sand at midday - keep the condition, what lies between is expiated (moral). Sahih Muslim #233 (Abu Hurairah: the five prayers, Friday to Friday and Ramadan to Ramadan expiate what is between them if the major sins are avoided). MODE B, no people, no hands, no faces, no moon. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-233.json), no Kling. Places checked with scripts/used-scenes.py; Djenne and Kalyan checked against real references (P454). Picked 2026-12-13 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/m233-sea-still.json"
+    },
+    "b5066-lane2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Lane of 7th-century Medina, mud-brick walls, palm-trunk roof edge, palm-leaf mat with an empty wooden bowl and a staff (side pan) - the narrator lead-in. Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-lane-1 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b5066-lane-still.json"
+    },
+    "b5066-lane.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Same Medina lane, closer push-in to the mat, empty bowl and staff - \"we, young men, were with the Prophet and had nothing\". Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-lane-3 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b5066-lane-still.json"
+    },
+    "b5066-suzani.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Khiva-style ayvan, carved elm columns on white carved marble bases, Nurata suzani, folded Margilan khan-atlas bolts, rose petals - \"whoever is able to marry, let him marry\". Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-suzani-2 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b5066-suzani-still.json"
+    },
+    "b5066-metro.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Alisher Navoi metro station, Tashkent: blue floral domes, white marble columns, reflecting granite floor, empty - \"it lowers the gaze and guards chastity\". Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-metro-1 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b5066-metro-still.json"
+    },
+    "b5066-fast.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Terracotta kuza with condensation and an upside-down blue-and-white piyala on a ledge in porch shade, glaring midday beyond - \"whoever is not able, let him fast\" (matn and moral). Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-fastb-1 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b5066-fastb-still.json"
+    },
+    "b5066-suzani2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Second view of the Khiva ayvan with suzani and atlas bolts (side pan) - moral, \"if you are able, marry\". Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-suzani-3 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
+      "prompt_sidecar": "assets/still-prompts/b5066-suzani-still.json"
     }
   }
 }

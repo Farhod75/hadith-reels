@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5066-metro",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Inside the Alisher Navoi metro station in Tashkent, Uzbekistan, empty and quiet in the morning: the camera is tilted DOWN, looking at the polished grey-white granite floor of the platform hall, in which the station above is mirrored: a row of shallow blue domes with white and turquoise floral ganch ornament and arches resting on tall white marble columns, softly reflected in the shiny stone. Most of the frame is the calm reflecting floor. No portraits, no reliefs of people, no signs, no trains, no screens, no chandeliers. Cool blue and white palette, clean and serene. The feeling of a modest lowered gaze: calm self-control amid beauty. Vertical 9:16 photorealistic cinematic still, bright natural colours, no people, no human figures, no faces, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a27264-68df-77a0-b39c-e6da984127fb",
+    "submitted_utc":  "2026-12-14T02:31:52.3477672Z",
+    "completed_utc":  "2026-12-14T02:32:05.0677305Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5066-metro-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab65550/v7ClPPL4laBRM8jLG4b8y_7x6lmsU7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5066-metro-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab65550/_GkN5UjTE93KBvmQe_uyg_4xl2jMv8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5066-metro-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab65550/nVjbaWsi3LCQhzdaKgMdW_C8JYOzI9.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  960190700
+}

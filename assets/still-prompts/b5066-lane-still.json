@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5066-lane",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A narrow lane of 7th-century Medina in bright clear late-morning light: plain walls of unburnt sun-dried mud brick with rough hand-smoothed mud plaster, a flat roof edge of laid palm trunks with palm-branch matting on top, the packed-earth ground swept clean. In the shade at the foot of the wall lies a small worn mat woven from palm leaves, and on it a single EMPTY plain carved wooden bowl and a simple rough wooden walking staff leaning against the wall. Nothing else: no food, no metal, no pottery, no modern objects, no doors. Soft warm light, eye-level camera. The feeling of young men who had nothing yet were content and hopeful: simplicity, dignity, brotherhood. Vertical 9:16 photorealistic cinematic still, bright natural colours, no people, no human figures, no faces, no hands, no feet, no animals, no text, no letters, no numbers, no logos, no moon, no crescent, no religious inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a27263-a38d-7f63-a033-4a17a3c48ec7",
+    "submitted_utc":  "2026-12-14T02:31:01.7543443Z",
+    "completed_utc":  "2026-12-14T02:31:14.5124417Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5066-lane-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6554b/zux5kjvFLj7IxXD-6TEj5_c8WgW9K7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5066-lane-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6554b/2TgE-IXmX5u-W7BZz_8pn_liFsSi5A.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5066-lane-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6554b/zsVJEv3SaSPGV5irHRUvk_Y2UvSeGk.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  924593660
+}
