@@ -1,3 +1,16 @@
+## [2026-12-13b] - Safe npm upgrade group
+
+### Changed
+
+- **package.json:** @playwright/test 1.65.0 -> 1.66.0 (exact), @fal-ai/client -> 1.11.0, @supabase/supabase-js -> 2.120.0; tsc clean.
+- **Listen:** publish-narration.py --commit uploaded 80 clips of 20 earlier sets that were never published (index 247 clips).
+
+### Docs
+
+- self_upskilling log.
+
+---
+
 ## [2026-12-13] - Sahih Muslim #233 published (R390-R393)
 
 ### Added

@@ -13,11 +13,11 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",
-    "@fal-ai/client": "^1.10.1",
+    "@fal-ai/client": "^1.11.0",
     "@remotion/bundler": "^4.0.460",
     "@remotion/player": "^4.0.459",
     "@remotion/renderer": "^4.0.460",
-    "@supabase/supabase-js": "^2.105.4",
+    "@supabase/supabase-js": "^2.120.0",
     "html2canvas": "^1.4.1",
     "next": "16.5.1",
     "react": "19.2.4",
@@ -25,7 +25,7 @@
     "remotion": "^4.0.460"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.66.0",
     "@remotion/cli": "^4.0.460",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
