@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b5066-fast-edit",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Turn the small white-and-cobalt-blue ceramic tea bowl (piyala) on the ledge UPSIDE DOWN: it rests on its rim, mouth facing down, the plain white foot ring on top, empty and unused. Keep everything else exactly the same: the terracotta jug with its condensation beads, its position and size, the mud-plaster wall, the stone ledge, the deep shade, the glaring white sunlit ground beyond, the light and the colours. No people, no hands, no text.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b5066-fast-1.jpg",
+                   "sha256":  "bf40d6c93b81da97a46ae1483ef06411910993d6223426c3587be2746a07011c",
+                   "bytes":  1004649
+               },
+    "submitted_utc":  "2026-12-14T05:42:25.3914811Z",
+    "completed_utc":  "2026-12-14T05:42:34.5910918Z",
+    "output":  {
+                   "file":  "out\\refs\\b5066-fast-edit.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab659c7/vRBS2rRj8t47aCrjuhhNW_99ab8cf07276491b99aab1a94ef1dbe8.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2033275100
+}
