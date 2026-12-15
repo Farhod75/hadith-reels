@@ -2410,3 +2410,35 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - publish-js.py: publishing is a separate file; default Playwright folder falls back to %LOCALAPPDATA%\Temp\.playwright-mcp.
 
 ---
+
+## R394-R397 - Sahih al-Bukhari #5066 - 2026-12-14
+
+**Shipped:** EN, RU, UZ, TJ - TG 500-507 (video + full-text reply per language, captions over 1024) / IG+FB / YT Shorts, 2026-12-14. TikTok and the FB AI labels by the operator from the phone. Listen: 4 narrations published 2026-12-15 (publish-narration.py, index 251 clips).
+
+**Library**
+
+- Fifth hadith from the ZAD Semester 2 Hadith list (no. 7, «Эй ёшлар жамоаси»). Sourced from Dorar (two queries); Bukhari's wording, which opens with Ibn Masud's «كُنَّا مع النَّبيِّ ﷺ شَبابًا لا نَجِدُ شيئًا»; Muslim #1400 cited in H. Number checked on Sunnah.com.
+- All four translations carried 'among you / из вас / сизлардан / аз шумо': منكم is in Muslim's wording, not in Bukhari #5066. Removed before signing. Also removed the UZ gloss «(ҳаромдан)»; TJ «посдоранда» -> «боздоранда» (وجاء = restraint). Stage 3 A/B 4/4 pass; operator approved 2026-12-13.
+- matn_verified_at is still NULL (library audit 2026-12-15) - report-only.
+
+**Caught before or during publish**
+
+- RU S: «Мы были с Пророком ﷺ юношами» read as 'we and the Prophet were young' (operator asked) - reworded to «Мы, юноши, были с Пророком ﷺ…» before narration.
+- Fast scene: fast-1 had the piyala upright; fast-2 had it upside down but with a window-like opening behind (windows are on the repeat list). A Kontext edit of fast-1 failed (flat white disc, pattern gone, paler and smaller). Regenerated as fastb with a solid wall and the paxta pattern spelled out; fastb-1 used.
+- lane-2 not used: a palm tree in frame (trees are on the repeat list).
+- Four stills had to fill seven slots: lane-1 (pan) for the lead-in, suzani-3 for the moral, fast repeated at the close.
+- YouTube: the hashtag dropdown blocked the title-field click. RU/UZ/TJ went out from temp copies patched to click screen coordinates (290, 218) - works, but fragile and not in publish-js.py.
+- TikTok captions for RU/UZ/TJ were sent as plain messages, not in a copy-button code block with the settings line (AI label ON, Reuse of content OFF, Everyone) - against the standing hand-off rule.
+- UZ and TJ were loudness-normalised after render (-23.4 and -26.4 -> -28.0 LUFS; premasters kept as *-reel-loud.mp4).
+
+**Books map**
+
+- «Лучший пример» v. III p. 9: a similar wording via Ibn Majah (another route and grade) - not used. v. I pp. 119, 514 and v. II p. 179: the three men hadith (Bukhari, Book of Nikah) - a separate hadith. Ibn Hisham, Ar-Raheeq: nothing.
+
+**Prevention**
+
+- publish-js.py: target the YouTube title box by selector (close the hashtag dropdown with Escape first) instead of nth(0); never by coordinates. Open in OPEN_ITEMS.
+- TikTok hand-off: every caption in a code block with the settings line, one language per message.
+- Translation check: test each word against the cited collection's own wording (Bukhari vs Muslim variants), not against the best-known version.
+
+---
