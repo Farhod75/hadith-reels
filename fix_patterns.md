@@ -17798,3 +17798,21 @@ that contains one is a publish step.
 
 **Status:** FIXED
 
+## PATTERN 486: Promoted row carried tags missing from lib/tags.ts - push blocked after the set was published
+
+**Date:** 2026-12-15  **Repo:** hadith-reels  **Severity:** process (captions lose localised tags)
+
+**What happened.** Bukhari #5066 was promoted with tags marriage, fasting, youth, chastity. `youth` and `chastity` had
+no entry in TAG_CANONICAL / TAG_FORMS, so the set's captions carried them in English only, and the tag audit in
+.githooks/pre-push blocked the push of the set's docs commits a day after publishing.
+
+**Why.** promote-candidates.py --tags accepts any word; the vocabulary check runs only at push, after the reels are out.
+The same gap hit #233 (`jumuah`, removed from the row).
+
+**Fix.** lib/tags.ts: youth (молодёжь / ёшлар / ҷавонон) and chastity (целомудрие / иффат / иффат), forms taken
+from the hadith's own approved translations.
+
+**Tripwire:** before promote, check every --tags word against TAG_CANONICAL; a new concept gets its four forms in the
+same commit, before platform texts are generated.
+
+**Status:** FIXED

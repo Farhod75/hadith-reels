@@ -1,3 +1,20 @@
+## [2026-12-15] - Bukhari #5066 published (R394-R397); tags youth, chastity
+
+### Added
+
+- **Library:** Sahih al-Bukhari #5066 (Abdullah ibn Masud) sourced from Dorar, translated, signed, approved, promoted (2026-12-13).
+- **Listen:** publish-narration.py --commit uploaded the 4 #5066 narrations (index 251 clips).
+
+### Fixed
+
+- **lib/tags.ts (P486):** youth and chastity added to TAG_CANONICAL and TAG_FORMS - the #5066 row's tags blocked the push.
+
+### Docs
+
+- reel-tracker (R394-R397), reel-retro, OPEN_ITEMS, fix_patterns P486, PATTERN_INDEX.
+
+---
+
 ## [2026-12-13b] - Safe npm upgrade group
 
 ### Changed

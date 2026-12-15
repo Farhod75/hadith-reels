@@ -60,6 +60,7 @@ export const TAG_CANONICAL: Record<string, string> = {
   family: 'family', parents: 'parents', mother: 'mother', father: 'father',
   children: 'children', marriage: 'marriage', husband: 'marriage',
   kinship: 'family', brotherhood: 'brotherhood',
+  youth: 'youth', chastity: 'chastity',
   // character
   character: 'akhlaq', akhlaq: 'akhlaq', kindness: 'kindness',
   respect: 'respect', mercy: 'mercy', compassion: 'mercy', love: 'love',
@@ -167,6 +168,8 @@ export const TAG_FORMS: Record<string, TagForms> = {
   father:       { en: 'father',      ru: 'отец',         uz: 'ота',          tj: 'падар' },
   children:     { en: 'children',    ru: 'дети',         uz: 'болалар',      tj: 'кӯдакон' },
   marriage:     { en: 'marriage',    ru: 'брак',         uz: 'никоҳ',        tj: 'никоҳ' },
+  youth:        { en: 'youth',       ru: 'молодёжь',     uz: 'ёшлар',        tj: 'ҷавонон' },
+  chastity:     { en: 'chastity',    ru: 'целомудрие',   uz: 'иффат',        tj: 'иффат' },
   brotherhood:  { en: 'brotherhood', ru: 'братство',     uz: 'биродарлик',   tj: 'бародарӣ' },
   akhlaq:       { en: 'akhlaq',      ru: 'нравы',        uz: 'ахлоқ',        tj: 'ахлоқ' },
   kindness:     { en: 'kindness',    ru: 'доброта',      uz: 'меҳрибонлик',  tj: 'меҳрубонӣ' },
