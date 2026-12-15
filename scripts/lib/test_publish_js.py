@@ -89,3 +89,10 @@ def test_default_folder_falls_back_to_temp_playwright_mcp(tmp_path, monkeypatch)
     monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
     assert pj.playwright_dir() == str(d)
 
+
+
+def test_yt_closes_the_hashtag_dropdown_without_clicking_the_title():
+    # P489: on #5066 a real click on the title was intercepted by the hashtag dropdown and the upload stalled
+    js = pj.yt_js(TEXTS, "en", "7536", "bukhari-7536", repo="R")
+    assert "tb.nth(0).evaluate(e => e.focus())" in js
+    assert "tb.nth(0).click(); await page.waitForTimeout(500)" not in js

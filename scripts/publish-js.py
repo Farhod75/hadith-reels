@@ -150,9 +150,11 @@ YT = '''async (page) => {
   await page.keyboard.insertText(TITLE);
   await tb.nth(1).click(); await page.keyboard.press('Control+A'); await page.keyboard.press('Delete');
   await page.keyboard.insertText(DESC);
-  // P470: the last #tag opens Studio's hashtag dropdown, which covers the made-for-kids radio; click the
-  // title to close it (Escape closes the whole upload dialog and leaves a draft)
-  await page.waitForTimeout(800); await tb.nth(0).click(); await page.waitForTimeout(500);
+  // P470: the last #tag opens Studio's hashtag dropdown, which covers the made-for-kids radio; moving focus
+  // to the title closes it (Escape closes the whole upload dialog and leaves a draft).
+  // P489 (#5066): a real click on the title was intercepted by that same dropdown, so focus the title
+  // through the DOM - no hit-testing, no screen coordinates.
+  await page.waitForTimeout(800); await tb.nth(0).evaluate(e => e.focus()); await page.waitForTimeout(500);
   await page.locator('#file-loader').setInputFiles(C);
   await page.waitForTimeout(4000);
   await page.locator('[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]').click();

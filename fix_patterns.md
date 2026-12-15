@@ -17855,3 +17855,22 @@ tts/pronunciation-uz.json when it starts; a rule applied to ElevenLabs but not t
 For a name from Arabic jim in UZ, use the dj onset.
 
 **Status:** FIXED
+
+## PATTERN 489: publish-js.py YouTube title click blocked by the hashtag dropdown - three legs went out from hand-patched copies
+
+**Date:** 2026-12-15  **Repo:** hadith-reels  **Severity:** process (a publish script that needs hand patching mid-set)
+
+**What happened.** On Bukhari #5066 the generated YouTube file stalled for RU, UZ and TJ: the click on the title (added in
+P470 to close Studio's hashtag dropdown) was intercepted by the dropdown itself. The three legs were published from
+temporary copies patched to click screen coordinates (290, 218).
+
+**Why.** The last #tag in the description opens the dropdown over the dialog; a Playwright click is hit-tested, so
+whatever sits on top of the title takes it. Coordinates fixed it once and would break with any layout change.
+
+**Fix.** The generator moves focus to the title through the DOM (`tb.nth(0).evaluate(e => e.focus())`): focus leaves the
+description, the dropdown closes, nothing is hit-tested and no coordinates are used. Test in lib/test_publish_js.py.
+Not yet proven on live Studio - first real run is Muslim 2285 EN.
+
+**Tripwire:** if a generated platform file needs hand patching, fix the generator before the next set, not the copy.
+
+**Status:** FIXED (confirm on the first live run)

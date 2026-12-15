@@ -8,11 +8,12 @@
 ### Fixed
 
 - **upload-candidates.py (P487):** drop_ref_duplicates() - one citation twice in a batch no longer fails the whole insert (HTTP 409); 2 tests.
+- **publish-js.py (P489):** the YouTube file focuses the title through the DOM instead of clicking it - the hashtag dropdown intercepted the click (#5066); 1 test.
 - **tts/pronunciation-uz.json (P488):** Jabir rule with the dj onset; apply the dictionary and restart the dev server before re-narration.
 
 ### Docs
 
-- fix_patterns P487, P488, PATTERN_INDEX.
+- fix_patterns P487, P488, P489, PATTERN_INDEX.
 
 ---
 
