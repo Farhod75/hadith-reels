@@ -1,0 +1,73 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "Sahih al-Bukhari #5066",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "b5152ef37c2be68a69b10db0b16130fd321f2b98502d379cda9d18283227e4ae",
+      "text_english": "266853156d62ebf4212f6f35ac4ebf65b8e950543ac039a31b8147ed8aec5a18",
+      "text_russian": "692f263aa6001e143258ad59690bce6ba5f227c49a92dc0ecfff5504e86de89a",
+      "text_uzbek_cyrillic": "c79906d3d9f5413c9a347d0a5f47deb70cbe5772a2a6fd57f65f150a93071eed",
+      "text_tajik": "d8eef877933e79c864d02a0726b8395298f20e3e3510a6e0c49e3a8d56445e55"
+    },
+    "checked_at": "2026-12-14T06:05:46+00:00"
+  }
+]

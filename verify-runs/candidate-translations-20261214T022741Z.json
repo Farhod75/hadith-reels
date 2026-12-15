@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "436ac9ce-54ed-4570-b799-d5fb2b8ee3bf",
+    "ref": "bukhari #5066",
+    "text_arabic": "دَخَلتُ مع عَلقَمةَ والأسودِ على عبدِ اللهِ ، فقال عبدُ اللهِ : كُنَّا مع النَّبيِّ صلَّى اللهُ عليه وسلَّم شَبابًا لا نَجِدُ شيئًا ، فقال لَنا رَسولُ اللهِ صلَّى اللهُ عليه وسلَّم : يا مَعشَرَ الشَّبابِ، مَنِ استَطاعَ الباءةَ فليَتَزَوَّجْ؛ فإنَّه أغَضُّ للبَصَرِ وأحصَنُ للفَرجِ، ومَن لَم يَستَطِعْ فعليه بالصَّومِ؛ فإنَّه له وِجاءٌ.",
+    "proposed": {
+      "text_english": "I entered along with Alqamah and al-Aswad upon Abdullah, and Abdullah said: We were with the Prophet ﷺ, young men who possessed nothing, and the Messenger of Allah ﷺ said to us: O assembly of young men, whoever among you is able to marry, let him marry, for it is more lowering of the gaze and more protective of the private part; and whoever is not able, then let him observe fasting, for it is a restraint for him.",
+      "text_russian": "Я вошёл вместе с Алькамой и аль-Асвадом к Абдуллаху, и Абдуллах сказал: мы были с Пророком ﷺ юношами, не имея ничего, и Посланник Аллаха ﷺ сказал нам: «О, собрание юношей! Кто из вас способен обеспечить супружеские расходы, пусть женится, ибо это более потупляет взор и более сохраняет целомудрие; а кто не способен, пусть постится, ибо пост для него — обуздание».",
+      "text_uzbek_cyrillic": "Алқама ва Асвад билан бирга Абдуллоҳнинг олдига кирдим. Абдуллоҳ деди: Биз Набий ﷺ билан бирга ёшлар бўлиб, ҳеч нарса топа олмасдик. Шунда Расулуллоҳ ﷺ бизга: «Эй ёшлар жамоаси, сизлардан ким уйланишга қодир бўлса, уйлансин; чунки у кўзни (ҳаромдан) тийишга ва фаржни сақлашга яхшироқдир. Ким қодир бўлмаса, рўза тутсин; чунки у унинг учун тийиқдир», деди.",
+      "text_tajik": "Ҳамроҳи Алқама ва Асвад ба назди Абдуллоҳ даромадам, Абдуллоҳ гуфт: Мо бо Паёмбар ﷺ ҷавонон будем ва чизе намеёфтем, Расули Аллоҳ ﷺ ба мо фармуд: «Эй гурӯҳи ҷавонон, ҳар кас аз шумо тавони издивоҷ дошта бошад, издивоҷ кунад, зеро он чашмро бештар мепӯшонад ва фарҷро бештар нигоҳ медорад; ва ҳар кас тавони он надошта бошад, рӯза бигирад, зеро рӯза барои ӯ посдоранда аст»."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-14T02:27:20+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-14T02:27:25+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-14T02:27:32+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-14T02:27:41+00:00"
+      }
+    }
+  }
+]
