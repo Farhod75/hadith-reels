@@ -2442,3 +2442,28 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Translation check: test each word against the cited collection's own wording (Bukhari vs Muslim variants), not against the best-known version.
 
 ---
+
+---
+
+## R398-R401 - Sahih Muslim #2285 - 2026-12-15
+
+**Shipped:** EN, RU, UZ, TJ - TG 508-511 / IG+FB / YT Shorts (f-j0XcNu7h4, OCbrGgzu1eY, egu1KWifxYM, zykg7G3szrg), 2026-12-15. TikTok and the FB AI labels by the operator. Listen: 4 narrations published 2026-12-15 (index 255 clips).
+
+**Library**
+
+- Third hadith from the ZAD Semester 2 Hadith list (no. 3): the moths and the fire, Jabir ibn Abdullah. Sourced from Dorar (three queries returned variants; the fourth gave Muslim 2285 plus 2284 and Bukhari 6483). Source is Muslim 2285, not Abu Hurairah's Bukhari wording. Number checked (matn gate PASS).
+- The first draft of the translations was corrected before signing: TJ verb truncated, locusts/moths order wrong in TJ, a purpose clause added in UZ. Stage 3: GPT failed TJ on a singular waistband (the Arabic is plural) - fixed, then 4/4 for both models.
+
+**Caught before or during publish**
+
+- Stills were made before the drafts and the narration length was known; the operator asked for scenes by matn slot. Order redone: drafts, then length from narration, then scenes (P377 asset gate and P386 slot check caught unregistered scenes and a 1.42 s TJ slot).
+- Moths looked like butterflies: regenerated from a real reference as owlet moths. The belt scene was dropped (the operator wanted prayer, fasting, dhikr as what holds back from the Fire) and replaced by the prayer mat. The first mat had fringe and a raised end; a flat one without fringe was used.
+- UZ narrator name (Jabir) read with the zh onset three times, then again after a first fix that the running dev server never loaded (P488). The operator wanted the dj onset.
+- Upload dedupe: one citation twice in a Dorar batch gave HTTP 409 for the whole insert (P487).
+- YouTube title click: fixed in publish-js.py by focusing the title through the DOM (P489); worked on all four live uploads.
+- The usage limit was hit mid-set; the routine part was run on Sonnet.
+
+**Prevention**
+
+- Every set needs a modern-day scene, and every next-chat handoff spells out the scene sequence (the Prophet's era, the middle ages, the present).
+- After any pronunciation-dictionary change: apply, restart the dev server, confirm the take, then render.
