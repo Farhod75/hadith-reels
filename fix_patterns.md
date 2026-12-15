@@ -17816,3 +17816,42 @@ from the hadith's own approved translations.
 same commit, before platform texts are generated.
 
 **Status:** FIXED
+
+## PATTERN 487: One citation twice in a candidate batch killed the whole insert (HTTP 409)
+
+**Date:** 2026-12-15  **Repo:** hadith-reels  **Severity:** process (Workflow L stops at Stage 0)
+
+**What happened.** Sourcing Muslim 2285 (moths and fire), `upload-candidates.py --commit` returned HTTP 409
+(uq_candidate_ref) and inserted nothing. The Dorar queries had returned Muslim 2284 and 2285 and Bukhari 6483 and 3426;
+a citation appeared twice in one batch.
+
+**Why.** The table is unique on (collection, hadith_number), but the script de-duplicated only on the normalised Arabic
+text. Two cards with different wording and one citation passed. `Prefer: resolution=ignore-duplicates` covers rows
+already in the table, not two rows of the same POST.
+
+**Fix.** `drop_ref_duplicates()` (pure, first row wins) runs before the JSON is written and the insert is sent; the
+dropped citation is printed. Two tests in lib/test_upload_candidates.py. Workaround that day: `--max-per-query 1`.
+
+**Tripwire:** a batch insert into a table with a unique key must be unique on THAT key before it is sent.
+
+**Status:** FIXED
+
+## PATTERN 488: Uzbek name from Arabic jim read with the wrong onset; dictionary rule not used by a running dev server
+
+**Date:** 2026-12-15  **Repo:** hadith-reels  **Severity:** content (narrator's name mispronounced in a finished reel)
+
+**What happened.** The UZ narration of Muslim 2285 names the narrator Jabir (Cyrillic zh-o-b-i-r). Three takes read it with
+the zh onset; the operator wants the dj onset, as in Tajik. The first fix copied the P484 rule (zh, /ʒ/) and was wrong the
+same way. After the IPA was changed to dj, the next re-record still used the old rule.
+
+**Why.** (1) P484's /ʒ/ is right for the word Jannat and wrong for names from Arabic jim: the rule has to follow the sound
+the operator hears, not an earlier rule. (2) narrate-reel.py goes through the dev server (port 3002), which loads
+tts/pronunciation-uz.json when it starts; a rule applied to ElevenLabs but not to the running server is not used.
+
+**Fix.** tts/pronunciation-uz.json: the Jabir rule is /dʒoˈbir/, applied with
+`python scripts/tts-dictionary.py --lang uz --apply`; dev server restarted before re-narration; operator approved the take.
+
+**Tripwire:** after any change to a pronunciation dictionary: apply it, restart the dev server, confirm the take, then render.
+For a name from Arabic jim in UZ, use the dj onset.
+
+**Status:** FIXED

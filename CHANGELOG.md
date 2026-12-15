@@ -1,3 +1,21 @@
+## [2026-12-15b] - Muslim 2285 (moths and fire) set prepared (R398-R401); P487, P488
+
+### Added
+
+- **Library:** Sahih Muslim 2285 (Jabir ibn Abdullah) sourced from Dorar, translated, signed, A/B 4/4, approved, promoted (tags mercy, prophet).
+- **Assets:** 8 scenes m2285-* in asset-registry.json, still prompts; 4 per-language covers.
+
+### Fixed
+
+- **upload-candidates.py (P487):** drop_ref_duplicates() - one citation twice in a batch no longer fails the whole insert (HTTP 409); 2 tests.
+- **tts/pronunciation-uz.json (P488):** Jabir rule with the dj onset; apply the dictionary and restart the dev server before re-narration.
+
+### Docs
+
+- fix_patterns P487, P488, PATTERN_INDEX.
+
+---
+
 ## [2026-12-15] - Bukhari #5066 published (R394-R397); tags youth, chastity
 
 ### Added

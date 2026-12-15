@@ -127,6 +127,25 @@ def to_row(cand: dict, dd: dict) -> dict:
     }
 
 
+def drop_ref_duplicates(rows: list):
+    """PURE: (kept, dropped) - at most one row per (collection, hadith_number).
+
+    P487. The table's unique key is the citation, not the text. Two Dorar cards with
+    different matn can carry one citation (or two numbers can come back from one query,
+    as Muslim 2284 and 2285 did), and PostgREST rejects the WHOLE batch with HTTP 409
+    when one citation appears twice in it - ignore-duplicates only covers rows already
+    in the table. First row wins; the rest are reported, not inserted."""
+    seen, kept, dropped = set(), [], []
+    for r in rows:
+        k = (r["collection"], str(r["hadith_number"]))
+        if k in seen:
+            dropped.append(r)
+            continue
+        seen.add(k)
+        kept.append(r)
+    return kept, dropped
+
+
 def insert_candidates(url: str, key: str, rows: list) -> int:
     endpoint = f"{url}/rest/v1/hadith_candidates"
     data = json.dumps(rows, ensure_ascii=False).encode("utf-8")
@@ -371,6 +390,10 @@ def main():
             if dd["fuzzy_hits"]:
                 fuzzy += 1
             rows.append(to_row(cand, dd))
+
+    rows, ref_dups = drop_ref_duplicates(rows)
+    for r_ in ref_dups:
+        print(f"   skipped, same citation twice in this batch: {r_['collection']} {r_['hadith_number']}")
 
     os.makedirs("out", exist_ok=True)
     with open("out/candidates-dorar.json", "w", encoding="utf-8") as f:

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-split",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, one continuous scene divided down the middle: the LEFT half is a night of black basalt lava rocks with a fierce orange fire burning, smoke and sparks, dark and threatening; the RIGHT half is a bright, fresh, vivid green garden in soft daylight - lush emerald lawn, low flowering shrubs and flower beds in white, yellow and pink, sparkling clean, no trees; on the right-hand lawn lies a small khumra - a narrow prayer mat of natural tan date-palm fronds, plaited and stitched, edges bound with folded palm strips, NO fringe, NO tassels, about 40 by 70 cm - its head pointing to the right, away from the fire; the boundary between fire and garden is a clean line where the black rock meets the green grass and the fire never crosses it. No people, no hands, no lanterns, no lamps, no prayer beads, no trees. Mood: contrast of danger and safety - prayer holds back from the Fire and leads to the Garden.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a68-763e-7d63-b856-0f5353c9a02c",
+  "submitted_utc": "2026-12-15T15:53:15.7214358Z",
+  "completed_utc": "2026-12-15T15:53:29.0297820Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-split-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689d8/Lgvz77bk3NW0pgaLlDvtu_f0SnRGI9.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-split-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689d8/FSmVkpXByiVl35pVIsWVh_DQAVKf5a.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-split-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689d8/49m-CBQDl5_k2Z23mpDaz_cIE2QcW8.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 677192977
+}

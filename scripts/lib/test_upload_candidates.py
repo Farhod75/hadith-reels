@@ -68,6 +68,20 @@ def test_with_sunnah_link_does_not_mutate_its_input():
     assert out["sunnah"] == "https://sunnah.com/muslim:223"
     assert "sunnah" not in src
 
+def test_drop_ref_duplicates_keeps_first_per_citation():
+    """P487: one citation twice in a batch = HTTP 409 for the whole batch."""
+    a = dict(uc.to_row(CAND, {"hard_hit": False, "fuzzy_hits": []}))
+    b = dict(a); b["text_arabic"] = "variant wording"
+    c = dict(a); c["hadith_number"] = "2"
+    kept, dropped = uc.drop_ref_duplicates([a, b, c])
+    assert kept == [a, c] and dropped == [b]
+
+def test_drop_ref_duplicates_same_number_other_collection_is_kept():
+    a = dict(uc.to_row(CAND, {"hard_hit": False, "fuzzy_hits": []}))
+    b = dict(a); b["collection"] = "muslim"
+    kept, dropped = uc.drop_ref_duplicates([a, b])
+    assert len(kept) == 2 and dropped == []
+
 
 if __name__ == "__main__":
     fns = [(n, f) for n, f in sorted(globals().items()) if n.startswith("test_") and callable(f)]

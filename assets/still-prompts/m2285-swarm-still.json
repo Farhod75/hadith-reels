@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-swarm",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal close-up, night: a bright campfire among black basalt lava rocks, a swarm of pale buff desert moths and several desert grasshoppers (yellow-brown desert locust type, long jumping hind legs, two pairs of wings, six legs, short antennae) flying straight into the flames; some silhouetted against the fire, a few dropping into it, light sparks rising; anatomically correct insects; darkness behind, sky not visible. No people, no hands, no lanterns, no lamps. Mood: a heedless rush toward danger, unease.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a57-615c-7c00-b9d2-7581d361d7d4",
+  "submitted_utc": "2026-12-15T15:34:36.3298701Z",
+  "completed_utc": "2026-12-15T15:34:49.6339008Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-swarm-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68968/t0KMcgjKPa4Rk20PR0feI_tXNlS5dh.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-swarm-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68968/yDXbvNqet4in06yn9GFqF_1KttklcL.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-swarm-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68968/q9lA3Z7oqrEmfxlC7JHZY_Kzx4yZMc.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 986600844
+}

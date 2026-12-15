@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "6bc23a57-0333-4feb-af56-4aa80f96e2ac",
+    "ref": "muslim #2285",
+    "text_arabic": "مَثَلي ومَثَلُكُم كمَثَلِ رَجُلٍ أوقدَ نارًا، فجَعَلَ الجَنادِبُ والفَراشُ يَقَعنَ فيها ، وهو يَذُبُّهنَّ عَنها، وأنا آخِذٌ بحُجَزِكُم عَنِ النَّارِ، وأنتُم تَفَلَّتونَ مِن يَدي.",
+    "proposed": {
+      "text_english": "My likeness and your likeness is like the likeness of a man who kindled a fire, and the locusts and moths began falling into it while he was driving them away from it, and I am taking hold of your waistbands away from the Fire, while you slip free from my hand.",
+      "text_russian": "Пример мой и пример ваш подобен примеру человека, который разжёг огонь, и стали саранча и мотыльки падать в него, а он отгонял их от него. А я держу вас за пояса, удерживая от огня, а вы вырываетесь из рук моих.",
+      "text_uzbek_cyrillic": "Менинг мисолим ва сизларнинг мисолингиз олов ёққан бир киши мисолидир: чигирткалар ва парвоналар унга туша бошлайди, у эса уларни ундан ҳайдайди. Мен эса сизларни оловдан четлатиш учун белларингиздан тутиб турибман, сизлар эса қўлимдан сирғалиб чиқмоқдасиз.",
+      "text_tajik": "Мисоли ман ва мисоли шумо чун мисоли марде аст, ки оташе афрӯхт, пас парвонагон ва малахҳо дар он афтодан гирифтанд ва ӯ онҳоро аз он мерониду мед, ва ман шуморо аз камарбандатон аз оташ медорам, вале шумо аз дасти ман мегурезед."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-15T15:18:45+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-15T15:18:48+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-15T15:19:05+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-15T15:19:11+00:00"
+      }
+    }
+  }
+]

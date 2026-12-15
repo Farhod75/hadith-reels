@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-khumrab",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, night, a black basalt lava field: in the foreground on a patch of bare dark ground swept clean of stones lies a small khumra - a narrow prayer mat of natural tan date-palm fronds, plaited in strips and stitched together, edges bound with folded palm strips, NO fringe, NO tassels, NO pattern, NO carpet look - only about 40 by 70 cm, just enough for the face and hands in prostration; its long side points straight ahead at a tall blank wall of dark basalt rock; that rock wall stands between the mat and a fire: the orange glow of the fire shows only beyond the left edge of the rock, far away, and its light dies out on the rocks before reaching the mat; the mat lit by a soft calm warm side light. No stone slab, no marble, no people, no hands, no lanterns, no lamps, no prayer beads, no sky. Mood: calm refuge and protection - what holds a person back from the Fire.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a62-f6cb-77f1-acf7-9642cd9fbd19",
+  "submitted_utc": "2026-12-15T15:47:15.4825209Z",
+  "completed_utc": "2026-12-15T15:47:50.0027867Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-khumrab-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689b6/EBBodW23RruszoQ9jYVxY_jXvgiHrt.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-khumrab-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689b6/sfOPLE9kY35OcK_ox2oqA_mkaAOBfV.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-khumrab-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689b6/Ow-yGrauZe1sIR58LxPQa_DIkCi8zk.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1930840819
+}

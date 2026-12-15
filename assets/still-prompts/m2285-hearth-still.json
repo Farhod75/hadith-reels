@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-hearth",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, late evening twilight on a Hejaz basalt lava field: blocky black aa basalt rocks to the edge of the frame, a few sparse dry thorny desert shrubs; in the centre a small ring of dark stones on the ground holding a neat heap of dry desert twigs and thin branches, NOT yet lit - no flame, no smoke, no glow, no embers; cool deep blue-grey light, calm and still, waiting; the ground and rocks fill the whole frame - no sky, no horizon, no stars, no moon. No people, no hands, no tools, no lanterns, no lamps. Mood: quiet expectation before a fire is kindled.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a74-c846-71c0-8c15-bd6571ca37d2",
+  "submitted_utc": "2026-12-15T16:06:43.1109173Z",
+  "completed_utc": "2026-12-15T16:06:56.4514440Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-hearth-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68a29/Y1TvGpiebCkqWQ-2-GueS_eLD0Vh2l.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-hearth-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68a29/ge0RECQ46a4onj7k31sXp_l2xOHiHr.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-hearth-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68a29/wCrClHOO7ycxr9R1g_4_O_4LPR7ZER.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1415956332
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-garden",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright soft morning daylight in a lush flowering garden: a small khumra - a narrow prayer mat of natural tan date-palm fronds, plaited in strips and stitched, edges bound with folded palm strips, NO fringe, NO tassels, NO rolled or curled end, NO carpet look, about 40 by 70 cm - lies completely FLAT on a vivid emerald-green lawn, every edge and both ends flat on the grass, grass blades just touching its edges, seen from standing eye height looking down at an angle; around it beds of pink, white and yellow flowers, small white daisies in the grass, a gentle stream of light, fresh dew, rich saturated colour. No fire, no smoke, no people, no hands, no lanterns, no lamps, no prayer beads, no trees, no sky. Mood: peace, safety and hope - the Garden.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a8b-361a-7dd3-a7cb-6a782e418a2b",
+  "submitted_utc": "2026-12-15T16:31:13.1011222Z",
+  "completed_utc": "2026-12-15T16:31:26.3964300Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-garden-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68abc/ELHMYtIbyvhBcVGHw9w6C_8A1JTyb6.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-garden-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68abc/ykfFKYIoPYGcmU_IcbS5k_LiK8xn1X.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-garden-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68abc/p2K4M7789vkErfMRUSJDn_T9Sr2nFl.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1889710057
+}

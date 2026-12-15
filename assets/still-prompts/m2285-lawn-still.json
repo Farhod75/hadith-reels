@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-lawn",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright soft daylight: in the right and centre foreground a small khumra - a narrow prayer mat of natural tan date-palm fronds, plaited and stitched, edges bound with folded palm strips, NO fringe, NO tassels, about 40 by 70 cm - lies on a vivid emerald-green lawn sprinkled with small white and yellow wildflowers, flower beds of pink and white blossoms around it, fresh dew, rich saturated colour; the mat's head points to the right, away from the fire; far away on the LEFT edge of the frame, beyond a low dry-stone boundary, a small orange fire burns on black rocks under dark smoke, distant and unable to reach the garden. No people, no hands, no lanterns, no lamps, no prayer beads, no trees. Mood: peace, safety and hope - prayer keeps a person from the Fire and brings him to the Garden.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a68-cf63-7fc0-baca-be9deed2a7ad",
+  "submitted_utc": "2026-12-15T15:53:38.5956950Z",
+  "completed_utc": "2026-12-15T15:54:02.1010383Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-lawn-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689db/nyUQtVHym2Pvv2K2GyreC_luJjZtQy.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-lawn-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689db/WYXXydv07MWKN87SP0tbt_C4gq4TpI.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-lawn-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689db/foTXyDsD0v6CShGeMylUa_Ypywg7lZ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 838141252
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-lawnb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright soft daylight: a small khumra - a narrow prayer mat of natural tan date-palm fronds, plaited in strips and stitched, edges bound with folded palm strips, NO fringe, NO tassels, NO braided border pattern, NO carpet look, about 40 by 70 cm - lies completely FLAT on a vivid emerald-green lawn, both ends pressed flat to the grass, no curl, no raised or rolled end, resting naturally with grass blades just touching its edges, seen from a natural standing eye height looking down at an angle; the lawn sprinkled with small white and yellow wildflowers, flower beds of pink and white blossoms around it, fresh and saturated colour; the mat's head points to the right, away from the fire; far away on the LEFT edge of the frame, behind a low dry-stone wall, a small orange fire burns on black rocks under dark smoke, distant and unable to reach the garden. No people, no hands, no lanterns, no lamps, no prayer beads, no trees. Mood: peace, safety and hope.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a8a-0a01-72d1-8a5d-03d0fecf99a3",
+  "submitted_utc": "2026-12-15T16:29:56.1669321Z",
+  "completed_utc": "2026-12-15T16:30:13.8010897Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-lawnb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68ab5/Q3HrCq-8q-DAz-pajGPlb_mad6jEVR.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-lawnb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68ab5/TpHn6thOOM6zq5o4g0b-X_3sXrfbc2.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-lawnb-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68ab5/8ZbjXj-hGYF0ls_Yt7EMc_jT0QbQCi.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1761855880
+}

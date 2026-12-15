@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-phone",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, present day, night, a dark modern room: a smartphone lies on a plain wooden bedside table, its screen glowing bright and cold, showing no text, no icons and no logos, only blank white-blue light; a swarm of nocturnal moths - owlet-moth type with stout furry bodies, dull grey-brown wings held flat, thread-like or feathery antennae with NO clubbed tips, not butterflies - circle the glowing screen, a few have landed on it, drawn in like moths to a flame; insects small and true to scale against the phone; the rest of the room in deep shadow. No people, no hands, no window, no lamp, no lantern, no brand marks. Mood: a modern pull toward harm, unease - today's fire.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a6a-10bd-7360-b792-c6403e289539",
+  "submitted_utc": "2026-12-15T15:55:00.7679448Z",
+  "completed_utc": "2026-12-15T15:55:14.3424374Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-phone-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689e3/EtkzIcVgKCte2G3mOQ5yO_Q8qUmYFQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-phone-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689e3/zZkRSn8BZLJFxDAd0nH7i_hdtPrA0L.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-phone-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689e3/7Iut0hiNmlhkziUi4VhDw_foMAzhGE.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 2037266781
+}

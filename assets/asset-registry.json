@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -5894,6 +5894,78 @@
       "verified": true,
       "notes": "Second view of the Khiva ayvan with suzani and atlas bolts (side pan) - moral, \"if you are able, marry\". Sahih al-Bukhari #5066 (Abdullah ibn Masud: young men who had nothing; whoever is able, let him marry; whoever is not, let him fast). MODE B, no people, no hands, no faces, no moon. FLUX 2 still b5066-suzani-3 -> CODE MOTION (scripts/motion-stills.py, out/motion-5066.json), no Kling. Places checked with scripts/used-scenes.py; Khiva columns, Nurata suzani and Alisher Navoi station checked against real references (P454). Picked 2026-12-13/14 after zoomed checks.",
       "prompt_sidecar": "assets/still-prompts/b5066-suzani-still.json"
+    },
+    "m2285-hearth.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Unlit ring of stones with dry twigs on a Hejaz basalt lava field at twilight, no sky - narrator lead-in. Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-hearth-still.json"
+    },
+    "m2285-harra.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Small campfire just catching among black basalt rocks of a Hejaz harra, no sky - a man who lit a fire. Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-harra-still.json"
+    },
+    "m2285-moths.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Owlet moths (no clubbed antennae) and small desert grasshoppers flying into a twig fire on basalt - they began falling into it. Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-moths-still.json"
+    },
+    "m2285-veer.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A gust bends the flames and sweeps moths back from the fire into the dark - he kept driving them away. Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-veer2-still.json"
+    },
+    "m2285-khumra.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Plaited date-palm khumra on bare ground facing a blank basalt wall; fire glow beyond the rock never reaches it - holding you back from the Fire (figurative: prayer). Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-khumrab-still.json"
+    },
+    "m2285-phone.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: moths swarming a blank glowing smartphone screen on a bedside table, no text or logos - you slip out of my hand (modern scene). Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-phone-still.json"
+    },
+    "m2285-split.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Split frame: fire on black basalt left, bright green flower garden with a khumra right, the fire never crosses - moral. Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-split-still.json"
+    },
+    "m2285-garden.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Khumra lying flat on a flowering emerald lawn, no fire - the Garden (moral). Replaced lawn-2 (raised mat end, fringe) on operator review. Sahih Muslim #2285 (Jabir: the parable of the man who lit a fire, the moths, and the Prophet holding the ummah back from the Fire). The man in the parable is the Prophet's likeness, so no figure or hands anywhere. FLUX 2 still -> CODE MOTION (scripts/motion-stills.py, out/motion-2285.json), no Kling. used-scenes.py checked; moths and khumra from real references. Picked by operator 2026-12-15.",
+      "prompt_sidecar": "assets/still-prompts/m2285-garden-still.json"
     }
   }
 }

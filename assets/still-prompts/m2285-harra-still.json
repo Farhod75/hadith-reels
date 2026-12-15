@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-harra",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, night, camera low at ground level: a small campfire just catching between blocky black basalt rocks of a Hejaz lava field (rough jagged aa basalt, dark grey-black, a few sparse dry thorny desert shrubs), fuel of dry twigs and thin desert branches, flames about knee height, warm orange firelight on the rough rock faces, deep darkness all around; the sky is NOT visible - the frame is filled with rocks and fire, no stars, no moon. No people, no hands, no tools, no lanterns, no lamps, no close-up of glowing embers, no large logs. Mood: quiet and solitary, a light kindled in the dark. Warm, rich colour inside the night.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a57-0f58-71d2-819e-5a78261a07e3",
+  "submitted_utc": "2026-12-15T15:34:15.2621764Z",
+  "completed_utc": "2026-12-15T15:34:28.6097523Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-harra-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68966/xwaHBfp6Uw__ceOXw11Q__zY59403P.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-harra-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68966/SR1zAHkT7eSDNjzEf09oq_tXcXQw8c.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-harra-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab68966/8u6M6p0fWKiWp-YhbbJrX_DhzqF4u8.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 109412377
+}

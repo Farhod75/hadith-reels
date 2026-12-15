@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-401 patterns in 414 entries, frontier **P486**. The P-sequence is shared with
+403 patterns in 416 entries, frontier **P488**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -462,5 +462,7 @@ BEFORE changing it.
 - **P484** - Uzbek TTS read sentence-initial 'Жаннат' with the wrong onset
 - **P485** - yt<N>-<lang>.js published the video without the operator's word
 - **P486** - Promoted row carried tags missing from lib/tags.ts - push blocked after the set was published
+- **P487** - One citation twice in a candidate batch killed the whole insert (HTTP 409)
+- **P488** - Uzbek name from Arabic jim read with the wrong onset; dictionary rule not used by a running dev server
 
-<!-- pattern-index-stamp entries=414 patterns=401 frontier=486 sha1=0d0451e26da25f7080094e83c4965548c2032099 -->
+<!-- pattern-index-stamp entries=416 patterns=403 frontier=488 sha1=e6886e25e690417ffad09c05f2a6525d2fec1219 -->

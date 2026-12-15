@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-izar",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, night, seen from behind at waist height: an anonymous man of 7th-century Arabia walking away from the camera across black basalt lava rocks toward a distant orange glow of fire; framed only from the lower back down to mid-calf - no head, no face, no shoulders, no arms and no hands in frame; he wears a plain undyed off-white wool izar (an unstitched rectangular cloth wrapped around the waist, hanging to mid-calf) cinched with a simple braided brown wool cord girdle, whose loose end trails back toward the camera as if it has just slipped free of a grip; bare calves, simple era-appropriate leather sandals. No modern clothing, no buckle, no lanterns, no sky. Mood: warning and regret, the pull toward the fire.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a58-0d3d-7e51-9d90-373e60a39ed4",
+  "submitted_utc": "2026-12-15T15:35:20.3335335Z",
+  "completed_utc": "2026-12-15T15:35:33.5528404Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-izar-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6896d/8CvDUl7Cbu9YwByf_At2v_zZXCwuEi.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-izar-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6896d/BcrJ8ljTEIa1yioLTqkXz_L3XnjH19.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-izar-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6896d/yfr_Ru1V8yaLF5qfQw1JT_fZukVgw0.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1693307130
+}

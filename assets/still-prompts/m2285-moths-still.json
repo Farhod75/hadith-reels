@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2285-moths",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal close-up, night: a campfire of thin dry desert twigs among black basalt lava rocks; nocturnal MOTHS, not butterflies - owlet-moth type with stout furry bodies, dull grey-brown and buff wings with faint markings, wings held flat and swept back, thread-like or feathery antennae with NO clubbed tips - fly straight into the flames; among them a few small yellow-brown grasshoppers with long jumping hind legs; some silhouetted against the fire, a few dropping into it; insects small and true to scale against the fire (a moth is about the size of a fingertip next to the twigs); anatomically correct, six legs each. The background is solid dark rock filling the frame - no sky, no horizon, no stars. No people, no hands, no lanterns. Mood: a heedless rush toward danger, unease.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a27a61-80aa-7a02-8f91-96acc0b4cefb",
+  "submitted_utc": "2026-12-15T15:45:39.6471134Z",
+  "completed_utc": "2026-12-15T15:45:52.9511319Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2285-moths-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689ab/z4hsjvJLJ3xqdEHoM_G7-_o8yfazPo.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2285-moths-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689ab/Gaa5Q8C2HQpHde8VZoz5W_8UObVTHt.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m2285-moths-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab689ab/vRAsjIKCmklYK6_H3mZi3_inoK0MtP.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1852038292
+}
