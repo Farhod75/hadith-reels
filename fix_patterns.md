@@ -17883,7 +17883,9 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 
 **Fix.** zoompan() takes a seed (md5 of the clip name): the progress eases (half linear, half smoothstep) and two low sines drift x and y, so every clip moves differently and starts and ends softly. base_filter(scene, name).
 
-**Status:** FIXED (used on all 12 clips of #5063)
+**Tripwire:** CI run 50181460408 went red on push 26fe60d: two tests in scripts/lib/test_motion_stills.py pinned the old linear formula. Run the matching scripts/lib tests (pytest scripts/lib/test_<script>.py) before the set commit when a script changes.
+
+**Status:** FIXED (used on all 12 clips of #5063; tests rewritten to the eased formula, 6 passed)
 
 ## PATTERN 491: register-clips.py could only point a clip at scene-prompts sidecars
 
@@ -17892,6 +17894,8 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **What happened.** The #5063 stills have prompt sidecars in assets/still-prompts/, but a clip spec could only reference assets/scene-prompts/.
 
 **Fix.** A clip spec key still_sidecar sets prompt_sidecar to assets/still-prompts/<name>-still.json; sidecar keeps the old meaning.
+
+**Tripwire:** none - the P377 asset gate already stops render-set when a clip has no registered prompt sidecar.
 
 **Status:** FIXED
 

@@ -1,4 +1,5 @@
 name: HadithReels CI
+# 2026-12-17: run #633 was red on 26fe60d (test_motion_stills pinned the old push-in formula, P490); fixed in the next commit.
 
 on:
   push:

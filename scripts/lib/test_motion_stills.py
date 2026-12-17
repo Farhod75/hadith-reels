@@ -8,13 +8,24 @@ ms = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(ms)
 
 
-def test_push_in_default_matches_the_3197_clips():
-    assert ms.zoompan('in') == "zoompan=z='1.0+0.12*on/600':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=600:s=1080x1920:fps=30"
+def test_push_in_default_eases_from_1_0_to_1_12():
+    # P490: the old linear 1.0+0.12*on/600 is now eased (half linear, half smoothstep); start and end stay 1.0 and 1.12
+    z = ms.zoompan('in')
+    assert "z='1.0+0.12*(0.5*(on/600)+0.5*(on/600)*(on/600)*(3-2*(on/600)))'" in z
+    assert z.endswith(":d=600:s=1080x1920:fps=30")
+    e = lambda p: 0.5 * p + 0.5 * p * p * (3 - 2 * p)
+    assert e(0) == 0 and abs(e(1) - 1) < 1e-9
 
 
 def test_push_in_with_focus_keeps_the_edge_out():
     z = ms.zoompan('in', (1.18, 0.10), 0.46)
-    assert "z='1.18+0.1*on/600'" in z and "y='ih*0.46-(ih/zoom/2)'" in z
+    assert "z='1.18+0.1*(" in z and "y='ih*0.46-(ih/zoom/2)+" in z
+
+
+def test_hand_held_drift_is_per_clip_and_repeatable():
+    assert ms.zoompan('in', seed='a') == ms.zoompan('in', seed='a')
+    assert ms.zoompan('in', seed='a') != ms.zoompan('in', seed='b')
+    assert 'sin(2*PI*on/600' in ms.zoompan('left', seed='a')
 
 
 def test_unknown_mode_is_refused():
