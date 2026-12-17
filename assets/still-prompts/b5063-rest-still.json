@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-rest",
+  "model": "fal-ai/flux-2",
+  "prompt": "A neatly folded quilted cotton blanket and round bolster on a floor mattress, beside it a small flat prayer rug without fringe lying flat and facing a blank wall, soft pale early morning light from the side. 10th century Samarkand interior: fired-brick and pale plaster walls, carved dark wood, no electricity, no glass windows, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28596-641e-7a90-8e75-6c35d1a75d20",
+  "submitted_utc": "2026-12-17T19:59:14.9394365Z",
+  "completed_utc": "2026-12-17T19:59:23.9343676Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-rest-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31c/hduZi8S4GEI4-3yDImi_b_I3SOWorX.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-rest-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31c/MwgYfNuB0GhDDr9FN-MKp_HL0wehYj.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1178728806
+}

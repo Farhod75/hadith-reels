@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-living",
+  "model": "fal-ai/flux-2",
+  "prompt": "A tidy modern family living room in daytime: sofa with a knitted throw, a child's wooden toy train on the rug, a school backpack, fresh flowers, sunlight from the side, warm and lived-in. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28596-c085-7150-8d31-85d14f36c993",
+  "submitted_utc": "2026-12-17T19:59:38.6287995Z",
+  "completed_utc": "2026-12-17T19:59:51.9399437Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-living-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31f/_iaMlFQlmaum5X22M3JeI_qihsxKs5.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-living-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31f/kfBeqf5A0Xwg84_Hs38KW_fxOK8364.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1708788822
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-qirba",
+  "model": "fal-ai/flux-2",
+  "prompt": "A traditional goatskin water skin (qirba), whole tanned hide stitched, leg openings tied, neck closed with a cord, hanging full from a palm-trunk post, an empty small clay cup turned upside down on a flat stone below, harsh bright midday sun. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28595-8a38-76c2-84c3-d985c893f2e2",
+  "submitted_utc": "2026-12-17T19:58:19.1759281Z",
+  "completed_utc": "2026-12-17T19:58:36.8682046Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-qirba-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d317/9mDahWlDAHXvxLkRjnKKT_CEOUoPrU.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-qirba-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d317/fqxzLvQGQbQNcflPK1RLe_wkrzC06t.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1305014889
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-arish",
+  "model": "fal-ai/flux-2",
+  "prompt": "A simple shelter of palm fronds on three palm-trunk posts, under it three small worn flat palm-leaf mats laid side by side, no fringe, lying completely flat. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28594-70b1-78f2-a1aa-619213bbc5d4",
+  "submitted_utc": "2026-12-17T19:57:07.0946791Z",
+  "completed_utc": "2026-12-17T19:57:20.4840769Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-arish-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d30f/nbpg5kxT-AIBwXIWUutFS_GonIhIkA.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-arish-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d30f/tPzJCKiVd7bwcn8fnGC5U_Ckg6EUbv.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 578900046
+}

@@ -2467,3 +2467,21 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 
 - Every set needs a modern-day scene, and every next-chat handoff spells out the scene sequence (the Prophet's era, the middle ages, the present).
 - After any pronunciation-dictionary change: apply, restart the dev server, confirm the take, then render.
+
+## R402-R405 - Sahih al-Bukhari #5063 - 2026-12-17
+
+**Shipped:** EN, RU, UZ, TJ - TG 512-519 / IG+FB / YT Shorts (261Gjcai3tk, EMC0ES8sa4E, aeYrTOICzBU, e7haAZwZ7PM), 2026-12-17. TikTok and the FB AI labels by the operator. Listen: 4 narrations published (index 259).
+
+**Caught in review (by the operator, not by a gate)**
+
+- Frames did not match the matn: the first alignment used character fractions of the text. Replaced with SRT word times per language (P492).
+- UZ: the bedroll frame stayed on while the Prophet arrives. A 12th scene (arrival, same approved still, left pan) was added.
+- UZ moral: the sound of the Uzbek u-with-breve in the word for turning away was read as a different vowel four times; IPA hints /o/, /oe/, /o:/ all failed. The operator asked for another word; the wording was changed in the library, draft, set and caption (P493).
+- Push-in looked mechanical: eased start/end and hand-held drift added (P490).
+- Library write cleared matn_verified_at, which blocked the re-render with HTTP 409 until verify-matn-number --gate was re-run.
+
+**Prevention**
+
+- Align scenes to narration word times, never to text fractions; check the frame at each handoff word.
+- If a TTS sound fails twice, change the word with the operator instead of a third dictionary try.
+- After any library text edit: sign, apply, Latin, gate, then render; Stage 3 for that language must be re-run.

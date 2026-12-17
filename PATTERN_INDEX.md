@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-404 patterns in 417 entries, frontier **P489**. The P-sequence is shared with
+408 patterns in 421 entries, frontier **P493**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -465,5 +465,9 @@ BEFORE changing it.
 - **P487** - One citation twice in a candidate batch killed the whole insert (HTTP 409)
 - **P488** - Uzbek name from Arabic jim read with the wrong onset; dictionary rule not used by a running dev server
 - **P489** - publish-js.py YouTube title click blocked by the hashtag dropdown - three legs went out from hand-patched copies
+- **P490** - motion-stills.py push-in looked mechanical (linear zoom, no drift)
+- **P491** - register-clips.py could only point a clip at scene-prompts sidecars
+- **P492** - scene changes aligned to character fractions of the text, not to narration time
+- **P493** - UZ narrator would not say the u-with-breve word; four TTS attempts failed
 
-<!-- pattern-index-stamp entries=417 patterns=404 frontier=489 sha1=68aa75b5106a5bcb76edd58e256ea1ece1065939 -->
+<!-- pattern-index-stamp entries=421 patterns=408 frontier=493 sha1=a99582c53b585ef72f7a73ab4ca89942f4781029 -->

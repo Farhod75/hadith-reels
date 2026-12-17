@@ -1,3 +1,17 @@
+## [2026-12-17] - Bukhari 5063 (three men and the Sunnah) published (R402-R405); P490-P493
+
+### Added
+
+- **Library:** Sahih al-Bukhari 5063 (Anas ibn Malik) sourced, translated, A/B, approved, promoted; UZ wording changed (bosh tort-), Latin re-derived.
+- **Assets:** 12 clips b5063-* registered and verified, 14 still prompts in assets/still-prompts, 4 covers.
+
+### Fixed
+
+- **motion-stills.py (P490):** eased push-in with seeded hand-held drift.
+- **register-clips.py (P491):** still_sidecar key for assets/still-prompts.
+- **render plans (P492):** scene aligns from SRT word times; arrival scene.
+- **UZ pronunciation (P493):** word replaced instead of a fourth dictionary rule; dictionary back to two rules.
+
 ## [2026-12-15b] - Muslim 2285 (moths and fire) set prepared (R398-R401); P487, P488
 
 ### Added

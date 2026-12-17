@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-arishlight",
+  "model": "fal-ai/flux-2",
+  "prompt": "Under a palm-frond roof, warm golden sunbeams break through the fronds and light the swept sand floor and the palm-trunk posts, calm and clear, the whole space glowing. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28596-0935-7240-877c-354823c63abe",
+  "submitted_utc": "2026-12-17T19:58:51.7005023Z",
+  "completed_utc": "2026-12-17T19:59:00.6881190Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-arishlight-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31a/MpcEpuaOeoKvqah9r1zFo_xKBIDL31.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-arishlight-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31a/2k3EXUDJMMRJ6pCa3KSi2_eMDHukoM.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1903644261
+}

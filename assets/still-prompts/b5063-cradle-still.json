@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-cradle",
+  "model": "fal-ai/flux-2",
+  "prompt": "A small carved wooden baby cradle, empty with an embroidered cloth folded in it, beside two embroidered floor cushions, cosy warm home light. 10th century Samarkand interior: fired-brick and pale plaster walls, carved dark wood, no electricity, no glass windows, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28596-9320-7f62-8868-b8ea8a343cb8",
+  "submitted_utc": "2026-12-17T19:59:26.9808796Z",
+  "completed_utc": "2026-12-17T19:59:36.0408455Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-cradle-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31d/uQq4Qt3VU3cHK0c3NVDL3_ZQ6bARwP.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-cradle-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31d/wz61QhF1AE7zEXMlPQJSI_IWuhS0Co.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 551917656
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-staffs3",
+  "model": "fal-ai/flux-2",
+  "prompt": "Exactly three plain straight wooden walking sticks, evenly spaced side by side, leaning against a sunlit mud-brick wall, nothing else leaning there. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28598-6fa8-7243-985a-b594733ec045",
+  "submitted_utc": "2026-12-17T20:01:28.9780720Z",
+  "completed_utc": "2026-12-17T20:01:59.8970561Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-staffs3-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d32b/emgpIkYg4u4Mvtv4cbNCA_bNdFcre3.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-staffs3-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d32b/b9HSfQh5pypGe8P7to3Ya_OqaI1Hrk.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b5063-staffs3-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d32b/oo0ZeMEG95bumgxpFLWFi_lqOwX08w.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 205121121
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-boardwalk",
+  "model": "fal-ai/flux-2",
+  "prompt": "A perfectly straight wooden boardwalk running through a blooming lavender field to the bright horizon, clear blue morning sky, fresh and hopeful. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28597-023b-7a43-a5b2-01257454c3b7",
+  "submitted_utc": "2026-12-17T19:59:55.4232122Z",
+  "completed_utc": "2026-12-17T20:00:04.4588213Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-boardwalk-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d320/1cPv9QHKq8XOOSsf-6ffy_JpGD5Fm2.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-boardwalk-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d320/ScBH9mMsfYlYfHlv157ZG_PUHJE0Gt.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 367152492
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-bedroll",
+  "model": "fal-ai/flux-2",
+  "prompt": "A single tightly rolled sleeping mat with one small leather pillow stuffed with palm fibre, alone in the corner of an otherwise empty mud-brick room, cool subdued light from the side. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28595-da12-7fa0-93f2-8dc84000f989",
+  "submitted_utc": "2026-12-17T19:58:39.6031703Z",
+  "completed_utc": "2026-12-17T19:58:48.6485002Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-bedroll-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d318/R1UpTQd7wBLmEiVhuEQ5b_Wt0WmDKE.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-bedroll-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d318/nXFwmnBNSg67QsFnG1Je6_8PmqOSOx.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 527909054
+}

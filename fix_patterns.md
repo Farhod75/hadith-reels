@@ -17874,3 +17874,47 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** if a generated platform file needs hand patching, fix the generator before the next set, not the copy.
 
 **Status:** FIXED (confirm on the first live run)
+
+## PATTERN 490: motion-stills.py push-in looked mechanical (linear zoom, no drift)
+
+**Date:** 2026-12-17  **Repo:** hadith-reels  **Severity:** quality
+
+**What happened.** The operator asked for a more realistic push-in on the code-motion clips.
+
+**Fix.** zoompan() takes a seed (md5 of the clip name): the progress eases (half linear, half smoothstep) and two low sines drift x and y, so every clip moves differently and starts and ends softly. base_filter(scene, name).
+
+**Status:** FIXED (used on all 12 clips of #5063)
+
+## PATTERN 491: register-clips.py could only point a clip at scene-prompts sidecars
+
+**Date:** 2026-12-17  **Repo:** hadith-reels  **Severity:** process (asset gate P377 stopped render-set)
+
+**What happened.** The #5063 stills have prompt sidecars in assets/still-prompts/, but a clip spec could only reference assets/scene-prompts/.
+
+**Fix.** A clip spec key still_sidecar sets prompt_sidecar to assets/still-prompts/<name>-still.json; sidecar keeps the old meaning.
+
+**Status:** FIXED
+
+## PATTERN 492: scene changes aligned to character fractions of the text, not to narration time
+
+**Date:** 2026-12-17  **Repo:** hadith-reels  **Severity:** content (frame and words out of sync, found by the operator)
+
+**What happened.** The first render of #5063 changed frames at text fractions; the UZ reel showed the bedroll frame while the Prophet arrives.
+
+**Fix.** render-set aligns are story:F with F from the SRT word time of each handoff word per language (the story comes first, so SRT time = narration time). An arrival scene covers the Prophet's coming.
+
+**Tripwire:** look at the frame at every handoff word in each language before sending a preview.
+
+**Status:** FIXED
+
+## PATTERN 493: UZ narrator would not say the u-with-breve word; four TTS attempts failed
+
+**Date:** 2026-12-17  **Repo:** hadith-reels  **Severity:** content (wrong sound in the moral)
+
+**What happened.** The UZ moral word for turning away was read with a different vowel. IPA hints /o/, /oe/, /o:/ and the dictionary rule all failed; the operator rejected each take.
+
+**Fix.** After two failed takes the word was replaced with the operator (bosh tort-) in the library row, draft, set and caption; the dictionary was reverted to its two rules (jannat, jobir). The library write cleared matn_verified_at: verify-matn-number --gate had to be re-run before the render (HTTP 409 otherwise).
+
+**Tripwire:** a sound that fails twice is a wording problem, not a dictionary problem. Stage 3 for UZ #5063 must be re-run.
+
+**Status:** FIXED (Stage 3 UZ re-run open)

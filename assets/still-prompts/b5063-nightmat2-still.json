@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-nightmat2",
+  "model": "fal-ai/flux-2",
+  "prompt": "Inside a closed windowless mud-brick room at night, a single plain undyed woven palm-leaf mat with no pattern and no fringe lies flat on the sand facing a blank solid wall, soft cool light from the left side, the ceiling is palm fronds, the sky is not visible. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28599-a578-7ec1-8bca-a642d79aa21c",
+  "submitted_utc": "2026-12-17T20:02:48.2853596Z",
+  "completed_utc": "2026-12-17T20:03:53.9113915Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-nightmat2-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d337/uF3vQcR4aBe3bdC3kHPwl_WpMk2hET.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-nightmat2-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d337/7nXZyMztA-pQGz-n3NgNb_Vj7wHqSu.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b5063-nightmat2-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d337/nfJPIgGp4u21RMnM1LKqr_jFMEprle.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1610004774
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-rest2",
+  "model": "fal-ai/flux-2",
+  "prompt": "A neatly folded colourful striped quilted cotton blanket and a round bolster stacked on a thin floor pad, beside them a single plain undyed woven reed mat with no pattern and no fringe lying flat, facing a blank plaster wall, soft bright early morning light from the side. 10th century Samarkand interior: fired-brick and pale plaster walls, carved dark wood, no electricity, no glass windows, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2859a-b9bc-7eb3-aa4c-8a3e9937a6f6",
+  "submitted_utc": "2026-12-17T20:03:58.9808436Z",
+  "completed_utc": "2026-12-17T20:04:25.2916857Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-rest2-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d33a/ux-osIzK9YxvSecqkou-H_5TU2MOw0.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-rest2-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d33a/Qs__UvUfc2tgT501jqVPK_fYDsoXuZ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b5063-rest2-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d33a/clEsz9S9stKo1Ibd-Fn35_L6gkCPo1.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 573654677
+}

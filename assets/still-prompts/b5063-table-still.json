@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-table",
+  "model": "fal-ai/flux-2",
+  "prompt": "A low carved wooden table with an open ripe pomegranate, a glazed Samanid ceramic bowl of clear water and a simple clay jug, warm late afternoon light from the side. 10th century Samarkand interior: fired-brick and pale plaster walls, carved dark wood, no electricity, no glass windows, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28596-36dd-7421-b60b-720d0fe9662d",
+  "submitted_utc": "2026-12-17T19:59:03.3759220Z",
+  "completed_utc": "2026-12-17T19:59:12.3477408Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-table-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31b/ivt41M0yRn9aUAujawV_v_3KCRQMn8.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-table-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d31b/DVTVmH5Ojxdn1Yj2NQYGj_aPblHXpf.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1707110002
+}

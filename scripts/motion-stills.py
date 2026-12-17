@@ -23,6 +23,7 @@ overlay: Arabic text drawn by Chromium (system Pillow has no RAQM, so it cannot 
 faded in over the clip - keep it clear of anything sacred (P-notes #1969: it covered the hilal).
 """
 import argparse
+import hashlib
 import io
 import json
 import os
@@ -38,33 +39,45 @@ N = D * FPS
 MODES = ('in', 'up', 'left', 'right')
 
 
-def zoompan(mode, zoom=None, focus_y=None, n=N, fps=FPS):
-    """The ffmpeg zoompan filter for one motion. Pure."""
+def zoompan(mode, zoom=None, focus_y=None, n=N, fps=FPS, seed=0):
+    """The ffmpeg zoompan filter for one motion. Pure.
+
+    P490: the old moves ran at a constant speed on a perfectly steady camera, which reads as
+    a digital zoom. Now every move eases in and out (half linear, half smoothstep, so it never
+    stalls) and the camera carries a slow hand-held drift - two low sines on x and y, a few
+    source pixels, a different phase per clip (seed).
+    """
     if mode not in MODES:
         raise ValueError('mode must be one of %s, not %r' % (', '.join(MODES), mode))
-    x = "iw/2-(iw/zoom/2)"
-    y = "ih/2-(ih/zoom/2)"
+    h = hashlib.md5(str(seed).encode()).digest()
+    ph = [h[i] / 255.0 * 6.2832 for i in range(4)]
+    p = "(on/%d)" % n
+    e = "(0.5*%s+0.5*%s*%s*(3-2*%s))" % (p, p, p, p)   # eased 0..1
+    dx = "(5*sin(2*PI*on/%d*1.1+%.3f)+2.5*sin(2*PI*on/%d*2.9+%.3f))" % (n, ph[0], n, ph[1])
+    dy = "(4*sin(2*PI*on/%d*0.9+%.3f)+2*sin(2*PI*on/%d*3.3+%.3f))" % (n, ph[2], n, ph[3])
+    x = "iw/2-(iw/zoom/2)+" + dx
+    y = "ih/2-(ih/zoom/2)+" + dy
     if mode == 'in':
         z0, dz = zoom or (1.0, 0.12)
-        z = "%s+%s*on/%d" % (z0, dz, n)
+        z = "%s+%s*%s" % (z0, dz, e)
         if focus_y is not None:
-            y = "ih*%s-(ih/zoom/2)" % focus_y
+            y = "ih*%s-(ih/zoom/2)+%s" % (focus_y, dy)
     elif mode == 'up':
         z = "1.08"
-        y = "(ih-ih/zoom)*(1-on/%d)" % n
+        y = "(ih-ih/zoom)*(1-%s)+%s" % (e, dy)
     elif mode == 'right':
         z = "1.10"
-        x = "(iw-iw/zoom)*on/%d" % n
+        x = "(iw-iw/zoom)*%s+%s" % (e, dx)
     else:
         z = "1.10"
-        x = "(iw-iw/zoom)*(1-on/%d)" % n
+        x = "(iw-iw/zoom)*(1-%s)+%s" % (e, dx)
     return "zoompan=z='%s':x='%s':y='%s':d=%d:s=1080x1920:fps=%d" % (z, x, y, n, fps)
 
 
-def base_filter(scene):
+def base_filter(scene, seed=0):
     """scale/crop to 2160x3840, the motion, breathing light and grain. Pure."""
     return ("scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
-            + zoompan(scene.get('mode', 'in'), scene.get('zoom'), scene.get('focus_y'))
+            + zoompan(scene.get('mode', 'in'), scene.get('zoom'), scene.get('focus_y'), seed=seed)
             + ",eq=brightness='0.025*sin(2*PI*t/7)':eval=frame,noise=alls=3:allf=t")
 
 
@@ -74,11 +87,11 @@ def ffmpeg_cmd(name, scene, overlay_png=None, out_dir='out/backgrounds/new'):
     if overlay_png:
         ov = scene['overlay']
         fc = ("[0:v]%s[b];[1:v]format=rgba,fade=in:st=%s:d=1.5:alpha=1[o];"
-              "[b][o]overlay=0:%d:format=auto,format=yuv420p[v]" % (base_filter(scene), ov.get('fade_in', 1.2), ov.get('y', 700)))
+              "[b][o]overlay=0:%d:format=auto,format=yuv420p[v]" % (base_filter(scene, name), ov.get('fade_in', 1.2), ov.get('y', 700)))
         head = [FF, '-v', 'error', '-y', '-loop', '1', '-i', scene['still'], '-loop', '1', '-i', overlay_png,
                 '-filter_complex', fc, '-map', '[v]']
     else:
-        head = [FF, '-v', 'error', '-y', '-loop', '1', '-i', scene['still'], '-vf', base_filter(scene) + ',format=yuv420p']
+        head = [FF, '-v', 'error', '-y', '-loop', '1', '-i', scene['still'], '-vf', base_filter(scene, name) + ',format=yuv420p']
     return head + ['-t', str(D), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', out]
 
 

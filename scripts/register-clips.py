@@ -76,6 +76,8 @@ def plan_register(data, spec, new_dir=NEW_DIR):
         entry = {'classification': 'scene', 'lanes': list(c.get('lanes', ['adults'])), 'verified': False, 'notes': note}
         if c.get('sidecar'):
             entry['prompt_sidecar'] = 'assets/scene-prompts/%s.json' % c['sidecar']
+        if c.get('still_sidecar'):  # code-motion sets: the FLUX still's sidecar, not a Kling scene prompt
+            entry['prompt_sidecar'] = 'assets/still-prompts/%s-still.json' % c['still_sidecar']
         add[f] = entry
     return add, problems
 

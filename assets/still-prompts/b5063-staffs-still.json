@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b5063-staffs",
+  "model": "fal-ai/flux-2",
+  "prompt": "Three plain wooden walking staffs of different heights leaning side by side against a sunlit unbaked mud-brick wall of a small low house, long soft shadows. 7th century Hijaz: unbaked mud-brick walls, palm-trunk posts, roof of palm fronds, swept sand floor, no glass, no metal fittings, no modern objects. Vertical 9:16 photoreal, bright warm natural colours, deep detail, empty scene: no people, no human figure, no hands, no feet, no text, no lettering, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a28594-41c0-7d63-b564-30abe869d0e5",
+  "submitted_utc": "2026-12-17T19:56:54.9555315Z",
+  "completed_utc": "2026-12-17T19:57:04.0877878Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b5063-staffs-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d30e/aVnKoEL5ZyoY_CojzskWO_Th0KdON9.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b5063-staffs-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6d30e/iBzjuB1hknPste_4FCBky_iPIwmWUP.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1375187050
+}
