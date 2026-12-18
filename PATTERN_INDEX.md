@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-409 patterns in 422 entries, frontier **P494**. The P-sequence is shared with
+410 patterns in 423 entries, frontier **P495**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -470,5 +470,6 @@ BEFORE changing it.
 - **P492** - scene changes aligned to character fractions of the text, not to narration time
 - **P493** - UZ narrator would not say the u-with-breve word; four TTS attempts failed
 - **P494** - matn-vs-number gate blocked by a shortened tohed variant; publishing order is by PLATFORM
+- **P495** - a hadith was proposed from the book list without the tracker; long jobs started from a tool call died with it
 
-<!-- pattern-index-stamp entries=422 patterns=409 frontier=494 sha1=b39bfcda2b4a1d76b83cab3be9d56c4b14968d35 -->
+<!-- pattern-index-stamp entries=423 patterns=410 frontier=495 sha1=bef5aac301d4a7632b6a28d8058bf20faff3f844 -->

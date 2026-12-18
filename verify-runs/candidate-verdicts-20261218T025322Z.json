@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "171f102c-b454-4175-8607-7ba8816dcb5d",
+    "ref": "muslim #2742",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "сделал вас преемниками",
+              "why": "مُستَخلِفُكُم is an active participle indicating ongoing/future action ('is making/will make you successors'), not a completed past act ('сделал' = 'made'); this changes the tense and sense of continuous appointment."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "ed48b07a859dffa955862d37491b2b4414ba31e98e7060408490911aab113cc3",
+      "text_english": "bd8c614c6752514305b5e887bbe0dc1be1dc57629ad19995600c249b7992b4ab",
+      "text_russian": "98be972fce5982f7c92c583924369200131ba17765ba5bde5d6501de5b920937",
+      "text_uzbek_cyrillic": "c4477977bac54749015b70ba723956313a6e6a61869709c133ba972c03d78c63",
+      "text_tajik": "a9e807f20966212e01da8c4269de508cbfeb53e88c07c9d9cee91590ecd744e5"
+    },
+    "checked_at": "2026-12-18T02:54:05+00:00"
+  }
+]

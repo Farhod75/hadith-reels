@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m1054-pasture",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photorealistic landscape, a wide green wadi after rain in the Arabian highlands, a small flock of sheep grazing peacefully on fresh grass, a clear shallow stream, acacia trees, soft golden light. No people, no text, no logos, calm and sufficient.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28b33-69b8-7561-b55e-f67d85c4cd25",
+  "submitted_utc": "2026-12-18T22:08:51.9536071Z",
+  "completed_utc": "2026-12-18T22:09:05.2983052Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m1054-pasture-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e6/XSmqnAI-W3bdR2hiHTaL2_43Q6WpgF.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m1054-pasture-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e6/YFITq-28BIGA3H93WXUHw_R9WuXimR.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m1054-pasture-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e6/o1bnzRnwv6ATNlA86t7Xo_UO1oHFGm.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1658173951
+}

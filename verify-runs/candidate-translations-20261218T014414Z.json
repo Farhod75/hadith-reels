@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "171f102c-b454-4175-8607-7ba8816dcb5d",
+    "ref": "muslim #2742",
+    "text_arabic": "إنَّ الدُّنيا حُلوةٌ خَضِرةٌ ، وإنَّ اللهَ مُستَخلِفُكُم فيها ، فيَنظُرُ كيفَ تَعمَلونَ ، فاتَّقوا الدُّنيا واتَّقوا النِّساءَ؛ فإنَّ أوَّلَ فِتنةِ بَني إسرائيلَ كانَت في النِّساءِ. وفي روايةٍ: ليَنظُرَ كيفَ تَعمَلونَ.",
+    "proposed": {
+      "text_english": "Indeed, the world is sweet and green, and Allah is making you successors in it, so He may see how you act. So beware of the world and beware of women, for the first trial of the Children of Israel was concerning women. And in another narration: so that He may see how you act.",
+      "text_russian": "Поистине, этот мир сладок и зелен, и поистине, Аллах сделал вас преемниками в нём, и смотрит, как вы будете поступать. Остерегайтесь же мира этого и остерегайтесь женщин, ибо поистине, первым испытанием сынов Исраиля были женщины. А в другой передаче: чтобы посмотреть, как вы будете поступать.",
+      "text_uzbek_cyrillic": "Албатта, дунё ширин ва кўркамдир, ва албатта Аллоҳ сизларни унда халифа қилиб қўяди, бас назар солур сизлар қандай амал қилишингизга. Бас, дунёдан сақланинглар ва аёллардан сақланинглар; чунки Бани Исроилнинг аввалги фитнаси аёллар ҳақида бўлган эди. Бошқа ривоятда: сизлар қандай амал қилишингизга назар солиш учун.",
+      "text_tajik": "Ҳамоно дунё ширин ва сарсабз аст ва ҳамоно Аллоҳ шуморо дар он ҷонишин қарор медиҳад, пас менигарад, ки чӣ гуна амал мекунед. Пас, аз дунё бипарҳезед ва аз занон бипарҳезед, зеро аввалин фитнаи Бани Исроил дар бораи занон буд. Ва дар ривояте омадааст: то бингарад, ки чӣ гуна амал мекунед."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T01:43:57+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T01:44:00+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T01:44:06+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T01:44:13+00:00"
+      }
+    }
+  }
+]

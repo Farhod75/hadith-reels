@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m1054-scribe",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photorealistic still life, a medieval scribe desk in warm candle-less daylight: a reed pen, a brass inkwell and a closed leather-bound manuscript with ornate geometric tooling on a worn wooden table, shallow depth of field. No readable text, no people, no hands, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28b33-ace7-7493-9643-78a135c0ab73",
+  "submitted_utc": "2026-12-18T22:09:09.1387801Z",
+  "completed_utc": "2026-12-18T22:09:22.5608200Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m1054-scribe-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e8/qP-AZXT-rMgfY33HVsFvx_YtoNcTAu.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m1054-scribe-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e8/-IAQt35IpwZb3Vl3VHe9G_V41V9A1z.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m1054-scribe-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e8/PioOSUEhB9dUk9z7JusPM_gJ1XoLGt.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1513426294
+}

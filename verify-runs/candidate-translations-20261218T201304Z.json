@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "cd131fe8-ef09-4467-86d9-be4cff1b82d4",
+    "ref": "muslim #1054",
+    "text_arabic": "قد أفلَحَ مَن أسلَمَ ، ورُزِقَ كَفافًا ، وقَنَّعَه اللهُ بما آتاه.",
+    "proposed": {
+      "text_english": "He has succeeded who has submitted, and been granted sufficiency, and whom Allah has made content with what He has given him.",
+      "text_russian": "Преуспел тот, кто принял ислам, и был наделён достаточным, и Аллах сделал его довольным тем, что Он ему даровал.",
+      "text_uzbek_cyrillic": "Ким мусулмон бўлса, кифоя қадар ризқ берилса ва Аллоҳ уни берган нарсасига қаноатли қилса, у ютуққа эришди.",
+      "text_tajik": "Ба ростӣ, растагор шуд касе, ки Ислом овард ва рӯзии кофӣ дода шуд ва Аллоҳ ӯро ба он чи додааст, қонеъ гардонид."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:12:51+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:12:53+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:12:57+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:13:03+00:00"
+      }
+    }
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "candidate_id": "cd131fe8-ef09-4467-86d9-be4cff1b82d4",
+    "ref": "muslim #1054",
+    "text_arabic": "قد أفلَحَ مَن أسلَمَ ، ورُزِقَ كَفافًا ، وقَنَّعَه اللهُ بما آتاه.",
+    "proposed": {
+      "text_russian": "Преуспел тот, кто принял ислам, и был наделён достаточным уделом, и Аллах наделил его довольством тем, что даровал ему."
+    },
+    "translation_meta": {
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:12:42+00:00"
+      }
+    }
+  }
+]

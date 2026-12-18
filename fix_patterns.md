@@ -17934,3 +17934,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none - the order is a doc rule plus the SEQUENCE constant in platform-texts.py.
 
 **Status:** FIXED
+
+## PATTERN 495: a hadith was proposed from the book list without the tracker; long jobs started from a tool call died with it
+
+**Date:** 2026-12-18  **Repo:** hadith-reels  **Severity:** process (wasted a proposal; two renders and the dev server had to be restarted)
+
+**What happened.** Muslim #1054 set. (1) Two ZAD numbers (21 = Muslim 1631, 18 = Bukhari 5986) were proposed as unused; both were published long ago (R114-R117, R278-R281). The book map was checked, the tracker was not. (2) The dev server started with a hidden Start-Process died when the tool call timed out, so narrate-reel.py aborted on port 3002. (3) render-set.py --render run in the foreground was killed by the tool timeout after EN and RU; UZ and TJ never rendered. (4) Two morals (EN, UZ) opened with words the story ends on (seam-repeat, P315).
+
+**Fix.** Before a hadith is proposed: list-library.py --row N, --candidates --row N and a grep of reel-tracker.md and OPEN_ITEMS.md for the number. Dev server and render-set --render start through cmd.exe /c with the output in a log file in out/, then poll the log or the output folder; a killed render is resumed with --langs for the missing languages only. Morals are rewritten so they do not open with the last words of the story. EN and RU covers need make-covers.py --langs en ru --scene en=<clip> ru=<clip>.
+
+**Tripwire:** none - lint-content.py already flags seam-repeat; the rest is a working rule.
+
+**Status:** FIXED

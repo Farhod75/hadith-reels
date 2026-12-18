@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -6110,6 +6110,42 @@
       "verified": true,
       "notes": "Sugarcane stalks with a cut pith - sweet and green (main picture). Sahih Muslim #2742 (Abu Said al-Khudri: the world is sweet and green, Allah sees how you act). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (scripts/motion-stills.py, out/motion-2742.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-17.",
       "prompt_sidecar": "assets/still-prompts/m2742-cane-still.json"
+    },
+    "m1054-well.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Stone well with rope and bucket, mud-brick houses, palms (Prophet's era). Sahih Muslim #1054 (Abdullah ibn Amr: success = Islam, sufficiency, contentment). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-1054.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/m1054-well-still.json"
+    },
+    "m1054-pasture.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Green wadi, sheep grazing, stream, acacias (Prophet's era, sufficiency). Sahih Muslim #1054 (Abdullah ibn Amr: success = Islam, sufficiency, contentment). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-1054.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/m1054-pasture-still.json"
+    },
+    "m1054-scribe.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Reed pen, brass inkwell, closed manuscript by lattice window (middle ages). Sahih Muslim #1054 (Abdullah ibn Amr: success = Islam, sufficiency, contentment). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-1054.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/m1054-scribeb-still.json"
+    },
+    "m1054-balcony.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "City balcony: water glass, basil and mint, folded prayer mat (our time). Sahih Muslim #1054 (Abdullah ibn Amr: success = Islam, sufficiency, contentment). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-1054.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/m1054-balcony-still.json"
     }
   }
 }

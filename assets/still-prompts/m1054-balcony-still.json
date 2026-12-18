@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m1054-balcony",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photorealistic modern city apartment balcony at golden hour: a small table with a glass of water, pots of green basil and mint, a folded plain prayer mat on a chair, soft city skyline out of focus. No people, no hands, no phone, no screens, no text, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28b33-f0ff-77f1-92b6-94cd50428528",
+  "submitted_utc": "2026-12-18T22:09:26.5727571Z",
+  "completed_utc": "2026-12-18T22:09:39.9158015Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m1054-balcony-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e9/ASZLw9K7lP2fS7iF2szbe_sx1KpCGQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m1054-balcony-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e9/Ityya4wzmKxbzKACAY30R_GvPdVCQ1.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m1054-balcony-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7e9/FWswyRjdID6iK5YHbVWuN_uteyTjTV.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1436535552
+}

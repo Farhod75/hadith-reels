@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m1054-scribeb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photorealistic still life, a medieval Islamic scribe desk by a lattice window in soft daylight: a bamboo reed pen (qalam) cut at an angle with no feathers, a round brass inkwell and a closed leather-bound manuscript with geometric tooling on a worn wooden table, shallow depth of field. No feather quill, no candle, no readable text, no people, no hands, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28b34-99a6-7ff2-91c5-48f9889e83f6",
+  "submitted_utc": "2026-12-18T22:10:09.7544862Z",
+  "completed_utc": "2026-12-18T22:10:23.3988084Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m1054-scribeb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7ee/FqTVUPIfb1QLOo4UELVzx_zrAWzVVv.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m1054-scribeb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7ee/_f6sdua7SuZ4D6NUd4xh7_kqnUUICw.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m1054-scribeb-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6f7ee/aGvYv66CXxppOvs0GdRdY_1GYGiN5L.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1287109856
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "candidate_id": "cd131fe8-ef09-4467-86d9-be4cff1b82d4",
+    "ref": "muslim #1054",
+    "text_arabic": "قد أفلَحَ مَن أسلَمَ ، ورُزِقَ كَفافًا ، وقَنَّعَه اللهُ بما آتاه.",
+    "proposed": {
+      "text_english": "He has succeeded who has submitted, and has been given sufficient provision, and Allah has made him content with what He has given him.",
+      "text_uzbek_cyrillic": "Ким мусулмон бўлса, тўкин-сочин ризқ берилса ва Аллоҳ уни берган нарсасига қаноатли қилса, батаҳқиқ нажот топди.",
+      "text_tajik": "Албатта растагор шуд касе, ки Ислом овард ва рӯзии кофӣ дода шуд ва Аллоҳ ӯро ба он чи додааст, қаноатманд гардонид."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:10:22+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:12:27+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T20:12:33+00:00"
+      }
+    }
+  }
+]

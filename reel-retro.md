@@ -2485,3 +2485,21 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Align scenes to narration word times, never to text fractions; check the frame at each handoff word.
 - If a TTS sound fails twice, change the word with the operator instead of a third dictionary try.
 - After any library text edit: sign, apply, Latin, gate, then render; Stage 3 for that language must be re-run.
+
+## R410-R413 - Sahih Muslim #1054 - 2026-12-18
+
+**Shipped:** EN, RU, UZ, TJ - TG 527-530 / IG+FB / YT Shorts (Gra_NiSqxwA, h33LekxIQqQ, LH5CCbj2m58, Vsu2FQ3o-Ag), 2026-12-18. TikTok and the FB AI labels by the operator. Listen: 4 narrations published (index 267).
+
+**Caught in review (by the agent, not by a gate)**
+
+- The first proposal named two ZAD hadiths that were already published (R114-R117, R278-R281); caught by grepping the tracker, switched to Muslim #1054.
+- Stage 2: EN 'has submitted' changed to 'has accepted Islam' and RU 'dostatochnym' to 'dostatochnym udelom' before sign, after comparing with sunnah.com (the operator said yes).
+- Lint seam-repeat on the EN and UZ morals; both rewritten.
+- The medieval still showed a feather quill (European); regenerated with a bamboo reed pen and a lattice window.
+- Dev server and a foreground render died with the tool call (P495).
+
+**Prevention**
+
+- Check list-library, candidates, tracker and OPEN_ITEMS before proposing a number.
+- Start the dev server and renders detached with a log; resume only the missing languages.
+- Medieval Islamic frames: reed pen, never a feather.

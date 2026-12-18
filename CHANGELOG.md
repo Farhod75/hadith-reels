@@ -1,3 +1,15 @@
+## [2026-12-18] - Muslim 1054 (enough and content) published (R410-R413); P495
+
+### Added
+
+- **Library:** Sahih Muslim 1054 (Abdullah ibn Amr) sourced via Dorar, checked against sunnah.com, translated (EN: has accepted Islam; RU: dostatochnym udelom), A/B pass, approved, promoted (tags qanaah, rizq). text_uzbek_latin left empty (new Latin law, on command only).
+- **Assets:** 4 clips m1054-* registered and verified (code motion), 5 still prompts, 4 covers.
+- **Listen:** 4 narrations published (index 267).
+
+### Fixed
+
+- **Process (P495):** ZAD picks are checked against the tracker before they are proposed; long renders and the dev server run detached with a log.
+
 ## [2026-12-18] - Muslim 2742 (sweet and green world) published (R406-R409); P494
 
 ### Added
