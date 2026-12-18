@@ -8,6 +8,7 @@
 
 ### Fixed
 
+- **lib/tags.ts:** tag rizq (sustenance) added to TAG_CANONICAL and TAG_FORMS; the pre-push tag audit had blocked the push.
 - **Process (P495):** ZAD picks are checked against the tracker before they are proposed; long renders and the dev server run detached with a log.
 
 ## [2026-12-18] - Muslim 2742 (sweet and green world) published (R406-R409); P494

@@ -45,6 +45,7 @@ export const TAG_CANONICAL: Record<string, string> = {
   // patience & gratitude
   patience: 'sabr', sabr: 'sabr', gratitude: 'shukr', shukr: 'shukr',
   hamd: 'shukr', contentment: 'qanaah', qanaah: 'qanaah',
+  rizq: 'rizq', sustenance: 'rizq', provision: 'rizq',   // 2026-12-18, muslim-1054
   // fasting
   fasting: 'sawm', sawm: 'sawm',
   // faith
@@ -139,6 +140,7 @@ export const TAG_FORMS: Record<string, TagForms> = {
   sabr:         { en: 'patience',    ru: 'терпение',     uz: 'сабр',         tj: 'сабр' },
   shukr:        { en: 'gratitude',   ru: 'благодарность', uz: 'шукр',        tj: 'шукр' },
   qanaah:       { en: 'contentment', ru: 'довольство',   uz: 'қаноат',       tj: 'қаноат' },
+  rizq:         { en: 'sustenance', ru: 'ризк',         uz: 'ризқ',         tj: 'ризқ' },
   sawm:         { en: 'fasting',     ru: 'пост',         uz: 'рўза',         tj: 'рӯза' },
   iman:         { en: 'iman',        ru: 'вера',         uz: 'иймон',        tj: 'имон' },
   tawheed:      { en: 'tawheed',     ru: 'таухид',       uz: 'тавҳид',       tj: 'тавҳид' },
