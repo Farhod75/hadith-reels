@@ -811,10 +811,12 @@ how #6405 was published, and `platform-texts.py` prints it at the top of every
 
 1. **Telegram, all four languages at once** - the agent posts with `tg-post-set.py`
    (dry run first, then `--post`, detached) only on the operator's command.
-2. **Then language by language: EN -> RU -> UZ -> TJ.** For each language:
-   **IG + FB** (one Meta Business Suite post) -> **YouTube Shorts** -> **TikTok**.
-3. **One platform at a time.** The agent gives one platform's blocks (with the video
-   path) and waits for the operator's `d` before giving the next one.
+2. **Then by PLATFORM, never by language (operator 2026-12-18, said three times, P494):**
+   **IG + FB** (one Meta Business Suite post) for ALL four languages EN -> RU -> UZ -> TJ, then
+   **YouTube Shorts** for all four, and only THEN **TikTok** for all four. TikTok is never
+   handed over after a single language.
+3. **One platform at a time.** The agent publishes or hands over one platform for all four
+   languages and waits for the operator's `d` before the next platform.
 4. A second set waiting for publication goes after the first set is finished on
    every platform, not interleaved with it.
 

@@ -176,9 +176,9 @@ def blocks_not_in(sent, platform_md):
 
 # P385 (operator 2026-11-09): the order the #6405 set was published in, kept fixed.
 SEQUENCE = ('Sequence (fixed, P385): 1. Telegram, all four languages, posted by the agent '
-            '(tg-post-set.py) on the operator\'s command. 2. Then EN -> RU -> UZ -> TJ, and for each '
-            'language IG + FB -> YouTube Shorts -> TikTok. 3. One platform at a time: the next block '
-            'is given after the operator\'s "d".')
+            '(tg-post-set.py) on the operator\'s command. 2. Then by PLATFORM (2026-12-18): IG + FB for all '
+            'four languages EN -> RU -> UZ -> TJ, then YouTube Shorts for all four, then TikTok for all '
+            'four. 3. One platform at a time: the next platform after the operator\'s "d".')
 # P385: Meta Business Suite's Create reel has no Facebook title field any more (2026-11-09);
 # the Facebook tab's "Text" takes the whole caption, the same as Instagram's.
 FB_TEXT_NOTE = 'Text (Facebook tab AND Instagram tab - the same caption; there is no title field):'

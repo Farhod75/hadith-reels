@@ -17922,3 +17922,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** a sound that fails twice is a wording problem, not a dictionary problem. Stage 3 for UZ #5063 must be re-run.
 
 **Status:** FIXED (Stage 3 UZ re-run open)
+
+## PATTERN 494: matn-vs-number gate blocked by a shortened tohed variant; publishing order is by PLATFORM
+
+**Date:** 2026-12-18  **Repo:** hadith-reels  **Severity:** process (blocked a render; a standing order was broken three times)
+
+**What happened.** Muslim #2742: the gate returned MISMATCH because en.tohed.com carries a shorter variant and our Dorar text ended with the generic 'wa fi riwaya' where sunnah.com says 'wa fi hadith Ibn Bashshar'. Separately, the publishing order was handed over per language (TikTok after one language) three times against the operator's order.
+
+**Fix.** verify-matn-number.py: on a MISMATCH for a tohed-for-sunnah row it asks the sunnah.com API (SUNNAH_API_KEY) and returns MATCH via sunnah-api only if our matn is a contiguous run in the API Arabic; no key, no mapping or an error = no change (3 tests). The library row's last clause was corrected through the signed path (P391); matn_verified_at cleared (P409). Order recorded in reel-creation-pipeline.md and platform-texts.py: Telegram all four; IG+FB all four EN-RU-UZ-TJ; YouTube all four; only then TikTok all four. Inside this flow Publish/Done is pressed without asking each time (operator 2026-12-18).
+
+**Tripwire:** none - the order is a doc rule plus the SEQUENCE constant in platform-texts.py.
+
+**Status:** FIXED

@@ -1,3 +1,15 @@
+## [2026-12-18] - Muslim 2742 (sweet and green world) published (R406-R409); P494
+
+### Added
+
+- **Library:** Sahih Muslim 2742 (Abu Said al-Khudri) sourced, translated, A/B, approved, promoted; last Arabic clause corrected to sunnah.com wording.
+- **Assets:** 4 clips m2742-* registered and verified, 6 still prompts, 4 covers.
+
+### Fixed
+
+- **verify-matn-number.py (P494):** sunnah.com API fallback when the tohed page holds only a shortened variant.
+- **Publishing order (P494):** by platform, TikTok last for all four languages; docs and platform-texts.py.
+
 ## [2026-12-17] - Bukhari 5063 (three men and the Sunnah) published (R402-R405); P490-P493
 
 ### Added

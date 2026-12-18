@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "m2742-channelb",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Remove the flat stone slab lying across the irrigation channel so the channel is an open ditch of clear flowing water with plain earth banks. Keep the well, the wooden pulley frame, the bucket, the green barley field, the hills and the sky exactly as they are.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\m2742-channel-2.jpg",
+                   "sha256":  "452a3a32c02af3fe4e35450133ed7090ee5ea00586b967afcbb7f25f67e333a8",
+                   "bytes":  1116076
+               },
+    "submitted_utc":  "2026-12-18T03:33:53.1447285Z",
+    "completed_utc":  "2026-12-18T03:34:00.6049273Z",
+    "output":  {
+                   "file":  "out\\refs\\m2742-channelb.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab6ddc4/KHAhBgyvY-SQ3hZZQouVd_ce868578957b47d8b1b95336bf9b1565.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  3268137299
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2742-channel",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photorealistic photograph, bright midday, clear sky. A narrow open irrigation channel dug in packed earth, about half a metre wide, clear water running along it through a small green terrace of young barley, a flat stone slab set in the channel wall as a sluice gate. Beside the field a round stone-lined well with a simple wooden pulley wheel on a frame of rough palm-trunk beams, a coarse rope and a leather bucket hanging from it. Pale dry hills far behind. Seventh-century Arabian oasis farm. No people, no animals, no metal, no concrete, no plastic, no text, no modern objects.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2872c-6507-7c82-9a2c-a33fd493110b",
+    "submitted_utc":  "2026-12-18T03:22:42.7617805Z",
+    "completed_utc":  "2026-12-18T03:23:03.9664864Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2742-channel-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd82/9QavK3Z_zurKMp87WOfdR_FZkQpOb4.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2742-channel-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd82/th60BZPHdQlY0Ldr26cDh_r2N2xlgb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2742-channel-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd82/5qOPrBU6sTnT9JiHW6gMi_Xr04k0AR.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1657030244
+}

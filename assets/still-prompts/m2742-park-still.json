@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2742-park",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photorealistic aerial drone photograph looking down at midday: a large lush green city park with a pond and winding paths, surrounded by glass skyscrapers and a busy multi-lane highway with cars. Strong contrast between the green park and the grey city. No people, no text, no logos, no billboards.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2872d-a22b-7bc3-b1e3-578bc440e155",
+    "submitted_utc":  "2026-12-18T03:24:04.2220299Z",
+    "completed_utc":  "2026-12-18T03:24:21.0745594Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2742-park-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd89/9Joppjv-rmJi3OmowlcYT_DeBXifwy.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2742-park-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd89/Hi6Al-niNUgzzIv239y2b_yKD0Ecsa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2742-park-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd89/9TbdhtRf7EhuzxvM-BaYI_zPBkuXnM.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  763886372
+}

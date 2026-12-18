@@ -125,6 +125,43 @@ def fetch(url, use_cache=True):
     return body, False
 
 
+# P494: tohed sometimes serves a SHORTER variant of an entry (Muslim #2742: only the first
+# sentence, no "beware of women" clause, and a different cross-reference). The matn then is not a run
+# on the page although it IS the hadith at that number. sunnah.com's own API is the authority for
+# the number, so a MISMATCH on a tohed-for-sunnah row is re-checked there before it blocks.
+SUNNAH_SEG = {
+    'Sahih al-Bukhari': 'bukhari',
+    'Sahih Muslim': 'muslim',
+    'Jami at-Tirmidhi': 'tirmidhi',
+    'Sunan Abu Dawud': 'abudawud',
+    'Sunan an-Nasai': 'nasai',
+    'Sunan Ibn Majah': 'ibnmajah',
+}
+
+
+def sunnah_api_match(row, ours, key, fetch_fn=None):
+    """(True, note) when our normalised matn is a contiguous run of the Arabic sunnah.com's API
+    serves AT THIS NUMBER; (False, why) otherwise - and never True when it cannot ask. Pure apart
+    from fetch_fn, which tests replace."""
+    seg = SUNNAH_SEG.get((row.get('collection') or '').strip())
+    num = str(row.get('hadith_number') or '').strip()
+    if not key:
+        return False, 'no SUNNAH_API_KEY'
+    if not seg or not num.isdigit():
+        return False, 'no sunnah.com mapping'
+    if fetch_fn is None:
+        sys.path.insert(0, os.path.join(ROOT, 'scripts', 'lib'))
+        from source_sunnah import fetch_hadith as fetch_fn  # noqa: PLC0415
+    try:
+        obj = fetch_fn(seg, num, api_key=key)
+    except Exception as exc:  # noqa: BLE001
+        return False, 'sunnah api: %s' % type(exc).__name__
+    for e in obj.get('hadith') or []:
+        if (e.get('lang') or '').lower() == 'ar' and ours and ours in norm(strip_html(e.get('body') or '')):
+            return True, 'on the Arabic sunnah.com serves at %s:%s (P494)' % (seg, num)
+    return False, 'not on the Arabic sunnah.com serves at %s:%s' % (seg, num)
+
+
 def target_url(row):
     """Which page actually answers 'what is at this number?'"""
     src = (row.get('source_url') or '').strip()
@@ -169,6 +206,7 @@ def main():
     if not base or not key:
         sys.exit('FAILED: supabase url or key missing from .env.local')
 
+    sunnah_key, _ = al.pick(env, ('SUNNAH_API_KEY',))
     q = ('%s/rest/v1/hadith_library?select=id,hadith_number,collection,'
          'narrator,grade,source_url,text_arabic,matn_screened_at,'
          'matn_verified_at&order=collection,hadith_number' % base.rstrip('/'))
@@ -237,7 +275,15 @@ def main():
                             if ours in norm(strip_html(nb)):
                                 merged = n + d
                                 break
-                    if merged is not None:
+                    api_ok = False
+                    if merged is None and how == 'tohed-for-sunnah':
+                        api_ok, api_note = sunnah_api_match(row, ours, sunnah_key)
+                        rec['sunnah_api'] = api_note
+                    if api_ok:
+                        rec['verdict'] = 'MATCH'
+                        rec['via'] = 'sunnah-api'
+                        rec['note'] = api_note
+                    elif merged is not None:
                         rec['verdict'] = 'MERGED'
                         rec['merged_with'] = merged
                         rec['note'] = ('served at #%d - a merged reference, '

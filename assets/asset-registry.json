@@ -6074,6 +6074,42 @@
       "verified": true,
       "notes": "Prophet's-era wall with three staffs, pan - 'Then the Messenger of Allah came to them' (Prophet's era). Sahih al-Bukhari #5063 (Anas: three men asked about the Prophet's worship; whoever turns away from my Sunnah is not of me). MODE B, no figures; the Prophet is never depicted. Same approved still as b5063-staffs (staffs3-2), second pass with a left pan: the Messenger came to them (the three men's staffs still at the wall). CODE MOTION, no Kling. Operator asked 2026-12-17: matn and frame did not match while the Prophet arrives.",
       "prompt_sidecar": "assets/still-prompts/b5063-staffs3-still.json"
+    },
+    "m2742-channel.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Green barley terrace, irrigation channel, rope well with pulley on a palm-trunk frame (Prophet's era). Sahih Muslim #2742 (Abu Said al-Khudri: the world is sweet and green, Allah sees how you act). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (scripts/motion-stills.py, out/motion-2742.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-17.",
+      "prompt_sidecar": "assets/still-prompts/m2742-channelb-still.json"
+    },
+    "m2742-noria.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Hama-type noria lifting river water up into an aqueduct (middle ages). Sahih Muslim #2742 (Abu Said al-Khudri: the world is sweet and green, Allah sees how you act). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (scripts/motion-stills.py, out/motion-2742.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-17.",
+      "prompt_sidecar": "assets/still-prompts/m2742-noria2-still.json"
+    },
+    "m2742-park.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Aerial city park among skyscrapers and a highway (our time). Sahih Muslim #2742 (Abu Said al-Khudri: the world is sweet and green, Allah sees how you act). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (scripts/motion-stills.py, out/motion-2742.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-17.",
+      "prompt_sidecar": "assets/still-prompts/m2742-park-still.json"
+    },
+    "m2742-cane.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Sugarcane stalks with a cut pith - sweet and green (main picture). Sahih Muslim #2742 (Abu Said al-Khudri: the world is sweet and green, Allah sees how you act). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (scripts/motion-stills.py, out/motion-2742.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-17.",
+      "prompt_sidecar": "assets/still-prompts/m2742-cane-still.json"
     }
   }
 }

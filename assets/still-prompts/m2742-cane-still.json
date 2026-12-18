@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2742-cane",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photorealistic photograph, midday light. A dense stand of tall bright-green sugarcane, thick jointed stalks with long arching leaf blades; in the foreground several stalks freshly cut across, their pale juicy pith glistening wet. Shallow depth of field. No people, no text, no modern objects.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2872d-3e92-7492-a4e8-31d196abebe5",
+    "submitted_utc":  "2026-12-18T03:23:38.7771027Z",
+    "completed_utc":  "2026-12-18T03:23:55.7658188Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2742-cane-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd87/QwChaT8Zo58IhgG0eGdoX_OWF3casM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2742-cane-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd87/Ea9cujiHcay-JsZGxlmm6_Ja9TBdzc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2742-cane-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd87/2Sy7kp4fQaOiJXDIlCGNB_46QTHJko.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  534152574
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2742-noria",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photorealistic photograph, bright afternoon sun. A huge wooden noria water wheel about twenty metres across, dark weathered timber with many spokes and a ring of small wooden boxes along the rim, turning beside tall stone piers; the boxes tip water into a raised stone aqueduct channel at the top, a stream of water pouring down with spray catching the light; green garden plants beyond the aqueduct. Medieval Syria, fourteenth century. Low close framing so the wheel fills the picture. No people, no modern objects, no text.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2872c-db01-7882-86f0-03b6092e0ce0",
+    "submitted_utc":  "2026-12-18T03:23:13.2364332Z",
+    "completed_utc":  "2026-12-18T03:23:30.1255191Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2742-noria-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd84/6Ce0zOsRJjZA6ervuul9W_g8Bsm4Yr.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2742-noria-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd84/bVfua2HkQ1O3to3a7ky-I_XnxWTt6s.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2742-noria-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6dd84/_RmZyWy5Ox-y9vMJzbC5u_TcWMlsbG.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1585998637
+}

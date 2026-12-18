@@ -217,6 +217,10 @@ The P-number is assigned from the frontier when the fix lands, never guessed, an
 never reserved in advance.
 
 
+### PUBLISHING ORDER AND PRESSING PUBLISH (operator 2026-12-18, P494)
+
+By PLATFORM, never by language: Telegram for all four; IG+FB all four EN-RU-UZ-TJ; YouTube all four; only THEN TikTok for all four (caption in a code block, settings line, video and cover as files). Inside this flow press Publish/Done without asking each time. Details: reel-creation-pipeline.md.
+
 ### SEARCH PREVIOUS CHATS BEFORE RECONSTRUCTING A CONVENTION.
 
 The operator's conventions live in past sessions as well as in these files, and

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m2742-noria2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Vertical 9:16 photorealistic photograph, bright afternoon sun. A huge wooden noria water wheel about twenty metres across, dark weathered timber with many spokes and a ring of small wooden boxes along the rim, standing in a calm river beside tall stone piers. The lower part of the wheel dips into the river and the boxes come up out of the water full, carrying the water upward on the rising side of the wheel. At the very top of the wheel the boxes tip their water into a raised stone aqueduct trough at the side, a thin stream pouring only from the rim boxes into the trough. No waterfall falling onto the wheel from above, no water coming down from the aqueduct onto the wheel. Green garden plants on the bank. Medieval Syria, fourteenth century. No people, no modern objects, no text.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a28733-bbc7-7b72-a2f6-eded52a7bc7d",
+    "submitted_utc":  "2026-12-18T03:30:43.7535130Z",
+    "completed_utc":  "2026-12-18T03:31:00.8503291Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m2742-noria2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6ddb1/1QtXpPpVMY4kuZXgur7dZ_pYtAnMsb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m2742-noria2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6ddb1/Lf6T9IYFl0WW57ymsZ8ts_ycvE9Hc3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\m2742-noria2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab6ddb1/cBRxbO0FSg9tc9I6qzjlo_BRWCq1UR.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  293245813
+}
