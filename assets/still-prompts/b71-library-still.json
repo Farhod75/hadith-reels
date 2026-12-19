@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b71-library",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photorealistic, a quiet modern public library study desk in soft afternoon light: an open notebook with illegible handwriting, a pen, a closed laptop, a short stack of books, a small green plant, shelves softly blurred behind. No people, no hands, no readable text, no logos, calm and hopeful.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28bb4-62c3-7733-af1c-ce8f359dd148",
+  "submitted_utc": "2026-12-19T00:29:44.1898898Z",
+  "completed_utc": "2026-12-19T00:30:01.9066682Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b71-library-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6fb33/ia1sWq_V5Bm9U2eI-K9UN_tSW0fieh.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b71-library-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6fb33/58kWVxRDzQ9alJDiEoVOP_Mzw8RsWB.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b71-library-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6fb33/Fv_uCNfOmhkPLgKrEKl1V_yzxrplCa.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 477583268
+}

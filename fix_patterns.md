@@ -17946,3 +17946,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none - lint-content.py already flags seam-repeat; the rest is a working rule.
 
 **Status:** FIXED
+
+## PATTERN 496: a narrator missing from lib/refs.ts blocked promote; an 'I heard' matn doubled the attribution; UZ initial 'e' read as 'e'
+
+**Date:** 2026-12-18  **Repo:** hadith-reels  **Severity:** process (one blocked promote, one rewritten draft, one re-narration)
+
+**What happened.** Bukhari #71 set. (1) promote-candidates skipped the row because the narrator (Mu'awiyah ibn Abi Sufyan) was not a NARRATORS key (P344 again, found only at promote). (2) The matn starts 'I heard the Prophet', so the S line said 'narrated that the Prophet said: I heard the Prophet'. (3) Stage 3 B caught TJ 'hamono' for the restrictive 'innama'. (4) UZ 'etkaza' was read with a plain initial 'e'; the operator heard it.
+
+**Fix.** Narrator key added to lib/refs.ts and scripts/lib/narrator_ar.py. Set file uses leadin report with dialogue t/q pieces (P414, P418). TJ uses 'faqat' for 'innama'. tts/pronunciation-uz.json rule etkaza = /jetkaza/ applied with tts-dictionary.py --lang uz --apply; take 1 passed the operator's ear.
+
+**Tripwire:** none - before the Stage 4 question, check the narrator against lib/refs.ts; after every UZ narration, listen to words with an initial 'e'.
+
+**Status:** FIXED

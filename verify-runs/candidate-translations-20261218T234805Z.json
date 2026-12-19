@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "7f2195a3-1a1d-4925-95c5-168d7a1da5b6",
+    "ref": "bukhari #71",
+    "text_arabic": "سَمِعتُ النَّبيَّ صلَّى اللهُ عليه وسلَّم يقولُ: مَن يُرِدِ اللهُ به خَيرًا يُفَقِّهْه في الدِّينِ، وإنَّما أنا قاسِمٌ واللهُ يُعطي ، ولَن تَزالَ هذه الأُمَّةُ قائِمةً على أمرِ اللهِ، لا يَضُرُّهم مَن خالَفَهم، حتَّى يَأتيَ أمرُ اللهِ.",
+    "proposed": {
+      "text_english": "I heard the Prophet ﷺ saying: Whoever Allah intends good for, He gives him understanding in the religion. I am only a distributor, and Allah gives. This nation will continue to remain established upon the command of Allah; those who oppose them will not harm them, until the command of Allah comes.",
+      "text_russian": "Я слышал, как Пророк ﷺ говорил: «Кому Аллах желает блага, тому Он дарует понимание в религии. Я лишь распределяю, а Аллах даёт. И не перестанет эта община стоять на повелении Аллаха, не навредит им тот, кто им противоречит, пока не придёт повеление Аллаха».",
+      "text_uzbek_cyrillic": "Набий соллаллоҳу алайҳи ва саллам шундай деганини эшитдим: «Аллоҳ кимга яхшилик ирода қилса, уни динда фақиҳ қилади. Мен фақат тақсимловчиман, Аллоҳ эса беради. Ва бу уммат Аллоҳнинг амрида қоим бўлиб туришда давом этаверади, уларга хилоф қилганлар зарар етказа олмайди, то Аллоҳнинг амри келгунга қадар».",
+      "text_tajik": "Шунидам, ки Паёмбар ﷺ мефармуд: «Ҳар киро Аллоҳ хайр хоҳад, ӯро дар дин фақеҳ мегардонад, ва ҳамоно ман тақсимкунандаам ва Аллоҳ медиҳад, ва ин уммат ҳамеша бар амри Аллоҳ пойдор хоҳад монд, касоне ки бо онҳо мухолифат кунанд, ба онҳо зараре нарасонанд, то он гоҳ ки амри Аллоҳ фаро расад»."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T23:47:49+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T23:47:51+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T23:47:57+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-18T23:48:05+00:00"
+      }
+    }
+  }
+]

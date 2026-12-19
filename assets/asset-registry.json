@@ -6146,6 +6146,42 @@
       "verified": true,
       "notes": "City balcony: water glass, basil and mint, folded prayer mat (our time). Sahih Muslim #1054 (Abdullah ibn Amr: success = Islam, sufficiency, contentment). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-1054.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
       "prompt_sidecar": "assets/still-prompts/m1054-balcony-still.json"
+    },
+    "b71-channel.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Stone-lined irrigation channel dividing at a wooden sluice board into garden plots, mud-brick walls (Prophet's era, the distributor). Sahih al-Bukhari #71 (Muawiyah: whoever Allah wants good for, He gives understanding of the religion). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-71.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/b71-channel-still.json"
+    },
+    "b71-ribs.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Woven mat with stacked palm ribs, leather scraps and a clay pot under a thatched awning (Prophet's era, learning). Sahih al-Bukhari #71 (Muawiyah: whoever Allah wants good for, He gives understanding of the religion). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-71.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/b71-ribs-still.json"
+    },
+    "b71-rihal.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Madrasa hall, carved book stand with open manuscript in a shaft of dome light (middle ages). Sahih al-Bukhari #71 (Muawiyah: whoever Allah wants good for, He gives understanding of the religion). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-71.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/b71-rihal-still.json"
+    },
+    "b71-library.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Library desk: notebook, pen, closed laptop, books, plant (our time). Sahih al-Bukhari #71 (Muawiyah: whoever Allah wants good for, He gives understanding of the religion). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-71.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
+      "prompt_sidecar": "assets/still-prompts/b71-library-still.json"
     }
   }
 }

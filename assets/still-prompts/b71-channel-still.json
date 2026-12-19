@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b71-channel",
+  "model": "fal-ai/flux-2",
+  "prompt": "Vertical 9:16 photorealistic, midday in a 7th-century Arabian oasis village: a narrow stone-lined irrigation channel dividing at a wooden sluice board into three smaller channels that water separate small garden plots of young green crops, mud-brick walls, bright clear light. No people, no text, no logos, calm and reverent.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a28bb3-9334-79a3-a38a-7024ebbf492c",
+  "submitted_utc": "2026-12-19T00:28:50.9673480Z",
+  "completed_utc": "2026-12-19T00:29:04.6621115Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b71-channel-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6fb2e/a4joqwx5D_UVoIP5MURc8_qhjBHTYF.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b71-channel-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6fb2e/dDKzyL7mJmPurmFv5NQ4J_eTFDDTnS.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b71-channel-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab6fb2e/8ejldITaOYoCg6obyIZBQ_mf4ONQER.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1308923921
+}

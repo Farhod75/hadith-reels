@@ -2503,3 +2503,26 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Check list-library, candidates, tracker and OPEN_ITEMS before proposing a number.
 - Start the dev server and renders detached with a log; resume only the missing languages.
 - Medieval Islamic frames: reed pen, never a feather.
+
+## R414-R417 - Sahih al-Bukhari #71 - 2026-12-18
+
+**Shipped:** EN, RU, UZ, TJ - TG 531-538 / IG+FB / YT Shorts (fnTV2UEJoxE, 1XNNM4kQwSA, 6HPyR3jTx8Y, aNCIHk0n4Vw), 2026-12-18. TikTok and the FB AI labels by the operator. Listen: 4 narrations published (index 271).
+
+**Caught in review (by the agent, not by a gate)**
+
+- Stage 3 B flagged TJ 'hamono' as missing the restrictive 'innama'; replaced by 'faqat', re-signed, all four pass (the operator's yes named the change).
+- promote skipped the row: narrator Mu'awiyah ibn Abi Sufyan was not a NARRATORS key (P344); key added to lib/refs.ts and narrator_ar.py.
+- The S line read 'narrated that the Prophet said: "I heard the Prophet..."' (double attribution); fixed with leadin report plus dialogue pieces.
+- used-scenes clashes (courtyard, oil lamp, wooden gate) replaced before stills.
+- Stills: feather quill (ribs-1/3) and an Apple logo (library-2) rejected.
+
+**Caught by the operator**
+
+- UZ narrator read 'etkaza' as 'etkaza' (initial e as e, not ye) at 0:19; a dictionary rule fixed it on the first try, UZ re-rendered.
+
+**Prevention**
+
+- Check that the narrator is a lib/refs.ts key before the Stage 4 question.
+- A matn that opens with 'I heard' needs leadin report.
+- Listen to the Uzbek words with an initial 'e' (etkaza, etmoq) after every UZ narration.
+

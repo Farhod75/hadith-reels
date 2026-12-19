@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "7f2195a3-1a1d-4925-95c5-168d7a1da5b6",
+    "ref": "bukhari #71",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "ва ҳамоно ман тақсимкунандаам",
+              "why": "The restrictive meaning of «إنما» (“I am only a distributor”) is missing; «ҳамоно» conveys affirmation rather than restriction."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "5e8ae5eb714e3bbea8f7430da27d58b48ef9cd888a1d06ebe2be129e3040500e",
+      "text_english": "59e4fdc6033d2788216de5cfdc64aff312f2ada82533569181d95900f8d79d0f",
+      "text_russian": "e27357fbdde83979c7737ecfc43f15ed20de8b621f4e891f689c01722b77c49b",
+      "text_uzbek_cyrillic": "c0dfe6a6c87b5ffc998602a50c1c43e67e7885a4bbf3fe85c7dfac562e98d7f5",
+      "text_tajik": "aa9123a62148246e26760c3d7c96554cc82cb88bf57d3989815d6050661a934c"
+    },
+    "checked_at": "2026-12-19T00:11:37+00:00"
+  }
+]

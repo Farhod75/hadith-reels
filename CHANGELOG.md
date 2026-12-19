@@ -1,3 +1,17 @@
+## [2026-12-18] - Bukhari 71 (understanding of the faith) published (R414-R417); P496
+
+### Added
+
+- **Library:** Sahih al-Bukhari 71 (Mu'awiyah ibn Abi Sufyan) sourced via Dorar, checked against sunnah.com, translated, A/B pass (TJ 'faqat' for 'innama'), approved, promoted (tag ilm). text_uzbek_latin left empty (new Latin law, on command only).
+- **Assets:** 4 clips b71-* registered and verified (code motion), 4 still prompts, 4 covers.
+- **Listen:** 4 narrations published (index 271).
+
+### Fixed
+
+- **lib/refs.ts, scripts/lib/narrator_ar.py:** narrator Mu'awiyah ibn Abi Sufyan added (promote had skipped the row).
+- **tts/pronunciation-uz.json:** rule etkaza = /jetkaza/ (initial e).
+- **Process (P496):** narrator checked against lib/refs.ts before the Stage 4 question; 'I heard' matn uses leadin report.
+
 ## [2026-12-18] - Muslim 1054 (enough and content) published (R410-R413); P495
 
 ### Added
