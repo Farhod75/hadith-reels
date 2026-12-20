@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-calendar",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no text, no writing, no animals, natural midday light, a quiet modern kitchen in the morning, a plain wooden table in the foreground with one clear glass of water and a small bowl of dates, a paper wall calendar with a simple grid of blank squares and no legible numbers or letters hung on the plain wall behind, soft side light, tidy and empty, no windows in frame",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a29199-c89a-7471-a67a-79dab547d389",
+  "submitted_utc": "2026-12-20T03:58:24.5859738Z",
+  "completed_utc": "2026-12-20T03:58:38.2421748Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-calendar-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d7/wm-kHEkIFpRPd4tTHNcFC_TLlCp4Mu.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-calendar-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d7/umx7YNjqfAyHFa6XOpWeN_0rvsoJIn.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m15-calendar-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d7/Te-PBl2d53dHqpmXwqNt3_9ZEF0rkz.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1765655034
+}

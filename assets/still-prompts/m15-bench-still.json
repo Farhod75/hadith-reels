@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-bench",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no text, no writing, no animals, natural midday light, an empty wooden park bench with black iron armrests on a gravel path under bright summer sun in a green city park, mown lawn and trimmed hedges behind, a few clean dappled highlights on the seat, nobody sitting, calm and open",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2919a-0e02-7d61-93d9-b32ad2208878",
+  "submitted_utc": "2026-12-20T03:58:42.3893783Z",
+  "completed_utc": "2026-12-20T03:58:55.8277375Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-bench-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d9/5am_vTYT3a9QosGSYEOZf_RV2FMIqY.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-bench-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d9/vKdNAylNhP7Xoo8P0I-ej_4GprsJbq.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m15-bench-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d9/whS33Amllres6Yr3dqyu3_18RO8CsT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 913222022
+}

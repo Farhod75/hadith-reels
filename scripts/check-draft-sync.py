@@ -207,6 +207,15 @@ def main():
     if not rows:
         print('FAILED: no hadith_library row for #%s' % number)
         return 2
+    # P497: hadith_number is not unique across collections (Bukhari #15 and
+    # Muslim #15). The slug prefix names the collection - narrow to it, never
+    # take rows[0] blind.
+    pre = re.sub(r'[^a-z0-9]', '', args.slug[:m.start()].lower())
+    same = [r for r in rows
+            if pre and pre in re.sub(r'[^a-z0-9]', '',
+                                     (r.get('collection') or '').lower())]
+    if same:
+        rows = same
     row = rows[0]
 
     matn = row.get(FIELD[args.lang]) or ''

@@ -17958,3 +17958,16 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none - before the Stage 4 question, check the narrator against lib/refs.ts; after every UZ narration, listen to words with an initial 'e'.
 
 **Status:** FIXED
+
+## PATTERN 497: hadith_number is not unique across collections - Muslim #15 collided with Bukhari #15 in number-keyed files and scripts
+
+**Date:** 2026-12-20  **Repo:** hadith-reels  **Severity:** process (wrong row in the render gate, overwritten local covers, a blocked tg post)
+
+**What happened.** Muslim #15 set. Bukhari #15 was already in the library, and several files and scripts keyed by number alone: set-15.json, caption-15*, tg-15.json (blocked the Telegram post, P350), texts-15.json, platform-15.md, docs-15.json. check-draft-sync.py took rows[0] and compared against Bukhari #15 (MISMATCH). make-covers.py picked the Bukhari #15 scenes and overwrote the local Bukhari #15 UZ and TJ covers. review-sheet.py --mode stills included old b15-* stills. translate-candidates.py --row ordering is also number-sensitive.
+
+**Fix.** check-draft-sync.py narrows the library rows by the slug prefix before taking one. make-covers.py takes --slug and builds its glob and regex from it. Old Bukhari #15 number-keyed files moved to out/_archive/bukhari-15-numkeyed/. The overwritten Bukhari #15 UZ/TJ covers are not restored (published reels unaffected).
+
+**Tripwire:** check-draft-sync now refuses to guess; the rest is a working rule - when a number exists in two collections, key every out/ file and every script argument by the slug.
+
+**Status:** FIXED (check-draft-sync, make-covers); review-sheet.py stills and translate-candidates --row still number-keyed
+

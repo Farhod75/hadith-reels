@@ -6182,6 +6182,60 @@
       "verified": true,
       "notes": "Library desk: notebook, pen, closed laptop, books, plant (our time). Sahih al-Bukhari #71 (Muawiyah: whoever Allah wants good for, He gives understanding of the religion). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-71.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-18.",
       "prompt_sidecar": "assets/still-prompts/b71-library-still.json"
+    },
+    "m15-cairn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Cairn of dark basalt stones on a Hejaz harrah hilltop with a stone-bordered footpath (Prophet's era, the question). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (cairn-2, steps-3, bench-2; calendarb-1 after the first calendar showed a bowl of dates, food being on the AVOID list).",
+      "prompt_sidecar": "assets/still-prompts/m15-cairn-still.json"
+    },
+    "m15-steps.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Nasrid-style water stairway with tiled parapet channels rising to a horseshoe arch and a garden pool (middle ages, the path to Paradise). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (cairn-2, steps-3, bench-2; calendarb-1 after the first calendar showed a bowl of dates, food being on the AVOID list).",
+      "prompt_sidecar": "assets/still-prompts/m15-steps-still.json"
+    },
+    "m15-calendar.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Wooden kitchen table with a glass of water and a blank wall calendar (our time, the fast and the obligatory). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (cairn-2, steps-3, bench-2; calendarb-1 after the first calendar showed a bowl of dates, food being on the AVOID list).",
+      "prompt_sidecar": "assets/still-prompts/m15-calendarb-still.json"
+    },
+    "m15-bench.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty wooden park bench on a gravel path in a sunlit park (our time, nothing added, nothing taken away). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (cairn-2, steps-3, bench-2; calendarb-1 after the first calendar showed a bowl of dates, food being on the AVOID list).",
+      "prompt_sidecar": "assets/still-prompts/m15-bench-still.json"
+    },
+    "m15-mat.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Plain woven palm-frond mat (khumra) on swept earth in a mud-brick courtyard corner (Prophet's era, the prescribed prayers). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (mat-2, stones-1).",
+      "prompt_sidecar": "assets/still-prompts/m15-mat-still.json"
+    },
+    "m15-stones.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A straight row of field stones dividing ploughed earth from dry grass toward a calm horizon (the limits: lawful and unlawful, adding nothing). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (mat-2, stones-1).",
+      "prompt_sidecar": "assets/still-prompts/m15-stones-still.json"
     }
   }
 }

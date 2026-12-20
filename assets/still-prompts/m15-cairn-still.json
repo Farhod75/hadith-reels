@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-cairn",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no text, no writing, no animals, natural midday light, a lone cairn of stacked dark volcanic basalt stones, about waist high, on a rubble-strewn hilltop of the Hejaz harrah: black broken basalt blocks and pale sandstone ridges rolling to a hazy horizon, a faint ancient footpath bordered by two lines of stones winding away, dry and empty, wide sky",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a29199-32e8-7070-b119-74e054aae37d",
+  "submitted_utc": "2026-12-20T03:57:45.8759418Z",
+  "completed_utc": "2026-12-20T03:58:00.0749580Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-cairn-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d3/PvF3IPDYHiH9SToBKpFUO_Hcc3GK6l.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-cairn-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d3/G6mKGIqzQyOe47ywY68Fw_5Oxo4LK0.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m15-cairn-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d3/Kxrk7Ob3o9DeXV_7gPe_K_EZEIyKkm.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1103786240
+}

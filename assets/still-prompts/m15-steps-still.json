@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-steps",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no text, no writing, no animals, natural midday light, a wide medieval Nasrid-style stone stairway climbing between low whitewashed parapet walls, each parapet carrying a narrow channel of terracotta pan-tiles with a thin trickle of water, a wider landing every few steps, trimmed laurel and cypress closing overhead, a pointed horseshoe arch at the top opening to a sunlit green garden with a long pool, shot from the bottom looking up",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a29199-80c5-77e1-b82b-b700d8ab2e3c",
+  "submitted_utc": "2026-12-20T03:58:06.0454994Z",
+  "completed_utc": "2026-12-20T03:58:19.7545370Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-steps-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d5/JJ-_yulFiLAuOjqazO2J8_bnaWy5IN.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-steps-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d5/w8Rj2mZY0z1B_WOWASxTv_oQds4OEX.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m15-steps-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721d5/1QtoDSYUhGppElyQDJ-e2_7RDkJF9i.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 2103046586
+}

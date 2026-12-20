@@ -2526,3 +2526,26 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - A matn that opens with 'I heard' needs leadin report.
 - Listen to the Uzbek words with an initial 'e' (etkaza, etmoq) after every UZ narration.
 
+## R418-R421 - Sahih Muslim #15 - 2026-12-20
+
+**Shipped:** EN, RU, UZ, TJ - TG 539-546 / YT Shorts (Jyo_0y-SyNk, uiA-eOSSUrw, rnf1LFPBtnw, DD332RrLJSc) / IG+FB (agent, after the operator found them missing) / TikTok by the operator, 2026-12-20. FB AI labels by the operator. Listen: 4 narrations published (index 275).
+
+**Caught in review (by the agent, not by a gate)**
+
+- check-draft-sync took Bukhari #15 instead of Muslim #15 (hadith_number is not unique across collections, P147); now narrowed by the slug prefix.
+- make-covers.py matched scenes by number alone and overwrote the local Bukhari #15 UZ and TJ covers (published reels unaffected); it now takes --slug.
+- First calendar still showed dates (food on the AVOID list); regenerated.
+- review-sheet.py --mode stills pulled in old b15-* stills; a clean sheet was built instead.
+
+**Caught by the operator**
+
+- Second half of the matn had no matching images (lawful/unlawful, prayers and fast): two scenes added (stones, mat), render v2.
+- IG+FB were not published; he asked for a check. The agent had stopped after YouTube and a TikTok script timeout and did not verify Meta.
+- TikTok hand-off sent as an .md file; he needs a code block per language plus video and cover files (already a preference).
+
+**Prevention**
+
+- Same-numbered hadiths across collections: always key by slug, never by number (P497).
+- Verify every platform in the publish order is live before saying the set is out; the last step is a list check, not a script return.
+- TikTok hand-off: four caption messages in code blocks, four videos, four covers.
+

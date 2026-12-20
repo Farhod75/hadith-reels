@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-stones",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no hands, no feet, no text, no writing, no animals, bright natural light, a straight line of low unworked field stones set at even intervals along the ground as a boundary marker, bare dry earth on both sides, the row receding into the distance toward a calm open horizon, sparse dry grass, hazy sky, ancient and quiet, camera low to the ground looking along the row",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a291ca-fbd8-7273-a0b3-15d85e6216a5",
+  "submitted_utc": "2026-12-20T04:52:08.5924565Z",
+  "completed_utc": "2026-12-20T04:52:22.1818583Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-stones-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7231a/qGbzcydIn-qxAycTNb0Hw_EFlSfH6P.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-stones-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7231a/GHbiI1kuSHzkkoDeM8p-h_oHDWzydg.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m15-stones-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7231a/XZFyjGgoZqsNZxrIMea_q_GgXIAvbM.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 666736793
+}

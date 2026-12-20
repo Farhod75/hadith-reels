@@ -122,13 +122,16 @@ def find_one(name):
     return hits[0] if hits else None
 
 
-def render_sidecars(number, with_dirs=False):
+def render_sidecars(number, with_dirs=False, slug=None):
     """{lang: scenes} from adults-<lang>-<slug>-render.json files of this set; with_dirs also
     returns {lang: the folder of that leg's reel} (P376)."""
     out, dirs = {}, {}
+    # P497: a number is not unique across collections (Bukhari #15, Muslim #15); --slug pins one.
+    key = slug or number
     for root in ('work', 'published'):
-        for p in glob.glob(os.path.join(OUT, root, '**', '*-%s-render.json' % number), recursive=True):
-            m = re.match(r'^[a-z]+-([a-z]{2})-[a-z-]+-%s-render\.json$' % number, os.path.basename(p))
+        for p in glob.glob(os.path.join(OUT, root, '**', '*-%s-render.json' % key), recursive=True):
+            m = re.match(r'^[a-z]+-([a-z]{2})-%s-render\.json$' % re.escape(key) if slug
+                         else r'^[a-z]+-([a-z]{2})-[a-z-]+-%s-render\.json$' % number, os.path.basename(p))
             if m and m.group(1) not in out:
                 out[m.group(1)] = json.load(io.open(p, encoding='utf-8-sig')).get('scenes') or []
                 dirs[m.group(1)] = os.path.dirname(p)
@@ -262,6 +265,7 @@ def compose(frame_path, title, label, source, dest):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--number', required=True)
+    ap.add_argument('--slug', help='collection-number, e.g. muslim-15, when the number is shared (P497)')
     ap.add_argument('--langs', nargs='*', choices=LANGS, default=list(DEFAULT_LANGS))
     ap.add_argument('--scene', nargs='*', help='lang=part-of-clip-name, e.g. uz=iftar')
     ap.add_argument('--at', type=float, default=2.0, help='seconds into the clip (default 2.0)')
@@ -269,7 +273,7 @@ def main(argv=None):
 
     set_path = find_one('set-%s.json' % a.number)
     st = json.load(io.open(set_path, encoding='utf-8')) if set_path else None
-    by_lang, leg_dirs = render_sidecars(a.number, with_dirs=True)
+    by_lang, leg_dirs = render_sidecars(a.number, with_dirs=True, slug=a.slug)
     clips_path = find_one('clips-%s.json' % a.number)
     if clips_path:
         base = [c['file'] for c in json.load(io.open(clips_path, encoding='utf-8'))['clips']]

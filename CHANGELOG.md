@@ -1,3 +1,18 @@
+## [2026-12-20] - Muslim 15 (Will I Enter Paradise?) published (R418-R421); P497
+
+### Added
+
+- **Library:** Sahih Muslim 15 (Jabir ibn Abdullah) sourced via Dorar, checked against sunnah.com, translated, A/B pass (UZ Stage 3 overruled with the operator's yes), approved, promoted (tags salah, sawm, jannah). text_uzbek_latin left empty (new Latin law, on command only).
+- **Assets:** 6 clips m15-* registered and verified (code motion), 7 still prompts, 4 covers.
+- **Listen:** 4 narrations published (index 275).
+
+### Fixed
+
+- **scripts/check-draft-sync.py:** library row narrowed by the slug prefix, so Muslim #15 is no longer compared with Bukhari #15 (P497).
+- **scripts/make-covers.py:** new --slug argument; scenes and sidecars are matched by slug, not by number alone (P497).
+
+---
+
 ## [2026-12-18] - Bukhari 71 (understanding of the faith) published (R414-R417); P496
 
 ### Added

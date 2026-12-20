@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-calendarb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no text, no writing, no animals, natural midday light, a quiet modern kitchen in the morning, a plain wooden table in the foreground with a single clear glass of water and nothing else on it, a paper wall calendar with a simple grid of blank squares and no legible numbers or letters hung on the plain wall behind, soft side light, tidy and empty, no windows in frame",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2919c-543f-7b52-a456-9678fcfc030d",
+  "submitted_utc": "2026-12-20T04:01:11.3689223Z",
+  "completed_utc": "2026-12-20T04:02:13.0490175Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-calendarb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721ec/pHiZ_kgPrmveInfN5KMkP_PSBTxxUW.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-calendarb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab721ec/3jKl-tBh6IVgybTuxTyrQ_M0jBYmGD.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1431032513
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m15-mat",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, no people, no hands, no feet, no text, no writing, no animals, bright natural light, a small plain woven mat of dried palm fronds (a khumra, natural straw colour, simple weave with no pattern) laid flat on swept packed earth beside a low unplastered mud-brick wall in a quiet courtyard corner, seventh-century Hejaz, nothing else on the ground, wall plain and blank, soft clean light",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a291ca-8fa9-7191-af42-619c5e1452c4",
+  "submitted_utc": "2026-12-20T04:51:40.9176475Z",
+  "completed_utc": "2026-12-20T04:51:54.4976445Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m15-mat-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab72317/rFXIG-Igs6Kqiw6Tfk0-v_zttnqwQR.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m15-mat-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab72317/nmqT2IOHkCikm5IFiDnHe_KJaN8NlD.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m15-mat-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab72317/8evpJtXiht33k1fcm-vxx_lq53dH2h.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 925536048
+}
