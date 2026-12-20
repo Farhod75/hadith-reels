@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "t2518-balance",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, no people, no hands, no text, no writing, no animals, a simple equal-arm balance scale hanging perfectly level from a plain wooden tripod frame, a straight bare wooden beam, two shallow round bronze pans each hung by three thin plain cords, both pans empty and level, a small heap of barley grain on a woven palm mat beside it and a few plain undyed cloth sacks, sun-baked mud-brick wall behind, bright clear daylight, no ornament, still and calm",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2936d-6fc6-7f23-b961-eef410c73031",
+    "submitted_utc":  "2026-12-20T12:29:12.0321330Z",
+    "completed_utc":  "2026-12-20T12:29:24.6802614Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\t2518-balance-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dd0/fM5e6Cpm6Xgy5QvHtIbov_vXspsgWJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\t2518-balance-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dd0/UJ7KsnjsZJ4z1ueicEcIX_obH1RPOq.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\t2518-balance-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dd0/lrNRJSJUmxlTj_mw57-V5_QxzUhu8r.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1718059283
+}

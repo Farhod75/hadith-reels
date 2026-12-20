@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "c67a30f732e57bef2e502008105cdb38efa3766dbe62219f49c7344033a35028",
+  "signed_at": "2026-12-20T12:04:02+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "tirmidhi #2518"
+  ]
+}

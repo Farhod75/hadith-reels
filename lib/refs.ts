@@ -67,6 +67,7 @@ export const NARRATORS: Record<string, Forms> = {
   'Shaddad ibn Aws':       { ru: 'Шаддад ибн Аус',         uz: 'Шаддод ибн Авс',        tj: 'Шаддод ибни Авс' },
   'Jarir ibn Abdullah':    { ru: 'Джарир ибн Абдуллах',    uz: 'Жарир ибн Абдуллоҳ',    tj: 'Ҷарир ибни Абдуллоҳ' },
   'Ubadah ibn as-Samit':   { ru: 'Убада ибн ас-Самит',     uz: 'Убода ибн Сомит',       tj: 'Убода ибни Сомит' },
+  'Hasan ibn Ali':         { ru: 'Хасан ибн Али',          uz: 'Ҳасан ибн Али',         tj: 'Ҳасан ибни Алӣ', h: 'pair' },
 }
 
 /**

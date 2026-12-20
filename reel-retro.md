@@ -2549,3 +2549,30 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Verify every platform in the publish order is live before saying the set is out; the last step is a list check, not a script return.
 - TikTok hand-off: four caption messages in code blocks, four videos, four covers.
 
+
+## R422-R425 - Jami at-Tirmidhi #2518 - 2026-12-20
+
+**Shipped:** EN, RU, UZ, TJ - TG 547-550 / IG+FB (agent; all four found in the Business Suite Published list) / YT Shorts (6RJguiS7ADw, wLMo0PLdvTk, N_kagFOyZYI, NC3j7pGwndg; all four Public in Studio) / TikTok by the operator, 2026-12-20. FB AI labels by the operator. ZAD Semester 2 Hadith no. 17, "leave what makes you doubt" (Hasan ibn Ali).
+
+**Caught in review (by the agent, not by a gate)**
+
+- First FLUX run (15 stills) ignored the scenes: in PowerShell `@("name", $base + "text")` binds the comma tighter than `+`, so only $base was sent as the prompt. Seen on the sheet, all five scenes regenerated (second paid run of an approved step) - P498.
+- Narrator Hasan ibn Ali was not a key in lib/refs.ts NARRATORS or scripts/lib/narrator_ar.py (P344/P496 again); added before Stage 4 and patched on the candidate row.
+- Slug at-tirmidhi-2518 aborted narrate-reel (unknown collection prefix, P323); the slug is tirmidhi-2518.
+- Dorar tail "wa fi al-hadith qissa" (the transmitter's note, not matn) trimmed from the candidate before commit.
+- render-set.py returned exit 0 for TJ but wrote no reel mp4; re-rendered with --langs tj.
+- tg-post-set.py writes its own out/tg-<n>.log; redirecting stdout to the same name blocked the first run (nothing was sent).
+- publish-js.py wrote into the newest app-* folder, which the Playwright MCP may not read; regenerated with --dir Temp\.playwright-mcp.
+- Fork still had two park benches and a lamp post the prompt did not ask for; removed with edit-still.ps1 (Kontext, about $0.04).
+- Books map: the "Best example" PDFs are scans with no text layer, so no related story was found and none was invented.
+
+**Caught by the operator**
+
+- Nothing this set (lg on the videos, d on Telegram, "all platforms" given in one message).
+
+**Prevention**
+
+- Build prompt strings in a variable or hashtable, then check the sidecar "prompt" length in assets/still-prompts before looking at the sheet (P498).
+- Check the narrator key (refs.ts and narrator_ar.py) before Stage 4, every time.
+- After a render, list the mp4 per language before moving on; an exit code is not a file.
+- Run tg-post-set.py --post with a log name other than out/tg-<n>.log.

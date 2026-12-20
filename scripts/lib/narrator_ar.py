@@ -52,6 +52,8 @@ _RAW = {
     u'جبير بن مطعم': 'Jubayr ibn Mutim',
     u'معاوية بن جاهمة': "Mu'awiyah ibn Jahimah",
     u'معاوية بن أبي سفيان': "Mu'awiyah ibn Abi Sufyan",
+    u'الحسن بن علي': 'Hasan ibn Ali',
+    u'الحسن بن علي بن أبي طالب': 'Hasan ibn Ali',
     u'معاذ بن جبل': 'Muadh ibn Jabal',
     u'النعمان بن بشير': "Nu'man ibn Bashir",
     u'سلمان الفارسي': 'Salman al-Farisi',

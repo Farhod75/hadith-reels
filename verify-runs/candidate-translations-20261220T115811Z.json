@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "a924f23d-16cb-478e-ba59-a37fe928260f",
+    "ref": "tirmidhi #2518",
+    "text_arabic": "دَعْ ما يَريبُك إلى ما لا يَريبُك ، فإنَّ الصدقَ طمأنينةٌ وإنَّ الكذبَ رِيبةٌ",
+    "proposed": {
+      "text_english": "Leave what makes you doubt for what does not make you doubt, for truthfulness is tranquility and falsehood is doubt.",
+      "text_russian": "Оставь то, что вызывает у тебя сомнение, ради того, что не вызывает сомнения, ибо поистине правда — это спокойствие, а ложь — сомнение.",
+      "text_uzbek_cyrillic": "Сени шубҳага соладиган нарсани қўйиб, сени шубҳага солмайдиган нарсага ўт, чунки рост сўз хотиржамликдир, ёлғон эса шубҳадир.",
+      "text_tajik": "Он чизеро, ки туро ба шак меандозад, вогузор ба он чизе, ки туро ба шак намеандозад, зеро ростӣ оромишист ва дурӯғ шубҳаву ризоят."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-20T11:58:02+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-20T11:58:03+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-20T11:58:07+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-20T11:58:10+00:00"
+      }
+    }
+  }
+]

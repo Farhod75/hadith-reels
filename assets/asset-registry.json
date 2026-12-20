@@ -6236,6 +6236,51 @@
       "verified": true,
       "notes": "A straight row of field stones dividing ploughed earth from dry grass toward a calm horizon (the limits: lawful and unlawful, adding nothing). Sahih Muslim #15 (Jabir: will I enter Paradise if I pray, fast, hold lawful and unlawful). MODE B, no figures, no hands; the Prophet is never depicted. FLUX 2 stills -> CODE MOTION (out/motion-m15.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-19 (mat-2, stones-1).",
       "prompt_sidecar": "assets/still-prompts/m15-stones-still.json"
+    },
+    "t2518-jars.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two unglazed clay water jars, murky water left, clear water right (Prophet's era, leave what makes you doubt). Tirmidhi 2518 (Hasan ibn Ali: leave what makes you doubt). MODE B, no people, no hands; the Prophet is never depicted. FLUX stills -> CODE MOTION (out/motion-2518.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (jars-3, balance-2, bazaar-2, fork-1 edited to remove benches, jug-3).",
+      "prompt_sidecar": "assets/still-prompts/t2518-jars-still.json"
+    },
+    "t2518-balance.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Level wooden equal-arm balance with bronze pans on cords, barley on a palm mat, mud-brick wall (Prophet's era, truthfulness is tranquility). Tirmidhi 2518 (Hasan ibn Ali: leave what makes you doubt). MODE B, no people, no hands; the Prophet is never depicted. FLUX stills -> CODE MOTION (out/motion-2518.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (jars-3, balance-2, bazaar-2, fork-1 edited to remove benches, jug-3).",
+      "prompt_sidecar": "assets/still-prompts/t2518-balance-still.json"
+    },
+    "t2518-bazaar.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval bronze balance on chains, uneven pans, in a vaulted brick bazaar with spice bowls (middle ages, falsehood is doubt). Tirmidhi 2518 (Hasan ibn Ali: leave what makes you doubt). MODE B, no people, no hands; the Prophet is never depicted. FLUX stills -> CODE MOTION (out/motion-2518.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (jars-3, balance-2, bazaar-2, fork-1 edited to remove benches, jug-3).",
+      "prompt_sidecar": "assets/still-prompts/t2518-bazaar-still.json"
+    },
+    "t2518-fork.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Park path forking: leaf-strewn shade left, clear sunlit way right (today, leave it and choose what gives rest). Tirmidhi 2518 (Hasan ibn Ali: leave what makes you doubt). MODE B, no people, no hands; the Prophet is never depicted. FLUX stills -> CODE MOTION (out/motion-2518.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (jars-3, balance-2, bazaar-2, fork-1 edited to remove benches, jug-3).",
+      "prompt_sidecar": "assets/still-prompts/t2518-fork-edit-still.json"
+    },
+    "t2518-jug.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Clear glass jug of water on a stone counter in soft light (today, ask Allah for truthfulness and peace). Tirmidhi 2518 (Hasan ibn Ali: leave what makes you doubt). MODE B, no people, no hands; the Prophet is never depicted. FLUX stills -> CODE MOTION (out/motion-2518.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (jars-3, balance-2, bazaar-2, fork-1 edited to remove benches, jug-3).",
+      "prompt_sidecar": "assets/still-prompts/t2518-jug-still.json"
     }
   }
 }

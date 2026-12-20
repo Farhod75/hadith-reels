@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "93869222a3b7e5fc7f4ca010fbdf0e9e3fdaccfb091c96628bc9518e2b4837a3",
+  "signed_at": "2026-12-20T03:36:05+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "muslim #15"
+  ]
+}

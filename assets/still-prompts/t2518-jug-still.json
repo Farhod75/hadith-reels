@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "t2518-jug",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, no people, no hands, no text, no writing, no animals, a clear glass jug of perfectly still clean water standing on a pale stone kitchen countertop, soft diffused daylight from the left, a plain clean white wall behind, no labels, calm and quiet",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2936e-8503-7ad2-b3f1-08cfb64f92e9",
+    "submitted_utc":  "2026-12-20T12:30:23.0038417Z",
+    "completed_utc":  "2026-12-20T12:30:35.6160977Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\t2518-jug-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dd7/vbm1JS7IjRJTwYjOQL6Bo_aGyfg5Y7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\t2518-jug-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dd7/UtDRlOnxXhXXfeicz04sD_6aF6sAof.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\t2518-jug-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dd7/jkVCzrg1UXJPW6K0MxMB0_x73pP3Lq.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  223688904
+}

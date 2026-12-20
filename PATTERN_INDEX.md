@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-412 patterns in 425 entries, frontier **P497**. The P-sequence is shared with
+413 patterns in 426 entries, frontier **P498**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -473,5 +473,6 @@ BEFORE changing it.
 - **P495** - a hadith was proposed from the book list without the tracker; long jobs started from a tool call died with it
 - **P496** - a narrator missing from lib/refs.ts blocked promote; an 'I heard' matn doubled the attribution; UZ initial 'e' read as 'e'
 - **P497** - hadith_number is not unique across collections - Muslim #15 collided with Bukhari #15 in number-keyed files and scripts
+- **P498** - PowerShell comma binds tighter than + - a still prompt list sent only the prefix to FLUX
 
-<!-- pattern-index-stamp entries=425 patterns=412 frontier=497 sha1=745710ab06d811b62bb87d35d7ac0a6fa396b094 -->
+<!-- pattern-index-stamp entries=426 patterns=413 frontier=498 sha1=8bb5f69d1b58a425e0683e18ace9079c9712fb9b -->

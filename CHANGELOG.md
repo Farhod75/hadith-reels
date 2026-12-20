@@ -1,3 +1,17 @@
+## [2026-12-20] - Tirmidhi 2518 (Leave What Makes You Doubt) published (R422-R425); P498
+
+### Added
+
+- **Library:** Jami at-Tirmidhi 2518 (Hasan ibn Ali) sourced via Dorar (matn trimmed of the transmitter's note), checked against sunnah.com, translated, A/B pass, approved, promoted (tags akhlaq, speech, heart); library c25c197e. text_uzbek_latin left empty (new Latin law, on command only).
+- **Narrator:** Hasan ibn Ali added to lib/refs.ts NARRATORS and scripts/lib/narrator_ar.py.
+- **Assets:** 5 clips t2518-* registered and verified (code motion), 6 still prompts, 4 covers.
+
+### Fixed
+
+- **Process:** P498, PowerShell comma-precedence bug in the stills prompt script; the tripwire is a check of the sidecar prompt length.
+
+---
+
 ## [2026-12-20] - Muslim 15 (Will I Enter Paradise?) published (R418-R421); P497
 
 ### Added

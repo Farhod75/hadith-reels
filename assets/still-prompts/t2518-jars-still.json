@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "t2518-jars",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, no people, no hands, no text, no writing, no animals, two round unglazed buff clay water pots with wide open mouths and plain natural surfaces standing side by side on a flat limestone ledge against a sun-baked mud-brick wall, both upright and seen slightly from above, the left pot holds murky brown cloudy water with sediment, the right pot holds perfectly clear water with a bright clean reflection, bright clear mid-morning light, a soft dusty haze over the left pot and clean open light over the right, still and calm",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2936d-1708-7e52-b949-81b3e9922204",
+    "submitted_utc":  "2026-12-20T12:28:49.0479733Z",
+    "completed_utc":  "2026-12-20T12:29:02.0014654Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\t2518-jars-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dce/n2StV34tfEC_c0l75ketI_YSQuUkTh.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\t2518-jars-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dce/6ZwYMsn8OHkNLdULwMeus_TiAbu68r.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\t2518-jars-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab72dce/4u5yIutveCs7Eunij2yrF_Um67rJdN.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  437974142
+}

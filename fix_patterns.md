@@ -17971,3 +17971,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 
 **Status:** FIXED (check-draft-sync, make-covers); review-sheet.py stills and translate-candidates --row still number-keyed
 
+
+## PATTERN 498: PowerShell comma binds tighter than + - a still prompt list sent only the prefix to FLUX
+
+**Date:** 2026-12-20  **Repo:** hadith-reels  **Severity:** process (one wasted paid FLUX run, 15 unrelated stills, about one extra batch)
+
+**What happened.** Tirmidhi #2518 stills. The generation script built each prompt as `@("t2518-jars", $base + "scene text")`. In PowerShell the comma operator binds tighter than `+`, so the array held two items and the scene text was concatenated onto the array, not the string; generate-image.ps1 received only $base. All 15 stills were generic landscapes and cities. The sidecars in assets/still-prompts showed prompt = prefix only. The sheet caught it, but only after the money was spent.
+
+**Fix.** Prompts are built in an ordered hashtable (`$p["name"] = $base + "scene text"`) and passed with `-Prompt $p[$k]`. Regenerated all five scenes.
+
+**Tripwire:** before reviewing any stills sheet, read the sidecar "prompt" length for each new still (it must be far longer than the shared prefix). Never build prompt strings inside `@( , )`.
+
+**Status:** FIXED (script pattern); no code change in the repo.

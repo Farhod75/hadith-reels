@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "5796fefa-0587-4472-8678-849279682c51",
+    "ref": "muslim #15",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "ҳалолни ҳалол деб, ҳаромни ҳаром деб билсам",
+              "why": "Arabic أحللت الحلال وحرمت الحرام means acting upon/treating halal as permissible and haram as forbidden (practice), but the Uzbek rendering 'деб билсам' shifts this to merely believing/considering, changing the sense from action to belief."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "e028aaed4d0a6666bcba08d1f6ee2150a6c327035f56d9db9b3050e188ccf6ef",
+      "text_english": "631d5741632b671d993c00d2925197b872ca73680300f20dd2d07b6478b399d8",
+      "text_russian": "54093f589f17ce7eb6de67107e57ccb7362200ab3a0274bc17224c9bc7aea9b7",
+      "text_uzbek_cyrillic": "584cd72dfd75532e5f7629e3e8b3be98a1b290daf2229615e7546774c9fde4ff",
+      "text_tajik": "1dc5467386464dba7b080dbd8387e6318e536654948f628db1f4a85c4ff9baf2"
+    },
+    "checked_at": "2026-12-20T03:39:15+00:00"
+  }
+]

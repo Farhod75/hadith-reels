@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "t2518-fork-edit",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the two park benches and the lamp post in the distance. Keep exactly the same path fork, leaves on the left, grass on the right, trees, light and camera angle. No people.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\t2518-fork-1.jpg",
+    "sha256": "c9f3a84f86bd57b4bbb9aa76cf5c3777dc4149b40f6b083b5e69fe27ee8f9925",
+    "bytes": 1335705
+  },
+  "submitted_utc": "2026-12-20T12:40:28.6911996Z",
+  "completed_utc": "2026-12-20T12:40:36.0711957Z",
+  "output": {
+    "file": "out\\refs\\t2518-fork-edit.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab72e13/EPwP86qpxqe-vcKLCj80y_4b7bac8fc1044f3ab561c9205630d4ca.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 276148376
+}
