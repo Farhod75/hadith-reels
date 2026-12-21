@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2989-camel",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no people, no hands, no riders, one tan dromedary camel with a single hump kneeling on packed earth in side profile, a bare North Arabian wooden pack frame on its back made of two upside-down Y-shaped tamarisk-wood poles, one before and one behind the hump, joined by plain side rails, with plain undyed woollen pads at the sides of the hump, beside it on the ground a rolled striped woollen bundle tied with rope and one small plain brown leather bag, bright mid-morning light, hard-packed earth, nothing modern",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a296a5-bcea-73a2-bdc6-efe197937304",
+  "submitted_utc": "2026-12-21T03:29:33.6242751Z",
+  "completed_utc": "2026-12-21T03:29:46.9658046Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2989-camel-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742ea/LxhZoXWud6XZ9eX2SOypK_co8JAcnF.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2989-camel-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742ea/Xab9f8tCz7pUixtwar96v_v1dAhN1g.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2989-camel-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742ea/sctsY7FaXLvyyy7l_RZOW_CMT4iI2o.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 170612793
+}

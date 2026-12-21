@@ -34,6 +34,8 @@ export type TagForms = { en: string; ru: string; uz: string; tj: string }
 export const TAG_CANONICAL: Record<string, string> = {
   // prayer
   prayer: 'salah', salah: 'salah', fajr: 'fajr', asr: 'asr',
+  // voluntary worship and nearness to Allah (Bukhari 6502)
+  nawafil: 'nawafil', nafl: 'nawafil', wilayah: 'wilayah', awliya: 'wilayah',
   // charity
   charity: 'sadaqah', sadaqah: 'sadaqah', giving: 'sadaqah',
   generosity: 'sadaqah', gift: 'sadaqah',
@@ -133,6 +135,8 @@ export const TAG_FORMS: Record<string, TagForms> = {
   fajr:         { en: 'fajr',        ru: 'фаджр',        uz: 'бомдод',       tj: 'бомдод' },
   asr:          { en: 'asr',         ru: 'аср',          uz: 'аср',          tj: 'аср' },
   sadaqah:      { en: 'sadaqah',     ru: 'садака',       uz: 'садақа',       tj: 'садақа' },
+  nawafil:      { en: 'nawafil',     ru: 'навафиль',     uz: 'нафл',         tj: 'нафл' },
+  wilayah:      { en: 'awliya',      ru: 'аулия',        uz: 'авлиё',        tj: 'авлиё' },
   ilm:          { en: 'knowledge',   ru: 'знание',       uz: 'илм',          tj: 'илм' },
   forgiveness:  { en: 'forgiveness', ru: 'прощение',     uz: 'мағфират',     tj: 'бахшиш' },
   tawbah:       { en: 'tawbah',      ru: 'покаяние',     uz: 'тавба',        tj: 'тавба' },

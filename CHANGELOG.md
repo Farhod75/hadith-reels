@@ -1,3 +1,17 @@
+## [2026-12-20] - Bukhari 2989 (Every Joint Owes Charity) published (R430-R433); P500
+
+### Added
+
+- **Library:** Sahih al-Bukhari 2989 (Abu Hurairah) sourced, checked, translated, A/B pass, approved, promoted; library 4356af77. text_uzbek_latin left empty (on command only).
+- **Assets:** 6 clips b2989-* registered (code motion, scene switches by SRT word times), 8 still prompts plus 2 Kontext edits, 4 covers.
+
+### Fixed
+
+- **Process:** P500, cover files verified after make-covers; Meta composer and TikTok hand-off notes.
+- **Tags:** nawafil and wilayah added to lib/tags.ts (TAG_CANONICAL and four TAG_FORMS); the pre-push tag audit had blocked the push since the 6502 set (6502 itself went out with the tawheed tags only).
+
+---
+
 ## [2026-12-20] - Bukhari 6502 (Whoever Opposes My Friend) published (R426-R429); P499
 
 ### Added

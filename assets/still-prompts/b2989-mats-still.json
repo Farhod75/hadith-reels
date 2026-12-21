@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2989-mats",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, two identical plain woven palm-leaf mats laid exactly side by side on swept packed earth, same size, edges aligned in parallel with a narrow even gap between them, a single small plain clay cup of water standing exactly in the middle of the gap, bright midday light, simple 7th century Arabian setting, no other objects",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a296a5-60bc-7112-8f94-e283d1ea8ada",
+  "submitted_utc": "2026-12-21T03:29:10.0263034Z",
+  "completed_utc": "2026-12-21T03:29:23.3933184Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2989-mats-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742e8/yghSGXdohgLz65ktSZ50M_ZbpfjLOz.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2989-mats-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742e8/bx8qtDVQKoVBwCu6a_fWr_OTzsUdXF.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2989-mats-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742e8/gSkZoOL4JyJYXhbp4qGNB_K0WqzSkY.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 633997730
+}

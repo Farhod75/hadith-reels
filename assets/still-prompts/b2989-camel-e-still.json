@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2989-camel-e",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Replace the brown leather handbag with strap and buckle on the ground with a small plain brown leather drawstring pouch with no buckle, no strap and no metal. Keep the camel, the wooden pack frame, the striped rolled bundle, the sand, the sky and the lighting exactly the same.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2989-camel-3.jpg",
+    "sha256": "a0036e682a27baaf95f04f7b9cc867f892612179b77361a98979d15bcee91201",
+    "bytes": 1104976
+  },
+  "submitted_utc": "2026-12-21T03:46:12.8912911Z",
+  "completed_utc": "2026-12-21T03:46:22.1046659Z",
+  "output": {
+    "file": "out\\refs\\b2989-camel-e.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab7434e/ePqPB4izGMM4CrxXt1Jri_62d6fc05d33b4949861bd3c42b3400c4.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 3480909750
+}

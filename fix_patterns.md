@@ -17996,3 +17996,18 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** read the scene start times against the SRT words before sending any reel for review. A goto timeout on the composer with a live Business Suite home page is a load-event problem, not a login problem.
 
 **Status:** render side FIXED (process); publish-js.py metaup change OPEN (see OPEN_ITEMS).
+
+
+## PATTERN 500: make-covers left two languages without a cover file, and the Meta/TikTok hand-off hit tool limits
+
+**Date:** 2026-12-20  **Repo:** hadith-reels  **Severity:** process (caught before publishing, no bad post)
+
+**What happened.** Bukhari #2989. make-covers.py was run with four scenes in one call; only the UZ and TJ files existed afterwards, and I read the last lines of its output instead of listing the files. The Meta upload folder warned about the missing RU cover. Separately, a metaup goto from a page that already held the composer raised a beforeunload dialog, metashare timed out once on the copyright check, and device_stage_files timed out on four 14 MB videos.
+
+**Fix.** Covers regenerated for en and ru with --langs; metaup run from the calendar page; metashare run a second time; TikTok videos handed over from out/tt2989 while covers and captions were sent.
+
+**Tripwire:** after make-covers, list cover-<n>-<lang>.jpg for all four languages before any publish step. A stage timeout on videos is a size/time limit, not a missing file.
+
+**Also:** the pre-push tag audit blocked the push on nawafil and wilayah (library tags from Bukhari 6502 with no lib/tags.ts entry); added to TAG_CANONICAL and TAG_FORMS (uz/tj forms nafl and avliyo are my choice, the operator can change them). Tripwire: run npx tsx scripts/audit-tags.ts right after promote-candidates when a new tag was used.
+
+**Status:** FIXED (process); lib/tags.ts updated.

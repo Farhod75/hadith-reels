@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #2989",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [
+            {
+              "type": "register",
+              "quote": "лежит обязанность подавать милостыню",
+              "why": "Arabic simply states 'upon it is a charity' (عليه صدقة); the translation paraphrases this as 'there lies an obligation to give charity', which is an interpretive expansion rather than a direct rendering, though it preserves the core meaning."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "e35265ef69f7c13b4e3708f650e0c65660a4768b2b739a160061693c6fa4a4cb",
+      "text_english": "8d47ce792629f8cb4ab26be3e1ea7b64a9d1a952affd0f1fe17ed2b06ec36144",
+      "text_russian": "7c692a9fbe2a8f90da6f60ca0d95bdca361eb2371f17f60a5f6c60a927c1e07f",
+      "text_uzbek_cyrillic": "29522aa6f780a0402394f46d659977bb03febf64aa6c092ad7b08443847db2b1",
+      "text_tajik": "db93f5f4c3ac0b47bf9c59e92fc0e9e97c77eb56878c1e8a94da6fb201938207"
+    },
+    "checked_at": "2026-12-21T03:11:53+00:00"
+  }
+]

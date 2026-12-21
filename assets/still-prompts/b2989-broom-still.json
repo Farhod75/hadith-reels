@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2989-broom",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, a modern city footpath of clean pale paving slabs swept spotless in bright mid-morning light, a traditional twig street broom and a metal dustpan leaning against a low concrete planter wall with green shrubs, a clean kerb and empty road edge behind, a tiny tidy pile of a few leaves beside the dustpan, no litter anywhere else, no cars, no signs, no logos",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a296a6-d625-7521-a68c-c8f814d829bc",
+  "submitted_utc": "2026-12-21T03:30:45.6221339Z",
+  "completed_utc": "2026-12-21T03:30:58.9152325Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2989-broom-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742f1/v2jVmHpwNzhWCjHvcq8P3_fOZzqXBN.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2989-broom-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742f1/_4ElofmVyrekAwB1XZb2d_6UKiMpSk.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2989-broom-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742f1/i3ihi-wsO_BNdxjEVHutM_jUkIdsNi.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 947205805
+}

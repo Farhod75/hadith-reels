@@ -2610,3 +2610,22 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Launch long renders detached and poll in separate calls.
 - Check the books map and the tracker, then verify the narrator key in both files, before Stage 4.
 - Make publish-js.py metaup wait for domcontentloaded plus the add-video button (open item).
+
+## R430-R433 - Sahih al-Bukhari #2989 - 2026-12-20
+
+**Shipped:** EN, RU, UZ, TJ - TG 559-566 (video + full-text reply, caption over 1024 split by the script) / IG+FB (agent; all four in the Business Suite Published list) / YT Shorts (clhK2FMLhxk / 6fH1rw8eiM8 / fvTzuu2qsKg / IODNm3k2GEw; all four Public in Studio) / TikTok and FB AI labels by the operator. ZAD Semester 2 Hadith no. 16, "every joint owes charity" (Abu Hurairah). Beds: EN vocal-nasheed-06, RU aswati-Gentle-Reflection, UZ vocal-nasheed-01, TJ aswati-Morning-Serenity.
+
+**Caught in review (by the agent, not by a gate)**
+
+- Machine translation used the Muslim wording (reconcile) and a judicial sense for yadilu; fixed to the neutral "being just between two people" (Bukhari) before the A/B pass.
+- Camel stills: branch-like frame, crossed frame, then a modern handbag; the Kontext edit made a box, the second removed the bag (background became dunes, flagged).
+- Lantern shape on the sunwall-2 wall and a window in sunwall-3 (both on the avoid list); park-bench backrests in stalls-1.
+- make-covers with four scenes left no EN and RU cover files; found at the publish step and redone with --langs en ru.
+- Nasheed pick: the mood filter left only two calm beds after exclusions, so UZ and TJ use beds outside calm (flagged to the operator).
+- Meta: a goto from an already open composer raises a beforeunload dialog; metashare waits 90 s for the copyright check and needs a second run. device_stage_files timed out on the four 14 MB TikTok videos; covers and captions were sent, videos handed over from out/tt2989.
+
+**Prevention**
+
+- List the cover files after make-covers; never trust the last 10 lines of its output.
+- Run metaup copies only from a page that is not the composer; run metashare twice if the first call times out on the copyright check.
+- Stage TikTok videos one at a time, or hand over the folder path at once when staging times out.

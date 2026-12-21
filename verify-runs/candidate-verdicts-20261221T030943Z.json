@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "b9aa108a-aeb0-49ec-9c8d-a9fdf808a92b",
+    "ref": "bukhari #2989",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "адолат билан ҳукм қилиш",
+              "why": "Arabic 'يَعدِلُ بينَ الاثنَينِ' simply means 'to act justly/make peace between two', not explicitly 'to pass judgment' (ҳукм қилиш), which adds a judicial connotation not present in the source."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "e35265ef69f7c13b4e3708f650e0c65660a4768b2b739a160061693c6fa4a4cb",
+      "text_english": "4fbddf5501cc88ee1955d82551e84f89fb9ef06b1b0f1d41ee299c039146e22e",
+      "text_russian": "dbff206cf2a83f784b9fae784c406dc3d6fb4059d9b21976a93f2f413150d987",
+      "text_uzbek_cyrillic": "05bffe221891a74d1d5ddcbc61b0985c015e0969e4f091341bf2fabe28d8b9ae",
+      "text_tajik": "db93f5f4c3ac0b47bf9c59e92fc0e9e97c77eb56878c1e8a94da6fb201938207"
+    },
+    "checked_at": "2026-12-21T03:10:31+00:00"
+  }
+]

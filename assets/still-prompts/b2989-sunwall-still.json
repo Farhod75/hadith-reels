@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2989-sunwall",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, a plain sun-baked mud-brick house wall in an Arabian oasis village lane, rough straw-flecked sand-coloured clay plaster, a clear diagonal beam of bright mid-morning sunlight falling across the wall, a single undecorated round-bellied clay water jar standing at the foot of the wall on swept packed earth, nothing modern",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a296a5-0110-7380-a38e-ca54a6e51ecc",
+  "submitted_utc": "2026-12-21T03:28:45.4990238Z",
+  "completed_utc": "2026-12-21T03:28:58.9130595Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2989-sunwall-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742e5/xuB4G1Mdm68_5YF7xyYs4_nzM8t820.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2989-sunwall-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742e5/C6XMccLHwVRUCyS8sErHg_UIfrQTuQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2989-sunwall-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab742e5/sfUDe_faA1bpFv8pjEDHJ_VFI9UFst.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 559077695
+}

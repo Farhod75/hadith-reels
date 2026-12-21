@@ -6344,6 +6344,60 @@
       "verified": true,
       "notes": "Plain woven date-palm-leaf mat (khumrah/hasir) on clean sand at sunset, sun at its side, mud-brick wall and palms behind (Prophet's era, the obligatory prayer). Bukhari 6502 (Abu Hurairah, Hadith Qudsi). MODE B, no people. FLUX still -> CODE MOTION (out/motion-6502.json), no Kling. Picked by operator 2026-12-20 (replaces the waterskin).",
       "prompt_sidecar": "assets/still-prompts/b6502-mat-still.json"
+    },
+    "b2989-sunwall.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Sun-baked mud-brick house wall in an oasis lane with a clay water jar in a diagonal beam of sunlight (Prophet's era, every joint, every day the sun rises). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
+      "prompt_sidecar": "assets/still-prompts/b2989-sunwall-still.json"
+    },
+    "b2989-mats.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two identical woven palm-leaf mats side by side on swept earth with one clay cup of water in the middle (Prophet's era, being just between two people). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
+      "prompt_sidecar": "assets/still-prompts/b2989-mats-still.json"
+    },
+    "b2989-camel.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Kneeling dromedary with an empty North Arabian wooden pack frame and a rolled striped woollen bundle with rope beside it, no rider (Prophet's era, helping a man with his mount). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
+      "prompt_sidecar": "assets/still-prompts/b2989-camel-f-still.json"
+    },
+    "b2989-stalls.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Yellow baked-brick corridor of a medieval Bukhara trading dome, two plain backless wooden benches facing each other under a pool of light (middle ages, a good word). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
+      "prompt_sidecar": "assets/still-prompts/b2989-stalls-still.json"
+    },
+    "b2989-steps.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Worn hollowed stone steps up to a pointed arch faced with turquoise geometric tiles, no lettering (middle ages, every step toward prayer). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
+      "prompt_sidecar": "assets/still-prompts/b2989-steps-still.json"
+    },
+    "b2989-broom.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Clean modern paved footpath with a twig broom and metal dustpan against a concrete planter wall, a few leaves in the pan (today, removing harm from the road). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
+      "prompt_sidecar": "assets/still-prompts/b2989-broom-still.json"
     }
   }
 }

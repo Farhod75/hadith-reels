@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "b9aa108a-aeb0-49ec-9c8d-a9fdf808a92b",
+    "ref": "bukhari #2989",
+    "text_arabic": "كُلُّ سُلامى مِنَ النَّاسِ عليه صَدَقةٌ كُلَّ يَومٍ تَطلُعُ فيه الشَّمسُ؛ يَعدِلُ بينَ الاثنَينِ صَدَقةٌ ، ويُعينُ الرَّجُلَ على دابَّتِه فيَحمِلُ عليها ، أو يَرفَعُ عليها مَتاعَه : صَدَقةٌ ، والكَلِمةُ الطَّيِّبةُ صَدَقةٌ ، وكُلُّ خُطوةٍ يَخطوها إلى الصَّلاةِ صَدَقةٌ ، ويُميطُ الأذى عَنِ الطَّريقِ صَدَقةٌ.",
+    "proposed": {
+      "text_english": "Every joint of a person is due an act of charity every day the sun rises: judging justly between two people is an act of charity; helping a man with his mount, loading it for him or lifting his belongings onto it, is an act of charity; a good word is an act of charity; every step he takes toward prayer is an act of charity; and removing harm from the road is an act of charity.",
+      "text_russian": "На каждом суставе человека лежит обязанность подавать милостыню каждый день, в который восходит солнце: примирить двоих — милостыня, помочь человеку сесть на его верховое животное, нагрузив на него поклажу, или поднять на него его вещи — милостыня, доброе слово — милостыня, каждый шаг, который он делает к молитве, — милостыня, и устранение вредного с дороги — милостыня.",
+      "text_uzbek_cyrillic": "Одамнинг ҳар бир бўғимига қуёш чиққан ҳар куни садақа лозимдир: икки киши орасида адолат билан ҳукм қилиш садақадир; одамга уловига миниб олишида ёрдам бериб, унга юкини ортиб қўйиш садақадир; яхши сўз садақадир; намозга қараб ташлаган ҳар бир қадам садақадир; йўлдан озорли нарсани олиб ташлаш садақадир.",
+      "text_tajik": "Бар ҳар банди устухони инсон дар ҳар рӯзе, ки офтоб дар он тулӯъ мекунад, садақае лозим аст: миёни ду кас адолат кардан садақа аст, ва ба марде дар бораи чорвояш кӯмак кардан, ки бар он савор шавад ё бори ӯро бар он бардорад, садақа аст, ва сухани некӯ садақа аст, ва ҳар қадаме, ки ба сӯи намоз бармедорад, садақа аст, ва озорро аз роҳ дур кардан садақа аст."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-21T03:07:39+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-21T03:07:43+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-21T03:07:50+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-21T03:07:58+00:00"
+      }
+    }
+  }
+]
