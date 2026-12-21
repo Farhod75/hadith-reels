@@ -2576,3 +2576,37 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - Check the narrator key (refs.ts and narrator_ar.py) before Stage 4, every time.
 - After a render, list the mp4 per language before moving on; an exit code is not a file.
 - Run tg-post-set.py --post with a log name other than out/tg-<n>.log.
+
+## R426-R429 - Sahih al-Bukhari #6502 - 2026-12-20
+
+**Shipped:** EN, RU, UZ, TJ - TG 551-558 (video + full-text reply, caption over 1024 split by the script) / IG+FB (agent; all four found in the Business Suite Published list) / YT Shorts (Ncj88gI9ZUA, dz1pYN0X14o, F4Qv1k3Aosc, xEjB6iBYluM; all four Published in Studio) / TikTok and FB AI labels by the operator, 2026-12-20. ZAD Semester 2 Hadith no. 1, hadith qudsi "Whoever opposes My friend" (Abu Hurairah).
+
+**Caught in review (by the agent, not by a gate)**
+
+- Astrolabe still read as a 3D pyramid; regenerated as a flat wall-hung brass disc.
+- First dua series: palms faced away from the person; regenerated in strict side profile (dua2).
+- Palms still: the Kontext watch edit removed the watch entirely; the scene was dropped for the dua silhouette.
+- Mushaf-2 had two pairs of glasses, one with a single temple. I called it the cleanest without a zoomed check; switched to mushaf-3.
+- Waterskin read as a hanging goat with hooves; replaced by a palm-leaf mat at sunset built from a real reference (plain weave, no mihrab, sun at its side).
+- Mid-matn scene switches used fractions of the audio and did not match the words; anchors recomputed from SRT word times and all four languages re-rendered. The last scene slot must stay under the 20 s clip length.
+- A render started with Start-Process in the same call as a Start-Sleep died with the tool timeout (EN ok, RU truncated); relaunched detached via Win32_Process Create and polled in separate calls.
+- A tool timeout left a still without its sidecar prompt file; regenerated before review.
+- make-covers.py refuses one scene for two languages (each language needs its own scene) and the covers must be regenerated after a clip change; the UZ cover was redone.
+- check-draft-sync.py needs --draft out\draft-<slug>-<lang>.txt, otherwise it checks the wrong file.
+- Asset gate (P377) blocked render-set until the clips were registered with register-clips.py.
+- A/B verify caught translation fixes; "taking the soul" wording cross-checked in all four languages. UZ Latin left empty (on command only).
+- publish-js.py metaup: the Reels composer does not reach the load event inside 30 s; page.goto timed out three times. Used temporary copies of metaup<N>-<lang>.js with waitUntil domcontentloaded and a wait for the add-video button (repo script not changed).
+
+**Caught by the operator**
+
+- Mid-matn scene/word misalignment in UZ (start and end were fine).
+- Two pairs of glasses in the mushaf frame.
+- Waterskin replaced; the dua silhouette on a modern balcony asked for instead of palms.
+
+**Prevention**
+
+- Anchor scene changes to SRT word times, never to fractions; check the last slot against the 20 s clip.
+- Zoom on hands, glasses and small objects before recommending a still.
+- Launch long renders detached and poll in separate calls.
+- Check the books map and the tracker, then verify the narrator key in both files, before Stage 4.
+- Make publish-js.py metaup wait for domcontentloaded plus the add-video button (open item).

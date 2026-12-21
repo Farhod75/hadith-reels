@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6502-palms-1-left",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Move the steel wristwatch from the right wrist of the image to the left wrist of the image (the wrist on the left side of the picture is the person's left wrist), and leave the other wrist bare. Keep exactly the same hands with five fingers each, open upturned palms, grey wool jacket cuffs, blurred city street background, camera angle and light. No text.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6502-palms-1.jpg",
+    "sha256": "92ba0b9934c6254df514a400841a73eeee8490b56dcb3cc1946d0ecf62a97c50",
+    "bytes": 960579
+  },
+  "submitted_utc": "2026-12-20T22:47:33.8668654Z",
+  "completed_utc": "2026-12-20T22:47:43.8230234Z",
+  "output": {
+    "file": "out\\refs\\b6502-palms-1-left.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab73c4e/8s3I86mclUmfKylfS_KGb_65577a20385d4694a0529a69b9de8a59.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 1322210869
+}

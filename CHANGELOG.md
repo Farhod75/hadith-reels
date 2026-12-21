@@ -1,3 +1,16 @@
+## [2026-12-20] - Bukhari 6502 (Whoever Opposes My Friend) published (R426-R429); P499
+
+### Added
+
+- **Library:** Sahih al-Bukhari 6502 (Abu Hurairah, hadith qudsi) sourced, checked, translated, A/B pass, approved, promoted; library 8a58071a. text_uzbek_latin left empty (on command only).
+- **Assets:** 7 clips b6502-* registered and verified (code motion, scene switches by SRT word times), 10 still prompts, 4 covers.
+
+### Fixed
+
+- **Process:** P499, scene anchors by SRT word times, and the Meta composer goto/load-event timeout.
+
+---
+
 ## [2026-12-20] - Tirmidhi 2518 (Leave What Makes You Doubt) published (R422-R425); P498
 
 ### Added

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-mushaf",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no animals, a small closed pocket Quran with a plain dark green cloth cover with no title or lettering and a pair of thin-framed reading glasses resting beside it on a pale wooden side table, next to a soft armchair with a folded cream knitted blanket on its arm, quiet modern living room, soft warm afternoon light from the side",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a294c9-f3e6-7651-820c-8dddded3fc49",
+  "submitted_utc": "2026-12-20T18:49:52.5412420Z",
+  "completed_utc": "2026-12-20T18:50:05.8408567Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-mushaf-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736bc/feJMIe_8rSnVEtSiWNagR_hMtj1GG7.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-mushaf-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736bc/d3vIrSrMZhzQDZT3e8ozP_Qc3HE9xT.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-mushaf-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736bc/_HdM7SwQYJmJD8jWFje8a_SMy8wIdu.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1167557576
+}

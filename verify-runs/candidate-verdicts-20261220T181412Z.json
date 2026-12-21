@@ -1,0 +1,86 @@
+[
+  {
+    "candidate_id": "b2860180-8eeb-4678-97be-6840c3d01f22",
+    "ref": "bukhari #6502",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "error",
+          "issues": [],
+          "confidence": "low",
+          "raw": ""
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "унинг эшитадиган қулоғи, кўрадиган кўзи",
+              "why": "The Arabic says “his hearing with which he hears, and his sight with which he sees.” The translation changes the faculties of hearing and sight into the organs “ear” and “eye.”"
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "incomplete"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "дар гирифтани ҷони мӯъмин дудил мешавам",
+              "why": "Arabic only says 'تردّدي عن نفس المؤمن' (hesitate concerning the soul of the believer), without specifying 'taking' (гирифтани) the soul; this adds an action not present in the source."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "3045615eb253a46e41bec6c25eb509b9ae669ca10aaf7417e5f09115351fe83c",
+      "text_english": "2d45483f7f8bd6842d8f9e1ab31fef41bf293a5447c06af4f72333182dfebac9",
+      "text_russian": "e12b2233fac48cf36c11067b67763d67e770cb44ef84c25835170c2b2ad612b4",
+      "text_uzbek_cyrillic": "d622352887c51e09d066e6112d33094976306dab1eb7710a3971520240bd2042",
+      "text_tajik": "3775c6d823f59dde9e521d3913094036c5c6f798f5856a91525db19b520ad717"
+    },
+    "checked_at": "2026-12-20T18:15:36+00:00"
+  }
+]

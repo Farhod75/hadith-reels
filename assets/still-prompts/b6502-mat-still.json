@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-mat",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, no footprints, a plain rectangular mat woven of natural date-palm leaves (khumrah/hasir), pale straw colour, simple tight herringbone weave, no pattern, no dye, no fringe, no arch or niche motif, lying flat on clean smooth packed sand, long side running away from the camera and across the low sun so the sun is at its side, seventh-century Arabian oasis at sunset, soft golden low sun from the left, long gentle shadows, in the far background a low mud-brick wall and a few date palm silhouettes, warm orange sky, nothing modern",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a29621-2cc4-7ab0-97ad-5341be2cd29c",
+  "submitted_utc": "2026-12-21T01:04:45.8913560Z",
+  "completed_utc": "2026-12-21T01:04:59.7198884Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-mat-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73f85/CyQoPtHW903KqXt_FaqcT_wegLoHIc.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-mat-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73f85/AwCusbj3vwPwFxZDwvYR-_HitFRVot.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-mat-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73f85/wgpZUyvfR13zBYypTseg-_YPgIHOD7.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1363064626
+}

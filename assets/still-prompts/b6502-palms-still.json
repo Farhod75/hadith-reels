@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-palms",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no face, no head, no body visible beyond the forearms, two open upturned human palms held side by side at chest height, palms up and apart, not pressed together, fingers relaxed and slightly curved, exactly five fingers on each hand, right hand on the right and left hand on the left, plain grey wool jacket cuffs at the wrists, a simple steel wristwatch on the left wrist only, no rings, soft blurred bright city street behind with out-of-focus traffic lights and a glass building, clear morning light",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a294c9-1c0a-74d1-8984-285ad18dc519",
+  "submitted_utc": "2026-12-20T18:48:57.2910035Z",
+  "completed_utc": "2026-12-20T18:49:10.5827766Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-palms-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736b6/sdJ3oUpr_Z_xlgNaoA4nV_6zZrfgTb.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-palms-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736b6/y1v-hZ1rfVYwdPV2NH6TT_kv1Tadcq.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-palms-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736b6/5tDnj2Ywio5qNykdGhw2f_ZrgoNvjm.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 105128813
+}

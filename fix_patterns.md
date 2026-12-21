@@ -17983,3 +17983,16 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** before reviewing any stills sheet, read the sidecar "prompt" length for each new still (it must be far longer than the shared prefix). Never build prompt strings inside `@( , )`.
 
 **Status:** FIXED (script pattern); no code change in the repo.
+
+
+## PATTERN 499: scene switches placed by audio fractions drifted from the words (and the Meta composer never reaches load)
+
+**Date:** 2026-12-20  **Repo:** hadith-reels  **Severity:** process (one full four-language re-render, one operator review round)
+
+**What happened.** Bukhari #6502. render-set `align` anchors were set as fractions of the matn, so in UZ the mid-matn scene changes landed away from the words they illustrate (start and end looked right). Separately, publish-js.py metaup<N> uses page.goto with the default load event; the Business Suite Reels composer does not reach it within 30 s and the goto timed out three times, though the session was alive.
+
+**Fix.** Anchors recomputed from the SRT word times and the four reels re-rendered; the last scene slot kept under the 20 s clip length. For Meta, temporary copies of metaup with waitUntil domcontentloaded and a wait for the add-video button.
+
+**Tripwire:** read the scene start times against the SRT words before sending any reel for review. A goto timeout on the composer with a live Business Suite home page is a load-event problem, not a login problem.
+
+**Status:** render side FIXED (process); publish-js.py metaup change OPEN (see OPEN_ITEMS).

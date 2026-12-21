@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #6502",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "as I hesitate about taking the soul of the believer",
+              "why": "Arabic only says 'نفس المؤمن' (the soul of the believer), not explicitly 'taking' it; 'taking' is an added interpretive verb not present in the source."
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "3045615eb253a46e41bec6c25eb509b9ae669ca10aaf7417e5f09115351fe83c",
+      "text_english": "2d45483f7f8bd6842d8f9e1ab31fef41bf293a5447c06af4f72333182dfebac9",
+      "text_russian": "e12b2233fac48cf36c11067b67763d67e770cb44ef84c25835170c2b2ad612b4",
+      "text_uzbek_cyrillic": "9921f243daf7bdeb391a79ba52b7f894d5af009453983cbe3637e9ff7b0ab646",
+      "text_tajik": "1340420600a7d648a6523d97801c01612784d477fcf157a6ae2e1f5ca3f169e9"
+    },
+    "checked_at": "2026-12-20T18:19:52+00:00"
+  }
+]

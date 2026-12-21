@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-dua",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, calm and reverent, no text, no writing, no inscriptions, a lone anonymous person seen only as a dark silhouette from behind, standing on a modern apartment balcony at dusk, both arms raised in front with two open upturned palms side by side held at chest height in supplication (dua), five fingers on each hand, hands open and not pressed together, no face visible, no clothing details, behind them a modern city skyline with lit glass towers, a crane and warm lights under a soft orange and blue twilight sky, a simple glass balcony railing",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a295a7-d70d-7102-bb2e-37580a1cdd39",
+  "submitted_utc": "2026-12-20T22:52:14.0145065Z",
+  "completed_utc": "2026-12-20T22:52:31.8385519Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-dua-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73c6a/O1X0fDGr7wCijDTy0L2HR_csQO1jFM.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-dua-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73c6a/gzmHhbKwEOkH5Z3WOUp_1_fgBAHfN7.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-dua-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73c6a/kHP6TZ3OAPIEMwMiot_Pg_7ggupwQK.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 409873847
+}

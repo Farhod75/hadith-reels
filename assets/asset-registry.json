@@ -6281,6 +6281,69 @@
       "verified": true,
       "notes": "Clear glass jug of water on a stone counter in soft light (today, ask Allah for truthfulness and peace). Tirmidhi 2518 (Hasan ibn Ali: leave what makes you doubt). MODE B, no people, no hands; the Prophet is never depicted. FLUX stills -> CODE MOTION (out/motion-2518.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (jars-3, balance-2, bazaar-2, fork-1 edited to remove benches, jug-3).",
       "prompt_sidecar": "assets/still-prompts/t2518-jug-still.json"
+    },
+    "b6502-thawr.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Rocky slope with a low cave opening, an intact spider web across it and a twig nest with two white eggs, no spider or birds (Prophet's era, enmity and war). Bukhari 6502 (Abu Hurairah, Hadith Qudsi: whoever shows enmity to a friend of Mine). MODE B, no faces; the one anonymous silhouette (dua) is a modern believer from the side, never the Prophet or a companion. FLUX stills -> CODE MOTION (out/motion-6502.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (thawr-3, skin-2, astrolabe-1, staff-2, dua2-2, mushaf-2).",
+      "prompt_sidecar": "assets/still-prompts/b6502-thawr-still.json"
+    },
+    "b6502-skin.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Goat-hide waterskin hung from a tripod of poles before a black goat-hair tent (Prophet's era, the obligatory deeds). Bukhari 6502 (Abu Hurairah, Hadith Qudsi: whoever shows enmity to a friend of Mine). MODE B, no faces; the one anonymous silhouette (dua) is a modern believer from the side, never the Prophet or a companion. FLUX stills -> CODE MOTION (out/motion-6502.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (thawr-3, skin-2, astrolabe-1, staff-2, dua2-2, mushaf-2).",
+      "prompt_sidecar": "assets/still-prompts/b6502-skin-still.json"
+    },
+    "b6502-astrolabe.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Flat 12th-century Andalusi brass astrolabe hanging on a whitewashed wall, no text (middle ages, his sight with which he sees). Bukhari 6502 (Abu Hurairah, Hadith Qudsi: whoever shows enmity to a friend of Mine). MODE B, no faces; the one anonymous silhouette (dua) is a modern believer from the side, never the Prophet or a companion. FLUX stills -> CODE MOTION (out/motion-6502.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (thawr-3, skin-2, astrolabe-1, staff-2, dua2-2, mushaf-2).",
+      "prompt_sidecar": "assets/still-prompts/b6502-astrolabe-still.json"
+    },
+    "b6502-staff.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Plain dark wooden walking staff leaning on a whitewashed stone wall, dirt lane (middle ages, his hand and his foot). Bukhari 6502 (Abu Hurairah, Hadith Qudsi: whoever shows enmity to a friend of Mine). MODE B, no faces; the one anonymous silhouette (dua) is a modern believer from the side, never the Prophet or a companion. FLUX stills -> CODE MOTION (out/motion-6502.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (thawr-3, skin-2, astrolabe-1, staff-2, dua2-2, mushaf-2).",
+      "prompt_sidecar": "assets/still-prompts/b6502-staff-still.json"
+    },
+    "b6502-dua.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Anonymous dark silhouette in side profile on a modern balcony at dusk, cupped hands in dua, city skyline (today, if he asks Me, I will give him). Bukhari 6502 (Abu Hurairah, Hadith Qudsi: whoever shows enmity to a friend of Mine). MODE B, no faces; the one anonymous silhouette (dua) is a modern believer from the side, never the Prophet or a companion. FLUX stills -> CODE MOTION (out/motion-6502.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (thawr-3, skin-2, astrolabe-1, staff-2, dua2-2, mushaf-2).",
+      "prompt_sidecar": "assets/still-prompts/b6502-dua2-still.json"
+    },
+    "b6502-mushaf.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Closed plain green pocket book with reading glasses on a side table, armchair with a knitted blanket (today, the believer dislikes death). Bukhari 6502 (Abu Hurairah, Hadith Qudsi: whoever shows enmity to a friend of Mine). MODE B, no faces; the one anonymous silhouette (dua) is a modern believer from the side, never the Prophet or a companion. FLUX stills -> CODE MOTION (out/motion-6502.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (thawr-3, skin-2, astrolabe-1, staff-2, dua2-2, mushaf-2).",
+      "prompt_sidecar": "assets/still-prompts/b6502-mushaf-still.json"
+    },
+    "b6502-mat.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Plain woven date-palm-leaf mat (khumrah/hasir) on clean sand at sunset, sun at its side, mud-brick wall and palms behind (Prophet's era, the obligatory prayer). Bukhari 6502 (Abu Hurairah, Hadith Qudsi). MODE B, no people. FLUX still -> CODE MOTION (out/motion-6502.json), no Kling. Picked by operator 2026-12-20 (replaces the waterskin).",
+      "prompt_sidecar": "assets/still-prompts/b6502-mat-still.json"
     }
   }
 }

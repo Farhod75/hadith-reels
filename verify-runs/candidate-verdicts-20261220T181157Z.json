@@ -1,0 +1,113 @@
+[
+  {
+    "candidate_id": "b2860180-8eeb-4678-97be-6840c3d01f22",
+    "ref": "bukhari #6502",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [
+            {
+              "type": "register",
+              "quote": "забрать душу верующего",
+              "why": "Arabic only says 'نفس المؤمن' (the soul/self of the believer) without the verb 'to take'; 'забрать' (to take) is an interpretive addition, though the surrounding context (دislikes death) makes the meaning clear."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "omitted",
+              "quote": "أنا فاعِلُه",
+              "why": "Пропущено уточнение «что Я намерен совершить»: в арабском речь идёт о колебании относительно того, что Аллах совершит, а не о колебании вообще."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "Аллоҳ таоло деди",
+              "why": "The Arabic text says 'إنّ الله قال' (Allah said); the honorific 'таоло' (the Exalted) is not present in the Arabic and is an addition."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "таоло",
+              "why": "Арабчада «الله» дейилган; «таоло» деган қўшимча улуғлаш ифодаси йўқ."
+            },
+            {
+              "type": "omitted",
+              "quote": "фарз қилган нарсалардан",
+              "why": "«افترضتُ عليه» — «Мен унга фарз қилган» дегани. Таржимада фарзлар банданинг зиммасига юкланганини билдирувчи «عليه» тушириб қолдирилган."
+            },
+            {
+              "type": "changed",
+              "quote": "Мен эса унинг ёмонлигини ёқтирмайман",
+              "why": "«وأنا أكره مساءته» мўминга озор етишини ёки уни хафа қилишни ёқтирмасликни билдиради; мўминнинг ёмонлигини ёқтирмасликни эмас."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "Ман бадии ӯро нохуш медорам",
+              "why": "«مَساءَتَه» means causing him distress or displeasing him, not his badness or evil («бадии ӯ»)."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "3045615eb253a46e41bec6c25eb509b9ae669ca10aaf7417e5f09115351fe83c",
+      "text_english": "2d45483f7f8bd6842d8f9e1ab31fef41bf293a5447c06af4f72333182dfebac9",
+      "text_russian": "d0e685a07ef25b114f38e446ec5536a235798539c20f677e4e19123589c7dee6",
+      "text_uzbek_cyrillic": "343c8a25931ed4f3abf3456fa12b7effbe7dc3acba34269ff603baf389371408",
+      "text_tajik": "5215a21a5685b0a635b1ee76def4a9022c5fe7034e0bbb19ee5e2e0eb621804e"
+    },
+    "checked_at": "2026-12-20T18:13:38+00:00"
+  }
+]

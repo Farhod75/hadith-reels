@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-skin",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no animals, no animal head, a whole tanned goat-hide waterskin (qirba) hung by a cord from a tripod of three rough wooden poles tied at the top, neck end bound with a cord as the opening, leg ends tied off as grips, dark brown leather with a cool damp sheen and a few drops of condensation, standing in the shade at the entrance of a black goat-hair tent on packed earth, bright morning light",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a294c6-05c0-7a42-a404-330b5cad2800",
+  "submitted_utc": "2026-12-20T18:45:34.9525553Z",
+  "completed_utc": "2026-12-20T18:45:48.2043760Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-skin-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736a2/vjnx3KkzNP_H2bpv0OquL_cHIzgHik.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-skin-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736a2/ijH1qho4ug9LoWR40nUv4_zJZM4cAs.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-skin-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736a2/NHP2DWPETu1iTRRIY-Cmd_vzlWj2wN.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1639927970
+}

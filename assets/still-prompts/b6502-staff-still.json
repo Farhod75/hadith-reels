@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-staff",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no animals, a plain smooth dark wooden walking staff with a rounded top leaning against a rough whitewashed lime-plastered stone wall of a village lane, a worn pale dirt path beside it with a few small stones, bright midday sun casting the staff shadow on the wall, medieval Andalusian village feel, nothing modern",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a294c8-11d4-7fb1-80f2-dc9ccedafc36",
+  "submitted_utc": "2026-12-20T18:47:49.0957149Z",
+  "completed_utc": "2026-12-20T18:48:02.9192586Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-staff-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736b0/LOzP3cDaQGStFmmrv769o_0JAFWanA.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-staff-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736b0/pBfgA278TYq1V_HvX2v7-_iWzT7dtm.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-staff-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab736b0/oKLCAuNd4yl8PGOzlOn4-_11Xj6J0L.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 787316221
+}

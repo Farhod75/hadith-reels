@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6502-astrolabe",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, a 12th century Andalusi brass astrolabe hanging upright by its ring from a wooden peg on a rough whitewashed wall, seen straight from the front: a perfectly flat round brass disc with a raised rim and an engraved degree scale around the edge, a pierced rete of curved floral pointers over the engraved plate, a small flat throne above the disc with a round suspension ring and an omega-shaped shackle, not three-dimensional, not a pyramid, not a cone, no readable lettering, soft daylight raking from the left across the brass",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a294d4-96cf-7040-88ba-416645fdd18f",
+  "submitted_utc": "2026-12-20T19:01:29.5081878Z",
+  "completed_utc": "2026-12-20T19:01:43.7161573Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6502-astrolabe-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73702/ih-CmgXJ5K0fmIkfSPaDe_KG4MY6H6.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6502-astrolabe-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73702/BTdwWKiKgUjvxkzZO2uDL_b5yAfAyE.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6502-astrolabe-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab73702/nWwGWK--rN4I6gvCdwFO1_rG5qZ3lI.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1103149172
+}
