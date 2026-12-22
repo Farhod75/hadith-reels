@@ -18023,3 +18023,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** after a Telegram 'fetch failed', read t.me/s/SahihHadithReels before any retry. After a lost call during a YouTube upload, list Studio Shorts and finish the draft. Do not run Meta uploads while Telegram videos are still uploading (slow upload).
 
 **Status:** FIXED (lead-in, test); process notes only for the publish faults.
+
+## PATTERN 502: shipped hadiths listed as unused; the scene AVOID list stopped at 2026-12-14
+
+**Date:** 2026-12-22  **Repo:** hadith-reels  **Severity:** process (risk of repeating a hadith or a scene)
+
+**What happened.** From R402 a set was recorded only as a change-log row in reel-tracker.md. list-library.py read only the Active reels table and used-scenes.py only the scene table, so #2518, #2989, #6502, #71, #1054, #5641 showed as unused and the AVOID list ignored the last 11 sets. "Used" was also keyed by number alone (Muslim #15 = Bukhari #15).
+
+**Fix.** Both scripts also read the change-log rows; used-scenes takes scenes from assets/still-prompts; "used" is keyed by collection + number. Tests added.
+
+**Tripwire:** when a record moves to a new place in a doc, grep the scripts that read the old place.
+
+**Status:** FIXED (scripts, tests).

@@ -1,3 +1,11 @@
+## [2026-12-22] - selection scripts see every shipped set (P502)
+
+### Fixed
+
+- **list-library.py / used-scenes.py (P502):** read change-log rows of reel-tracker.md; used = collection + number.
+
+---
+
 ## [2026-12-22] - Bukhari 5641 (Even the Prick of a Thorn) published (R434-R437); P501
 
 ### Added

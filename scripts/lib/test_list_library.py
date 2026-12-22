@@ -47,3 +47,9 @@ def test_cap_reports_what_was_cut():
 
 def test_nothing_recorded_is_an_empty_list():
     assert ll.notes_for('1', {'OPEN_ITEMS.md': 'no numbers here'}) == []
+
+
+def test_change_log_sets_count_as_shipped_and_collections_stay_apart():
+    t = ('| R322 | 2026-11-30 | Sahih al-Bukhari #15 | Anas |'+chr(10)
+         + '| 2026-12-22 | R434-R437 - Sahih al-Bukhari #5641 (5641-5642) EN |'+chr(10))
+    assert ll.shipped_keys(t) == {('Sahih al-Bukhari', '15'), ('Sahih al-Bukhari', '5641')}

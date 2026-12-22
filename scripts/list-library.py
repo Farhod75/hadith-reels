@@ -8,8 +8,8 @@ list-library.py - what is in hadith_library, and what has not shipped yet.
   python scripts/list-library.py --tag parents
   python scripts/list-library.py --notes       # + what the docs already say per row (P372)
 
-"Used" means the hadith number appears in reel-tracker.md's Active reels
-table, which is the same source the duplicate-check index is built from.
+"Used" means collection + number appears in reel-tracker.md, in the Active
+reels table or in a change-log row "R402-R405 - <collection> #N" (P502).
 
 Read-only. It reuses audit-library.py's load_env and fetch_rows rather than
 re-implementing credential handling, so there is one place that knows how to
@@ -33,23 +33,38 @@ _al = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_al)
 
 
-def used_numbers():
-    """Hadith numbers that already have reels, from the tracker."""
+# P502: a set is recorded in the Active reels table (up to R401) or only as a
+# change-log row "| date | R402-R405 - <collection> #N ..." (from R402).
+LOG_ROW = re.compile(r'^\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*R(\d{3})-R\d{3}\s*-\s*'
+                     r'([^#|]+?)\s*#(\d+)')
+
+
+def shipped_keys(text):
+    """{(collection, number)} that already have reels. Keyed by both: the same
+    number exists in two collections (Muslim #15 and Bukhari #15). Pure."""
+    used = set()
+    for line in text.splitlines():
+        if re.match(r'^\|\s*R\d{3}\s*\|', line):
+            cells = [c.strip() for c in line.strip().strip('|').split('|')]
+            if len(cells) > 2:
+                m = re.match(r'([^#]+?)\s*#(\d+)', cells[2])
+                if m:
+                    used.add((m.group(1), m.group(2)))
+        else:
+            m = LOG_ROW.match(line)
+            if m:
+                used.add((m.group(3), m.group(4)))
+    return used
+
+
+def used_hadiths():
     path = os.path.join(ROOT, 'reel-tracker.md')
     try:
         t = io.open(path, encoding='utf-8-sig').read()
     except (IOError, OSError):
         print('WARN: no reel-tracker.md — treating every row as unused')
         return set()
-    used = set()
-    for line in t.splitlines():
-        if re.match(r'^\|\s*R\d{3}\s*\|', line):
-            cells = [c.strip() for c in line.strip().strip('|').split('|')]
-            if len(cells) > 2:
-                m = re.search(r'#(\d+)', cells[2])
-                if m:
-                    used.add(m.group(1))
-    return used
+    return shipped_keys(t)
 
 
 # P372: the docs to search for what is already known about a hadith number. A
@@ -178,12 +193,12 @@ def main():
             print()
         return 0
 
-    used = used_numbers()
+    used = used_hadiths()
     note_texts = load_note_texts() if args.notes else {}
     out = []
     for r in rows:
         num = str(first(r, 'hadith_number', 'number'))
-        is_used = num in used
+        is_used = (first(r, 'collection'), num) in used
         if is_used and not args.all:
             continue
         tags = r.get('tags') or []

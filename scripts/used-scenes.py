@@ -41,6 +41,24 @@ def sets_from_tracker(text):
     return out
 
 
+LOG_ROW = re.compile(r'^\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*R(\d{3})-R\d{3}\s*-\s*([^#|]+?)\s*#(\d+)', re.M)
+PREFIX = (('Bukhari', 'b'), ('Muslim', 'm'), ('Tirmidhi', 't'), ('Ahmad', 'ah'))
+
+
+def sets_from_log(text, prompts_dir, have):
+    """P502: sets with a change-log row but no scene-table row: scenes come from their still prompts."""
+    out = []
+    for date, first_r, coll, num in LOG_ROW.findall(text):
+        prefix = next((p for k, p in PREFIX if k in coll), None)
+        if not prefix or prefix + num in have:
+            continue
+        files = glob.glob(os.path.join(prompts_dir, prefix + num + '-*-still.json'))
+        scenes = sorted(os.path.basename(f)[:-len('-still.json')] for f in files)
+        if scenes:
+            out.append({'set': prefix + num, 'date': date, 'reel': int(first_r), 'scenes': scenes})
+    return out
+
+
 def prompt_for(scene, prompts_dir):
     """Newest still prompt for a scene (b1145-tent also matches b1145-tent2), first sentence only."""
     files = sorted(glob.glob(os.path.join(prompts_dir, scene + '*-still.json')), key=os.path.getmtime)
@@ -82,7 +100,10 @@ def main(argv=None):
     ap.add_argument('--tracker', default='reel-tracker.md')
     ap.add_argument('--prompts', default=os.path.join('assets', 'still-prompts'))
     a = ap.parse_args(argv)
-    sets = sets_from_tracker(io.open(a.tracker, encoding='utf-8').read())
+    text = io.open(a.tracker, encoding='utf-8').read()
+    sets = sets_from_tracker(text)
+    sets += sets_from_log(text, a.prompts, {s['set'] for s in sets})
+    sets.sort(key=lambda s: (s['date'], s.get('reel', 0)), reverse=True)
     recent = analyse(sets, a.prompts, a.sets)
     print('Last %d scene sets (newest first):' % len(recent))
     for s in recent:

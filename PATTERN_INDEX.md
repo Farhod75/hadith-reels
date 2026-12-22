@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-416 patterns in 429 entries, frontier **P501**. The P-sequence is shared with
+417 patterns in 430 entries, frontier **P502**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -477,5 +477,6 @@ BEFORE changing it.
 - **P499** - scene switches placed by audio fractions drifted from the words (and the Meta composer never reaches load)
 - **P500** - make-covers left two languages without a cover file, and the Meta/TikTok hand-off hit tool limits
 - **P501** - a matn narrated by two companions got a singular lead-in; publish run lost network and the device link
+- **P502** - shipped hadiths listed as unused; the scene AVOID list stopped at 2026-12-14
 
-<!-- pattern-index-stamp entries=429 patterns=416 frontier=501 sha1=5e8bdb83333f791921d729ba07fe4f26004c2310 -->
+<!-- pattern-index-stamp entries=430 patterns=417 frontier=502 sha1=52e77239735e86bbeef4f191ca63293eac27688c -->

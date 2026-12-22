@@ -32,3 +32,9 @@ def test_check_ok(tmp_path, capsys):
     p = tmp_path / 'reel-tracker.md'; p.write_text(T, encoding='utf-8')
     rc = us.main(['--tracker', str(p), '--prompts', str(tmp_path), '--sets', '2', '--check', 'harbour, olive grove'])
     assert rc == 0
+
+def test_sets_missing_from_scene_table_come_from_still_prompts(tmp_path):
+    (tmp_path / 'b5641-thorn-still.json').write_text('{}', encoding='utf-8')
+    log = '| 2026-12-22 | R434-R437 - Sahih al-Bukhari #5641 (5641-5642) EN |'
+    s = us.sets_from_log(log, str(tmp_path), set())
+    assert s[0]['set'] == 'b5641' and s[0]['scenes'] == ['b5641-thorn']
