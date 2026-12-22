@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5641-leaves",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, golden and orange autumn leaves drifting down from a large old tree in a modern city park just after rain, many leaves in mid air, a clean wet paved path shining below covered with a few fallen leaves, bright sun breaking through clearing clouds, fresh washed air, no benches, no lamps, no signs, no cars",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29e80-9415-7e40-8acd-0f5a1d7e6418",
+    "submitted_utc":  "2026-12-22T16:05:56.5931528Z",
+    "completed_utc":  "2026-12-22T16:06:09.2387607Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5641-leaves-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77664/PbWzFQimMWdDIhPoXSuBW_FdHKxfTO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5641-leaves-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77664/7_VtVOCrV7wdsIb1IWxJY_c9kl43UZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5641-leaves-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77664/EAKDbjPvh1u53LBebp0uB_YYQFy0l8.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1392893367
+}

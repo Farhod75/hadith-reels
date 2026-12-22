@@ -2629,3 +2629,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 - List the cover files after make-covers; never trust the last 10 lines of its output.
 - Run metaup copies only from a page that is not the composer; run metashare twice if the first call times out on the copyright check.
 - Stage TikTok videos one at a time, or hand over the folder path at once when staging times out.
+
+## R434-R437 - Sahih al-Bukhari #5641 - 2026-12-22
+
+**Shipped:** TG 567-571, IG+FB x4, YouTube Shorts x4; TikTok by the operator.
+
+**Caught in review:** rough RU/TJ/UZ/EN wording fixed before signing; singular narrator verb (P501); illness scene slot too short, rain moved to harm/distress; last shot is long (14-17 s, under 20 s).
+
+**Publishing:** Telegram TJ posted despite a 'fetch failed'; device link lost during RU YouTube upload, draft finished in place.
+
+---

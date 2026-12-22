@@ -6398,6 +6398,51 @@
       "verified": true,
       "notes": "Clean modern paved footpath with a twig broom and metal dustpan against a concrete planter wall, a few leaves in the pan (today, removing harm from the road). Bukhari 2989 (Abu Hurairah: every joint owes charity each day the sun rises). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-2989.json), no Kling. used-scenes.py checked. Picked by operator 2026-12-20 (sunwall-1, mats-1, camel-f (Kontext edit of camel-3, handbag removed), stalls-2, steps-1, broom-1).",
       "prompt_sidecar": "assets/still-prompts/b2989-broom-still.json"
+    },
+    "b5641-load.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Two striped goat-hair sacks tied with rope and one pair of leather sandals set down against a sunlit mud-brick wall (Prophet's era, fatigue). Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah: every hardship, even a thorn, expiates sins). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-5641.json), no Kling. Picked by operator 2026-12-22 (load-2, mat-1, rain-3, thorn-3, leaves-2).",
+      "prompt_sidecar": "assets/still-prompts/b5641-load-still.json"
+    },
+    "b5641-mat.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Palm-leaf mat with a folded striped blanket, leather cushion and palm hand fan in a mud-brick room with a palm-trunk roof (Prophet's era, illness). Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah: every hardship, even a thorn, expiates sins). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-5641.json), no Kling. Picked by operator 2026-12-22 (load-2, mat-1, rain-3, thorn-3, leaves-2).",
+      "prompt_sidecar": "assets/still-prompts/b5641-mat-still.json"
+    },
+    "b5641-rain.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Rain falling into the empty courtyard of a yellow-brick Central Asian madrasa with pointed-arch niches (middle ages, worry and sorrow). Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah: every hardship, even a thorn, expiates sins). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-5641.json), no Kling. Picked by operator 2026-12-22 (load-2, mat-1, rain-3, thorn-3, leaves-2).",
+      "prompt_sidecar": "assets/still-prompts/b5641-rain-still.json"
+    },
+    "b5641-thorn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Cut red rose with a thorny stem and pruning shears on a small balcony table (today, even the prick of a thorn). Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah: every hardship, even a thorn, expiates sins). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-5641.json), no Kling. Picked by operator 2026-12-22 (load-2, mat-1, rain-3, thorn-3, leaves-2).",
+      "prompt_sidecar": "assets/still-prompts/b5641-thorn-still.json"
+    },
+    "b5641-leaves.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Autumn leaves falling from a large tree over a wet park path after rain, city behind (today, sins expiated). Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah: every hardship, even a thorn, expiates sins). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-5641.json), no Kling. Picked by operator 2026-12-22 (load-2, mat-1, rain-3, thorn-3, leaves-2).",
+      "prompt_sidecar": "assets/still-prompts/b5641-leaves-still.json"
     }
   }
 }

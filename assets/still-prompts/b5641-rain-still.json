@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5641-rain",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, steady rain falling into the empty stone-paved courtyard of a medieval Central Asian madrasa, two storeys of plain pointed-arch niches in yellow baked brick, ripples and reflections on the wet flagstones, water dripping from the arch edges, soft silver-bright overcast light, no dome, no minaret, no calligraphy, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29e7f-ab0e-7110-872e-6414abc2d41f",
+    "submitted_utc":  "2026-12-22T16:04:57.0127685Z",
+    "completed_utc":  "2026-12-22T16:05:09.5904969Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5641-rain-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765e/XL7dSFB9leESQ1nl6uUXW_eoOT7Lcb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5641-rain-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765e/GFYpH0XPTHXAwfepmyTR4_WvR8s6dS.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5641-rain-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765e/gMdMRi3X-i7F7wJyYxus9_Lavd6b95.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1855664514
+}

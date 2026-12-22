@@ -18011,3 +18011,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Also:** the pre-push tag audit blocked the push on nawafil and wilayah (library tags from Bukhari 6502 with no lib/tags.ts entry); added to TAG_CANONICAL and TAG_FORMS (uz/tj forms nafl and avliyo are my choice, the operator can change them). Tripwire: run npx tsx scripts/audit-tags.ts right after promote-candidates when a new tag was used.
 
 **Status:** FIXED (process); lib/tags.ts updated.
+
+## PATTERN 501: a matn narrated by two companions got a singular lead-in; publish run lost network and the device link
+
+**Date:** 2026-12-22  **Repo:** hadith-reels  **Severity:** content grammar (caught before narration) / process (no duplicate posted)
+
+**What happened.** Bukhari #5641 is narrated by Abu Said al-Khudri AND Abu Hurairah. narrator_leadin.py would have written the singular verb (RU 'передал') and lib/refs.ts had no such key. During publishing: tg-post-set reported 'tj VIDEO NOT POSTED 500 fetch failed' although message 571 was in the channel; the PC dropped from the bridge during the RU YouTube upload and left a draft.
+
+**Fix.** NARRATORS key for the pair in lib/refs.ts; plural verb in scripts/lib/narrator_leadin.py with a test. 571 checked on t.me/s and written to out/tg-5641.json by hand. The YouTube draft was opened with Edit draft and finished, not re-uploaded.
+
+**Tripwire:** after a Telegram 'fetch failed', read t.me/s/SahihHadithReels before any retry. After a lost call during a YouTube upload, list Studio Shorts and finish the draft. Do not run Meta uploads while Telegram videos are still uploading (slow upload).
+
+**Status:** FIXED (lead-in, test); process notes only for the publish faults.

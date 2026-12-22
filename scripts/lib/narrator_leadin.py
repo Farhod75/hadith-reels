@@ -56,6 +56,11 @@ def load_narrators(path=REFS):
     return out
 
 
+def _two(narrator):
+    """P501: a key naming two companions takes a plural verb."""
+    return ' and ' in narrator
+
+
 def leadin(narrator, lang, table, mode='prophet'):
     """mode='prophet' (default): "X narrated that the Prophet said:".
     mode='report' (P418): the matn opens with the companion's own account (Muslim #105:
@@ -68,7 +73,7 @@ def leadin(narrator, lang, table, mode='prophet'):
         if lang == 'en':
             return '%s (may Allah be pleased with %s) reported:' % (narrator, HON_EN[h])
         if lang == 'ru':
-            verb = 'передаёт'
+            verb = 'передают' if _two(narrator) else 'передаёт'
             return '%s, да будет доволен %s Аллах, %s:' % (e['ru'], HON_RU[h], verb)
         if lang == 'uz':
             return '%s розияллоҳу %sдан ривоят қилинади:' % (e['uz'], HON_UZ_TJ[h])
@@ -81,7 +86,7 @@ def leadin(narrator, lang, table, mode='prophet'):
         return ('%s (may Allah be pleased with %s) narrated that the Prophet '
                 '\ufdfa said:' % (narrator, HON_EN[h]))
     if lang == 'ru':
-        verb = 'передала' if h == 'f' else 'передал'
+        verb = 'передали' if _two(narrator) else ('передала' if h == 'f' else 'передал')
         return ('%s, да будет доволен %s Аллах, %s, что Пророк \ufdfa сказал:'
                 % (e['ru'], HON_RU[h], verb))
     if lang == 'uz':

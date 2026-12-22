@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5641-mat",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, a sick person\u0027s empty resting place inside a simple 7th century Arabian mud-brick room: a flat mat woven from date palm leaves on the earth floor, a folded striped undyed wool blanket and a small plain leather cushion on it, a flat hand fan woven from palm leaf lying beside them, ceiling of palm trunk beams and dry palm fronds, soft warm daylight entering from an open doorway out of frame, no furniture, no cups, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29e7f-547c-7182-aa4c-4d5a9547250f",
+    "submitted_utc":  "2026-12-22T16:04:34.8426866Z",
+    "completed_utc":  "2026-12-22T16:04:47.4182151Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5641-mat-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765c/iWoZZjKfqntmulFwhLchL_FduIOOoR.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5641-mat-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765c/G2wFW9GTTJpHNmIsBs67G_eR0vMvKj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5641-mat-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765c/ArFhcFsBZ8YprEwQI_81f_MtdoZ6dY.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1576767586
+}

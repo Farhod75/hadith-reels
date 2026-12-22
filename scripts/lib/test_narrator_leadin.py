@@ -47,6 +47,14 @@ def test_unknown_narrator_refused():
     assert 'not in lib/refs.ts' in check_story(APPROVED['en'], 'Somebody New', 'en', T)[0]
 
 
+def test_two_companions_plural_p501():
+    k = 'Abu Said al-Khudri and Abu Hurairah'
+    assert 'ими Аллах, передали,' in leadin(k, 'ru', T)
+    assert leadin(k, 'ru', T, 'report').endswith('ими Аллах, передают:')
+    assert 'pleased with them' in leadin(k, 'en', T)
+    assert 'анҳумо' in leadin(k, 'tj', T)
+
+
 def test_masculine_ru_verb():
     assert leadin('Abu Hurairah', 'ru', T).startswith('Абу Хурайра, да будет доволен им Аллах, передал,')
 

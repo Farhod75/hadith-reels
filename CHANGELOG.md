@@ -1,3 +1,16 @@
+## [2026-12-22] - Bukhari 5641 (Even the Prick of a Thorn) published (R434-R437); P501
+
+### Added
+
+- **Library:** Sahih al-Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah) sourced, translated, A/B pass, approved, promoted; library 2878ed73.
+- **Assets:** 5 clips b5641-* registered (code motion), still prompts, 4 covers.
+
+### Fixed
+
+- **Narrator lead-in (P501):** two companions take a plural verb; new NARRATORS key in lib/refs.ts; test added.
+
+---
+
 ## [2026-12-20] - Bukhari 2989 (Every Joint Owes Charity) published (R430-R433); P500
 
 ### Added

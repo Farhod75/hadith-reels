@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5641-load",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no people, no hands, no animals, a heavy bulging traveller\u0027s load just set down: two full coarse woven goat-hair sacks with dark and ochre stripes tied with twisted palm-fibre rope, resting on swept packed earth against a plain sun-baked mud-brick wall, beside them exactly one pair of flat plain brown leather sandals, one left and one right, side by side, each with two thin leather thongs running from between the toes to the ankle strap, worn and dusty, hot bright midday light, 7th century Arabian village, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29e7e-f59f-76a0-810c-cef4784836a7",
+    "submitted_utc":  "2026-12-22T16:04:10.1178620Z",
+    "completed_utc":  "2026-12-22T16:04:23.0646371Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5641-load-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765a/LwsJwZ9ubruGDUZtFPnEj_NuqnvEXb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5641-load-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765a/pBjI78gILchOVx95X0fkE_F5Jedb02.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5641-load-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7765a/64iiPQLXqZA061JpVtiYn_5KoXwypV.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  87345593
+}

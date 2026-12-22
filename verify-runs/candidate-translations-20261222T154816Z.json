@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "6693fce6-c5cf-4e82-bc9b-3167f566bc66",
+    "ref": "bukhari #5641",
+    "text_arabic": "ما يُصيبُ المُسلِمَ مِن نَصَبٍ ولا وصَبٍ ، ولا هَمٍّ ولا حُزنٍ، ولا أذًى ولا غَمٍّ، حتَّى الشَّوكةِ يُشاكُها، إلَّا كَفَّرَ اللهُ بها مِن خَطاياه.",
+    "proposed": {
+      "text_english": "No fatigue, nor illness, nor worry, nor grief, nor hurt, nor distress befalls a Muslim, even a thorn by which he is pricked, except that Allah expiates by it some of his sins.",
+      "text_russian": "Не постигает мусульманина ни усталость, ни болезнь, ни тревога, ни печаль, ни обида, ни горе, даже шип, который его уколет, без того чтобы Аллах не искупил этим часть его грехов.",
+      "text_uzbek_cyrillic": "Мусулмонга етган ҳар бир чарчоқ ва касаллик, ғам ва қайғу, озор ва кулфат, ҳатто санчилган тикан ҳам — буларнинг бари сабабли Аллоҳ унинг хатоларидан кечирур.",
+      "text_tajik": "Ба мусулмон ҳеҷ ранҷу беморие, ҳеҷ ғаму андӯҳе, ҳеҷ озору малоле нарасад, ҳатто хори хасаке ки ба ӯ халад, магар он ки Аллоҳ ба сабаби он аз хатоҳояш бизудояд."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-22T15:48:04+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-22T15:48:06+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-22T15:48:11+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-22T15:48:16+00:00"
+      }
+    }
+  }
+]

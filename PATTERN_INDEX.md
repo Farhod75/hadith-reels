@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-415 patterns in 428 entries, frontier **P500**. The P-sequence is shared with
+416 patterns in 429 entries, frontier **P501**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -476,5 +476,6 @@ BEFORE changing it.
 - **P498** - PowerShell comma binds tighter than + - a still prompt list sent only the prefix to FLUX
 - **P499** - scene switches placed by audio fractions drifted from the words (and the Meta composer never reaches load)
 - **P500** - make-covers left two languages without a cover file, and the Meta/TikTok hand-off hit tool limits
+- **P501** - a matn narrated by two companions got a singular lead-in; publish run lost network and the device link
 
-<!-- pattern-index-stamp entries=428 patterns=415 frontier=500 sha1=8fb50834da4800118deea0dc3bddd9c7f6bc249a -->
+<!-- pattern-index-stamp entries=429 patterns=416 frontier=501 sha1=5e8bdb83333f791921d729ba07fe4f26004c2310 -->
