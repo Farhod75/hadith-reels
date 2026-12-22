@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-valley",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, a vast green mountain valley at sunrise, a clear winding stream, wildflowers, soft rays of golden light breaking through high white clouds and filling the whole wide sky, immense and peaceful, no people, no buildings, no roads",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29fa9-e7be-77a2-8fd3-dd1a6f162904",
+    "submitted_utc":  "2026-12-22T21:30:41.5872802Z",
+    "completed_utc":  "2026-12-22T21:30:54.1493732Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-valley-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e01/qTYRZGcI076fV-YJGLSJn_8pjTuR3o.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-valley-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e01/GvuGYDeaGrswrlLNh6Bdr_udHBZ7Z7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-valley-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e01/AI2vKDGZgHwbQG56LY48o_zInu0Ckp.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1428757100
+}

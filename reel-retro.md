@@ -2639,3 +2639,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Publishing:** Telegram TJ posted despite a 'fetch failed'; device link lost during RU YouTube upload, draft finished in place.
 
 ---
+
+## R438-R441 - Sahih al-Bukhari #5999 - 2026-12-22
+
+**Shipped:** TG 572-579, IG+FB x4, YouTube Shorts x4; TikTok by the operator.
+
+**Caught in review:** unclear TJ ending rewritten; camel, yurt-like tents and folk cradle in stills regenerated; operator replaced the cradle with a modern crib.
+
+**Process:** matn-number gate blocked the render late (P503).
+
+---

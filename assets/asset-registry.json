@@ -6443,6 +6443,51 @@
       "verified": false,
       "notes": "Autumn leaves falling from a large tree over a wet park path after rain, city behind (today, sins expiated). Bukhari 5641 (Abu Said al-Khudri and Abu Hurairah: every hardship, even a thorn, expiates sins). MODE B, no people, no hands. FLUX stills -> CODE MOTION (out/motion-5641.json), no Kling. Picked by operator 2026-12-22 (load-2, mat-1, rain-3, thorn-3, leaves-2).",
       "prompt_sidecar": "assets/still-prompts/b5641-leaves-still.json"
+    },
+    "b5999-campb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Roped striped sacks, rolled blankets and water vessels set down before black Arabian tents and a mud-brick town (Prophet's era, captives arrive). Bukhari 5999 (Umar: Allah is more merciful to His servants than this mother to her child). MODE B, no faces, no hands. FLUX stills -> CODE MOTION (out/motion-5999.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b5999-campb.json"
+    },
+    "b5999-mother.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Woman seen from behind, fully covered, carrying a wrapped child between tents (the captive woman). Bukhari 5999 (Umar: Allah is more merciful to His servants than this mother to her child). MODE B, no faces, no hands. FLUX stills -> CODE MOTION (out/motion-5999.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b5999-mother.json"
+    },
+    "b5999-fireb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Small campfire in a stone ring at dusk, Bedouin tent far behind (would she cast her child into the fire). Bukhari 5999 (Umar: Allah is more merciful to His servants than this mother to her child). MODE B, no faces, no hands. FLUX stills -> CODE MOTION (out/motion-5999.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b5999-fireb.json"
+    },
+    "b5999-valley.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Wide green valley with a stream under rays of light (Allah is more merciful). Bukhari 5999 (Umar: Allah is more merciful to His servants than this mother to her child). MODE B, no faces, no hands. FLUX stills -> CODE MOTION (out/motion-5999.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b5999-valley.json"
+    },
+    "b5999-crib.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Empty wooden baby crib in a sunlit modern child's room (today, a mother's love). Bukhari 5999 (Umar: Allah is more merciful to His servants than this mother to her child). MODE B, no faces, no hands. FLUX stills -> CODE MOTION (out/motion-5999.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b5999-crib.json"
     }
   }
 }

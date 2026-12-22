@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-cradle",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, an empty traditional Uzbek beshik cradle: a low painted wooden cradle on two curved rockers, turned wooden end posts, one straight turned wooden handle bar running lengthwise along the top from one end to the other, bright red yellow and green painted flowers, a soft folded ikat blanket inside, on a wooden floor beside a large window in a modern apartment, gentle morning sunlight through a sheer white curtain, no people, no hands, no toys",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29faa-3a67-7082-a1ba-bc458e82dd6f",
+    "submitted_utc":  "2026-12-22T21:31:02.7668037Z",
+    "completed_utc":  "2026-12-22T21:31:15.2927580Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-cradle-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e03/oKPTo4Rbsgwp9MBtgAcqv_HRmZ0gV0.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-cradle-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e03/-SE5b9cMv0Fz0R66sYiBG_xhRf85EY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-cradle-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e03/WcvIXc3ZxyvjgFbi5-nm3_iSmNsjiq.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1798197170
+}

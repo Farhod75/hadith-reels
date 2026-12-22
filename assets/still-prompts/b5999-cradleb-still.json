@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-cradleb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, an empty authentic Central Asian beshik cradle: a narrow low box-shaped cradle of plain turned and lacquered wood between two tall upright arched end boards, one single straight thick wooden carrying bar running horizontally from the top of one end board to the top of the other high above the bed, two curved rockers fixed across the width under each end so it rocks sideways, simple small red green and yellow painted bands, a folded ikat cover draped over the top bar, on a wooden floor beside a large window in a modern apartment, soft morning light, no spindle railings, no floral folk painting, no people, no toys",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29faf-2cfb-7e61-8b42-1307a9f52aaa",
+    "submitted_utc":  "2026-12-22T21:36:27.0108113Z",
+    "completed_utc":  "2026-12-22T21:36:39.6013344Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-cradleb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e23/_sQP-yknZW1pA6n2STwWX_gVLn6A4V.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-cradleb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e23/FkzwvDXvMPiYqM9mD9ogY_QTG5kfec.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-cradleb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e23/Cm-CC4ggLuxMbsmGY8T-i_SNsxKOON.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1283851090
+}

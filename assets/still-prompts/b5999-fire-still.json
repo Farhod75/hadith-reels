@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-fire",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, a small campfire burning inside a ring of rough stones on bare desert ground at deep blue dusk, orange flames and rising sparks, a dark goat-hair tent far behind and safely distant, no people, no hands, no cooking pots, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29fa9-9534-7da3-909b-692bc866a2b0",
+    "submitted_utc":  "2026-12-22T21:30:20.4764132Z",
+    "completed_utc":  "2026-12-22T21:30:33.1465300Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-fire-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77dff/8kqGYVpkvGra-C7ahy6jC_86jP07UF.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-fire-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77dff/wwSQrMCsOIhXi4Fl9nJVI_hSnK4Xff.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-fire-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77dff/0OJ08iOTQHeei0-ntmnwF_vzULCUEC.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1921329279
+}

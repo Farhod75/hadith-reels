@@ -18035,3 +18035,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** when a record moves to a new place in a doc, grep the scripts that read the old place.
 
 **Status:** FIXED (scripts, tests).
+
+## PATTERN 503: the matn-number gate stopped the render after narration, because the library Arabic came from Dorar and the row cited sunnah.com
+
+**Date:** 2026-12-22  **Repo:** hadith-reels  **Severity:** process (blocked before publish)
+
+**What happened.** Bukhari #5999: render blocked for all four languages. Dorar and HadeethEnc 10095 read 'la-Llahu arhamu', sunnah.com at 5999 reads 'Allahu arhamu' (one word, same meaning).
+
+**Fix.** Operator chose to cite HadeethEnc 10095, which carries the stored Arabic word for word and names Bukhari 5999: library source_url changed, Arabic and translations untouched, gate PASS. The gate was not bypassed.
+
+**Tripwire:** run python scripts/verify-matn-number.py --number <n> --gate right after promote, before translations are voiced and stills are paid for.
+
+**Status:** FIXED (row); running the gate earlier is a process step.

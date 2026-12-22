@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-campb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, a travellers\u0027 halt just arrived on the edge of a 7th century Arabian oasis town of low mud-brick houses: several roped coarse striped goat-hair sacks, rolled blankets and two full leather waterskins set down on the open ground, a few long low black goat-hair tents with flat sagging roofs behind, fine dust hanging in low golden morning light, no saddles, no camels, no people, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29fae-08ca-74f1-aeb4-58b942305996",
+    "submitted_utc":  "2026-12-22T21:35:11.9313306Z",
+    "completed_utc":  "2026-12-22T21:35:49.4135106Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-campb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e1e/yI3M0uAFoJV73TEy4ZPMm_qWDKDelZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-campb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e1e/UY72JUHX5SfFL_rn3s2Dw_dEwLfHXa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-campb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e1e/z2ASXX8CDVc4u73FR9mM9_zEvlP1AV.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  165538035
+}

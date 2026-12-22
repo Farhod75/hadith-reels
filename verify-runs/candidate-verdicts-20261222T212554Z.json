@@ -1,0 +1,85 @@
+[
+  {
+    "candidate_id": "25c1cfb2-40c8-476d-b89b-3a6d05cd3c92",
+    "ref": "bukhari #5999",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "у которой из груди сочилось молоко",
+              "why": "В арабском «تَحلُبُ ثَديَها» женщина сцеживает молоко из своей груди; перевод заменяет это действие самопроизвольным истечением молока."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "кўксидан сут оқиб турган",
+              "why": "Arabic تَحلُبُ ثَديَها describes her actively milking/squeezing her breast, while the translation describes the milk as simply flowing, losing the active sense of the verb."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "ab2d0caf1836bc6315969d906e30e06e9d67672c17ac7a8c0a15548d575fab3c",
+      "text_english": "1aa2b81a80a4827781ba00ad96126d50ec596293565968e01fbf75f4047c8958",
+      "text_russian": "539831a7f6ee2659dfceaaf6c47dd96ada17c226a2e4cba7b789fa57987e3d9e",
+      "text_uzbek_cyrillic": "c7501b17bc56e0b10ba0b2cf4bfec317199ab56d0fc6900f62e918d42788f33b",
+      "text_tajik": "48f35f674d930406a268b63592ce6b5b31646829b1df342063629611f58c6138"
+    },
+    "checked_at": "2026-12-22T21:27:12+00:00"
+  }
+]

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-mother",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, one woman seen from directly behind, completely covered from head to ankle in a loose plain earth-brown cloak, walking slowly on sandy ground between dark goat-hair tents, holding a small child wrapped in undyed wool close against her front so that only the top of the wrapped bundle shows above her shoulder, no face visible, hands hidden in the cloak, warm late light, 7th century Arabia, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29fa9-32cc-7573-a1ad-322c09c3d6ee",
+    "submitted_utc":  "2026-12-22T21:29:55.2832984Z",
+    "completed_utc":  "2026-12-22T21:30:07.9859154Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-mother-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77dfc/POi8NTxDnY8kXyA-JSnAh_Wfg6eY4T.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-mother-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77dfc/nOoH1BZYIRsNWvlZWn36c_JfFKzWwN.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-mother-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77dfc/n_zg90XeO90CFwNGnI3Vo_x1AChJRJ.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1666369628
+}

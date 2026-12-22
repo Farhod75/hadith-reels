@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-fireb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, a small campfire burning inside a ring of rough stones on bare desert ground at deep blue dusk, orange flames and rising sparks, far behind it one long low rectangular Arabian Bedouin tent of black woven goat hair with a flat sagging roof held by several wooden poles and guy ropes, wide and low, not round, no yurt, no people, no cooking pots, nothing modern",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29fae-bd1a-7ae0-86dc-c5c7ca5e0f14",
+    "submitted_utc":  "2026-12-22T21:35:58.3196668Z",
+    "completed_utc":  "2026-12-22T21:36:19.1424532Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-fireb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e21/9nuW6tVJyxH7lD_gxZWtR_0OamXIcr.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-fireb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e21/Qw61WIpx16z7sQTTXkwOT_LsfO6Y1Z.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-fireb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e21/hbrgbPa2n6w6xhSinnWv3_mQOcSBBB.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1826709815
+}

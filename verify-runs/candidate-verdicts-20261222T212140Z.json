@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "25c1cfb2-40c8-476d-b89b-3a6d05cd3c92",
+    "ref": "bukhari #5999",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "аз пистонаш шир мечакид",
+              "why": "The Arabic says that she was milking her breast (تَحلُبُ ثَديَها), whereas the translation says that milk was dripping from her breast."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "ab2d0caf1836bc6315969d906e30e06e9d67672c17ac7a8c0a15548d575fab3c",
+      "text_english": "1aa2b81a80a4827781ba00ad96126d50ec596293565968e01fbf75f4047c8958",
+      "text_russian": "539831a7f6ee2659dfceaaf6c47dd96ada17c226a2e4cba7b789fa57987e3d9e",
+      "text_uzbek_cyrillic": "c7501b17bc56e0b10ba0b2cf4bfec317199ab56d0fc6900f62e918d42788f33b",
+      "text_tajik": "7bc46cccb0f3ebb3c87a5c5463378a71a92977311f31d91619c39fa9e718b69a"
+    },
+    "checked_at": "2026-12-22T21:22:55+00:00"
+  }
+]

@@ -1,3 +1,16 @@
+## [2026-12-22] - Bukhari 5999 (More Merciful Than a Mother) published (R438-R441); P503
+
+### Added
+
+- **Library:** Sahih al-Bukhari 5999 (Umar ibn al-Khattab) sourced, translated, approved by operator overrule of one A/B wording flag, promoted; library 7cb3e41e.
+- **Assets:** 5 clips b5999-* registered and verified (code motion), still prompts, 4 covers.
+
+### Fixed
+
+- **Source link (P503):** 5999 cites HadeethEnc 10095, whose Arabic matches the stored matn.
+
+---
+
 ## [2026-12-22] - selection scripts see every shipped set (P502)
 
 ### Fixed

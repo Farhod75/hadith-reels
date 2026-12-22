@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b5999-crib",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright natural colours, calm and reverent, no text, no writing, no inscriptions, no animals, a bright modern children\u0027s room in the morning: one empty modern wooden baby crib with straight evenly spaced vertical slats on all four sides and four legs standing flat on the floor, a soft folded pale blanket and a small white pillow on the mattress, a sheer white curtain over a large window with gentle warm sunlight, a soft plain rug, a small wooden dresser with folded baby clothes, plain walls with no pictures, no toys, no dolls, no people, no hands",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a29fb4-afe0-7213-9256-13d53350e620",
+    "submitted_utc":  "2026-12-22T21:42:27.5660171Z",
+    "completed_utc":  "2026-12-22T21:42:40.7466390Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b5999-crib-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e47/QA5be-JwGrdK8j1D6QQv0_Uhk1pWwb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b5999-crib-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e47/GqCgYEfMZoLHgrCSDMFRz_0m2mmi9m.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b5999-crib-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab77e47/Bsgi9NFev9xY1npYIOxCH_E5jscLRc.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  823883332
+}

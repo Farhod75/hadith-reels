@@ -24,9 +24,9 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
+- **Sahih al-Bukhari #5999 - PUBLISHED 2026-12-22 (R438-R441, TG 572-579, YT lPw9DTKDujE / IJy6WdGnCwc / RgWw8rU0zUQ / LUMZMK3--n0; IG+FB by the agent, TikTok and FB AI labels by the operator); library 7cb3e41e, slug bukhari-5999. Next reel number: R442.**
 - **Sahih al-Bukhari #5641 - PUBLISHED 2026-12-22 (R434-R437, TG 567-571); TikTok posted from the phone and FB AI label set by the operator. Next reel: R438.**
 - **DONE 2026-12-22: list-library.py / used-scenes.py fixed (P502). ZAD Semester 2 Hadith is used up except the skipped nos. 4, 14, 20 (no. 18 = Bukhari #5986, shipped 2026-11-22).**
-- **Next set: Sahih al-Bukhari #5999 (mercy, the captive mother and her child; muttafaq alayh, Muslim #2754). Dorar sahih, candidate in hadith_candidates; waiting for the operator yes on translation.**
 - **DONE 2026-11-04: R7 - the side-effecting API routes took requests from anyone (P353).**
   `/api/admin/verify` set nothing, so the admin password guarded the page and not
   one route behind it. Confirmed LIVE: an empty POST to the production
