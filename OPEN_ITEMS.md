@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #5641 - PUBLISHED 2026-12-22 (R434-R437, TG 567-571); TikTok by the operator, FB AI label to set. Next reel: R438.**
+- **Sahih al-Bukhari #5641 - PUBLISHED 2026-12-22 (R434-R437, TG 567-571); TikTok posted from the phone and FB AI label set by the operator. Next reel: R438.**
 - **list-library.py shows published hadiths (#2518, #2989, #6502, #71, #1054) as unused, and the used-scenes.py AVOID list looks stale (tracker scene table ends about 2026-12-14). Check both before the next pick.**
 - **DONE 2026-11-04: R7 - the side-effecting API routes took requests from anyone (P353).**
   `/api/admin/verify` set nothing, so the admin password guarded the page and not
