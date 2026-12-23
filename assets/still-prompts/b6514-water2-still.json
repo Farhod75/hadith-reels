@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-water2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day hot summer afternoon, a simple roadside public drinking fountain with one metal tap and a metal cup on a chain, in the shade of a large leafy tree, one child seen directly from behind, the back of the head to the camera and the face completely hidden, holding the cup under the tap, clear water flowing down from the tap into the cup and into a small stone basin below, warm hopeful golden light, exactly one person.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a4ad-12ec-7ce0-a2aa-7c4f7cb65d18",
+    "submitted_utc":  "2026-12-23T20:52:15.2883525Z",
+    "completed_utc":  "2026-12-23T20:52:24.0050470Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-water2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79eda/vIHi4fu2vP3LCRf5lziw0_4N0S6dFb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-water2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79eda/Sbj1MdsBclCc_u3jcTlnk_FouOEHve.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  203195026
+}

@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b6514-water3",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Remove the thin stream of water that falls below the metal cup: the cup is solid and does not leak. Water only flows from the tap into the cup. Keep everything else exactly the same: the child seen from behind, the fountain, the tree, the light.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b6514-water2-1.jpg",
+                   "sha256":  "58f671d511d6a44473e20ccd31d79b70657fc795748010b57cc18bb39f36de0c",
+                   "bytes":  1119309
+               },
+    "submitted_utc":  "2026-12-23T20:52:57.6315649Z",
+    "completed_utc":  "2026-12-23T20:53:07.1038563Z",
+    "output":  {
+                   "file":  "out\\refs\\b6514-water3.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab79ede/9zmTeTvIQk01YPOnFwJsN_906ef16799134def8025e3324466ac0c.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2294956031
+}

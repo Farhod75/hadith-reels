@@ -2659,3 +2659,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Next time:** plan a separate closing still for the moral from the start.
 
 ---
+
+---
+
+## R446-R449 - Sahih al-Bukhari #6514 - 2026-12-23
+
+**Shipped:** TG 588-592, IG+FB x4, YouTube Shorts x4; TikTok by the operator.
+
+**Caught in review:** bier without four bearers; a returning family shown on "follow"; operator proposed the prayer rug worn in seven places for "deeds remain" (P506).
+
+**Next time:** match every scene to the verb of its words; count the people an action needs.

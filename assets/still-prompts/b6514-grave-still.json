@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-grave",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Early seventh century Arabian burial ground, one fresh low mound of earth only slightly raised, marked by a single plain unworked stone, no tombstone, no inscription, no structures, stony desert ground, many footprints in the sand leading away from the mound toward the horizon, golden evening light, completely empty, no people, deep stillness.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a38f-932b-70c0-a4d4-9b21913c0380",
+    "submitted_utc":  "2026-12-23T15:40:24.7477174Z",
+    "completed_utc":  "2026-12-23T15:40:33.5597750Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-grave-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7978b/QjY8pbue8_ZwyWsPAXCiw_aURa8ifF.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-grave-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7978b/p33h6eBRtifU85UTHxlWB_Fe2u7Ncu.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1776924057
+}

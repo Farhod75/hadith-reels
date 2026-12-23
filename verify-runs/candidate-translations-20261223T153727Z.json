@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "b7095c22-f7b2-4454-8bf8-d242dbfd39c6",
+    "ref": "bukhari #6514",
+    "text_arabic": "يَتبَعُ المَيِّتَ ثَلاثةٌ ، فيَرجِعُ اثنانِ ويَبقى معهُ واحِدٌ : يَتبَعُه أهلُه ومالُه وعَمَلُه، فيَرجِعُ أهلُه ومالُه، ويَبقى عَمَلُه.",
+    "proposed": {
+      "text_english": "Three things follow the deceased, and two return while one remains with him: his family, his wealth, and his deeds follow him; his family and his wealth return, and his deeds remain.",
+      "text_russian": "За умершим следуют трое: возвращаются двое, а остаётся с ним один. Следуют за ним его семья, его имущество и его деяние. Возвращаются его семья и его имущество, а остаётся его деяние.",
+      "text_uzbek_cyrillic": "Мийитнинг ортидан учта нарса эргашади: иккиси қайтади, бири у билан қолади: уни аҳли, моли ва амали эргашади, аҳли ва моли қайтади, амали қолади.",
+      "text_tajik": "Мурдаро се чиз пайравӣ мекунад, пас ду тоаш бозмегарданд ва якеашон бо ӯ мемонад: аҳлаш, молаш ва амалаш ба дунболаш мераванд, пас аҳлаш ва молаш бозмегарданд ва амалаш мемонад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T15:37:16+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T15:37:19+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T15:37:23+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T15:37:27+00:00"
+      }
+    }
+  }
+]

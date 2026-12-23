@@ -6569,6 +6569,114 @@
       "verified": true,
       "notes": "Man from behind walking a path into the shade of a great tree at sunrise (the moral: begin today). Bukhari 660 closing scene. MODE B, no faces. FLUX still -> CODE MOTION, no Kling. Added at operator request 2026-12-22.",
       "prompt_sidecar": "assets/scene-prompts/b660-shelter.json"
+    },
+    "b6514-bier.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Bier under a white cloth carried across the desert, a camel behind (three follow the deceased). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-bier.json"
+    },
+    "b6514-grave.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Low earth grave with one plain stone, footprints leading away (one remains with him). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-grave.json"
+    },
+    "b6514-caravan.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Medieval family with loaded camels walking back to town at dusk (family and wealth). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-caravan.json"
+    },
+    "b6514-chests.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Open chests of coins and cloth left in an empty room (wealth). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-chests.json"
+    },
+    "b6514-family.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Family from behind walking away between earth graves (the family returns). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-family.json"
+    },
+    "b6514-keys.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Car keys, watch and wallet left on a table (wealth left behind). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-keys.json"
+    },
+    "b6514-water.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Child from behind filling a cup at a roadside fountain (a good deed that stays). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-water.json"
+    },
+    "b6514-sapling.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Man from behind planting a young tree (the moral: do one good deed today). Bukhari 6514 (Anas ibn Malik: three follow the deceased). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6514.json), no Kling. Picked by the agent 2026-12-23 under the operator's \"do it all yourself\"; operator has not yet reviewed them.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-sapling.json"
+    },
+    "b6514-grave2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "The same grave mound with footprints leading away (his deeds remain). Bukhari 6514. MODE B. FLUX still -> CODE MOTION. Picked by the agent 2026-12-23; operator has not yet reviewed.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-grave2.json"
+    },
+    "b6514-bier5.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Four men carrying a plain wooden bier with a white shroud (three follow the deceased). Bukhari 6514, second pass after operator review 2026-12-23 (bier with four bearers, sync, worn prayer rug). MODE B. FLUX still -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-bier5.json"
+    },
+    "b6514-follow.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval family and loaded camels following the bier (family, wealth and deeds follow him). Bukhari 6514, second pass after operator review 2026-12-23 (bier with four bearers, sync, worn prayer rug). MODE B. FLUX still -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-follow.json"
+    },
+    "b6514-rug.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Old prayer rug worn in seven places: forehead, palms, knees, feet (the deeds remain). Operator idea 2026-12-23. Bukhari 6514, second pass after operator review 2026-12-23 (bier with four bearers, sync, worn prayer rug). MODE B. FLUX still -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6514-rug.json"
     }
   }
 }

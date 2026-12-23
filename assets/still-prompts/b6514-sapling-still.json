@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-sapling",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day sunrise, one man in simple modest clothes seen from behind kneeling and planting a young fruit sapling in dark fresh soil, both hands around the base of the stem, a metal watering can beside him, a green orchard ahead, warm bright hopeful light, exactly one person.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a391-2375-7513-8366-e3b227de651b",
+    "submitted_utc":  "2026-12-23T15:42:07.4908708Z",
+    "completed_utc":  "2026-12-23T15:42:16.0791990Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-sapling-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79795/DnDQsGmE6XLAcsAtewD6y_rLqtnjSW.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-sapling-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79795/bLrWGk8pX4jmTBulUbQsv_RWwtlb5u.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1519117531
+}

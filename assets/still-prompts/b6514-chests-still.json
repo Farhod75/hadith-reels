@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-chests",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Medieval merchant room with whitewashed walls, open carved wooden chests full of silver and brass coins and folded fine cloth left untouched, an empty wooden seat with a plain cushion, a single candle burning low, dust in a slanting beam of light from a small high window, nobody there.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a390-1d73-7e91-822c-881af7484a6a",
+    "submitted_utc":  "2026-12-23T15:41:00.4701880Z",
+    "completed_utc":  "2026-12-23T15:41:08.9390312Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-chests-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7978e/YI-PGgnOrIUahlc25HlVZ_1ihW9U6x.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-chests-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7978e/hF_jmqw-ApeVOVBRWweRk_oDgkRczt.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2007446648
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6514-bier5",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Turn the distant crowd around so they walk away from the camera, seen only from behind, no faces visible. Keep the four foreground men, the stretcher, the white shroud, road, mountains, sky and light exactly the same.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6514-bier4.jpg",
+    "sha256": "6ab2b1ec20dad9a0d84b2c929b2f00deb85d55b6f6aba0583a732b88f2741982",
+    "bytes": 437121
+  },
+  "submitted_utc": "2026-12-23T21:26:34.0926662Z",
+  "completed_utc": "2026-12-23T21:26:43.2242591Z",
+  "output": {
+    "file": "out\\refs\\b6514-bier5.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab79fa8/2Jfba5ujLZZ8a_VBbXE_w_835e58a23fba42fbad700e3cb3b08df0.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 89578894
+}

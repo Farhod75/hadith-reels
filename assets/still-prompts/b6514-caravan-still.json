@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-caravan",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Medieval Silk Road at dusk, seen from behind, a family in long robes and headcloths walking slowly back toward a distant mud-brick town, beside them two camels loaded with carved wooden chests and rolled textiles, long blue shadows, sorrowful quiet mood.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a38f-d465-7002-8b97-e033fa6c7acf",
+    "submitted_utc":  "2026-12-23T15:40:41.7277359Z",
+    "completed_utc":  "2026-12-23T15:40:54.5348020Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-caravan-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7978d/YMwRDtOYOKV8b7Em3umhP_VTwMsNRH.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-caravan-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7978d/F62w0FB2zqidKGWnxZYAI_l2y1Cc3i.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1431846537
+}

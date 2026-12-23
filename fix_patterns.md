@@ -18073,3 +18073,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none; the byte-for-byte test is the guard.
 
 **Status:** FIXED.
+
+## PATTERN 506: the bier had too few bearers and a scene showed the opposite of the words
+
+**Date:** 2026-12-23  **Repo:** hadith-reels  **Severity:** content (caught in operator review, nothing shipped)
+
+**What happened.** Set 6514 first cut: the opening bier looked unreal (a funeral bier is carried by at least four men), and on "his family and wealth follow him" the family was walking away back to town.
+
+**Fix.** New bier still with four bearers (FLUX-2, then two Kontext edits: shoulder sticks removed, crowd turned away). Family and camels now walk behind the bier. "Deeds remain" shows a prayer rug worn in seven places (operator idea). RU scene anchors moved so each image starts on its own word.
+
+**Rule.** Before render, check each scene against the verb of the words it sits under, and count the people an action physically needs.
+
+**Also seen.** make-covers.py --scene takes all pairs after ONE flag (--scene en=a ru=b); repeating the flag keeps only the last pair.
+
+**Tripwire:** none; operator review.
+
+**Status:** FIXED.

@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-keys",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day quiet room in soft morning light, a set of car keys and house keys, a wristwatch and a leather wallet left lying on a plain wooden table, an empty chair pushed back, sheer curtain by a window, outside a parked car softly blurred, nobody there, sense of things left behind.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a390-9481-78c2-9690-e9dd8f5b2e59",
+    "submitted_utc":  "2026-12-23T15:41:30.9263747Z",
+    "completed_utc":  "2026-12-23T15:41:43.5554726Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-keys-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79791/yhVp5ClKvP03azaTfYsJo_6BdFRNV8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-keys-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79791/3usSohElzSVh5ClJ_pOVE_hiq1KKXN.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  862285725
+}

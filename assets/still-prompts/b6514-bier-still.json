@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-bier",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Early seventh century Arabia, seen from far behind, a small group of men in coarse undyed wool cloaks and headcloths walking with a plain wooden bier on their shoulders, the bier fully covered with a simple white cloth, open stony desert plain, bare rocky hills, one loaded camel walking behind them, long morning shadows, solemn and quiet, no trees.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a38f-5107-7022-ba4b-aebd1aa6eeef",
+    "submitted_utc":  "2026-12-23T15:40:03.2323702Z",
+    "completed_utc":  "2026-12-23T15:40:16.8022791Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-bier-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79789/Ri_CJ7J-DK9IPfDB9nk0R_VDkOO4Ze.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-bier-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79789/WBQC27yvAe7d-fswoNI3t_0cDQrmC0.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1255371030
+}

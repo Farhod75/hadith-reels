@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-family2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day overcast autumn afternoon in a Muslim cemetery: only low rounded earth mounds, each with one small plain uncarved natural stone, absolutely no crosses, no statues, no upright headstones, no monuments, no kerb frames. A family of exactly three, a man, a woman in a long dark headscarf and a child, seen directly from behind, walking away along a narrow earth path between the mounds, yellow fallen leaves, soft grey light, quiet grief.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a4ac-d4b7-7b23-ba32-1abf51b9d040",
+    "submitted_utc":  "2026-12-23T20:51:58.9478517Z",
+    "completed_utc":  "2026-12-23T20:52:08.1104746Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-family2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79ed8/2JQOiZyeMaGaCw_OsOhk3_F8sGJrNI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-family2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79ed8/G1nJOI-Rcy657BUu9FuBN_5Lac1xEO.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1916458525
+}

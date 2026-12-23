@@ -1,3 +1,16 @@
+## [2026-12-23] - Bukhari 6514 (Three Follow the Deceased) published (R446-R449); P506
+
+### Added
+
+- **Library:** Sahih al-Bukhari 6514 (Anas ibn Malik) sourced, translated, A/B verified, promoted; library 4d4fdeba. matn-number gate PASS right after promote.
+- **Assets:** b6514-* clips (code motion), still prompts, 4 covers.
+
+### Fixed
+
+- **Scenes (P506):** bier redrawn with four bearers, the family/wealth scene now follows the bier, a worn prayer rug closes the matn (operator review).
+
+---
+
 ## [2026-12-23] - Al-Mudarris line names Telegram sign-in; P505
 
 ### Changed

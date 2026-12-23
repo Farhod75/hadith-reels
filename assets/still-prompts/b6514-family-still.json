@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-family",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day overcast autumn afternoon, a family seen from behind, two adults in dark coats and one child, walking away along a quiet cemetery alley of simple low earth graves with small plain stones, yellow fallen leaves, soft grey light, grief and tenderness, exactly three people.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a390-57dd-7d13-a8dd-8acb9f79545c",
+    "submitted_utc":  "2026-12-23T15:41:15.3970814Z",
+    "completed_utc":  "2026-12-23T15:41:23.8327673Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-family-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79790/NPpC-Vlx4AO4O8W922x9q_Yawh2Rcd.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-family-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79790/TrMTlJccZF3Axaij4xcUA_3yYLRsVc.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1068362371
+}

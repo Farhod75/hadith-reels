@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6514-bier4",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the short wooden sticks lying on the four men's shoulders and behind their necks. The four men carry the wooden stretcher frame with their hands only. Keep exactly the same four men, clothes, stretcher, white shroud, road, mountains, people in the distance and light.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6514-bier3-3.jpg",
+    "sha256": "c80c538d6c979789281009b89f337bd6c36eec9c5b0055e7859fd304103d6a4c",
+    "bytes": 1147799
+  },
+  "submitted_utc": "2026-12-23T21:25:36.0855559Z",
+  "completed_utc": "2026-12-23T21:26:14.0598057Z",
+  "output": {
+    "file": "out\\refs\\b6514-bier4.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab79fa5/3Q0k1M0T1S6EPtqNiHGFW_d411e0dde18f47a5b28895d865f45871.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2770136412
+}

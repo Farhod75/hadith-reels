@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-follow",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal documentary photograph, no text, no writing, no letters, no logos, no faces. Medieval Silk Road, seen from behind, in the foreground a family in long robes and headcloths, two adults and a child, with two camels loaded with carved wooden chests and rolled textiles, walking forward away from the camera, following a funeral bier carried by four men further ahead on a dusty road toward a hill, the bier covered with white cloth, soft late afternoon light, quiet sorrow.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2a4c9-d463-7d53-8c5f-433dc61a7908",
+    "submitted_utc":  "2026-12-23T21:23:39.9118979Z",
+    "completed_utc":  "2026-12-23T21:23:52.7043982Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-follow-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79f97/EhBULDw664kW4XuCqwMiP_4FUl31Kj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-follow-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79f97/3UKeUdoVcbkGJ2m5Qr2d8_XoSj8NiP.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6514-follow-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79f97/8ZBjJOWkDjFoo7jC1688h_ILtaNN3D.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  816865341
+}

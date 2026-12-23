@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6514-water",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day hot summer afternoon, a simple public drinking water cooler with clean metal cups in the shade of a large leafy tree beside a village road, one child seen from behind filling a cup, fresh splashes, warm hopeful golden light, a good deed that keeps giving, exactly one person.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a390-d76f-7f32-9771-b8d22954c471",
+    "submitted_utc":  "2026-12-23T15:41:48.0564814Z",
+    "completed_utc":  "2026-12-23T15:42:00.6230004Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6514-water-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79793/cPFYM3JdQ-hs_YwZs1Ix8_6GH7JByP.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6514-water-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab79793/zIcQxFduVRmpgJKfdxQ7e_9NPCVcVL.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1812241669
+}
