@@ -2669,3 +2669,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Caught in review:** bier without four bearers; a returning family shown on "follow"; operator proposed the prayer rug worn in seven places for "deeds remain" (P506).
 
 **Next time:** match every scene to the verb of its words; count the people an action needs.
+
+---
+
+## R450-R453 - Sahih al-Bukhari #6094 - 2026-12-23
+
+**Shipped:** TG 593-600, IG+FB x4, YouTube Shorts x4; TikTok by the operator.
+
+**Caught before review:** parallel wording in all four translations (P507); faces and a metal nib in the first stills.
+
+**Next time:** check translation verbs against this row's matn; ask for hands-only and a reed pen in the first still prompt.

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-hideb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos. Extreme close-up of hands only, the frame cuts off above the chest so no heads and no faces are in the picture. In a medieval Islamic brick bazaar a seller's hand folds a blue striped cloth over a torn hole and presses the fold down with his thumb so only a small edge of the tear peeks out, beside it a buyer's open palm holds small irregular silver coins. Long period sleeves, cool shadowy side light, uneasy mood, anatomically correct hands.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a511-b650-73b0-a367-d17f87e48e19",
+  "submitted_utc": "2026-12-23T22:42:10.7324546Z",
+  "completed_utc": "2026-12-23T22:42:19.4649540Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-hideb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a16d/9ZNABwPzEPVN3I-Z-U1nK_oYk0POci.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-hideb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a16d/wqNqrd0Oq6vdGNd9faMdt_mH4NIx6n.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1475793214
+}

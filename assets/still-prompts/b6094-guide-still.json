@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-guide",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. Early seventh century Arabia, seen from behind: exactly two men walking on a clear narrow stony track, the guide in front with a wooden staff pointing ahead, the second man following and leading one camel by a rope, both in coarse undyed wool cloaks and headcloths with plain leather sandals, open desert, the track running straight toward green hills, warm clear morning light.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a50e-39b5-7912-b713-71505a0f8ebf",
+  "submitted_utc": "2026-12-23T22:38:21.7540542Z",
+  "completed_utc": "2026-12-23T22:38:31.1694617Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-guide-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a157/C3F5l9X-3BV6mIqApnNtb_XGBivkAD.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-guide-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a157/9HhQzVjS-CCE4aYdMiIbY_ipFAd7ma.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 417740196
+}

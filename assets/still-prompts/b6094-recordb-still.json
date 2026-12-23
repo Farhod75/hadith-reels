@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-recordb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos. Close view of a medieval scholar desk: one right hand with five fingers holds a short plain brown cut reed pen, a simple hollow cane stick with a slanted cut tip, no feather and no metal nib, its tip touching a completely blank cream paper page where one black ink blot spreads, an octagonal engraved brass inkwell and a long brass pen case beside it, dim serious side light from an oil lamp.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a511-ef50-7de2-9a06-1b5965478775",
+  "submitted_utc": "2026-12-23T22:42:25.3726526Z",
+  "completed_utc": "2026-12-23T22:42:42.5473332Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-recordb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a16f/hxJ9Bp_-YS20D5yjD2_JN_uaFmSfZ3.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-recordb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a16f/iIe2SG7MSLfjpiMNNPp5A_2rVwTQ5A.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 771076001
+}

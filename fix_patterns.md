@@ -18089,3 +18089,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none; operator review.
 
 **Status:** FIXED.
+
+## PATTERN 507: the parallel narration's wording leaked into the translation
+
+**Date:** 2026-12-23  **Repo:** hadith-reels  **Severity:** content (caught before sign/apply, nothing shipped)
+
+**What happened.** Bukhari 6094 says the truthful man BECOMES a siddiq (yakuna) and the liar IS RECORDED a liar (yuktaba). All four machine drafts used "recorded" in both halves, which is the Muslim 2607 wording.
+
+**Fix.** Corrected in candidate-translations.json before sign and apply; verifiers A/B then passed 4/4.
+
+**Rule.** Read each translation against the verbs of THIS row's Arabic, above all when a well-known parallel words it differently.
+
+**Also seen.** First stills showed faces and a metal nib (regenerated before review); bed vocal-nasheed-02 is retired and the render gate refused it.
+
+**Tripwire:** none; human review.
+
+**Status:** FIXED.

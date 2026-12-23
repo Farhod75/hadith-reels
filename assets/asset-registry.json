@@ -6677,6 +6677,78 @@
       "verified": true,
       "notes": "Old prayer rug worn in seven places: forehead, palms, knees, feet (the deeds remain). Operator idea 2026-12-23. Bukhari 6514, second pass after operator review 2026-12-23 (bier with four bearers, sync, worn prayer rug). MODE B. FLUX still -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b6514-rug.json"
+    },
+    "b6094-guide.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Two men and a camel on a clear track, the guide pointing ahead (truthfulness leads). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-guide.json"
+    },
+    "b6094-valley.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "The track opening into a green pomegranate valley (to Paradise). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-valley.json"
+    },
+    "b6094-honestb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Seller shows the torn hole to the buyer, hands only (keeps telling the truth). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-honestb.json"
+    },
+    "b6094-hideb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Medieval seller folds the tear out of sight while silver is counted, hands only (falsehood). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-hideb.json"
+    },
+    "b6094-scorch.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Track into scorched land with a red glow (to the Fire). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-scorch.json"
+    },
+    "b6094-recordb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Reed pen leaving a black blot on a blank page (is recorded a liar). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-recordb.json"
+    },
+    "b6094-shop.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Present day: phone seller points out the damage to the customer (moral). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-shop.json"
+    },
+    "b6094-apricot.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Path through blossoming apricot trees at sunrise (closing moral). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
+      "prompt_sidecar": "assets/scene-prompts/b6094-apricot.json"
     }
   }
 }

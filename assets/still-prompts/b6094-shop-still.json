@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-shop",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. Present day small phone shop counter, close view, faces out of frame: exactly two people. The seller holds one smartphone with a dark switched off screen and points with his index finger at a clearly visible scratch on it, showing it honestly to the customer across the counter. Plain modern shirts, clean bright daylight from a window, no brand marks, anatomically correct hands.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a50f-dc6f-7780-b8ff-59bca40c3255",
+  "submitted_utc": "2026-12-23T22:40:09.4824363Z",
+  "completed_utc": "2026-12-23T22:40:22.3517155Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-shop-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a161/l_Zy8VXclkjz-qBi_0Hw9_uf3PHX3v.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-shop-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a161/QnsG15akBY5Jlyjtf9Lho_Vz6XrwnB.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1348863811
+}

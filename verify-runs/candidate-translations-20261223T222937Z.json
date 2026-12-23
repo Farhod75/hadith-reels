@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "e235faa4-f4f6-46dd-8297-999863abe535",
+    "ref": "bukhari #6094",
+    "text_arabic": "إنَّ الصِّدقَ يَهدي إلى البِرِّ ، وإنَّ البِرَّ يَهدي إلى الجَنَّةِ ، وإنَّ الرَّجُلَ لَيَصدُقُ حتَّى يَكونَ صِدِّيقًا. وإنَّ الكَذِبَ يَهدي إلى الفُجورِ، وإنَّ الفُجورَ يَهدي إلى النَّارِ، وإنَّ الرَّجُلَ لَيَكذِبُ حتَّى يُكتَبَ عِندَ اللهِ كَذَّابًا.",
+    "proposed": {
+      "text_english": "Truthfulness leads to righteousness, and righteousness leads to Paradise. A man keeps speaking truthfully until he is recorded as truthful. And falsehood leads to wickedness, and wickedness leads to the Fire. A man keeps lying until he is recorded with Allah as a liar.",
+      "text_russian": "Поистине, правдивость ведёт к благочестию, а благочестие ведёт в Рай. И поистине, человек правдив настолько, что записывается у Аллаха правдивейшим. А ложь ведёт к греху, а грех ведёт в Огонь. И поистине, человек лжёт настолько, что записывается у Аллаха лжецом.",
+      "text_uzbek_cyrillic": "Албатта, рост сўзлаш яхшиликка бошлайди, яхшилик эса жаннатга бошлайди. Киши рост сўзлайверади, то Аллоҳ ҳузурида сиддиқ деб ёзилгунча. Ва албатта, ёлғон фужурга бошлайди, фужур эса дўзахга бошлайди. Киши ёлғон сўзлайверади, то Аллоҳ ҳузурида каззоб деб ёзилгунча.",
+      "text_tajik": "Ҳамоно рост гуфтан ба некӣ роҳ менамояд ва некӣ ба биҳишт роҳ менамояд, ва ҳамоно мард рост мегӯяд, то он ки назди Аллоҳ сиддиқ навишта мешавад. Ва ҳамоно дурӯғ гуфтан ба бадкорӣ роҳ менамояд ва бадкорӣ ба оташ роҳ менамояд, ва ҳамоно мард дурӯғ мегӯяд, то он ки назди Аллоҳ дурӯғгӯ навишта мешавад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T22:29:23+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T22:29:26+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T22:29:31+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-23T22:29:37+00:00"
+      }
+    }
+  }
+]

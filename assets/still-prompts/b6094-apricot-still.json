@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-apricot",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. A clean stone paved path running straight through apricot trees in full white and pink blossom at sunrise, snow capped Central Asian mountains far behind, fresh dew, calm hopeful light, no people, no animals, no buildings.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a510-2487-7f63-993f-2a19e2e4a408",
+  "submitted_utc": "2026-12-23T22:40:27.9471858Z",
+  "completed_utc": "2026-12-23T22:40:40.7084868Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-apricot-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a163/UGETrBO0chfkzv43i_j_r_AgctUm1X.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-apricot-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a163/ENJ96O93Fx4DZqnIuDvrH_HXw6kGBx.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 176418885
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-valley",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. The end of a narrow stony desert track opening onto a wide lush green valley, pomegranate and fig trees heavy with fruit, a clear spring, soft golden morning light, joyful and peaceful, no people, no animals, no palm trees, no buildings.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a50e-7ffc-71c0-82d7-a3508e0fea37",
+  "submitted_utc": "2026-12-23T22:38:40.2684171Z",
+  "completed_utc": "2026-12-23T22:38:48.9576782Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-valley-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a158/yHdOUfwRwHoK-Cn51LS-1_upbAViTk.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-valley-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a158/Cpmyq8CeM-fMgthKB3IT7_yxeykmAh.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 463586615
+}

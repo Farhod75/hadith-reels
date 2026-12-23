@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-honestb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos. Extreme close-up of hands and cloth only, the frame cuts off above the chest so no heads and no faces are in the picture. A seller's two hands stretch a handwoven striped cotton cloth in brown, blue and undyed stripes and clearly show one large torn hole in its middle, a buyer's single hand opposite touches the edge of the hole. Coarse wool sleeves of early seventh century Arabia, reed mat stall, bright honest daylight, anatomically correct hands.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a511-5842-72b1-a8bc-cbd09c1c1473",
+  "submitted_utc": "2026-12-23T22:41:46.4790359Z",
+  "completed_utc": "2026-12-23T22:42:03.5912298Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-honestb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a16c/QPb-Aw5tefqZIkBvf10Dd_XY1CGSOs.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-honestb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a16c/aPuEyy4-fZcxRsV3lzjlY_oT14Bw21.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1741652257
+}

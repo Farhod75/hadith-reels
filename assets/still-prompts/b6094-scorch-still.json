@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6094-scorch",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. A narrow track leading into a barren cracked black scorched land at dusk, heavy dark smoke clouds, a deep red orange glow of embers along the horizon, dead bare thorn bushes, ominous and severe, no people, no animals, no buildings, no visible flames close up.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a50f-4609-7db1-aacb-d473df7189b6",
+  "submitted_utc": "2026-12-23T22:39:30.9683953Z",
+  "completed_utc": "2026-12-23T22:39:43.7321391Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6094-scorch-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a15e/zJxh645_FfhifIq9PGGwU_ORA0fjgC.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6094-scorch-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a15e/w_kAL56LUduKPY9aoINfe_FRwBko2B.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 376262230
+}

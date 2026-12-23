@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6094-hide",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. Medieval Islamic covered bazaar with brick vaults, close view, faces out of frame: exactly two men. The seller folds a blue striped cloth so that a torn hole is tucked under the fold and pinned flat with his thumb, while the buyer counts small irregular silver dirham coins into his own open palm. Long robes of the period, cool shadowy side light, uneasy mood, anatomically correct hands.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a50f-093e-73e0-abad-8a3586a3c486",
+    "submitted_utc":  "2026-12-23T22:39:15.3883135Z",
+    "completed_utc":  "2026-12-23T22:39:24.0615741Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6094-hide-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7a15c/UtOao1lOVeBa7T0wjAnwZ_Qac6my0W.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6094-hide-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7a15c/VNn_qs3YyKqhtH-YTKTmN_MAfSxkK3.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  515856568
+}

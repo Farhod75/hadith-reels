@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6094-honest",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours. Early seventh century Arabian open air market, close view, faces out of frame: exactly two men. The seller holds a handwoven striped cotton cloth in brown, blue and undyed stripes with both hands and openly turns up a clearly visible torn hole to show it to the buyer standing opposite, who looks at the tear. Coarse wool garments, reed mat stall, clear honest daylight, two hands for the seller only holding the cloth.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a50e-c69d-7950-962a-917682047955",
+    "submitted_utc":  "2026-12-23T22:38:58.3654169Z",
+    "completed_utc":  "2026-12-23T22:39:07.0476094Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6094-honest-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7a15a/gZanJHVd_K2hYx_1J5rxN_RwBBKvZL.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6094-honest-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7a15a/tK9vgUV1pVsDpzF9mAfcE_3QFzk4eb.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1318672942
+}

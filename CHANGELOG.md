@@ -1,3 +1,16 @@
+## [2026-12-23] - Bukhari 6094 (Truthfulness Leads to Paradise) published (R450-R453); P507
+
+### Added
+
+- **Library:** Sahih al-Bukhari 6094 (Abdullah ibn Masud) sourced, translated, A/B verified, promoted; library 6a3c86ba. matn-number gate PASS right after promote.
+- **Assets:** b6094-* clips (code motion), still prompts, 4 covers.
+
+### Fixed
+
+- **Translation (P507):** all four first drafts carried the Muslim wording ("recorded as truthful") into the Bukhari matn, which says the man becomes a siddiq; corrected before sign/apply.
+
+---
+
 ## [2026-12-23] - Bukhari 6514 (Three Follow the Deceased) published (R446-R449); P506
 
 ### Added
