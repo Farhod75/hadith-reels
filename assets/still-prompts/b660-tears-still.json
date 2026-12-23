@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-tears",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day late night, a quiet dim bedroom, one man seen from behind sitting on the floor with head bowed and one hand lifted to wipe his eyes, plain grey sweater, soft moonlight falling on him from a side window, deep stillness, humble, intimate, exactly one person.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04c-f53d-7840-9650-705ceaa2af6b",
+    "submitted_utc":  "2026-12-23T00:28:47.3187942Z",
+    "completed_utc":  "2026-12-23T00:29:24.5391452Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-tears-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78230/jg1ZEQPzzX8P2F85rgeyv_3sV7kKhx.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-tears-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78230/f-yHB0X9cY8nYmbDgoRCn_fMsSurMd.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  754698766
+}

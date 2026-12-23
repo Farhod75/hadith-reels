@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-ruler",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Seventh century Arabia, the plain open wooden door of a humble mud-brick house of a ruler, no guards, no throne, no luxury, a rough wooden bench by the door, two ordinary men seen from behind in coarse undyed wool cloaks and headcloths walking toward the open door, warm late morning light, leather sandals on their feet.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04a-751b-7131-bb4a-1c3f3287b152",
+    "submitted_utc":  "2026-12-23T00:26:03.4698250Z",
+    "completed_utc":  "2026-12-23T00:26:15.9905514Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-ruler-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7821d/K25zXLjJhIL2FLoDKCEQG_66rsKPBX.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-ruler-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7821d/ZBDT66rrCV_dV82g17J1C_iU3izHpa.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1670511187
+}

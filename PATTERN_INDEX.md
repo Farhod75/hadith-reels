@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-418 patterns in 431 entries, frontier **P503**. The P-sequence is shared with
+419 patterns in 432 entries, frontier **P504**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -479,5 +479,6 @@ BEFORE changing it.
 - **P501** - a matn narrated by two companions got a singular lead-in; publish run lost network and the device link
 - **P502** - shipped hadiths listed as unused; the scene AVOID list stopped at 2026-12-14
 - **P503** - the matn-number gate stopped the render after narration, because the library Arabic came from Dorar and the row cited sunnah.com
+- **P504** - UZ voice read two words the Russian way; the /ʁ/ fix for gh produced a Russian r
 
-<!-- pattern-index-stamp entries=431 patterns=418 frontier=503 sha1=4576b7fb59a3a8bebb04d030b5423d5967cf188f -->
+<!-- pattern-index-stamp entries=432 patterns=419 frontier=504 sha1=3bb961ef394f41fb0546874578e5e9c270c3d6e2 -->

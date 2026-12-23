@@ -2649,3 +2649,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Process:** matn-number gate blocked the render late (P503).
 
 ---
+
+## R442-R445 - Sahih al-Bukhari #660 - 2026-12-22
+
+**Shipped:** TG 580-587, IG+FB x4, YouTube Shorts x4; TikTok by the operator.
+
+**Caught in review:** two UZ words mispronounced (P504); the last scene held through the moral, so a closing scene was added.
+
+**Next time:** plan a separate closing still for the moral from the start.
+
+---

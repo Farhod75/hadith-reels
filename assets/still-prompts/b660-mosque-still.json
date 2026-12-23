@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-mosque",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Medieval North African mosque entrance with a tall carved wooden door standing open onto a calm arcade, one man seen from behind who has just stepped outside and turned his shoulders back toward the doorway, plain long brown robe and white turban, leather slippers, golden afternoon light, green zellij tiles.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04b-0944-7320-bc65-fab314afb123",
+    "submitted_utc":  "2026-12-23T00:26:41.2649573Z",
+    "completed_utc":  "2026-12-23T00:26:53.9301908Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-mosque-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78221/IrcCo8gMBB8gH4p56TPwR_JUvCZifS.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-mosque-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78221/Lt6CxbD7AGowMJkiP57JJ_cJ04KMSb.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  923588435
+}

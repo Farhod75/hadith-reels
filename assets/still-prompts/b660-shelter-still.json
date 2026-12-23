@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b660-shelter",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day sunrise, one huge old leafy tree casting a wide cool deep shade in an otherwise sun-scorched open land, a narrow earthen path leads into the shade, one man in simple modest clothes seen from behind, taking a step from the bright sunlight into the shade, hopeful golden light, calm, sense of a new beginning, exactly one person.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a06e-4e2e-70e2-bf1b-561e132188d3",
+  "submitted_utc": "2026-12-23T01:05:12.5674423Z",
+  "completed_utc": "2026-12-23T01:05:34.9651689Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b660-shelter-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab78309/gHOHD4LQsBWf89BS_fHq__nyjaSwV4.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b660-shelter-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab78309/aLP0D5r-UTj2FGB5KlNZv_4uolN3xS.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1831459645
+}

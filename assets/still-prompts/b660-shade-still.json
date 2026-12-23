@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-shade",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Early seventh century Arabian oasis at blazing noon, harsh white sun on cracked sandy ground, in the foreground a simple shelter of rough date-palm trunk posts with a roof of dry palm fronds casting a deep cool shade over clean sand, a plain clay water jar in the shade, low mud-brick walls behind, completely empty, no people.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04a-2824-7291-9b0a-6fb412d094b3",
+    "submitted_utc":  "2026-12-23T00:25:43.3570226Z",
+    "completed_utc":  "2026-12-23T00:25:56.3078888Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-shade-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7821b/nHZyk5DgDKhWeh2OLF-gt_jRjf5ZgT.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-shade-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7821b/-qpsfMq_Aj0PHr1P1F07P_Nig7kpRa.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  884877947
+}

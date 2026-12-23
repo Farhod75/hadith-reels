@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-charity",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day early dawn, a plain sealed brown paper envelope with no writing and a cloth bag of bread and groceries quietly left on the doormat of a modest closed front door, the giver seen small and from behind walking away down the narrow street, soft blue and gold light.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04c-3f57-74d2-8111-becfd16540e7",
+    "submitted_utc":  "2026-12-23T00:28:00.7445609Z",
+    "completed_utc":  "2026-12-23T00:28:42.2764965Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-charity-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7822b/r6r3o-_vlDJLmVl0RDT7O_z52x7xtQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-charity-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7822b/acCJRVpiYaANrjrombOju_C50ij4rm.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1263867625
+}

@@ -1,3 +1,16 @@
+## [2026-12-22] - Bukhari 660 (Seven Under His Shade) published (R442-R445); P504
+
+### Added
+
+- **Library:** Sahih al-Bukhari 660 (Abu Hurairah) sourced, translated, A/B verified, promoted; library d4a4689d. matn-number gate PASS right after promote.
+- **Assets:** 9 clips b660-* registered and verified (code motion), still prompts, 4 covers.
+
+### Fixed
+
+- **UZ pronunciation (P504):** dictionary rules for two words.
+
+---
+
 ## [2026-12-22] - Bukhari 5999 (More Merciful Than a Mother) published (R438-R441); P503
 
 ### Added

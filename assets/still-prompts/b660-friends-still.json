@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-friends",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Medieval Silk Road caravanserai gate in Central Asia with brick arch, two men seen from behind and side, faces hidden, clasping each other\u0027s right forearm in farewell, one in a blue quilted robe and one in a green quilted robe, a loaded two-humped camel waiting further down the road, bright clear morning, mountains far away.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04b-51c8-7d12-99ec-59eec3504a8e",
+    "submitted_utc":  "2026-12-23T00:26:59.8473457Z",
+    "completed_utc":  "2026-12-23T00:27:12.4481738Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-friends-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78223/6p76KKJIjLsR_kxvVx074_KIhNMak4.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-friends-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78223/JDKds9_Iug7tOLz6scaUc_Hq0d5M1c.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  243608526
+}

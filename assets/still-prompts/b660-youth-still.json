@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-youth",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Medieval Damascus style stone courtyard of a mosque in soft early morning light, one slim young man seen only from behind, plain white robe and white cap, sitting cross-legged on the stone floor beside a pillar, holding a plain wooden writing tablet with its blank back to the camera, quiet, serene, turquoise tilework accents.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04a-c209-7bf1-ae43-89f6556834e2",
+    "submitted_utc":  "2026-12-23T00:26:23.0822126Z",
+    "completed_utc":  "2026-12-23T00:26:35.7062396Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-youth-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7821f/8oT31VcTYrqZE56BtOprA_oC92HRwb.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-youth-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7821f/szw-IhYnm9LA3ZLDAQ3RM_UiV3WPIX.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1975950869
+}

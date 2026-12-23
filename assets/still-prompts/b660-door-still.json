@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b660-door",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no faces. Present day at night, a quiet modern apartment corridor, one man in a plain dark jacket seen from behind walking firmly away toward the stairwell, behind him a single half-open door spilling warm light into the corridor, nobody in the doorway, only the man, cool blue shadows, sense of resolve.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2a04b-9af5-78b2-8fed-fb82bf7aeddd",
+    "submitted_utc":  "2026-12-23T00:27:18.6129016Z",
+    "completed_utc":  "2026-12-23T00:27:56.1233270Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b660-door-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78227/-rIZCitSP1qsz1ohIJx8m_6myM2lEQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b660-door-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab78227/sRfSTmw1whAhkGsZU-n0J_WJOs0DQd.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  55573300
+}

@@ -6488,6 +6488,87 @@
       "verified": true,
       "notes": "Empty wooden baby crib in a sunlit modern child's room (today, a mother's love). Bukhari 5999 (Umar: Allah is more merciful to His servants than this mother to her child). MODE B, no faces, no hands. FLUX stills -> CODE MOTION (out/motion-5999.json), no Kling. Picked by operator 2026-12-22.",
       "prompt_sidecar": "assets/scene-prompts/b5999-crib.json"
+    },
+    "b660-shade.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Palm-frond shelter giving shade under a blazing sun (the Day with no shade but His). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-shade.json"
+    },
+    "b660-ruler.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two men from behind walking to the open door of a humble mud-brick house, no guards (the just ruler). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-ruler.json"
+    },
+    "b660-youth.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Young man from behind with a blank writing tablet in a mosque courtyard (youth raised in worship). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-youth.json"
+    },
+    "b660-mosque.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Man from behind at a mosque doorway looking back inside (heart attached to the mosques). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-mosque.json"
+    },
+    "b660-friends.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two travellers clasping arms at a caravanserai gate (love and part for Allah). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-friends.json"
+    },
+    "b660-door.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Man walking away from a half-open lit door, nobody else (refusing temptation). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-door.json"
+    },
+    "b660-charity.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Bag of food and blank envelope left on a doorstep, giver walking away (secret charity). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-charity.json"
+    },
+    "b660-tears.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Man from behind wiping his eyes alone at night (remembering Allah in private). Bukhari 660 (Abu Hurairah: seven whom Allah shades). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-660.json), no Kling. Picked by operator 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-tears.json"
+    },
+    "b660-shelter.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Man from behind walking a path into the shade of a great tree at sunrise (the moral: begin today). Bukhari 660 closing scene. MODE B, no faces. FLUX still -> CODE MOTION, no Kling. Added at operator request 2026-12-22.",
+      "prompt_sidecar": "assets/scene-prompts/b660-shelter.json"
     }
   }
 }

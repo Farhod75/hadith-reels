@@ -18047,3 +18047,17 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** run python scripts/verify-matn-number.py --number <n> --gate right after promote, before translations are voiced and stills are paid for.
 
 **Status:** FIXED (row); running the gate earlier is a process step.
+
+## PATTERN 504: UZ voice read two words the Russian way; the /ʁ/ fix for gh produced a Russian r
+
+**Date:** 2026-12-22  **Repo:** hadith-reels  **Severity:** content (caught before publish)
+
+**What happened.** Bukhari #660 UZ: initial letter of 'етти' read as 'э'; 'боғланган' misread. A dictionary rule with /bɒʁlanˈgan/ made it 'борланган'.
+
+**Fix.** tts/pronunciation-uz.json: етти /jetˈti/, боғланган /bɒɣlanˈgan/. Operator confirmed /ɣ/ on short A/B takes before the block was re-narrated.
+
+**Tripwire:** write Uzbek and Tajik ғ as /ɣ/, never /ʁ/, in pronunciation dictionaries; A/B a short phrase before re-narrating.
+
+**Also:** the Playwright MCP allowed root moved to %LOCALAPPDATA%\Temp\.playwright-mcp; run publish-js.py with --dir pointing there.
+
+**Status:** FIXED.
