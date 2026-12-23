@@ -18061,3 +18061,15 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Also:** the Playwright MCP allowed root moved to %LOCALAPPDATA%\Temp\.playwright-mcp; run publish-js.py with --dir pointing there.
 
 **Status:** FIXED.
+
+## PATTERN 505: the Al-Mudarris line did not say that sign-in now works with Telegram
+
+**Date:** 2026-12-23  **Repo:** hadith-reels  **Severity:** content (copy update, no defect shipped)
+
+**What happened.** Al-Mudarris opened sign-in with Telegram on 2026-12-23 (its session 20261223-telegram-live). The reel line still invited viewers only to "free lessons", while a common reason not to register is not wanting to sign in with Google.
+
+**Fix.** scripts/lib/al_mudarris.py: all eight lines (Telegram/YouTube link text and Instagram/Facebook bio line, EN RU UZ TJ) name sign-in with Telegram. Wording proposed by Claude and approved verbatim by the operator («Да», 2026-12-23). test_al_mudarris.py pins the new text; the Latin-lookalike test now allows the whole word Telegram and requires it. platform-texts.py mixed_script_words finds nothing in the new lines. Only NEW reels change; published posts are untouched. TikTok stays off (P433).
+
+**Tripwire:** none; the byte-for-byte test is the guard.
+
+**Status:** FIXED.

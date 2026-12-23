@@ -13,6 +13,9 @@ every platform and in every language. The HV line and the rest of the text are n
 The lines below are copied VERBATIM from the operator's doc. Do not re-translate or improve
 them; test_al_mudarris.py pins them byte for byte.
 
+Operator 2026-12-23 (P505): every line now names sign-in with Telegram, which Al-Mudarris opened
+that day (no e-mail or password needed); wording approved in chat with «Да».
+
 TikTok is OFF until the operator adds the profile link there (2026-11-24: the TikTok account
 needs a Business account for a bio link; decided to wait for the posting-schedule test first).
 """
@@ -28,17 +31,17 @@ URL = ('https://al-mudarris.com/?utm_source={source}&utm_medium=reel'
 
 # Telegram and YouTube: the text before the link, verbatim.
 LINK_TEXT = {
-    'uz': u'📖 Араб тили, сарф ва наҳв — бепул дарслар: ',
-    'ru': u'📖 Арабский язык, сарф и нахв — бесплатные уроки (на узбекском, русском, таджикском): ',
-    'tj': u'📖 Забони арабӣ, сарф ва наҳв — дарсҳои ройгон: ',
-    'en': u'📖 Free Arabic grammar lessons — sarf and nahw (in Uzbek, Russian, Tajik): ',
+    'uz': u'📖 Араб тили, сарф ва наҳв — бепул дарслар (Telegram орқали кириш): ',
+    'ru': u'📖 Арабский язык, сарф и нахв — бесплатные уроки (на узбекском, русском, таджикском; вход через Telegram): ',
+    'tj': u'📖 Забони арабӣ, сарф ва наҳв — дарсҳои ройгон (вуруд тавассути Telegram): ',
+    'en': u'📖 Free Arabic grammar lessons — sarf and nahw (in Uzbek, Russian, Tajik; sign in with Telegram): ',
 }
 # Instagram/Facebook and TikTok: no link in the caption, verbatim.
 BIO_LINE = {
-    'uz': u'📖 Араб тили бўйича бепул дарслар — ҳавола профилда (al-mudarris.com)',
-    'ru': u'📖 Бесплатные уроки арабского — ссылка в профиле (al-mudarris.com)',
-    'tj': u'📖 Дарсҳои ройгони забони арабӣ — пайванд дар профил (al-mudarris.com)',
-    'en': u'📖 Free Arabic lessons — link in bio (al-mudarris.com)',
+    'uz': u'📖 Араб тили бўйича бепул дарслар, Telegram орқали кириш — ҳавола профилда (al-mudarris.com)',
+    'ru': u'📖 Бесплатные уроки арабского, вход через Telegram — ссылка в профиле (al-mudarris.com)',
+    'tj': u'📖 Дарсҳои ройгони забони арабӣ, вуруд тавассути Telegram — пайванд дар профил (al-mudarris.com)',
+    'en': u'📖 Free Arabic lessons, sign in with Telegram — link in bio (al-mudarris.com)',
 }
 # Profile links (set by the operator once; never inserted by code).
 PROFILE_URL = {

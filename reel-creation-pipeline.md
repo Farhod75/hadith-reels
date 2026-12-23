@@ -793,7 +793,7 @@ scheduled task runs it every two days at midday on the operator's computer and s
 HR-handoff-al-mudarris-link.md).** Every NEW reel's description gets ONE line about
 Al-Mudarris (free Arabic lessons) straight after the `🔍 ... hadithverifier.com` line; the HV
 line and the rest are unchanged. The lines live verbatim in `scripts/lib/al_mudarris.py` - never
-retype them.
+retype them. Since 2026-12-23 (P505) every line also names sign-in with Telegram.
 - Telegram (`tg-post-set.py`, full and short caption) and YouTube (`platform-texts.py`): the line
   with a tagged link, `utm_source=telegram|youtube&utm_medium=reel&utm_campaign=hv_reels&utm_content=<R id>`.
 - Instagram + Facebook: a line WITHOUT a link ("link in the profile"); the profile link

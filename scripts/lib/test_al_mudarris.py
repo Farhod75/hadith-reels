@@ -26,17 +26,20 @@ CAP = (u"Title\n\n«Matn.»\n\nالحديث\n\nMoral.\n\n"
 
 
 def test_lines_are_the_operators_text_verbatim():
-    assert am.LINK_TEXT['ru'] == u'📖 Арабский язык, сарф и нахв — бесплатные уроки (на узбекском, русском, таджикском): '
-    assert am.BIO_LINE['uz'] == u'📖 Араб тили бўйича бепул дарслар — ҳавола профилда (al-mudarris.com)'
+    assert am.LINK_TEXT['ru'] == u'📖 Арабский язык, сарф и нахв — бесплатные уроки (на узбекском, русском, таджикском; вход через Telegram): '
+    assert am.BIO_LINE['uz'] == u'📖 Араб тили бўйича бепул дарслар, Telegram орқали кириш — ҳавола профилда (al-mudarris.com)'
+    assert am.LINK_TEXT['tj'] == u'📖 Забони арабӣ, сарф ва наҳв — дарсҳои ройгон (вуруд тавассути Telegram): '
     assert am.line_for('telegram', 'en', 'R298') == (
-        u'📖 Free Arabic grammar lessons — sarf and nahw (in Uzbek, Russian, Tajik): '
+        u'📖 Free Arabic grammar lessons — sarf and nahw (in Uzbek, Russian, Tajik; sign in with Telegram): '
         'https://al-mudarris.com/?utm_source=telegram&utm_medium=reel&utm_campaign=hv_reels&utm_content=R298')
 
 
 def test_no_latin_lookalikes_in_cyrillic_lines():
     for lang in ('uz', 'ru', 'tj'):
         for s in (am.LINK_TEXT[lang], am.BIO_LINE[lang]):
-            assert not re.search(r'[A-Za-z]', s.replace(am.DOMAIN, '')), (lang, s)
+            # The only Latin allowed: the domain and the brand name Telegram (P505), each a whole word.
+            assert 'Telegram' in s, (lang, s)
+            assert not re.search(r'[A-Za-z]', s.replace(am.DOMAIN, '').replace('Telegram', '')), (lang, s)
 
 
 def test_line_goes_straight_after_hv_and_only_once():

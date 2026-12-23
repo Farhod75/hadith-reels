@@ -1,3 +1,11 @@
+## [2026-12-23] - Al-Mudarris line names Telegram sign-in; P505
+
+### Changed
+
+- **Al-Mudarris line (P505):** scripts/lib/al_mudarris.py, all four languages, Telegram/YouTube and Instagram/Facebook: adds sign-in with Telegram (operator-approved wording). New reels only.
+
+---
+
 ## [2026-12-22] - Bukhari 660 (Seven Under His Shade) published (R442-R445); P504
 
 ### Added

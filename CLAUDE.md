@@ -30,7 +30,8 @@ written here in the same session.
   from the printed one for some hadiths (1156 -> 404).
 - **YouTube Data API key:** created 2026-12-09 in Google Cloud project "My Project 2200" (modular-hulling-490008-s4), key "HR comments YT" restricted to YouTube Data API v3; in `.env.local` as `YOUTUBE_API_KEY`. Used by scripts/comments/yt_api.py (read only; replying needs OAuth).
 - **Telegram bot for users:** @HadithVerifierBot. Channel: @SahihHadithReels.
-- **Al-Mudarris line:** scripts/lib/al_mudarris.py (P433), wording from HR-handoff-al-mudarris-link.md.
+- **Al-Mudarris line:** scripts/lib/al_mudarris.py (P433), wording from HR-handoff-al-mudarris-link.md;
+  since 2026-12-23 it names sign-in with Telegram (P505, wording approved by the operator in chat).
 
 ---
 

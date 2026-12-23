@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-419 patterns in 432 entries, frontier **P504**. The P-sequence is shared with
+420 patterns in 433 entries, frontier **P505**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -480,5 +480,6 @@ BEFORE changing it.
 - **P502** - shipped hadiths listed as unused; the scene AVOID list stopped at 2026-12-14
 - **P503** - the matn-number gate stopped the render after narration, because the library Arabic came from Dorar and the row cited sunnah.com
 - **P504** - UZ voice read two words the Russian way; the /ʁ/ fix for gh produced a Russian r
+- **P505** - the Al-Mudarris line did not say that sign-in now works with Telegram
 
-<!-- pattern-index-stamp entries=432 patterns=419 frontier=504 sha1=3bb961ef394f41fb0546874578e5e9c270c3d6e2 -->
+<!-- pattern-index-stamp entries=433 patterns=420 frontier=505 sha1=5aa01320c7520e712471f667da33fdde7b799853 -->
