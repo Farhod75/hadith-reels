@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-sow",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. Medieval era, early morning. One farmer seen from behind in a simple tunic and head cloth walking across a freshly ploughed brown field, broadcast sowing by hand: his left hand holds the gathered corner of a coarse linen apron full of wheat grain, his right arm sweeps out and golden seeds fly through the air. Low stone wall and hills behind. No machines.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d7-4afe-7c03-bc8b-1b179231ce5e",
+  "submitted_utc": "2026-12-24T02:17:59.1627081Z",
+  "completed_utc": "2026-12-24T02:18:09.0580479Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-sow-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67c/fKRyEOcNIYPwHcuWiOodM_n5HVkOen.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-sow-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67c/n8AJlgC87g9xAVO4ARyjp_EwVS1eoM.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 2078331684
+}

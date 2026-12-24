@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-sapling",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. Present day village house yard, bright spring day. Exactly two people seen from behind, faces not visible: an elderly grandfather in a simple shirt and a small embroidered skullcap and his young grandson planting one thin apple sapling in dark soil, the grandfather holds the thin stem upright, the boy presses soil around it with both small hands. Small spade stuck in the earth, blossoming garden and clay wall behind.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d8-294a-7ad3-896d-d606268fd513",
+  "submitted_utc": "2026-12-24T02:18:56.1636454Z",
+  "completed_utc": "2026-12-24T02:19:06.1478527Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-sapling-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a682/oQ2EwZRwmQIUUbyzGrYTp_XkYKIcw3.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-sapling-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a682/o7T7lCrNjC_yesnPcrtO1_j6w6iVhF.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 28769782
+}

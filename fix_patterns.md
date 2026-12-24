@@ -18105,3 +18105,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none; human review.
 
 **Status:** FIXED.
+
+## PATTERN 508: the first live publish-run stopped twice
+
+**Date:** 2026-12-24  **Repo:** hadith-reels  **Severity:** pipeline (nothing posted twice, no wrong post)
+
+**What happened.** 1) publish-run.mjs needs out/texts-<n>.json; scripts/parse-platform.py writes it, but publish-run does not call it and the set flow did not list it. 2) YouTube: the title click was intercepted by an opened overlay backdrop 3 s after the field appeared (twice). The same upload done in the Playwright MCP browser, after a longer wait, went through; the cause of the overlay is not known.
+
+**Fix (this set).** Ran `python scripts/parse-platform.py 2320`. Meta went through publish-run.mjs; the four Shorts were posted from the publish-js.py files in the MCP browser. The yt-* records in out/publish-2320.json were written by hand.
+
+**Rule.** After platform-texts.py run parse-platform.py. Before the next YouTube run: publish-run should call parse-platform.py itself, and the YT step should wait for the backdrop to close.
+
+**Also seen.** Three scenes for bird / person / animal gave slots under 1.5 s (P386): make one three-panel still.
+
+**Tripwire:** none yet (see OPEN_ITEMS).
+
+**Status:** OPEN.

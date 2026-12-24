@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-birds",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. Close view of a ripe golden wheat field in warm sunlight, several small brown sparrows perched on the ears and pecking the grain, one sparrow landing with open wings, soft blue sky behind. No people.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d7-85d1-77c2-be63-36e36c632637",
+  "submitted_utc": "2026-12-24T02:18:14.2105732Z",
+  "completed_utc": "2026-12-24T02:18:23.8346415Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-birds-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67e/vMaWTbr3To0-sl8Q96QZg_ZxLWCB2s.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-birds-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67e/ILfGVMMlDHb1rsHYXarHh_L1g4MqpQ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 618774416
+}

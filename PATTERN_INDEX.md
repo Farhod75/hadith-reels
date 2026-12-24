@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-422 patterns in 435 entries, frontier **P507**. The P-sequence is shared with
+423 patterns in 436 entries, frontier **P508**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -483,5 +483,6 @@ BEFORE changing it.
 - **P505** - the Al-Mudarris line did not say that sign-in now works with Telegram
 - **P506** - the bier had too few bearers and a scene showed the opposite of the words
 - **P507** - the parallel narration's wording leaked into the translation
+- **P508** - the first live publish-run stopped twice
 
-<!-- pattern-index-stamp entries=435 patterns=422 frontier=507 sha1=e635c5c46a67eafbb6834d9cd6a35fd8d3e12f5f -->
+<!-- pattern-index-stamp entries=436 patterns=423 frontier=508 sha1=a2e83db7a2c892cd288c77d589100f98ab20bad1 -->

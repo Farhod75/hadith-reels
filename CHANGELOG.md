@@ -1,3 +1,9 @@
+## [2026-12-24] - Bukhari #2320 published (R454-R457)
+
+- TG 601-604, IG+FB x4, YouTube x4. First live run of publish-run.mjs: Meta worked, YouTube stopped on an overlay; Shorts posted from the same generated files in the MCP browser (P508).
+
+---
+
 ## [2026-12-23] - publish-run.mjs: IG+FB and YouTube in one command
 
 ### Added

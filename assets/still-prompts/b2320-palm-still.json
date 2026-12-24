@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-palm",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. 7th century Arabian oasis near Medina, morning. Exactly two men seen from behind in plain long undyed robes and head cloths planting a young date palm offshoot: one man holds the short thick fibrous base upright, its stiff green fronds tied together with palm fibre rope, the other man pushes sandy soil into the hole with a simple wooden handled iron hoe. Irrigation channel and mature date palms behind. No modern objects.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d6-b614-73f0-a841-ba6d9f880046",
+  "submitted_utc": "2026-12-24T02:17:20.7109616Z",
+  "completed_utc": "2026-12-24T02:17:53.5392183Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-palm-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67b/nDsf-UP-T0LiVL4_7QV04_JrN84iLp.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-palm-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67b/PxbLB8DIw4cO1S3AjLgjW_X6vilFx2.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 95790708
+}

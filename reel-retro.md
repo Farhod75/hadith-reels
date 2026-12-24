@@ -2679,3 +2679,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Caught before review:** parallel wording in all four translations (P507); faces and a metal nib in the first stills.
 
 **Next time:** check translation verbs against this row's matn; ask for hands-only and a reed pen in the first still prompt.
+
+---
+
+## R454-R457 - Sahih al-Bukhari #2320 - 2026-12-24
+
+**Shipped:** TG 601-604, IG+FB x4, YouTube Shorts x4; TikTok by the operator.
+
+**Caught before publishing:** faces and a modern shovel in the first stills; scenes under 1.5 s (merged into three panels).
+
+**Next time:** a list of three in one line = one three-panel still; run parse-platform.py before publish-run (P508).

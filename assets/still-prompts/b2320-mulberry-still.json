@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-mulberry",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. One very old broad mulberry tree with a thick gnarled trunk full of ripe white and dark mulberries, small birds in its branches and flying around it, green valley and fields behind, golden sunrise light, hopeful and peaceful. No people, no animals except birds.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d8-5e29-7102-88dd-fbf55642a5ca",
+  "submitted_utc": "2026-12-24T02:19:09.7228835Z",
+  "completed_utc": "2026-12-24T02:19:23.5294082Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-mulberry-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a683/cmN45uz9gbi1jrguvkRxI_HSrZDCnr.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-mulberry-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a683/xXC1jghC-K2Y9gkRw9Cqb_hUx2ktk7.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 791715444
+}

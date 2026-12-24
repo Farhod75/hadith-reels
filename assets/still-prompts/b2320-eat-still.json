@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-eat",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. Medieval era, summer noon. One traveller seen from behind sitting under a large leafy fig tree, holding one ripe purple fig opened in half in his hand, a cloth bundle and wooden staff beside him on dry grass, bright hills beyond. Plain long robe and turban, exactly one person.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d7-ba5d-7870-92b1-7d190dc20e10",
+  "submitted_utc": "2026-12-24T02:18:27.7621479Z",
+  "completed_utc": "2026-12-24T02:18:37.5529863Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-eat-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67f/39xjGBIkjEAFOhPpp8Zf9_Zp0FU3gR.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-eat-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a67f/zpfqLLQluAD3j1LYwTcCo_7Sf9rrPI.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1409477875
+}

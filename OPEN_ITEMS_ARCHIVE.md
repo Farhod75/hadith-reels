@@ -357,3 +357,4 @@ Closed entries moved out of OPEN_ITEMS.md by scripts/archive-open-items.py, word
     раб не явится ... без того, чтобы Аллах не запретил").
   - Kept: #6009 (P271). Tirmidhi #1987 full Arabic restored 2026-11-10 and published 2026-11-11 (R230-R233). Since closed:
     Musnad Ahmad #7936 was retired 2026-11-25.
+- **Sahih al-Bukhari #6094 - PUBLISHED 2026-12-23 (R450-R453, TG 593-600, YT LG4y6VFtWS4 / ffLiWLQQ4QE / 1WAhqqMBiFM / -m2rmYeDhv0; IG+FB by the agent; TikTok posted and FB AI label set by the operator 2026-12-23); library 6a3c86ba, slug bukhari-6094. Next reel number: R454. Muslim #2607 stays in candidates as the parallel (do not publish separately). Library rows #99, #6056, Muslim #28 and #6064 look unused but repeat published hadiths.**

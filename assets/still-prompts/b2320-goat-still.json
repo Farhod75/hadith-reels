@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2320-goat",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no visible faces, bright natural colours, anatomically correct hands with five fingers. Close low view under a fig tree, one brown and white village goat eating a fallen ripe fig from the grass, several fallen figs around, green leaves above, warm side sunlight. No people.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2a5d7-f387-7150-b27e-02b2ccfb23ec",
+  "submitted_utc": "2026-12-24T02:18:42.3864660Z",
+  "completed_utc": "2026-12-24T02:18:52.3908269Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2320-goat-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a681/FNnws-6upzJjUsXni6aAi_UxCCIAeo.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2320-goat-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7a681/OR8Izgxb76X17uAuiOehZ_jdE9mAUo.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1623708154
+}

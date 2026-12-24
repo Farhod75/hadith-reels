@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -6749,6 +6749,51 @@
       "verified": false,
       "notes": "Path through blossoming apricot trees at sunrise (closing moral). Bukhari 6094 (Abdullah ibn Masud: truthfulness). MODE B, no faces. FLUX stills -> CODE MOTION (out/motion-6094.json), no Kling. Stills approved by the operator 2026-12-23.",
       "prompt_sidecar": "assets/scene-prompts/b6094-apricot.json"
+    },
+    "b2320-palmb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two men plant a date palm offshoot near Medina. Bukhari 2320 (planting a tree is charity). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2320-palmb.json"
+    },
+    "b2320-sow.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval farmer sows grain by hand. Bukhari 2320 (planting a tree is charity). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2320-sow.json"
+    },
+    "b2320-three.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Three panels: sparrows, a traveller and a goat eating. Bukhari 2320 (planting a tree is charity). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2320-three.json"
+    },
+    "b2320-saplingb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Grandfather and boy plant an apple sapling. Bukhari 2320 (planting a tree is charity). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2320-saplingb.json"
+    },
+    "b2320-mulberry.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Old mulberry tree with birds at sunrise. Bukhari 2320 (planting a tree is charity). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2320-mulberry.json"
     }
   }
 }

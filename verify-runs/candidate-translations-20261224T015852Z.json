@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "62c6b41a-49b5-4132-8cf2-e667b6edbaff",
+    "ref": "bukhari #2320",
+    "text_arabic": "ما مِن مُسلِمٍ يَغرِسُ غَرسًا ، أو يَزرَعُ زَرعًا ، فيَأكُلُ منه طَيرٌ أو إنسانٌ أو بَهيمةٌ إلَّا كان له به صَدَقةٌ.",
+    "proposed": {
+      "text_english": "There is no Muslim who plants a tree or sows a seed, and a bird, a human, or an animal eats from it, except that it is charity for him.",
+      "text_russian": "Нет такого мусульманина, который сажает дерево или сеет посев, а затем из него ест птица, или человек, или животное, кроме как это становится для него садакой.",
+      "text_uzbek_cyrillic": "Бирор мусулмон бир кўчат эксa ёки бир экин экса, ундан қуш ёки инсон ёки ҳайвон еса, бу унинг учун садақа бўлмай қолмайди.",
+      "text_tajik": "Ҳеҷ мусулмоне ниҳоле нашонад ё киштае накорад, пас аз он паррандае ё инсоне ё чорпое бихӯрад, магар ин ки барояш аз он садақа бошад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T01:58:41+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T01:58:43+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T01:58:47+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T01:58:51+00:00"
+      }
+    }
+  }
+]
