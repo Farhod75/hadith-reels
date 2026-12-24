@@ -340,3 +340,20 @@ Closed entries moved out of OPEN_ITEMS.md by scripts/archive-open-items.py, word
 - 2026-10-05 — P201 per-reel nasheed sidecar.
 - 2026-10-05 — eight Aswati beds registered; adults-eligible beds 9 -> 17.
 - 2026-10-04 — P198 FLUX 2 adopted as the stills default.
+- **DONE 2026-12-23: Russian matns audited for meaning** - all 122 library rows covered: 99 by the 11-01 and 11-25 audits, 23 later rows by A/B on their candidates. History: #6412's row read "Две блага,
+  которыми пренебрегают" - wrong gender, and "neglect" for maghbun (loss).
+  Corrected 2026-11-01. `audit-library.py` checks script and form, not sense.
+  Library-wide RU-vs-Arabic pass run 2026-11-01 (72 rows, 8 findings). Fixed by
+  id the same day after A/B (Sonnet 5 + GPT-6.1 Sol, 16/16 pass,
+  `out/proposed-ru-fix-1101.json`) and the operator's Stage 4:
+  - #1419 (unpublished) RU, UZ, TJ - all three had added "the best charity"
+    from the question and dropped "fearing poverty and hoping for wealth"
+    (HadeethEnc 4252). UZ Latin re-derived. The stored matn is still the
+    partial one (see above).
+  - **Published, corrected after release - the posts keep the old text:**
+    #574 all four languages, the gloss "(Fajr and Asr)" removed from the
+    matn (it is the translator's note, cf. HadeethEnc 4198); #1773 RU grammar
+    ("искупление того", "принятому хаджу"); #6423 RU construction ("Ни один
+    раб не явится ... без того, чтобы Аллах не запретил").
+  - Kept: #6009 (P271). Tirmidhi #1987 full Arabic restored 2026-11-10 and published 2026-11-11 (R230-R233). Since closed:
+    Musnad Ahmad #7936 was retired 2026-11-25.

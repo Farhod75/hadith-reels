@@ -96,23 +96,6 @@ this one wins.
   - DONE: **Musnad Ahmad #6576** - matn completed (`he mentioned the prayer one day` + the second half), grade sahih -> hasan (Darussalam: isnaduhu hasan); Stage 3 pass, P319 MATCH.
   - DONE (operator approved; Stage 3 pass; #1488 Listen re-narrated from the new text and republished, 4 clips, Scribe-checked `to Him` in every language; index 163): Abu Dawud #1488 omits `إليه` (raises his hands **to Him**) in all languages; Tirmidhi #1956 omits `لك` (charity **for you**).
   - KEPT (operator confirmed 2026-11-26): Bukhari #6938 `ألا تقولوه` as `do you not consider` (Hijazi قال = ظن); one-model interpretive notes on #1417, #1521, #2963, #4248, #5027, #2396, #2699, #527, #5984, #6009.
-- **Russian matns are not audited for meaning.** #6412's row read "Две блага,
-  которыми пренебрегают" - wrong gender, and "neglect" for maghbun (loss).
-  Corrected 2026-11-01. `audit-library.py` checks script and form, not sense.
-  Library-wide RU-vs-Arabic pass run 2026-11-01 (72 rows, 8 findings). Fixed by
-  id the same day after A/B (Sonnet 5 + GPT-6.1 Sol, 16/16 pass,
-  `out/proposed-ru-fix-1101.json`) and the operator's Stage 4:
-  - #1419 (unpublished) RU, UZ, TJ - all three had added "the best charity"
-    from the question and dropped "fearing poverty and hoping for wealth"
-    (HadeethEnc 4252). UZ Latin re-derived. The stored matn is still the
-    partial one (see above).
-  - **Published, corrected after release - the posts keep the old text:**
-    #574 all four languages, the gloss "(Fajr and Asr)" removed from the
-    matn (it is the translator's note, cf. HadeethEnc 4198); #1773 RU grammar
-    ("искупление того", "принятому хаджу"); #6423 RU construction ("Ни один
-    раб не явится ... без того, чтобы Аллах не запретил").
-  - Kept: #6009 (P271). Tirmidhi #1987 full Arabic restored 2026-11-10 and published 2026-11-11 (R230-R233). Still open:
-    Musnad Ahmad #7936 (DO NOT PRODUCE, below).
 - **HV on Google Play (TWA) - IN PROGRESS 2026-11-11.** Play Console personal account created
   (developer name «Hadith Verifier», non-trader, US). Package `com.hadithverifier.app` built with
   Bubblewrap 1.27.0 in hadith-verifier/android/ (gitignored, keystore inside it; operator holds the
@@ -133,7 +116,7 @@ this one wins.
 - **Sahih al-Bukhari #5063 (three men and the Sunnah) - PUBLISHED 2026-12-17 (R402-R405, TG 512-519, YT 261Gjcai3tk / EMC0ES8sa4E / aeYrTOICzBU / e7haAZwZ7PM; TikTok and FB AI labels by the operator); library e6f0822e. Listen published (index 259 clips). matn gate PASS.** OPEN: Stage 3 UZ must be re-run (matn_verified_at cleared by the wording change); optional switch of derive-uzbek-latin.ts to the new Uzbek Latin letters (law of 2026-10-21) only on the operator's command; retention and first-2-seconds data needed to judge clip quality.
 - **Sahih Muslim #2285 (moths and fire) - PUBLISHED 2026-12-15 (R398-R401, TG 508-511, YT f-j0XcNu7h4 / OCbrGgzu1eY / egu1KWifxYM / zykg7G3szrg; TikTok and FB AI labels by the operator); library 701115e5. Listen published (index 255 clips). matn gate PASS. Next: not chosen yet.** Comments: aka_lxve83 (RU) and qalbiozurda06 (TJ) on the Rajab HV short were already answered by the channel account (checked in TikTok Studio 2026-12-15) - nothing to post. OPEN library items:  Muslim #1048 UZ has a parenthesis inside a word; #5066 matn_verified_at empty (report-only).
 - **HV short hv-five-nights - PUBLISHED 2026-12-08 (R354-R357, TG 425-431, Meta, YT zVO_Wm1NzPE / t0HYSheq7_k / c-Q1ZXl5eak / BAMKsNzcjL8).** The "five nights" report (first night of Rajab) - mawdu per al-Albani (Da'if al-Jami' 1902, 2852) and Ibn al-Qayyim (al-Manar 168) - against Bukhari #1145 / Muslim #758. Built from scripts/hv-short with per-short copies in out/ (hv5.py); generalising hv-short stays OPEN. TikTok from the phone 2026-12-08 (with the tester line). Tester line added to its YT/TG after publish (P472).
-- **HV Android testers (P472):** group https://groups.google.com/g/hadithverifier-testers, opt-in https://play.google.com/apps/testing/com.hadithverifier.app; 12 testers x 14 days, then production and switch hv_android.py to the store link.
+- **HV Android testers (P472): 6 of 12 opted in (Play Console, 2026-12-23); 6 more needed, then 14 days.** group https://groups.google.com/g/hadithverifier-testers, opt-in https://play.google.com/apps/testing/com.hadithverifier.app; 12 testers x 14 days, then production and switch hv_android.py to the store link.
 - **Bukhari #10 - PUBLISHED 2026-12-07 (R346-R349, TG 417-420); library 13321ac7.** OPEN: narrator table - Abdullah ibn Amr now h:'pair' (anhuma) like Ibn Umar and Ibn Abbas, DONE 2026-12-07; still 'anhu' and worth a look: Jabir ibn Abdullah, Nu'man ibn Bashir (fathers were Companions too) - DONE 2026-12-09: both h:'pair' (anhuma) in lib/refs.ts; scene variety - keep places/objects distinct across 5-6 hadiths (operator, soft rule) - a used-scenes list to check at the plan step. DONE 2026-12-09: scripts/used-scenes.py (+ --check, 5 tests), step in CLAUDE.md before generate-image.
 - **Bukhari #1969 - PUBLISHED 2026-12-07 (R342-R345, TG 409-416); library 84ca5f07.** Second set without Kling; first with a moon (operator exception). OPEN: fold out/motion1969.py (overlay support) into scripts/ - DONE 2026-12-07 (scripts/motion-stills.py). P468 draft check DONE (make-drafts refuses --write on a mixed-script word).
 - **Playwright MCP profile pinned 2026-11-22** (claude_desktop_config.json: `--user-data-dir` on the existing
@@ -1288,6 +1271,7 @@ the operator first - see the #6675 retro.
   Pilot BUILT 2026-11-10: /hadith/muslim/2699 - full text + 1 related event (Bukhari, Uhud; Arabic only until
   HadeethEnc translates 65557). Not added: Umar/Abu Musa "ذكرنا ربنا" (ad-Darimi 3525: Husayn Asad - two defects)
   and Uthman ibn Abi al-As "youngest, knew most Qur'an" (Ibn Sa'd / Ibn Hisham, no grading found yet).
+- **OPEN 2026-12-23: 11 more explanation pages wait on branch `explanations-backfill` (70 pages once merged).** No exact HadeethEnc match for 28 published hadiths, plus Bukhari #1145 ambiguous; 2 variants and 1 search error in out/hadeethenc-map.tsv to read.
 - **OPEN: explanation backfill (P387; recounted 2026-11-11, P401)** - 39 of 58 published hadiths have a page. **2026-11-18:** 45 of 67 - added Bukhari #31, #1521, Muslim #1510 (HadeethEnc 3775: RU/EN only, no UZ/TJ explanation), Muslim #91 (HadeethEnc 6209, accepted variant فقال/قال). No HadeethEnc match: Bukhari #6724, Muslim #105, #1151. Arabic only at HadeethEnc (65940, no page yet): Bukhari #5090.
   Bukhari #5971 built 2026-11-11 (operator: build it, sahih; variant «ثُمَّ أَبُوكَ» recorded in the file).
   Bukhari #1 NOT built (decided 2026-11-11): HadeethEnc 4560 shows the combined wording with the clause on
