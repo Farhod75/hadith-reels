@@ -1,3 +1,11 @@
+## [2026-12-23] - plan-scenes.py: scene timing from phrases
+
+### Added
+
+- scripts/plan-scenes.py: the set file now yields the motion plan, clip spec and render plan; scenes start on a phrase per language instead of hand-counted word numbers. Checked against set 6094: same anchors in all four languages. 10 tests.
+
+---
+
 ## [2026-12-23] - Bukhari 6094 (Truthfulness Leads to Paradise) published (R450-R453); P507
 
 ### Added
