@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2320 - PUBLISHED 2026-12-24 (R454-R457, TG 601-604, YT YqeHt6_lasM / JmA1yHJV0fk / E5PxgW2-Nps / vY2G9YJ0BlY, IG+FB by publish-run.mjs; TikTok and FB AI labels: operator); library f9818437, slug bukhari-2320. Next reel number: R458.**
+- **Sahih al-Bukhari #2320 - PUBLISHED 2026-12-24 (R454-R457, TG 601-604, YT YqeHt6_lasM / JmA1yHJV0fk / E5PxgW2-Nps / vY2G9YJ0BlY, IG+FB by publish-run.mjs; TikTok posted and FB AI labels set by the operator 2026-12-24); library f9818437, slug bukhari-2320. Next reel number: R458.**
 - **OPEN (P508): publish-run.mjs** must call parse-platform.py itself and wait out the YouTube overlay before clicking the title; the YT path has not yet run live through it.
 - **DONE 2026-11-12: R3 - the render record (P358, P407).** The two open parts closed by P407: a
   `.render.lock` per reel folder refuses a concurrent render, and the previous reel + render.json + SRT are
