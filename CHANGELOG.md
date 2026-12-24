@@ -1,3 +1,11 @@
+## [2026-12-23] - publish-run.mjs: IG+FB and YouTube in one command
+
+### Added
+
+- scripts/publish-run.mjs: runs the publish-js.py steps for all languages in the pinned browser profile. Posts only with --publish; out/publish-<N>.json prevents a second post. --check and the dry run post nothing. The publishing path itself has not run live yet. 8 tests.
+
+---
+
 ## [2026-12-23] - plan-scenes.py: scene timing from phrases
 
 ### Added
