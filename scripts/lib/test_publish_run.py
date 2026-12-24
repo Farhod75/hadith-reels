@@ -36,3 +36,9 @@ def test_done_is_skipped_and_unknown_is_never_repeated():
 ])
 def test_verdict(result, want):
     assert js('m.verdict(%s)' % result) == want
+
+
+def test_the_texts_file_is_written_before_the_steps_are_generated():
+    with open(_RUN, encoding='utf-8') as f:
+        src = f.read()
+    assert src.index("'scripts/parse-platform.py'") < src.index("'scripts/publish-js.py'")

@@ -96,3 +96,9 @@ def test_yt_closes_the_hashtag_dropdown_without_clicking_the_title():
     js = pj.yt_js(TEXTS, "en", "7536", "bukhari-7536", repo="R")
     assert "tb.nth(0).evaluate(e => e.focus())" in js
     assert "tb.nth(0).click(); await page.waitForTimeout(500)" not in js
+
+
+def test_yt_stops_on_googles_identity_check_before_typing():
+    # P508: the dialog covered the title field; only the operator may answer it
+    js = pj.yt_js(TEXTS, "en", "7536", "bukhari-7536", repo="R")
+    assert js.index("/Verify it.s you/") < js.index("tb.nth(0).click()")

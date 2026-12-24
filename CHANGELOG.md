@@ -1,3 +1,9 @@
+## [2026-12-24] - publish-run: texts file and Google identity check (P508)
+
+- publish-run.mjs writes out/texts-<N>.json itself; the YouTube step stops on "Verify it's you"; new `--verify`.
+
+---
+
 ## [2026-12-24] - Bukhari #2320 published (R454-R457)
 
 - TG 601-604, IG+FB x4, YouTube x4. First live run of publish-run.mjs: Meta worked, YouTube stopped on an overlay; Shorts posted from the same generated files in the MCP browser (P508).
@@ -6255,3 +6261,4 @@ Next due 2026-10-29.
 - Voice matrix: AR/UZ/RU/TJ × Adults/Kids × 3 roles
 - 8 themes: 4 adult + 4 kids
 - Stub API routes: /api/tts, /api/reels, /api/search, /api/generate-reel
+

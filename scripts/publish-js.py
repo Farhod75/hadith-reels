@@ -146,6 +146,9 @@ YT = '''async (page) => {
   const tb = page.locator('#textbox');
   await tb.first().waitFor({timeout:120000});
   await page.waitForTimeout(3000);
+  // P508: Google can cover the form with "Verify it's you". Only the operator may answer it.
+  if (await page.getByText(/Verify it.s you/).first().isVisible().catch(()=>false))
+    return {blocked: "Google asks to verify it is you - run publish-run.mjs --verify, confirm it yourself, then run again"};
   await tb.nth(0).click(); await page.keyboard.press('Control+A'); await page.keyboard.press('Delete');
   await page.keyboard.insertText(TITLE);
   await tb.nth(1).click(); await page.keyboard.press('Control+A'); await page.keyboard.press('Delete');

@@ -18118,6 +18118,8 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 
 **Also seen.** Three scenes for bird / person / animal gave slots under 1.5 s (P386): make one three-panel still.
 
-**Tripwire:** none yet (see OPEN_ITEMS).
+**Tripwire:** the two tests.
 
-**Status:** OPEN.
+**Found later (2026-12-24).** The overlay was Google's "Verify it's you" dialog in the publish-run browser. Now publish-run calls parse-platform.py itself, the YT step stops with a clear message, and `--verify` opens the profile for the operator. The YT path still has to run live once.
+
+**Status:** FIXED (tests in test_publish_js.py and test_publish_run.py).

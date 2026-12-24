@@ -3,6 +3,7 @@
 //   node scripts/publish-run.mjs --check                      signed in to Meta and YouTube? posts nothing
 //   node scripts/publish-run.mjs --number 6094                shows the plan, posts nothing
 //   node scripts/publish-run.mjs --number 6094 --publish      publishes - only after the operator's "lg"
+//   node scripts/publish-run.mjs --verify                     opens Studio for the operator to confirm who they are
 //
 // It runs the same per-reel steps publish-js.py writes (those used to be ~40 browser calls), in the
 // same pinned browser profile the Playwright MCP uses, so that browser must be closed while it runs.
@@ -101,8 +102,17 @@ async function main(argv) {
     const ctx = await openBrowser();
     try { return (await check(ctx.pages()[0] ?? await ctx.newPage())) ? 0 : 1; } finally { await ctx.close(); }
   }
+  if (has('--verify')) {
+    // P508: the operator answers Google's "Verify it's you" in the pinned profile, then closes the window
+    const ctx = await openBrowser();
+    const page = ctx.pages()[0] ?? await ctx.newPage();
+    await page.goto('https://studio.youtube.com');
+    console.log('Studio is open. Create > Upload videos, answer "Verify it\'s you" if asked, then close the window.');
+    await new Promise((done) => ctx.on('close', done));
+    return 0;
+  }
   const n = opt('--number');
-  if (!n) { console.log('usage: --check | --number N [--publish] [--platform meta,yt] [--langs en,ru,uz,tj]'); return 2; }
+  if (!n) { console.log('usage: --check | --verify | --number N [--publish] [--platform meta,yt] [--langs en,ru,uz,tj]'); return 2; }
   const platforms = opt('--platform', PLATFORMS.join(',')).split(',');
   const langs = opt('--langs', LANGS.join(',')).split(',');
   if (platforms.some((p) => !PLATFORMS.includes(p)) || langs.some((l) => !LANGS.includes(l)))
@@ -115,6 +125,8 @@ async function main(argv) {
   if (!has('--publish')) { console.log('dry run - nothing posted. Add --publish (only after "lg").'); return 0; }
   if (!todo.length) return 0;
 
+  // P508: publish-js.py reads out/texts-<N>.json, written from out/platform-<N>.md
+  execFileSync('python', ['scripts/parse-platform.py', n], { cwd: REPO, encoding: 'utf8' });
   const dir = path.join(REPO, 'out', `publish-js-${n}`);
   fs.mkdirSync(dir, { recursive: true });
   const out = execFileSync('python', ['scripts/publish-js.py', '--number', n, '--platform', platforms.join(','),
