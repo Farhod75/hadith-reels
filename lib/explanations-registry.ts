@@ -6,6 +6,7 @@ import x_abudawud_1488 from '@/content/explanations/abudawud-1488.json'
 import x_abudawud_3641 from '@/content/explanations/abudawud-3641.json'
 import x_abudawud_4811 from '@/content/explanations/abudawud-4811.json'
 import x_bukhari_10 from '@/content/explanations/bukhari-10.json'
+import x_bukhari_1145 from '@/content/explanations/bukhari-1145.json'
 import x_bukhari_13 from '@/content/explanations/bukhari-13.json'
 import x_bukhari_1417 from '@/content/explanations/bukhari-1417.json'
 import x_bukhari_1419 from '@/content/explanations/bukhari-1419.json'
@@ -16,17 +17,20 @@ import x_bukhari_1773 from '@/content/explanations/bukhari-1773.json'
 import x_bukhari_1903 from '@/content/explanations/bukhari-1903.json'
 import x_bukhari_1969 from '@/content/explanations/bukhari-1969.json'
 import x_bukhari_2654 from '@/content/explanations/bukhari-2654.json'
+import x_bukhari_2989 from '@/content/explanations/bukhari-2989.json'
 import x_bukhari_31 from '@/content/explanations/bukhari-31.json'
 import x_bukhari_3435 from '@/content/explanations/bukhari-3435.json'
 import x_bukhari_3559 from '@/content/explanations/bukhari-3559.json'
 import x_bukhari_38 from '@/content/explanations/bukhari-38.json'
 import x_bukhari_5027 from '@/content/explanations/bukhari-5027.json'
 import x_bukhari_5090 from '@/content/explanations/bukhari-5090.json'
+import x_bukhari_5641 from '@/content/explanations/bukhari-5641.json'
 import x_bukhari_574 from '@/content/explanations/bukhari-574.json'
 import x_bukhari_5971 from '@/content/explanations/bukhari-5971.json'
 import x_bukhari_5984 from '@/content/explanations/bukhari-5984.json'
 import x_bukhari_5986 from '@/content/explanations/bukhari-5986.json'
 import x_bukhari_5997 from '@/content/explanations/bukhari-5997.json'
+import x_bukhari_5999 from '@/content/explanations/bukhari-5999.json'
 import x_bukhari_6018 from '@/content/explanations/bukhari-6018.json'
 import x_bukhari_6019 from '@/content/explanations/bukhari-6019.json'
 import x_bukhari_6114 from '@/content/explanations/bukhari-6114.json'
@@ -38,11 +42,15 @@ import x_bukhari_6406 from '@/content/explanations/bukhari-6406.json'
 import x_bukhari_6412 from '@/content/explanations/bukhari-6412.json'
 import x_bukhari_6416 from '@/content/explanations/bukhari-6416.json'
 import x_bukhari_6446 from '@/content/explanations/bukhari-6446.json'
+import x_bukhari_6502 from '@/content/explanations/bukhari-6502.json'
 import x_bukhari_6675 from '@/content/explanations/bukhari-6675.json'
 import x_bukhari_6857 from '@/content/explanations/bukhari-6857.json'
+import x_bukhari_71 from '@/content/explanations/bukhari-71.json'
 import x_ibnmajah_4251 from '@/content/explanations/ibnmajah-4251.json'
 import x_muslim_1005 from '@/content/explanations/muslim-1005.json'
 import x_muslim_1048 from '@/content/explanations/muslim-1048.json'
+import x_muslim_1054 from '@/content/explanations/muslim-1054.json'
+import x_muslim_15 from '@/content/explanations/muslim-15.json'
 import x_muslim_1510 from '@/content/explanations/muslim-1510.json'
 import x_muslim_1631 from '@/content/explanations/muslim-1631.json'
 import x_muslim_1914 from '@/content/explanations/muslim-1914.json'
@@ -70,6 +78,7 @@ import x_muslim_82 from '@/content/explanations/muslim-82.json'
 import x_muslim_91 from '@/content/explanations/muslim-91.json'
 import x_tirmidhi_1956 from '@/content/explanations/tirmidhi-1956.json'
 import x_tirmidhi_1987 from '@/content/explanations/tirmidhi-1987.json'
+import x_tirmidhi_2518 from '@/content/explanations/tirmidhi-2518.json'
 import x_tirmidhi_3540 from '@/content/explanations/tirmidhi-3540.json'
 
 export const EXPLANATIONS: Record<string, Explanation> = {
@@ -78,6 +87,7 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'abudawud-3641': x_abudawud_3641 as Explanation,
   'abudawud-4811': x_abudawud_4811 as Explanation,
   'bukhari-10': x_bukhari_10 as Explanation,
+  'bukhari-1145': x_bukhari_1145 as Explanation,
   'bukhari-13': x_bukhari_13 as Explanation,
   'bukhari-1417': x_bukhari_1417 as Explanation,
   'bukhari-1419': x_bukhari_1419 as Explanation,
@@ -88,17 +98,20 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'bukhari-1903': x_bukhari_1903 as Explanation,
   'bukhari-1969': x_bukhari_1969 as Explanation,
   'bukhari-2654': x_bukhari_2654 as Explanation,
+  'bukhari-2989': x_bukhari_2989 as Explanation,
   'bukhari-31': x_bukhari_31 as Explanation,
   'bukhari-3435': x_bukhari_3435 as Explanation,
   'bukhari-3559': x_bukhari_3559 as Explanation,
   'bukhari-38': x_bukhari_38 as Explanation,
   'bukhari-5027': x_bukhari_5027 as Explanation,
   'bukhari-5090': x_bukhari_5090 as Explanation,
+  'bukhari-5641': x_bukhari_5641 as Explanation,
   'bukhari-574': x_bukhari_574 as Explanation,
   'bukhari-5971': x_bukhari_5971 as Explanation,
   'bukhari-5984': x_bukhari_5984 as Explanation,
   'bukhari-5986': x_bukhari_5986 as Explanation,
   'bukhari-5997': x_bukhari_5997 as Explanation,
+  'bukhari-5999': x_bukhari_5999 as Explanation,
   'bukhari-6018': x_bukhari_6018 as Explanation,
   'bukhari-6019': x_bukhari_6019 as Explanation,
   'bukhari-6114': x_bukhari_6114 as Explanation,
@@ -110,11 +123,15 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'bukhari-6412': x_bukhari_6412 as Explanation,
   'bukhari-6416': x_bukhari_6416 as Explanation,
   'bukhari-6446': x_bukhari_6446 as Explanation,
+  'bukhari-6502': x_bukhari_6502 as Explanation,
   'bukhari-6675': x_bukhari_6675 as Explanation,
   'bukhari-6857': x_bukhari_6857 as Explanation,
+  'bukhari-71': x_bukhari_71 as Explanation,
   'ibnmajah-4251': x_ibnmajah_4251 as Explanation,
   'muslim-1005': x_muslim_1005 as Explanation,
   'muslim-1048': x_muslim_1048 as Explanation,
+  'muslim-1054': x_muslim_1054 as Explanation,
+  'muslim-15': x_muslim_15 as Explanation,
   'muslim-1510': x_muslim_1510 as Explanation,
   'muslim-1631': x_muslim_1631 as Explanation,
   'muslim-1914': x_muslim_1914 as Explanation,
@@ -142,5 +159,6 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'muslim-91': x_muslim_91 as Explanation,
   'tirmidhi-1956': x_tirmidhi_1956 as Explanation,
   'tirmidhi-1987': x_tirmidhi_1987 as Explanation,
+  'tirmidhi-2518': x_tirmidhi_2518 as Explanation,
   'tirmidhi-3540': x_tirmidhi_3540 as Explanation,
 }

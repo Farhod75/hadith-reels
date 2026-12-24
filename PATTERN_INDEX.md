@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-423 patterns in 436 entries, frontier **P508**. The P-sequence is shared with
+424 patterns in 437 entries, frontier **P509**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -484,5 +484,6 @@ BEFORE changing it.
 - **P506** - the bier had too few bearers and a scene showed the opposite of the words
 - **P507** - the parallel narration's wording leaked into the translation
 - **P508** - the first live publish-run stopped twice
+- **P509** - the explanation lookup could not see the set rows of the tracker
 
-<!-- pattern-index-stamp entries=436 patterns=423 frontier=508 sha1=a2e83db7a2c892cd288c77d589100f98ab20bad1 -->
+<!-- pattern-index-stamp entries=437 patterns=424 frontier=509 sha1=8be4fdcbd498d480312348becbacb96ec2958d1c -->

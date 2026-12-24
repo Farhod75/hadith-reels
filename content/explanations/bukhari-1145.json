@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "slug": "bukhari-1145",
+  "library_id": "bafac251-19aa-4dfc-af9d-f40c27811c80",
+  "collection": "Sahih al-Bukhari",
+  "hadith_number": "1145",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "10412",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-24",
+      "references_ar": "صحيح البخاري صحيح البخاري (2/ 53) (1145).\nصحيح مسلم (1/ 521) (758).\nالإفصاح عن معاني الصحاح، ليحيى بن هبيرة (6/ 195).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/10412",
+          "raw": "raw/hadeethenc-10412-ar.json",
+          "raw_sha256": "7e97e917b43ef7ed2caeb3c79bdfc09e0c83fdfc9a6ec8872a576c7974e97270",
+          "title": "ينزل ربنا تبارك وتعالى كل ليلة إلى السماء الدنيا حين يبقى ثلث الليل الآخر",
+          "hadeeth": "عن أبي هريرة رضي الله عنه: أن رسول الله صلى الله عليه وسلم قال: «يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الْآخِرُ، يَقُولُ: «مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ؟ مَنْ يَسْأَلُنِي فَأُعْطِيَهُ؟ مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ؟».",
+          "explanation": "بيَّن النبيُّ صلَّى اللهُ عليه وسلَّمَ أنَّ اللهَ تَبارَك وتعالَى يَنزِلُ كلَّ لَيلةٍ إلى السماء الدنيا حِينَ يَبْقى الثُّلثُ الأخيرُ مِن اللَّيل، ويُرَغِّبُ عبادَه أن يَدْعُوْهُ، فهو يَستجيب لمَن دَعاه، ويَحُثُّهم أن يَسألوه ما يُريدون، فهو يُعطي مَن سأله، ويَنْدُبُهم أنْ يَستغفروه مِن ذنوبِهم فهو يَغفِرُ لعبادِه المؤمنين.",
+          "lessons": [
+            "فضل الثلث الأخير من الليل والصلاة والدعاء والاستغفار فيه.",
+            "ينبغي للإنسان عند سماع هذا الحديث أن يكون شديد الحرص على اغتنام أوقات الإجابة للدعاء."
+          ],
+          "word_meanings": [],
+          "attribution": "متفق عليه",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/10412",
+          "raw": "raw/hadeethenc-10412-en.json",
+          "raw_sha256": "d10b20e4d15ee17e60973d88d003fb726d3a5ba9d0589997db12c9bbe0c90991",
+          "title": "Our Lord, Glorified and Exalted, descends every night to the lowest heaven when the last third of the night remains",
+          "hadeeth": "Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: \"Our Lord, Glorified and Exalted, descends every night to the lowest heaven when the last third of the night remains and says: ‘Who supplicates Me so that I may answer him? Who asks Me so that I may give him? Who seeks forgiveness from Me so that I may forgive him?'\"",
+          "explanation": "The Prophet (may Allah's peace and blessings be upon him) pointed out that Allah Almighty descends every night to the lowest heaven when the last third of the night remains and encourages His servants to supplicate Him, for He responds to those who supplicate Him, and He urges them to ask Him for whatever they want, for He gives those who ask Him, and He recommends them to seek His forgiveness for their sins, for He forgives His believing servants.",
+          "lessons": [
+            "The Hadīth shows the merit of the last third of the night and the prayer, supplication, and pursuit of Allah's forgiveness during that time.\r",
+            "Upon hearing this Hadīth, one should be very careful to seize the times in which supplication is likely to be answered."
+          ],
+          "word_meanings": [],
+          "attribution": "Agreed upon",
+          "grade": "Authentic"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/10412",
+          "raw": "raw/hadeethenc-10412-ru.json",
+          "raw_sha256": "b3dd5b00558edbaff4e384d105d30d9272183bae00c4705f5fa02ca482780fb5",
+          "title": "С наступлением последней трети каждой ночи Всеблагой и Всевышний Господь наш нисходит к нижнему небу",
+          "hadeeth": "Абу Хурайра (да будет доволен им Аллах) передаёт, что Посланник Аллаха (мир ему и благословение Аллаха) сказал: «С наступлением последней трети каждой ночи Всеблагой и Всевышний Господь наш нисходит к нижнему небу, говоря: “Кто станет обращаться ко Мне с мольбами, чтобы Я ответил ему? Кто станет просить Меня (о чём-нибудь), чтобы Я даровал ему (это)? Кто станет молить Меня о прощении, чтобы Я простил его?”».",
+          "explanation": "Пророк (да благословит его Аллах и приветствует) разъяснил, что Всеблагой и Всевышний Аллах нисходит на нижнее небо каждую ночь, когда остается последняя треть ночи. Он побуждает своих рабов молить Его, и Он отвечает тем, кто молит Его. Он призывает их просить у Него то, что они хотят, и Он дает тому, кто просит Его. Он побуждает их просить у Него прощения за свои грехи, и Он прощает своим верующим рабам.",
+          "lessons": [
+            "Достоинство последней трети ночи, совершения молитвы, мольбы и испрашивания Аллаха о прощении в это время.\r",
+            "Человеку, услышав этот хадис, следует сильно стремиться к тому, чтобы использовать времена, в которые на мольбу взывающего даётся ответ."
+          ],
+          "word_meanings": [],
+          "attribution": "Привели Аль-Бухари и Муслим",
+          "grade": "Достоверный хадис"
+        },
+        "uz": {
+          "url": "https://hadeethenc.com/uz/browse/hadith/10412",
+          "raw": "raw/hadeethenc-10412-uz.json",
+          "raw_sha256": "e22d31abafc28cb3507c9de363fdcb2bd7cc260e7f0a391df06233402208d7a9",
+          "title": "Улуғ ва Буюк Роббимиз ҳар туннинг охирги учдан бир қисми қолганида дунё осмонига тушар",
+          "hadeeth": "Абу Ҳурайра разияллоҳу анҳудан ривоят қилинади: «Расулуллоҳ соллаллоҳу алайҳи ва саллам айтдилар: «Улуғ ва Буюк Роббимиз ҳар туннинг охирги учдан бир қисми қолганида дунё осмонига тушар ва: \"Ким Менга дуо қилаяпти, ижобат қиларман, ким Мендан сўраяпти, ато қиларман, ким Мендан истиғфор сўраяпти, уни кечиргайман!», –дер».",
+          "explanation": "Набий соллаллоҳу алайҳи ва саллам бу ҳадиси шарифда Аллоҳ таоло ҳар туннинг учинчи бўлими қолганда, дунё осмонига тушишини ҳамда уларни дуо қилишга, хоҳлаган нарсаларини сўрашга,  истиғфор айтишга қизиқтиришини, ундашини ҳамда Аллоҳ уларни дуосини ижобат қилишини, сўраганларини беришини ва мўмин бандаларининг гуноҳларини кечиришини баён қилдилар.",
+          "lessons": [
+            "Туннинг охирги учинчи бўлими, ундаги намоз, дуо ва истиғфорнинг фазилати.\r",
+            "Инсон бу ҳадисни эшитганда, дуо ижобат бўладиган вақтларни ғанимат билиши лозим."
+          ],
+          "word_meanings": [],
+          "attribution": "Муттафақун алайҳ",
+          "grade": "Саҳиҳ"
+        },
+        "tj": {
+          "url": "https://hadeethenc.com/tg/browse/hadith/10412",
+          "raw": "raw/hadeethenc-10412-tg.json",
+          "raw_sha256": "98cd816c73c0b98d6ab38f02481ad22bd0f10646f5fd69483365f893a95331f5",
+          "title": "Худованди Мутаъол ҳар шаб, дар сеяки охири он",
+          "hadeeth": "Аз Абуҳурайра (Худованд аз ӯ розӣ бод) ривоят аст, ки Паёмбар (Салому дуруди Аллоҳ бар ӯ бод) фармуданд: \"Худованди Мутаъол ҳар шаб, дар сеяки охири он, ба осмони дунё фурӯд меояд ва мефармояд: \"Чӣ касе Маро мехонад то ӯро иҷобат кунам? Кӣ аз Ман талаб мекунад то ба ӯ ато кунам? Чӣ касе аз Ман омӯрзиш мехоҳад то ӯро биёмурзам?\"",
+          "explanation": "Паёмбар (Салому дуруди Аллоҳ бар ӯ бод) мефармояд, ки Худованди мутаъол ҳар шаб, дар сеяки охири он, ба осмони дунё фурӯд меояд ва бандагонро ташвиқ мекунад, ки Ӯро дуо кунанд, зеро ҳар касе Ӯро дуо кунад, дуояшро иҷобат мекунад, ва ононро ташвиқ мекунад, ки ҳарчи мехоҳанд аз Ӯ талаб кунанд, зеро ҳар касе аз Ӯ талаб кунад ба ӯ ато мекунад, аз онон мехоҳад, ки аз Ӯ талаби омӯрзиш кунанд, зеро Ӯ бандагони мӯъмини худро мавриди мағфират ва омӯрзиш қарор медиҳад.",
+          "lessons": [
+            "Фазилати сеяки охири шаб ва намозу дуо ва истиғфор дар он.\r",
+            "Вақте банда ин хадисро мешунавад бояд талош кунад то аз вақтҳои қабули дуо истифода кунад."
+          ],
+          "word_meanings": [],
+          "attribution": "متفق عليه",
+          "grade": "Саҳеҳ"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

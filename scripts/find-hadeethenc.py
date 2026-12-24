@@ -36,13 +36,17 @@ _spec.loader.exec_module(fe)
 
 SEARCH = 'https://hadeethenc.com/ar/hybrid-search/query'
 TRACKER_ROW = re.compile(r'^\|\s*R\d+\s*\|[^|]*\|\s*([^|#]+?)\s*#\s*(\d+[a-z]?)\s*\|')
+# P509: since the set rows began ("| date | R402-R405 - Sahih al-Bukhari #5063 ... |") the
+# one-reel-per-row pattern above saw none of them, so new hadiths were never looked up.
+SET_ROW = re.compile(r'^\|\s*[\d-]+\s*\|\s*R\d+\s*[-\u2013]\s*R\d+\s*[-\u2013\u2014]\s*'
+                     r'((?:Sahih|Jami|Sunan|Musnad)[^|#,(]*?)\s*#\s*(\d+[a-z]?)\b')
 
 
 def published_hadiths(tracker_text):
     """[(collection, number)] in first-published order, each once."""
     seen, out = set(), []
     for line in tracker_text.splitlines():
-        m = TRACKER_ROW.match(line)
+        m = TRACKER_ROW.match(line) or SET_ROW.match(line)
         if m:
             key = (m.group(1).strip(), m.group(2))
             if key not in seen:

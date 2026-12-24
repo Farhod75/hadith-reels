@@ -1,3 +1,19 @@
+## [2026-12-24c] - Explanation pages +9; P509; OPEN_ITEMS brought up to date
+
+### Added
+
+- Explanation pages (HadeethEnc, verbatim): Bukhari #71, #1145, #2989, #5641, #5999, #6502; Muslim #15, #1054; Tirmidhi #2518. No UZ for #1054, no UZ/TJ for #5999 (not at the source).
+
+### Fixed
+
+- P509: `find-hadeethenc.py --published` reads the set rows of reel-tracker.md (R402-R405 ...).
+
+### Docs
+
+- OPEN_ITEMS: explanation pages recounted, meaning audit closed, agent #15 step 4 marked done.
+
+---
+
 ## [2026-12-24] - publish-run: texts file and Google identity check (P508)
 
 - publish-run.mjs writes out/texts-<N>.json itself; the YouTube step stops on "Verify it's you"; new `--verify`.

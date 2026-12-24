@@ -19,6 +19,12 @@ TRACKER = """| # | Date | Hadith |
 """
 
 
+def test_set_rows_are_read_too():
+    rows = ('| 2026-12-17 | R402-R405 - Sahih al-Bukhari #5063 EN/RU/UZ/TJ adults | x |\n'
+            '| 2026-12-24 | R454\u2013R457 \u2014 Sahih Muslim #1054 EN | x |\n')
+    assert fh.published_hadiths(rows) == [('Sahih al-Bukhari', '5063'), ('Sahih Muslim', '1054')]
+
+
 def test_published_hadiths_once_each_in_order():
     assert fh.published_hadiths(TRACKER) == [('Sahih al-Bukhari', '1894'), ('Sahih Muslim', '2564')]
 

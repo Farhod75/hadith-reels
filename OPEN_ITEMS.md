@@ -92,11 +92,6 @@ this one wins.
 
 **Added 2026-10-31 / 2026-11-01, open:**
 
-- **Library meaning audit 2026-11-25** (verify-candidates --library, 87 rows not yet verified: 69 pass, 16 disagree, 2 fail; out/audit-meaning-findings.txt).
-  - DONE: **Musnad Ahmad #7936 RETIRED** - not at Ahmad 7936; the text is al-Tabarani 7/138 (6613) via Sakhbara al-Azdi, graded weak (al-Dimyati, al-Mundhiri, al-Haythami: a matruk narrator), and all four translations added `Blessed is he`. Row deleted with operator approval; full copy in library-retired/ahmad-7936.json.
-  - DONE: **Musnad Ahmad #6576** - matn completed (`he mentioned the prayer one day` + the second half), grade sahih -> hasan (Darussalam: isnaduhu hasan); Stage 3 pass, P319 MATCH.
-  - DONE (operator approved; Stage 3 pass; #1488 Listen re-narrated from the new text and republished, 4 clips, Scribe-checked `to Him` in every language; index 163): Abu Dawud #1488 omits `إليه` (raises his hands **to Him**) in all languages; Tirmidhi #1956 omits `لك` (charity **for you**).
-  - KEPT (operator confirmed 2026-11-26): Bukhari #6938 `ألا تقولوه` as `do you not consider` (Hijazi قال = ظن); one-model interpretive notes on #1417, #1521, #2963, #4248, #5027, #2396, #2699, #527, #5984, #6009.
 - **HV on Google Play (TWA) - IN PROGRESS 2026-11-11.** Play Console personal account created
   (developer name «Hadith Verifier», non-trader, US). Package `com.hadithverifier.app` built with
   Bubblewrap 1.27.0 in hadith-verifier/android/ (gitignored, keystore inside it; operator holds the
@@ -1272,7 +1267,7 @@ the operator first - see the #6675 retro.
   Pilot BUILT 2026-11-10: /hadith/muslim/2699 - full text + 1 related event (Bukhari, Uhud; Arabic only until
   HadeethEnc translates 65557). Not added: Umar/Abu Musa "ذكرنا ربنا" (ad-Darimi 3525: Husayn Asad - two defects)
   and Uthman ibn Abi al-As "youngest, knew most Qur'an" (Ibn Sa'd / Ibn Hisham, no grading found yet).
-- **OPEN 2026-12-23: explanation pages - 70 published (11 added today).** No exact HadeethEnc match for 28 published hadiths, plus Bukhari #1145 ambiguous; 2 variants and 1 search error in out/hadeethenc-map.tsv to read.
+- **OPEN 2026-12-24: explanation pages - 80 published.** 34 of 113 published hadiths have no page: HadeethEnc has no exact match for them (run `find-hadeethenc.py --published`). Another source would need an adapter and an Arabic reader's sign-off (P265). #1145 done (HadeethEnc 10412).
 - **OPEN: explanation backfill (P387; recounted 2026-11-11, P401)** - 39 of 58 published hadiths have a page. **2026-11-18:** 45 of 67 - added Bukhari #31, #1521, Muslim #1510 (HadeethEnc 3775: RU/EN only, no UZ/TJ explanation), Muslim #91 (HadeethEnc 6209, accepted variant فقال/قال). No HadeethEnc match: Bukhari #6724, Muslim #105, #1151. Arabic only at HadeethEnc (65940, no page yet): Bukhari #5090.
   Bukhari #5971 built 2026-11-11 (operator: build it, sahih; variant «ثُمَّ أَبُوكَ» recorded in the file).
   Bukhari #1 NOT built (decided 2026-11-11): HadeethEnc 4560 shows the combined wording with the clause on
@@ -1834,7 +1829,7 @@ comments (READ only; TikTok uploads stay on the phone, P467) -> one out/comments
 objections flagged, a draft reply per comment in the commenter's language; replies posted only on the operator's "да";
 (2) YouTube Data API - CODE READY 2026-12-09: scripts/comments/yt_api.py (read only, API key, commentThreads.list allThreadsRelatedToChannelId, answered flag, 3 tests); key in .env.local 2026-12-09, first run 49 comments in 3 days (Studio inbox showed ~10), daily digest uses it for YT; replying needs OAuth (later);
 (3) Graph API for FB/IG once the developer account is unblocked;
-(4) a daily scheduled run with a report (needs the PC on).
+(4) DONE - scheduled task "HR comments daily digest" (7:47 ET): collects, triages, drafts replies, reports; posts only what the operator approves. Left: (3) and the v2 collector TODO above.
 Trigger case: IG comments on the hv-five-nights short (2026-12-08) asking "тўқимами?" - answered by hand.
 
 **Agent #15 (comment triage), step 1: the Meta app.** BLOCKED behind the

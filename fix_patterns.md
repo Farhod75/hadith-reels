@@ -18123,3 +18123,17 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Found later (2026-12-24).** The overlay was Google's "Verify it's you" dialog in the publish-run browser. Now publish-run calls parse-platform.py itself, the YT step stops with a clear message, and `--verify` opens the profile for the operator. The YT path still has to run live once.
 
 **Status:** FIXED (tests in test_publish_js.py and test_publish_run.py).
+
+## PATTERN 509: the explanation lookup could not see the set rows of the tracker
+
+**Date:** 2026-12-24  **Repo:** hadith-reels  **Severity:** data coverage (nothing wrong published)
+
+**What happened.** `find-hadeethenc.py --published` matched only one-reel tracker rows. Since the set rows ("| date | R402-R405 - Sahih al-Bukhari #5063 ...") new hadiths were never looked up: 14 were missing from the map and 8 of them had an exact HadeethEnc match with no page.
+
+**Fix.** SET_ROW pattern beside TRACKER_ROW; 9 pages added (8 found this way, plus #1145).
+
+**Rule.** When a log format changes, grep for every script that parses it.
+
+**Tripwire:** test_set_rows_are_read_too.
+
+**Status:** FIXED.
