@@ -6,6 +6,12 @@
 
 ---
 
+## 2026-12-23 - OPEN_ITEMS holds what is open
+
+- scripts/archive-open-items.py moves closed entries to OPEN_ITEMS_ARCHIVE.md word for word (113 on the first run; 2208 -> 1869 lines).
+- pre-commit runs it when OPEN_ITEMS.md is committed; a test fails if a closed entry stays.
+- list-library.py searches the archive for hadith numbers too.
+
 ## [2026-12-23] - plan-scenes.py: scene timing from phrases
 
 ### Added

@@ -9,6 +9,18 @@
 # REQUIRES core.hooksPath=.githooks (same as pre-push, P119).
 
 STAGED=$(git diff --cached --name-only)
+# Closed OPEN_ITEMS entries move to the archive by themselves (same reason).
+if echo "$STAGED" | grep -qx "OPEN_ITEMS.md" && git diff --quiet -- OPEN_ITEMS.md; then
+  for c in python python3 py; do
+    if command -v "$c" > /dev/null 2>&1; then
+      "$c" scripts/archive-open-items.py --write || exit 1
+      git add OPEN_ITEMS.md
+      [ -f OPEN_ITEMS_ARCHIVE.md ] && git add OPEN_ITEMS_ARCHIVE.md
+      break
+    fi
+  done
+fi
+
 echo "$STAGED" | grep -qx "fix_patterns.md" || exit 0
 
 # The generator reads the WORKING TREE. If fix_patterns.md is only partly

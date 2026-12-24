@@ -70,7 +70,7 @@ def used_hadiths():
 # P372: the docs to search for what is already known about a hadith number. A
 # pairing rule ("#6675 must not follow #2654"), a translation defect, a narrator
 # question - each lived in one of these files and was missed at selection time.
-NOTE_FILES = ('reel-tracker.md', 'OPEN_ITEMS.md')
+NOTE_FILES = ('reel-tracker.md', 'OPEN_ITEMS.md', 'OPEN_ITEMS_ARCHIVE.md')
 NOTE_CAP = 6
 
 
