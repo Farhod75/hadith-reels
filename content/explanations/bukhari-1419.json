@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "slug": "bukhari-1419",
+  "library_id": "e70e6a3a-6f53-453e-b8b5-02c21816a44c",
+  "collection": "Sahih al-Bukhari",
+  "hadith_number": "1419",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "4252",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-23",
+      "references_ar": "- دليل الفالحين لطرق رياض الصالحين، لابن علان، نشر دار الكتاب العربي.\n- نزهة المتقين شرح رياض الصالحين، نشر: مؤسسة الرسالة، الطبعة: الرابعة عشر، 1407هـ - 1987م.\n- شرح رياض الصالحين، لابن عثيمين، نشر: دار الوطن للنشر، الرياض، الطبعة: 1426هـ.\n- بهجة الناظرين شرح رياض الصالحين، للهلالي، نشر: دار ابن الجوزي.\n- صحيح البخاري، نشر: دار طوق النجاة (مصورة عن السلطانية بإضافة ترقيم ترقيم محمد فؤاد عبد الباقي)، الطبعة: الأولى، 1422هـ.\n- صحيح مسلم، تحقيق: محمد فؤاد عبد الباقي، نشر: دار إحياء التراث العربي – بيروت.\n- رياض الصالحين للنووي، ط1، تحقيق: ماهر ياسين الفحل، دار ابن كثير، دمشق، بيروت، 1428 هـ.",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/4252",
+          "raw": "raw/hadeethenc-4252-ar.json",
+          "raw_sha256": "3180a15d0e12e2a86aa84cf0624f083b2e558170df3120b7f75df92b12a54ce7",
+          "title": "أَيُّ الصَّدَقةِ أَعْظَمُ أَجْرًا؟ قال: أَنْ تَصَدَّقَ وَأَنْتَ صَحِيحٌ شَحِيحٌ، تَخْشَى الفَقْرَ وتَأْمَلُ الغِنَى، ولا تُمْهِلُ حتى إذا بَلَغَتِ الحُلْقُومَ قُلْتَ لفلانٍ كَذَا ولفلانٍ كَذَا، وقد كان لفلانٍ",
+          "hadeeth": "عن أبي هريرة رضي الله عنه قال: جاء رجل إلى النبي صلى الله عليه وسلم فقال: يا رسول الله، أي الصدقة أعظم أجرًا؟ قال: «أن تَصَدَّقَ وأنت صحيحٌ شَحِيحٌ، تخشى الفقر وتَأَمَلُ الغِنى، ولا تُمْهِلْ حتى إذا بلغتِ الحُلْقُومَ قلت: لفلان كذا ولفلان كذا، وقد كان لفلان».",
+          "explanation": "جاء رجل إلى النبي صلى الله عليه وسلم يسأله أفضل الصدقة، فقال له: أن تتصدق وأنت صحيح البدن شحيح النفس، تخاف من الفقر إن طالت بك حياتك، وتطمع في الغِنى؛ ولا تؤخر الصدقة حتى إذا جاءك الموت وعلمت أنك خارج من الدنيا قلت لفلان كذا من المال صدقة أو وصية، ولفلان كذا من المال صدقة أو وصية؛ وقد كان المال لغيرك الذي يرثك.",
+          "lessons": [
+            "صدقة الصحة أفضل من صدقة المرض؛ لأن الشح غالب على الإنسان في حال الصحة، فإذا سمح بها وتصدق دل ذلك على صدق نيته وعظيم محبته لله -تعالى-.",
+            "الترغيب في المسارعة إلى الخيرات، وأداء الصدقات قبل نزول بوادر الموت بالإنسان."
+          ],
+          "word_meanings": [
+            {
+              "word": "تَصَدَّقَ",
+              "meaning": " أصلها: تتصدق."
+            },
+            {
+              "word": "الشح",
+              "meaning": " البخل مع شدة الحرص."
+            },
+            {
+              "word": "تخشى",
+              "meaning": " تخاف."
+            },
+            {
+              "word": "تأْمَل",
+              "meaning": " تَطْمَع."
+            },
+            {
+              "word": "بلغت الحلقوم",
+              "meaning": " أي: قاربت الروح بلوغ الحلقوم."
+            },
+            {
+              "word": "الحلقوم",
+              "meaning": " مجرى النفس."
+            },
+            {
+              "word": "قلت لفلان كذا",
+              "meaning": " المراد: الإقرار بالحقوق، أو الوصية، أو الميراث."
+            },
+            {
+              "word": "وقد كان لفلان",
+              "meaning": " قد صار له ذلك."
+            },
+            {
+              "word": "تُمْهِل",
+              "meaning": " تؤخر."
+            }
+          ],
+          "attribution": "متفق عليه",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/4252",
+          "raw": "raw/hadeethenc-4252-en.json",
+          "raw_sha256": "3ec45f2640ca50f77ce9f28e2d8db02281ee01c5391655f30e4a81abebd9e6bf",
+          "title": "Which charity earns the greatest reward? He said: That you give charity when you are healthy and miserly, fearing poverty and hoping to become rich. Do not delay charity until your soul reaches up to the throat, and then you say: This is for so-and-so and this is for so-and-so. Lo, it has already come into the possession of so-and-so",
+          "hadeeth": "Abu Hurayrah (may Allah be pleased with him) reported that a man came to the Prophet (may Allah's peace and blessings be upon him) and said: \"O Messenger of Allah, which charity earns the greatest reward?\" He said: \"That you give charity when you are healthy and miserly, fearing poverty and hoping to become rich. Do not delay (charity) until your soul reaches up to the throat and you then say: 'This is for so-and-so, and this is for so-and-so.' Lo, it has already come into the possession of so-and-so.\"",
+          "explanation": "A man came to the Prophet (may Allah's peace and blessings be upon him) to ask him about the best type of charity. So he said to him: That you give charity when you are in good health and you fear poverty if you live long, and you hope to become rich. Do not defer charity until you are dying and you know that you are about to leave this world and then you say: \"For so-and-so I give this amount of money as charity or as a bequest.\" Lo, the money then belongs to your heir, not to you.",
+          "lessons": [],
+          "word_meanings": [],
+          "attribution": "Narrated by Bukhari & Muslim",
+          "grade": "Authentic hadith"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/4252",
+          "raw": "raw/hadeethenc-4252-ru.json",
+          "raw_sha256": "dbbbd4c687127ef794b00305405e3816f2cf98b39ae4b8117f70f1ef5230472a",
+          "title": "«...Какая милостыня приносит наибольшую награду?» Он ответил: «Та, которую ты подаёшь, будучи здоровым и скупым, опасаясь бедности и стремясь быть богатым. И не тяни до тех пор, пока душа твоя не подступит к глотке, чтобы тогда сказать: мол, [я отдаю] такому-то столько-то, а такому-то столько-то, когда это уже принадлежит такому-то».",
+          "hadeeth": "Абу Хурайра (да будет доволен им Аллах) передаёт, что один человек пришёл к Пророку (мир ему и благословение Аллаха) и сказал: «О Посланник Аллаха, какая милостыня приносит наибольшую награду?» Он ответил: «Та, которую ты подаёшь, будучи здоровым и скупым, опасаясь бедности и стремясь быть богатым. И не тяни до тех пор, пока душа твоя не подступит к глотке, чтобы тогда сказать: мол, [я отдаю] такому-то столько-то, а такому-то столько-то, когда это уже принадлежит такому-то».",
+          "explanation": "Один человек пришёл к Пророку (мир ему и благословение Аллаха), чтобы спросить о том, какая милостыня является наилучшей, и он ответил ему: «Когда ты подаёшь милостыню и при этом ты здоров телом и скуп душою, боишься обеднеть, если проживёшь долго, и стремишься быть богатым. И не откладывай милостыню до тех пор, когда придёт к тебе смерть, чтобы потом, зная, что ты покидаешь этот мир, сказать: «Такому-то — столько-то имущества в качестве милостыни или по завещанию, такому-то — столько-то имущества в качестве милостыни или по завещанию» — когда имущество это уже принадлежит другим — тем, кто наследует тебе.",
+          "lessons": [],
+          "word_meanings": [],
+          "attribution": "Согласован Аль-Бухари и Муслимом",
+          "grade": "Достоверный"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

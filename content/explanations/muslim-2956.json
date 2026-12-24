@@ -1,0 +1,76 @@
+{
+  "schema": 2,
+  "slug": "muslim-2956",
+  "library_id": "205337c1-ca08-437f-9fce-622d9053f126",
+  "collection": "Sahih Muslim",
+  "hadith_number": "2956",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "3584",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-23",
+      "references_ar": "صحيح مسلم (4/ 2272) (2956).\nبهجة الناظرين شرح رياض الصالحين، لسليم الهلالي (1/ 535).\nنزهة المتقين شرح رياض الصالحين، لمجموعة من الباحثين (1/ 419).\nشرح رياض الصالحين، لابن عثيمين (3/ 367).\nموسوعة فقه القلوب، لمحمد التويجري (4/ 3471).\nكتاب العلم، لابن عثيمين (ص37).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/3584",
+          "raw": "raw/hadeethenc-3584-ar.json",
+          "raw_sha256": "ded3e6dbfdf58c5333315e5cba48c8b21b9d0c8af2ac346331196146f3024c5f",
+          "title": "الدنيا سجن المؤمن وجنة الكافر",
+          "hadeeth": "عَنْ أَبِي هُرَيْرَةَ رَضيَ اللهُ عنه قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ».",
+          "explanation": "أخبر النبي صلى الله عليه وسلم أن الحياة الدنيا للمؤمن كالسجن لالتزامه بالتكاليف الشرعية من فعل المأمور وترك المحذور، فإذا مات استراح من هذا وانقلب إلى ما أعد الله تعالى له من النعيم الدائم، وهي للكافر كالجنة؛ لأنه يفعل فيها كل ما تشتهيه نفسه ويأمره به هواه، فإذا مات انقلب إلى ما أعد الله تعالى له يوم القيامة من العذاب المقيم.",
+          "lessons": [
+            "قال النووي: كل مؤمن مسجون ممنوع في الدنيا من الشهوات المحرمة والمكروهة، مكلف بفعل الطاعات الشاقة، فإذا مات استراح من هذا، وانقلب إلى ما أعد الله تعالى له من النعيم الدائم، والراحة الخالصة من النقصان، وأما الكافر فإنما له من ذلك ما حصل في الدنيا مع قلته وتكديره بالمنغصات، فإذا مات صار إلى العذاب الدائم، وشقاء الأبد.",
+            "قال السندي: قوله (سجن المؤمن) فإنه وإن كان في نعمة فالجنة خير له منها، (وجنة الكافر) فإنه وإن كان في مقيتة فالنار شر له منها.",
+            "هوان الدنيا على الله تعالى.",
+            "الدنيا دار ابتلاء وامتحان لأهل الإيمان.",
+            "الكافر استعجل جنته في دنياه؛ فعوقب بحرمان جنة الآخرة ونعيمها."
+          ],
+          "word_meanings": [],
+          "attribution": "رواه مسلم",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/3584",
+          "raw": "raw/hadeethenc-3584-en.json",
+          "raw_sha256": "b88c3fced0c783ce6b2ec129951756f22ba6190d30fb613eb6c476b5cef8a0c3",
+          "title": "This world is a prison for the believer and a paradise for the disbeliever",
+          "hadeeth": "Abu Hurayrah (may Allah be pleased with him) reported that the Messenger of Allah (may Allah's peace and blessings be upon him) said: \"This world is a prison for the believer and a paradise for the disbeliever.\"",
+          "explanation": "The Prophet (may Allah's peace and blessings be upon him) informed that this worldly life is like a prison for the believer, due to his commitment to religious duties—doing what is commanded and avoiding what is prohibited. When he dies, he finds relief from this and transitions to the everlasting bliss that Allah Almighty has prepared for him. As for the disbeliever, this life is like a paradise for him, as he indulges in whatever his soul desires and his whims dictate. But when he dies, he transitions to the everlasting punishment that Allah Almighty has prepared for him on the Day of Judgment.",
+          "lessons": [
+            "An-Nawawi said: Every believer is imprisoned and restrained in this world from forbidden and disliked desires and is obligated to perform difficult acts of obedience. When he dies, he is relieved of all that and transitions to what Allah Almighty has prepared for him—everlasting bliss and complete comfort, free from any deficiency. As for the disbeliever, whatever pleasure he had in this world was limited and tainted with disturbances. When he dies, he transitions to eternal punishment and everlasting misery.\r",
+            "As-Sindi said: His statement \"a prison for the believer\" means that even if the believer is living in comfort, Paradise is better for him than this world. And \"a paradise for the disbeliever\" means that even if he is in hardship, Hellfire is worse for him than this world.\r",
+            "The insignificance of worldly life in the sight of Allah Almighty.\r",
+            "The worldly life is a place of trial and test for the people of faith.\r",
+            "The disbeliever hastened his paradise in this worldly life, and was punished by being deprived of the Paradise and the bliss of the Hereafter."
+          ],
+          "word_meanings": [],
+          "attribution": "Narrated by Muslim",
+          "grade": "Authentic"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/3584",
+          "raw": "raw/hadeethenc-3584-ru.json",
+          "raw_sha256": "7ec989dfdcdfd9af2681c5b414c6ef15e217e6d556ea3d6e38f05831763cbde5",
+          "title": "Этот мир - тюрьма для верующего и рай для неверующего",
+          "hadeeth": "От Абу Хурайры (да будет доволен им Аллах) передаётся, что Посланник Аллаха (да благословит его Аллах и приветствует) сказал: «Этот мир - тюрьма для верующего и рай для неверующего».",
+          "explanation": "Пророк (да благословит его Аллах и приветствует) сообщил, что мирская жизнь для верующего подобна тюрьме, поскольку он связан выполнением шариатских предписаний: он обязан совершать предписанное и оставлять запрещённое. И когда он умирает, он освобождается от всего этого и переходит к тому вечному блаженству, которое уготовлено для него Всевышним Аллахом. А для неверующего мирская жизнь подобна раю, ведь в ней он делает всё, что пожелает его душа и чего велит ему его страсть. Но после смерти он перейдёт к тому вечному наказанию, которое Аллах приготовил для него в День воскресения.",
+          "lessons": [
+            "Имам ан-Навави сказал: \"Каждый верующий в мирской жизни подобен заключённому, так как ему нельзя совершать запретные и нежелательные похоти. На нём лежит шариатская обязанность совершать трудные виды поклонения. Когда же он умирает, то освобождается от этого и переходит к тому, что уготовил для него Аллах из вечного блаженства и абсолютного покоя, лишённого каких-либо недостатков. Что касается неверующего, то он получает лишь ту малую часть незначительных наслаждений, которая доступна в мирской жизни, смешанную с огорчениями и омрачённую неприятностями. Когда же он умирает, то переходит к вечным мучениям и бесконечным несчастьям и страданиям\".\r",
+            "Ас-Синди сказал: \"Слова Пророка (да благословит его Аллах и приветствует) «мирская жизнь - темница для верующего» означают, что даже если он пребывает в благополучии - Рай несравненно лучше для него. А слова «и рай для неверующего» означают, что даже если он находится в отвращении - Ад несравненно хуже этого\".\r",
+            "Незначительность мирской жизни перед Всевышним Аллахом.\r",
+            "Мирская жизнь для верующих - это обитель испытаний и трудностей.\r",
+            "Неверующий поспешил получить свой «рай» в мирской жизни и был наказан лишением Рая и его блаженств в Последней жизни."
+          ],
+          "word_meanings": [],
+          "attribution": "Передал Муслим",
+          "grade": "Достоверный хадис"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

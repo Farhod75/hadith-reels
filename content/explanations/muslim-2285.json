@@ -1,0 +1,86 @@
+{
+  "schema": 2,
+  "slug": "muslim-2285",
+  "library_id": "701115e5-9707-499d-9ab4-a459a9a56ce9",
+  "collection": "Sahih Muslim",
+  "hadith_number": "2285",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "4970",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-23",
+      "references_ar": "رياض الصالحين، للنووي، نشر: دار ابن كثير للطباعة والنشر والتوزيع، دمشق – بيروت، تحقيق: ماهر ياسين الفحل، الطبعة: الأولى، 1428هـ - 2007م.\nدليل الفالحين لطرق رياض الصالحين، لابن علان، نشر دار الكتاب العربي.\nنزهة المتقين شرح رياض الصالحين، نشر: مؤسسة الرسالة، الطبعة: الرابعة عشر، 1407ه 1987م.\nشرح رياض الصالحين، لابن عثيمين، نشر: دار الوطن للنشر، الرياض، الطبعة: 1426ه.\nكنوز رياض الصالحين، نشر: دار كنوز إشبيليا، الطبعة: الأولى، 1430ه 2009م.\nبهجة الناظرين شرح رياض الصالحين، للهلالي، نشر: دار ابن الجوزي.\nصحيح البخاري، نشر: دار طوق النجاة (مصورة عن السلطانية بإضافة ترقيم ترقيم محمد فؤاد عبد الباقي)، الطبعة: الأولى، 1422ه.\nصحيح مسلم، تحقيق: محمد فؤاد عبد الباقي، نشر: دار إحياء التراث العربي – بيروت.",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/4970",
+          "raw": "raw/hadeethenc-4970-ar.json",
+          "raw_sha256": "b152d348ffb1c61cc73648653564234ad0b28db6adb4ad24eabd875b81ec41c9",
+          "title": "مَثَلِي وَمَثَلُكُم كَمَثَلِ رَجُلٍ أَوْقَدَ نَارًا فَجَعَلَ الجَنَادِبُ والفَرَاشُ يَقَعْنَ فِيها، وهو يَذُبُّهُنَّ عَنْهَا، وَأَنَا آخِذٌ بِحُجَزِكُم عَنِ النَّارِ، وأنتم تَفَلَّتُونَ مِنْ يَدِي",
+          "hadeeth": "عن جابر بن عبد الله وأبو هريرة رضي الله عنهم مرفوعاً: «مثلي ومثلُكم كمثل رجلٍ أَوْقَدَ نارًا فجعل الجنادِبُ والفَرَاشُ يَقَعْنَ فيها، وهو يَذُبُّهُنَّ عنها، وأنا آخذٌ بحُجَزِكُم عن النار، وأنتم تَفَلَّتُون من يَدَيَّ».",
+          "explanation": "يبين النبي صلى الله عليه وسلم أن حاله مع أمته كحال رجل في برية، أوقد نارًا فجعل الجنادب والفراش يقعن فيها؛ لأن هذه هي عادة الفراش والجنادب والحشرات الصغيرة، إذا أوقد إنسان نارًا في البر؛ فإنها تأوي إلى هذا الضوء. ويقول: لأمنعنكم من الوقوع فيها، ولكنكم تفلتون من يدي، وذلك بمخالفة النبي صلى الله عليه وسلم وترك سنته.",
+          "lessons": [
+            "حرص الرسول صلى الله عليه وسلم ورحمته بأمته.",
+            "دلَّ على جهل كثير من الناس حيث يأبون إلا مخالفة الدين، وفي هذه المخالفة شقاؤهم، وقد يصل بهم ذلك إلى العذاب في نار جهنم."
+          ],
+          "word_meanings": [
+            {
+              "word": "مَثَلي",
+              "meaning": " المَثَل: النظير."
+            },
+            {
+              "word": "الجنادب",
+              "meaning": " نحو الجراد والفراش، هذا هو المعروف الذي يقع في النار."
+            },
+            {
+              "word": "الفراش",
+              "meaning": " جمع فراشة، وهي الطير الذي يلقي بنفسه في ضوء السراج."
+            },
+            {
+              "word": "يذبهن",
+              "meaning": " يمنعهن ويدفعهن عنها."
+            },
+            {
+              "word": "بحجزكم",
+              "meaning": " الحجز: جمع حجزة، وهي معقد الإزار والسراويل."
+            },
+            {
+              "word": "تفلتون",
+              "meaning": " تغلبون وتهربون إليها."
+            }
+          ],
+          "attribution": "حديث جابر رضي الله عنه: رواه مسلم.\nحديث أبي هريرة رضي الله عنه: متفق عليه",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/4970",
+          "raw": "raw/hadeethenc-4970-en.json",
+          "raw_sha256": "25b5156ce28b207d1e574c2ec55fae75feae0b4e2442a9543ba14f6e39d5fb46",
+          "title": "My example and your example is that of a person who lit a fire, and grasshoppers and moths began to fall in it, while he is attempting to push them away. I am holding you back from the fire, but you are slipping from my hand",
+          "hadeeth": "Jābir ibn ‘Abdullāh and Abu Hurayrah (may Allah be pleased with both of them) reported that the Messenger (may Allah's peace and blessings be upon him) said: “My example and your example is that of a person who lit a fire, and grasshoppers and moths began to fall in it, while he is attempting to push them away. I am holding you back from the fire, but you are slipping from my hand.\"",
+          "explanation": "The Prophet (may Allah's peace and blessings be upon him) explains that his role in his nation is like that of a man in the wilderness who has lit a fire, and then the grasshoppers and moths begin to fall into it. This is the case with most small insects when they see a fire, as they are attracted to the light of the fire, until they get burned in it. The Messenger (may Allah's peace and blessings be upon him) states that his role is to push people away from the fire (of hell), just as this man is trying to push the insects away from the fire that he lit up. However, people are persistently trying to fall into the fire by disobeying him and not following his Sunnah.",
+          "lessons": [],
+          "word_meanings": [],
+          "attribution": "Narrated by Muslim - Narrated by Bukhari & Muslim",
+          "grade": "Authentic hadith"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/4970",
+          "raw": "raw/hadeethenc-4970-ru.json",
+          "raw_sha256": "42f1a521a6206322fde3457fa367af9d1e742d907f535782726eb5b1bec6f8fa",
+          "title": "«Меня можно уподобить человеку, который развел огонь, а вас — кузнечикам и мотылькам, которые стали попадать в него, в то время как [этот человек] прогоняет их от него. [Вот также и я] хватаю вас за ваши пояса, [пытаясь удержать] от огня, но вы вырываетесь из моих рук».",
+          "hadeeth": "Со слов Джабира ибн ‘Абдуллаха и Абу Хурайры (да будет доволен Аллах ими обоими) сообщается, что Пророк (да благословит его Аллах и приветствует) сказал: «Меня можно уподобить человеку, который развел огонь, а вас — кузнечикам и мотылькам, которые стали попадать в него, в то время как [этот человек] прогоняет их от него. [Вот также и я] хватаю вас за ваши пояса, [пытаясь удержать] от огня, но вы вырываетесь из моих рук».",
+          "explanation": "В этом хадисе Пророк (да благословит его Аллах и приветствует) разъясняет, что в отношении членов своей общины он подобен человеку в пустыне, который развел ночью огонь, а на его свет слетелись мотыльки и кузнечики, попадая в него и сгорая там, как это обычно происходит с мелкими насекомыми в подобных обстоятельствах. Далее он сказал: «Я всячески препятствую вам угодить в огонь, но вы вырываетесь из моих рук, стремясь прямо в него». Под этим он имел в виду их ослушание Пророка (да благословит его Аллах и приветствует) и отказ от его Сунны.",
+          "lessons": [],
+          "word_meanings": [],
+          "attribution": "передал Муслим - Согласован Аль-Бухари и Муслимом",
+          "grade": "Достоверный"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}
