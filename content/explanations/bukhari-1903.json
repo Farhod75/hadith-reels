@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "slug": "bukhari-1903",
+  "library_id": "48ac06a2-530d-4aba-a20f-e2f3e80c88bb",
+  "collection": "Sahih al-Bukhari",
+  "hadith_number": "1903",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "66270",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-23",
+      "references_ar": "صحيح البخاري (3/ 26) (1903)، عمدة القاري شرح صحيح البخاري (10/ 275)، إرشاد الساري لشرح صحيح البخاري (3/ 353)، النهاية في غريب الحديث والأثر (404).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/66270",
+          "raw": "raw/hadeethenc-66270-ar.json",
+          "raw_sha256": "ecf08920e0f1946de98a4c2aa7cd8283b07910debe67f3cb32b3e6726b09902e",
+          "title": "من لم يدع قول الزور والعمل به فليس لله حاجة في أن يدع طعامه وشرابه",
+          "hadeeth": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالعَمَلَ بِهِ فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ».",
+          "explanation": "من كان صائمًا ولم يترك قول الكذب والميل عن الحق والعمل بالباطل وما نهى الله عنه فلا حاجة لله في أن يترك طعامه وشرابه، والكذب والغيبة والنميمة لا تفسد الصوم ولكنها تنقصه، والله تعالى غني عن عباده لا يوصف بالحاجة إطلاقًا، والحديث فيه نفي الحاجة، وهذا لا يستلزم إثباتها في حالات أخرى.",
+          "lessons": [
+            "النهي عن الكذب والعمل الباطل أثناء الصوم.",
+            "الكذب وكل ما نهى الله عنه لا يفسد الصوم ولكنه ينقص من أجره."
+          ],
+          "word_meanings": [
+            {
+              "word": "الزور",
+              "meaning": " الكذب والباطل والتهمة."
+            },
+            {
+              "word": "يدع",
+              "meaning": " يترك."
+            }
+          ],
+          "attribution": "رواه البخاري",
+          "grade": "صحيح"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}
