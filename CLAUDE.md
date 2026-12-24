@@ -35,6 +35,11 @@ written here in the same session.
 
 ---
 
+## 🔧 BETWEEN REELS: ONE TECHNICAL IMPROVEMENT (operator, 2026-12-23)
+
+Between reel sets, do a technical improvement (automation, fix, upgrade) from OPEN_ITEMS.md.
+Every next-chat handoff text must carry this line.
+
 ## 🔎 START OF SESSION — READ THE REPO, NOT A COPY OF IT
 
 **The docs attached to the Claude project are stale snapshots.** On 2026-10-01
