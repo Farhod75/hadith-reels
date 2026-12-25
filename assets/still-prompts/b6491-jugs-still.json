@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-jugs",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, soft natural light, no people, no hands, no animals, no text or lettering anywhere. Medieval Islamic travellers' water station in a sunlit sandstone courtyard: in the foreground one unglazed buff earthenware water jar with a rounded belly and narrow neck, and behind it long receding rows of many identical full unglazed water jars on stone stands, stretching far into the distance, beads of water on the porous clay, bright hopeful daylight, turquoise sky.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abd7-5716-7982-b0a4-2717671480b3",
+  "submitted_utc": "2026-12-25T06:15:45.9542175Z",
+  "completed_utc": "2026-12-25T06:15:59.0531110Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-jugs-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdcf/X0m464SHn66pxmGew7Hvj_C7VvZJv2.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-jugs-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdcf/QWkTOdGzkb_PIS6MI5xOc_4sZ90Q1k.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 835144492
+}

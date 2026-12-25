@@ -2701,3 +2701,13 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** looking at each cover at phone size before publishing.
 **Operator corrections of the assistant: not recorded**
 **The finding:** YouTube may ask "Verify it's you" at the first upload; `publish-run.mjs --verify` and a rerun cover it.
+
+## R462-R465 - Sahih al-Bukhari #6491 - 2026-12-25
+**Shipped:** EN, RU, UZ, TJ - TG, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** waterskin stills looked like whole goats; a ladder leaning on the wall said the opposite of the text; render-set stopped on a first clip over 20 s (dawn scene added); UZ bed gain 2.04 over the 2.00 limit (set to 2.0).
+**Escaped to publish** none known.
+**Root causes** the first scene plan had no opening scene for the long frame of a hadith qudsi.
+**Prevention landed** none.
+**Prevention deferred** render-set suggest_align crashes with TypeError when anchors are None.
+**Operator corrections of the assistant:** the ladder sat too low in the frame.
+**The finding:** in the FB edit dialog an AI-label switch shown as on did not prove the label shows on the reel page; check the public page.

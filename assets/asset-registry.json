@@ -6839,6 +6839,69 @@
       "verified": true,
       "notes": "Two lit windows in two houses at dawn. Muslim 2733 (dua for a brother in his absence). MODE B, no figures, no angel. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m2733-windowsb.json"
+    },
+    "b6491-sack.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: a tied barley sack and a folded tied cloak made ready to be taken to someone, not yet taken. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-sack.json"
+    },
+    "b6491-jugs.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a travellers' water station, one clay jug followed by long rows of full jugs: the deed multiplied. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-jugs.json"
+    },
+    "b6491-ladder.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval orchard wall: a ladder laid down unused under another man's pomegranates: the wrong not done. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-ladder.json"
+    },
+    "b6491-pebble.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A single dark stone on clean pale sand: one, not multiplied. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-pebble.json"
+    },
+    "b6491-groceries.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: a box of groceries and car keys on a kitchen table, ready to be delivered. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-groceries.json"
+    },
+    "b6491-bench.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: the same box set down on a neighbour's porch bench at evening: the intention done. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-bench.json"
+    },
+    "b6491-dawn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era desert valley before sunrise: the opening, Allah has recorded the good and bad deeds. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6491-dawn.json"
     }
   }
 }

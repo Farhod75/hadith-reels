@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-dawn",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, no people, no animals, no buildings, no text or lettering, no moon, sun not visible. Seventh century Arabian landscape just before sunrise: wide quiet desert valley with layered rugged granite mountains, soft rose and gold light in a vast open sky, a few acacia shrubs, deep stillness and awe.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abe9-6a80-77f1-955b-c2de6e8d37f7",
+  "submitted_utc": "2026-12-25T06:35:30.4863688Z",
+  "completed_utc": "2026-12-25T06:35:43.6128887Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-dawn-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ce45/mPPfijG8lfyQd4GGBaVYq_1Uog2kBi.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-dawn-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ce45/0YUQa4-yFOXBootC-cpq7_PtTPuW9A.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1688734056
+}

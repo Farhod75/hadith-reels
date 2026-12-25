@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-bench",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, soft natural light, no people, no hands, no animals, no text, labels or lettering anywhere. Present day evening on a small house porch: a brown cardboard box filled with plain unbranded groceries, a loaf of bread, a bag of rice without print, fresh vegetables and apples, set down on a simple wooden porch bench beside the house wall, warm golden sunset light from the side, peaceful; no door in the frame.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abd8-366b-7482-92c6-99803f4e7d29",
+  "submitted_utc": "2026-12-25T06:16:43.0186928Z",
+  "completed_utc": "2026-12-25T06:16:51.9391018Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-bench-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdd5/zXa1sf-vQp3fnAbc2ppZ3_pNrcgD8Z.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-bench-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdd5/PYKO9ppN8JK8W4MU9ouye_hXgXAgzJ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 2085939050
+}

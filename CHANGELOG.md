@@ -1,3 +1,12 @@
+## [2026-12-25] - Bukhari #6491 published (R462-R465)
+
+- Library: Sahih al-Bukhari #6491 (Ibn Abbas) sourced, translated, signed, verified, approved, promoted.
+- TG 613-620, IG+FB x4, YouTube x4; TikTok handed to the operator.
+- Scenes b6491-* (7 FLUX stills, code motion), registry and still prompts.
+- Explanation page for Bukhari #6491 (HadeethEnc 4322).
+
+---
+
 ## [2026-12-24d] - Muslim #2733 published (R458-R461); reel-producing eval rerun
 
 - TG 605-612, IG+FB x4, YouTube x4 (first full live run of publish-run.mjs, P508 closed), TikTok.

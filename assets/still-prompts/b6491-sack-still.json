@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-sack",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, soft natural light, no people, no hands, no animals, no text or lettering anywhere. Seventh century Arabia: in front of the open flap of a plain woven wool tent at early morning, a plump coarse hand-woven sack of barley tied shut at the neck with rope, a little barley spilled beside it, and next to it a neatly folded plain wool cloak bound with a cord, set on packed sand, warm side light, a gift made ready to be carried to someone and still waiting.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abda-c97e-7ba0-90b5-15c0dd77b1ed",
+  "submitted_utc": "2026-12-25T06:19:31.6359820Z",
+  "completed_utc": "2026-12-25T06:19:45.0105874Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-sack-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cde6/damI8jpaqV9Iq5Vycoe-m_lgrP2JR1.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-sack-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cde6/nuAAu2pV-fhlhtPMMYMmP_z6adEChJ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 722772400
+}

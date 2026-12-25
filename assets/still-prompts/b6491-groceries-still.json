@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-groceries",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, soft natural light, no people, no hands, no animals, no text, labels or lettering anywhere. Present day home kitchen in bright morning: on a wooden kitchen table a brown cardboard box filled with plain unbranded groceries, a loaf of bread, a bag of rice without print, fresh vegetables and apples, and beside the box a set of car keys, warm side light, ready to be taken to someone.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abd7-fa48-7052-bee4-c705bbc3fd92",
+  "submitted_utc": "2026-12-25T06:16:27.6796780Z",
+  "completed_utc": "2026-12-25T06:16:40.8452105Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-groceries-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdd3/hbQ_YxpvYnUYQD7D9uoEQ_0Hdr4tR1.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-groceries-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdd3/xyl-Jbba_2Ia02WMeWvYS_qytkFYME.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1791912102
+}

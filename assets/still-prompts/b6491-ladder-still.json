@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-ladder",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, high angle view looking down at the ground, no people, no hands, no animals, no text. A single wooden ladder has been dropped and lies horizontally on the bare earth, both side rails touching the soil along their whole length, running from the left edge of the frame to the right, parallel to the wall and well away from it, in the middle of the picture, not leaning on anything. Behind it, in the upper part of the frame, a low mud-brick garden wall and over it the branches of a pomegranate tree full of red pomegranates. Empty ground in the lower third. Medieval Central Asian orchard, warm late afternoon side light.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abe6-4991-7572-9837-4ccef557f4d8",
+  "submitted_utc": "2026-12-25T06:32:05.3381870Z",
+  "completed_utc": "2026-12-25T06:32:14.2482582Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-ladder-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ce31/0NNVLTbnGOKr2NaXYrlsA_dqEeZn9b.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-ladder-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ce31/tlHY2CZNcvqrtDH15EEby_1OuVobco.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 751384798
+}

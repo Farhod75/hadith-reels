@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6491-pebble",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photorealistic photograph, soft natural light, no people, no hands, no animals, no text, labels or lettering anywhere. One single small dark stone alone on a wide expanse of clean pale rippled sand, seen close from above at an angle, a soft short shadow, gentle warm daylight, calm and spacious, nothing else in the frame.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2abd7-ce1a-7171-b5d3-f0da0d863ec6",
+  "submitted_utc": "2026-12-25T06:16:16.3540037Z",
+  "completed_utc": "2026-12-25T06:16:25.1305554Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6491-pebble-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdd2/_iZw3YgaeDP0ddNeAiBCS_GORYNeJa.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6491-pebble-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7cdd2/ul5PrBQ3v77NUrr36qC7V_touOlxWN.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1251865841
+}
