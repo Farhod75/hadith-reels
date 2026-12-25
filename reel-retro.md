@@ -2689,3 +2689,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Caught before publishing:** faces and a modern shovel in the first stills; scenes under 1.5 s (merged into three panels).
 
 **Next time:** a list of three in one line = one three-panel still; run parse-platform.py before publish-run (P508).
+
+---
+
+## R458-R461 - Sahih Muslim #2733 - 2026-12-24
+**Shipped:** EN, RU, UZ, TJ - TG, IG, FB, YouTube, TikTok
+**Caught before publish** RU cover: the lamp in the caravan scene reads as a shoe; cover moved to the plane scene.
+**Escaped to publish** none known.
+**Root causes** Small objects in a wide still are misread at cover size.
+**Prevention landed** none.
+**Prevention deferred** looking at each cover at phone size before publishing.
+**Operator corrections of the assistant: not recorded**
+**The finding:** YouTube may ask "Verify it's you" at the first upload; `publish-run.mjs --verify` and a rerun cover it.

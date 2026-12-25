@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "7ff87eef-2c8b-4113-874b-f30939350e5b",
+    "ref": "muslim #2733",
+    "text_arabic": "دَعوةُ المَرءِ المُسلِمِ لأخيه بظَهرِ الغَيبِ مُستَجابةٌ، عِندَ رَأسِه مَلَكٌ موكَّلٌ، كُلَّما دَعا لأخيه بخَيرٍ قال المَلَكُ الموكَّلُ به: آمينَ، ولَكَ بمِثلٍ.",
+    "proposed": {
+      "text_english": "The supplication of a Muslim man for his brother in his absence is answered. At his head is an angel appointed; every time he supplicates for his brother with good, the angel appointed over him says: Ameen, and for you the like.",
+      "text_russian": "Мольба мусульманина за своего брата, произнесённая заочно, принимается. У его изголовья приставлен ангел: всякий раз, когда он молится за своего брата о благе, приставленный к нему ангел говорит: «Амин, и тебе того же».",
+      "text_uzbek_cyrillic": "Мусулмон кишининг биродари учун ғойибона қилган дуоси ижобат бўлур. Унинг бошида вакил қилинган бир фаришта бор: у биродарига яхшилик тилаб дуо қилган сари, вакил қилинган фаришта: «Омин, сенга ҳам шунинг мислича бўлсин», - дейди.",
+      "text_tajik": "Дуои марди мусалмон барои бародараш дар ғоиб (бидуни иттилои ӯ) мустаҷоб аст. Дар сари ӯ фариштае гумошта шудааст, ҳар гоҳ барои бародараш дуои хайр кунад, он фариштаи гумошташуда мегӯяд: «Омин, ва туро низ монанди он бод»."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T19:56:08+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T19:56:14+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T19:56:19+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-24T19:56:24+00:00"
+      }
+    }
+  }
+]

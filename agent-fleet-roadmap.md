@@ -1,8 +1,21 @@
 # Agent Fleet Roadmap
-> **Status 2026-08-31:** the dates below are the original post-Hajj plan and have
-> passed. 1 of 13 agents is built (asset-auditing, P117); tts-validating has a
-> SKILL.md and no scripts. The fleet was deferred through August in favour of
-> shipping reels — 57 to date, from 15 hadiths. Re-scope before building.
+> **Status 2026-12-24 (operator decision).** Rule: where code is cheaper and
+> better, write code; an agent only where judgement is needed. This section
+> overrides the older status lines, tiers and build sequence below.
+
+| # | Name | Form | Status 2026-12-24 |
+|---|---|---|---|
+| 1 | orchestrating | code | not built |
+| 2 | tts-validating | code | SKILL.md only, no scripts |
+| 3 | stt-validating | code | working: `scripts/stt-validate.py` (run with `--strict` per set); SKILL.md |
+| 4 | ab-comparing | code | partial: `scripts/verify-candidates.py` (Claude + GPT, translations only) |
+| 5 | ci-monitoring | code | not built |
+| 6 | pre-push-validating | code | DONE: `.githooks/pre-push` |
+| 7-11 | code-writing, test-writing, doc-writing, git-managing, upskilling | none | no separate agents |
+| 12 | asset-auditing | code | DONE: `scripts/audit-assets.py` |
+| 13 | reel-producing | agent | SKILL.md + evals; 2026-12-24: run 1 failed (2 of 4), after term-by-term fix run 2 passed (4 of 4, same cases); second-hadith cases still needed; see evals/RUN-2026-12-24.md |
+| 14 | competitor-auditing | agent | later, not built |
+| 15 | comment-triaging | agent | partial: daily drafts + report task works; open: collector v2 (hidden TikTok comments, nested IG replies, IG parse noise), FB/IG via Graph API (blocked on developer account) |
 
 The plan for building the autonomous agent system for HV + HR.
 

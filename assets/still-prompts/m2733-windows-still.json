@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-windows",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Present day, dawn with a soft pink and blue sky. Two apartment buildings far apart across a wide city valley, in each building exactly one window glows warm yellow while all others are dark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa6e-66df-7d30-8b13-ce135ebe60f5",
+  "submitted_utc": "2026-12-24T23:41:31.3548827Z",
+  "completed_utc": "2026-12-24T23:41:40.3360530Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-windows-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c491/C_Q3Q64tZS_aieB4209ZK_Q5vV5R2Y.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-windows-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c491/Wx7e2MEI9BVoHCrbVpnFn_H1GgP3R6.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 4179109
+}

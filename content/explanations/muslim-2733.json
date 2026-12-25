@@ -1,0 +1,79 @@
+{
+  "schema": 2,
+  "slug": "muslim-2733",
+  "library_id": "beff32fe-6534-4d5f-8d7d-1d209c12c360",
+  "collection": "Sahih Muslim",
+  "hadith_number": "2733",
+  "library_is_excerpt": true,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "3219",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-24",
+      "references_ar": "صحيح مسلم (4/ 2094) (2733).\nبهجة الناظرين شرح رياض الصالحين، لسليم الهلالي (2/ 585).\nنزهة المتقين شرح رياض الصالحين، لمجموعة من الباحثين (2/ 1018).\nشرح رياض الصالحين، لابن عثيمين (6/ 48).\nكنوز رياض الصالحين، لمجموعة من الباحثين (17/ 510).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/3219",
+          "raw": "raw/hadeethenc-3219-ar.json",
+          "raw_sha256": "0b7a316533dd731defdd905dcfd4efb72f7c71288937040cdf3b45d4bf280c96",
+          "title": "دعوة المرء المسلم لأخيه بظهر الغيب مستجابة",
+          "hadeeth": "عَن أُمِّ الدَّرْدَاءِ وَ أَبِي الدَّرداءِ رَضيَ اللهُ عنهما أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقُولُ: «دَعْوَةُ الْمَرْءِ الْمُسْلِمِ لِأَخِيهِ بِظَهْرِ الْغَيْبِ مُسْتَجَابَةٌ، عِنْدَ رَأْسِهِ مَلَكٌ مُوَكَّلٌ كُلَّمَا دَعَا لِأَخِيهِ بِخَيْرٍ، قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ: آمِينَ وَلَكَ بِمِثْلٍ».",
+          "explanation": "أخبر النبي صلى الله عليه وسلم أن دعاء المسلم لأخيه المسلم في غيبة المدعو له مستجابة؛ لأنه أبلغ في الإخلاص، وأن عند رأس الداعي ملك موكل، كلما دعا لأخيه بخير، قال الملك الموكل به: آمين ولك بمثل ما دعوت.",
+          "lessons": [
+            "الحث على إحسان المؤمنين بعضهم إلى بعض ولو بالدعاء.",
+            "الدعاء بظهر الغيب يدل دلالة واضحة على صدق الإيمان والأخوة.",
+            "تقييد الدعوة بالغيب؛ لأن ذلك أبلغ في الإخلاص وحضور القلب.",
+            "من أسباب الإجابة أن يدعو المسلم لأخيه في الغيب.",
+            "قال النووي: فضل الدعاء لأخيه المسلم بظهر الغيب، ولو دعا لجماعة من المسلمين حصلت هذه الفضيلة، ولو دعا لجملة المسلمين فالظاهر حصولها أيضًا، وكان بعض السلف إذا أراد أن يدعو لنفسه يدعو لأخيه المسلم بتلك الدعوة؛ لأنها تستجاب، ويحصل له مثلها.",
+            "بيان بعض أعمال الملائكة، وأن منهم من وكله الله لهذا العمل."
+          ],
+          "word_meanings": [],
+          "attribution": "رواه مسلم",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/3219",
+          "raw": "raw/hadeethenc-3219-en.json",
+          "raw_sha256": "2cb0b6ca8a8af1a425a5259ca1ec5a8eede05c31083c14d14660573d1d1bf50b",
+          "title": "The supplication of a Muslim for a fellow Muslim in his absence is answered",
+          "hadeeth": "’Umm ad-Dardā’ and Abu ad-Dardā’ (may Allah be pleased with them) reported that the Prophet (may Allah's peace and blessings be upon him) used to say: \"The supplication of a Muslim for a fellow Muslim in his absence is answered. At his head, there is an entrusted angel. Whenever he invokes good for his brother, the entrusted angel says: Amen, and likewise to you.\"",
+          "explanation": "The Prophet (may Allah's peace and blessings be upon him) informed that a Muslim's supplication for his fellow Muslim in his absence is answered because it demonstrates greater sincerity. At the head of the supplicator is an appointed angel who says whenever he invokes good for his brother: Amen, and may you receive the same.",
+          "lessons": [
+            "Encouraging believers to show kindness to one another, even with supplication.\r",
+            "Supplicating for others in their absence is an indication of sincere faith and true brotherhood.\r",
+            "Restricting supplication for others to their absence, because this demonstrates greater sincerity and presence of heart.\r",
+            "One of the reasons for supplications being answered is when a Muslim prays for his fellow Muslim in his absence.\r",
+            "An-Nawawi said: The merit of supplicating for a fellow Muslim in his absence—even if one prays for a group of Muslims, this merit is attained. And if one supplicates for the entire Muslim community, it is evident that this merit is also attained. Some of the righteous predecessors, when they wished to supplicate for themselves, would supplicate for their Muslim brother with the same supplication, because it is answered, and they receive the same.\r",
+            "Clarifying some of the tasks of angels—among them are those whom Allah has entrusted with this specific task."
+          ],
+          "word_meanings": [],
+          "attribution": "Narrated by Muslim",
+          "grade": "Authentic"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/3219",
+          "raw": "raw/hadeethenc-3219-ru.json",
+          "raw_sha256": "0ed76d26967b9c6b5fbca301b3244b00c1ac07bc73ef0038a1e89799da9cf36e",
+          "title": "Поистине, мольба мусульманина за своего брата в его отсутствие принимается",
+          "hadeeth": "Сообщается от Умму-д-Дарда и Абу-д-Дарда (да будет доволен ими Аллах), что Пророк (да благословит его Аллах и приветствует) говорил: «Поистине, мольба мусульманина за своего брата в его отсутствие принимается. У головы его находится ангел, которому поручено: всякий раз, когда он обращается к Аллаху с мольбой о благе для своего брата, ангел говорит: “Аминь! И тебе то же самое.”»",
+          "explanation": "Пророк (да благословит его Аллах и приветствует) сообщил, что мольба мусульманина за своего брата-мусульманина в его отсутствие принимается, поскольку она является более искренней, а также потому, что у головы молящегося находится ангел, которому поручено сопровождать его: каждый раз, когда он обращается к Аллаху с благом для своего брата, этот ангел говорит: «Аминь, и тебе того же, о чём ты попросил».",
+          "lessons": [
+            "Побуждение к тому, чтобы верующие добро относились друг к другу, будь то даже посредством мольбы.\r",
+            "Мольба за брата в его отсутствии - ясное свидетельство искренней веры и подлинного братства.\r",
+            "Ограничение мольбы отсутствием упоминаемого связано с тем, что это усиливает искренность и способствует присутствию сердца при мольбе.\r",
+            "Одной из причин принятия мольбы является то, что мусульманин обращается с ней за своего брата в его отсутствии.\r",
+            "Имам ан-Навави сказал: «Мольба за своего брата-мусульманина в его отсутствии обладает великой заслугой. Даже если человек молится за группу мусульман, он заслуживает эту награду. Даже если он обращается с мольбой за всех мусульман, то, по всей видимости, она также засчитывается ему. Некоторые из праведных предшественников, когда хотели помолиться за себя, взывали с мольбой за своего брата-мусульманина, потому что такая мольба принимается, и он получает то же самое».\r",
+            "Разъяснение некоторых деяний ангелов, а также указание на то, что среди них есть те, кому Аллах поручил выполнять именно это дело."
+          ],
+          "word_meanings": [],
+          "attribution": "Передал Муслим",
+          "grade": "Достоверный хадис"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

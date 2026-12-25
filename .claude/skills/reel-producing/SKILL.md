@@ -82,16 +82,24 @@ nothing marking where his words end. Every following sentence reads as his. Not
 fabrication — attribution leaking. P101 family. The fix is to make the
 attribution indirect so there is no quote to leak out of.
 
-**Meaning drift a corrected DB row does not prevent.** On #6446, Stage 3 caught
-`text_uzbek` and `text_tajik` rendering غِنَى النَّفْسِ as contentment, and both
-columns were corrected before the adults set. The generator still produced
-«нафснинг қаноати» and «дили ту қаноатманд бошад» afterwards, in both languages.
-It re-derives the shift from the concept, not from the stored text. A corrected
-library row is necessary and not sufficient.
+**Meaning drift a corrected DB row does not prevent.** The generator re-derives
+wording from the concept, not from the stored text, so a corrected library row
+is necessary and not sufficient.
 
-**Allah absent from the moral.** All four first drafts on R054–R057 produced a
-moral with gratitude and no object — "tell yourself", "thank your family",
-"notice how that feels". The action must be directed to Allah.
+Check it term by term, not by reading for general sense:
+
+1. List the key nouns, verbs and qualifiers of the matn (`text_<lang>`, with the
+   Arabic beside it).
+2. For each term, find every place in S, M, H and C that restates it, including
+   paraphrase and explanation.
+3. Report any substitution by a neighbouring word, any narrowing and any
+   addition. A correct rendering in one block does not clear the others.
+
+Hypothetical example: the matn says "charity" and one block says "a good deed".
+
+**Allah absent from the moral.** First drafts often give a moral whose action
+has no object, or is turned toward the child or the people around them. The
+action must be directed to Allah.
 
 ### Step 2b — Independent matn comparison (A/B)
 
@@ -372,9 +380,8 @@ Still to build:
   Step 2b addresses the blind-spot half of that risk; the anchoring half
   remains open. One option not yet tried: flag first, withhold corrections
   until the human has read the blocks.
-- The қаноат drift survived a corrected DB column in two languages. Is a
-  per-hadith "known drift" note in `hadith_library` worth the schema change, or
-  does the defect table cover it?
+- A meaning drift survived a corrected DB column (see the eval records). Is a
+  per-hadith "known drift" note in `hadith_library` worth the schema change?
 - ~~Adults lane needs its own E2E checklist before this agent can drive it;~~
   **SATISFIED — `reel-creation-pipeline.md` carries a 16-step adults checklist
   (Steps 1-16), plus a `Publishing — all four platforms` section added 2026-10-16.

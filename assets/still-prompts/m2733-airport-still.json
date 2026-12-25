@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-airport",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Present day, bright clear morning. Large airport terminal window, one closed travel suitcase standing alone by the glass in the foreground, outside a passenger airplane with plain white unmarked fuselage climbing into a blue sky. Empty hall.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa6e-26f7-7360-982e-f5162d13dfcd",
+  "submitted_utc": "2026-12-24T23:41:14.9621331Z",
+  "completed_utc": "2026-12-24T23:41:28.1076929Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-airport-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c490/rgaakAKSnua7pEtW7Qfom_E9rXe93J.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-airport-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c490/lDizxTYkKa38OyNAJA2od_XYfmNDr0.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 580696786
+}

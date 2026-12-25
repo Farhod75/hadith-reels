@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-caravanb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Medieval era, golden dusk. View from inside a stone room through an arched open window. On the stone sill in the foreground stands a small round closed terracotta oil lamp, shaped like a low round pot with a lid-like top and a short spout in front holding a cotton wick with a small flame. Far below a small camel caravan with packed loads walks away along a desert track toward the horizon.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa9d-304e-70b0-b96b-600be3fa8d6f",
+  "submitted_utc": "2026-12-25T00:32:37.4554214Z",
+  "completed_utc": "2026-12-25T00:32:55.1928110Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-caravanb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c5c5/Mdc6jS3drBU17Fh7SjRuD_6ZOixBLp.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-caravanb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c5c5/XPUCUMN7AlKjnd-u0Cfr2_nTsMDjd2.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 748242926
+}

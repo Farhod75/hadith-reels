@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-window",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Seventh century Arabia, clear starry night. Inside a simple mud-brick room, a small squat unglazed terracotta oil lamp, flat almond slipper shape, round filling hole on top, short nozzle holding one cotton wick with a single small flame stands on the sill of a small open unglazed window; beside it a folded coarse woollen traveller cloak and a leather waterskin. Desert and stars outside.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa6d-8d23-7170-bca1-ae97f0543d10",
+  "submitted_utc": "2026-12-24T23:40:35.2511250Z",
+  "completed_utc": "2026-12-24T23:40:44.7461530Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-window-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c48c/E6rqgE5ynprmiuVjeG1T2_mqzLtELX.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-window-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c48c/-dQANUoVfjC_th8lJtxgb_w5o3KZc3.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 401213812
+}

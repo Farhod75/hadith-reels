@@ -1,3 +1,12 @@
+## [2026-12-24d] - Muslim #2733 published (R458-R461); reel-producing eval rerun
+
+- TG 605-612, IG+FB x4, YouTube x4 (first full live run of publish-run.mjs, P508 closed), TikTok.
+- Explanation page for Muslim #2733 (HadeethEnc 3219; EN/RU/AR).
+- reel-producing SKILL.md: corpus strings removed, matn compared term by term. Run 1 failed (2 of 4), run 2 passed (4 of 4) on the same cases.
+- agent-fleet-roadmap.md: code/agent split and statuses updated.
+
+---
+
 ## [2026-12-24c] - Explanation pages +9; P509; OPEN_ITEMS brought up to date
 
 ### Added

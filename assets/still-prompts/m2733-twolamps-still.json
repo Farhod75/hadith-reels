@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-twolamps",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Medieval era, night. Close-up of two identical lamps, each a small squat unglazed terracotta oil lamp, flat almond slipper shape, round filling hole on top, short nozzle holding one cotton wick with a single small flame, on a wooden table, their nozzles touching tip to tip so that the flame of one is lighting the wick of the other. Dark warm plaster wall behind.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa6d-f4d4-7d80-b704-df8dc0ce0bcb",
+  "submitted_utc": "2026-12-24T23:41:02.0698534Z",
+  "completed_utc": "2026-12-24T23:41:11.1483458Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-twolamps-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c48f/O1_7TqbhEmleNa7ZkOQ8S_WjWU8ARS.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-twolamps-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c48f/-U5eAYjb3KIix_gBj7UYr_x7kETktc.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 613197105
+}

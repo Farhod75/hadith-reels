@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-windowsb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Present day, early dawn, soft pink and blue sky. Close view of two separate dark brick apartment buildings facing each other from far left and far right with open sky and city valley between them. The whole facade of each building is completely dark except one single large window on each building glowing warm yellow. Only two lit windows in the entire picture.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa9d-809a-76b2-af06-2728f8822dbd",
+  "submitted_utc": "2026-12-25T00:32:58.2034191Z",
+  "completed_utc": "2026-12-25T00:33:19.9176708Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-windowsb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c5c7/gSr1FI6N4m5ucbTxwGHDA_0ORVd8rc.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-windowsb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c5c7/5GXN9Pe8fMtKbyGmbP8vp_Xf35htKX.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 469496330
+}

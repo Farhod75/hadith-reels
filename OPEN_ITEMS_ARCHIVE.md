@@ -1,6 +1,7 @@
 # Open items - archive
 
 Closed entries moved out of OPEN_ITEMS.md by scripts/archive-open-items.py, word for word.
+- **Sahih al-Bukhari #2320 - PUBLISHED 2026-12-24 (R454-R457, TG 601-604, YT YqeHt6_lasM / JmA1yHJV0fk / E5PxgW2-Nps / vY2G9YJ0BlY, IG+FB by publish-run.mjs; TikTok posted and FB AI labels set by the operator 2026-12-24); library f9818437, slug bukhari-2320. Next reel number: R458.**
 - **Sahih al-Bukhari #6514 - PUBLISHED 2026-12-23 (R446-R449, TG 588-592, YT IOqpoJ-1-d4 / WXf2H2HSYYc / Qd9zXjqQWr4 / 4gIV-P9g8fw; IG+FB by the agent; TikTok posted and FB AI label set by the operator 2026-12-23); library 4d4fdeba, slug bukhari-6514. Next reel number: R450.**
 - **Sahih al-Bukhari #660 - PUBLISHED 2026-12-22 (R442-R445, TG 580-587, YT yhz5Infukis / cj5QMFdMjJA / sGtvEkI4Onc / RjKDek1nhNQ; IG+FB by the agent; TikTok and FB AI labels by the operator); library d4a4689d, slug bukhari-660. Next reel number: R446.**
 - **Sahih al-Bukhari #5999 - PUBLISHED 2026-12-22 (R438-R441, TG 572-579, YT lPw9DTKDujE / IJy6WdGnCwc / RgWw8rU0zUQ / LUMZMK3--n0; IG+FB by the agent, TikTok and FB AI labels by the operator); library 7cb3e41e, slug bukhari-5999. Next reel number: R442.**
@@ -363,3 +364,4 @@ Closed entries moved out of OPEN_ITEMS.md by scripts/archive-open-items.py, word
   - DONE: **Musnad Ahmad #6576** - matn completed (`he mentioned the prayer one day` + the second half), grade sahih -> hasan (Darussalam: isnaduhu hasan); Stage 3 pass, P319 MATCH.
   - DONE (operator approved; Stage 3 pass; #1488 Listen re-narrated from the new text and republished, 4 clips, Scribe-checked `to Him` in every language; index 163): Abu Dawud #1488 omits `إليه` (raises his hands **to Him**) in all languages; Tirmidhi #1956 omits `لك` (charity **for you**).
   - KEPT (operator confirmed 2026-11-26): Bukhari #6938 `ألا تقولوه` as `do you not consider` (Hijazi قال = ظن); one-model interpretive notes on #1417, #1521, #2963, #4248, #5027, #2396, #2699, #527, #5984, #6009.
+- **DONE 2026-12-24 (P508): YouTube through publish-run.mjs ran live.** All 4 Shorts of Muslim #2733 published. Google asked "Verify it's you" at the first upload; the operator ran `--verify`, entered the password, and the rerun published.

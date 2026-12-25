@@ -6794,6 +6794,51 @@
       "verified": true,
       "notes": "Old mulberry tree with birds at sunrise. Bukhari 2320 (planting a tree is charity). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b2320-mulberry.json"
+    },
+    "m2733-window.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Clay lamp and a folded traveller cloak at a night window, Prophetic era. Muslim 2733 (dua for a brother in his absence). MODE B, no figures, no angel. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2733-window.json"
+    },
+    "m2733-caravan.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A caravan leaves; a lamp burns in the window. Muslim 2733 (dua for a brother in his absence). MODE B, no figures, no angel. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2733-caravan.json"
+    },
+    "m2733-twolamps.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "One flame lights two wicks: and for you likewise. Muslim 2733 (dua for a brother in his absence). MODE B, no figures, no angel. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2733-twolamps.json"
+    },
+    "m2733-airport.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: a plane leaves, a suitcase by the window. Muslim 2733 (dua for a brother in his absence). MODE B, no figures, no angel. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2733-airport.json"
+    },
+    "m2733-windowsb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Two lit windows in two houses at dawn. Muslim 2733 (dua for a brother in his absence). MODE B, no figures, no angel. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2733-windowsb.json"
     }
   }
 }

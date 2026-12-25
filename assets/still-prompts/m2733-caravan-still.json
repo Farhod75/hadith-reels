@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2733-caravan",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal photograph, no text, no writing, no letters, no logos, no people, no faces, no hands, bright warm natural colours. Medieval era, golden dusk. View from inside a stone room through an arched open window: a small squat unglazed terracotta oil lamp, flat almond slipper shape, round filling hole on top, short nozzle holding one cotton wick with a single small flame on the stone sill in the foreground, far below a small camel caravan with packed loads walks away along a desert track toward the horizon.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2aa6d-c370-7533-bb33-4b7b2b692534",
+  "submitted_utc": "2026-12-24T23:40:49.4493343Z",
+  "completed_utc": "2026-12-24T23:40:58.4953777Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2733-caravan-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c48d/x1uu3bS6knSVIPmRHJeFz_qLXVMe49.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2733-caravan-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7c48d/71w8xZKDeG55PMhUl34jd_2Qpxw5Wj.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 454813189
+}

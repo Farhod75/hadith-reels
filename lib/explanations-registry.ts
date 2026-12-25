@@ -67,6 +67,7 @@ import x_muslim_2631 from '@/content/explanations/muslim-2631.json'
 import x_muslim_2664 from '@/content/explanations/muslim-2664.json'
 import x_muslim_2691 from '@/content/explanations/muslim-2691.json'
 import x_muslim_2699 from '@/content/explanations/muslim-2699.json'
+import x_muslim_2733 from '@/content/explanations/muslim-2733.json'
 import x_muslim_2734 from '@/content/explanations/muslim-2734.json'
 import x_muslim_2747 from '@/content/explanations/muslim-2747.json'
 import x_muslim_2759 from '@/content/explanations/muslim-2759.json'
@@ -148,6 +149,7 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'muslim-2664': x_muslim_2664 as Explanation,
   'muslim-2691': x_muslim_2691 as Explanation,
   'muslim-2699': x_muslim_2699 as Explanation,
+  'muslim-2733': x_muslim_2733 as Explanation,
   'muslim-2734': x_muslim_2734 as Explanation,
   'muslim-2747': x_muslim_2747 as Explanation,
   'muslim-2759': x_muslim_2759 as Explanation,
