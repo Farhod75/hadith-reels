@@ -49,6 +49,7 @@ import x_bukhari_6857 from '@/content/explanations/bukhari-6857.json'
 import x_bukhari_71 from '@/content/explanations/bukhari-71.json'
 import x_ibnmajah_4251 from '@/content/explanations/ibnmajah-4251.json'
 import x_muslim_1005 from '@/content/explanations/muslim-1005.json'
+import x_muslim_102 from '@/content/explanations/muslim-102.json'
 import x_muslim_1048 from '@/content/explanations/muslim-1048.json'
 import x_muslim_1054 from '@/content/explanations/muslim-1054.json'
 import x_muslim_15 from '@/content/explanations/muslim-15.json'
@@ -132,6 +133,7 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'bukhari-71': x_bukhari_71 as Explanation,
   'ibnmajah-4251': x_ibnmajah_4251 as Explanation,
   'muslim-1005': x_muslim_1005 as Explanation,
+  'muslim-102': x_muslim_102 as Explanation,
   'muslim-1048': x_muslim_1048 as Explanation,
   'muslim-1054': x_muslim_1054 as Explanation,
   'muslim-15': x_muslim_15 as Explanation,

@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m102-wetb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no legs, no hands, no text, no lettering, no insects. Close view of a heap of dry pale golden wheat on a woven palm-fibre mat, the top dug open into a hollow; inside the hollow the very same wheat kernels are soaked with water: medium amber-brown, swollen, stuck together in soggy clumps, with visible water droplets and wet sheen. Same grain type, only wet, never black.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2ae98-ed9a-7e91-8c7a-855a8cd37470",
+    "submitted_utc":  "2026-12-25T19:06:27.0997107Z",
+    "completed_utc":  "2026-12-25T19:06:39.9786278Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m102-wetb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7dfdf/8Jr5ojnljthhTm6NL5uNo_Q4Zc61mo.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m102-wetb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7dfdf/TWQMiMf4mvkzd8O4M_v1K_AYhtmtX1.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2029426783
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-crate",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Present day outdoor produce market: a wooden crate of red apples tipped on its side on a stall table, shiny perfect apples that were on top now rolled aside, revealing many bruised, brown, spotted apples that had been hidden underneath, bright daylight.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae8b-ad4b-7951-8d6b-d4403e9e0f8f",
+  "submitted_utc": "2026-12-25T18:51:58.9897703Z",
+  "completed_utc": "2026-12-25T18:52:07.3564451Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-crate-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df88/2TLhURUWa59I3c0F87kue_EenKGs6P.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-crate-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df88/dZa6YY8lhf3F2g0QfnZwA_5YcdFDJk.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1580791342
+}

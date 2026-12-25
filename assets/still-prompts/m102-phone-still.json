@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m102-phone",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Present day kitchen table in morning light: a single used black smartphone lying face up with a clearly visible cracked screen corner, its box open beside it and one blank white paper price tag on a string, honest sale, clean bright composition, screen off.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2ae8b-e669-7543-9a4c-d8ec272d0bc5",
+    "submitted_utc":  "2026-12-25T18:52:13.6086810Z",
+    "completed_utc":  "2026-12-25T18:52:30.2135504Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m102-phone-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7df8a/pa_3CVuGDsHQwH7vja6Rk_fcfTZiao.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m102-phone-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7df8a/H8sgiQrs67rz_cb6r9ieK_3ITGMLLW.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1136336347
+}

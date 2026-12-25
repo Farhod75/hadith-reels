@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-tag",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm daylight, absolutely no people, no hands, no words, no letters, digits only. Close view of a present day market stall counter with fresh produce softly blurred behind. In the centre two overlapping cardboard price tags: the top tag shows a large handwritten number 50 crossed out with a bold red line, and it is lifted and slightly curled at one corner, revealing a second older price tag hidden underneath it that clearly shows the handwritten number 30. Both numbers large and sharp.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2ae9e-2cf7-7052-bcbb-b67b1826029e",
+  "submitted_utc": "2026-12-25T19:12:11.1685412Z",
+  "completed_utc": "2026-12-25T19:12:24.5083952Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-tag-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7e002/yZ55pcSifuLftiuhM_MRP_VbRFfRmY.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-tag-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7e002/x3Jhv-UpfIbH5PWCPlHHH_VK2EDhBv.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m102-tag-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7e002/c1LBWly2QSqlikDBfITPA_HmiiOIUT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1921013770
+}

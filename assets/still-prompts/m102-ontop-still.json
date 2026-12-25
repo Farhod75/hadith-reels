@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-ontop",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Medieval Middle Eastern bazaar stall under stone arches: a heap of wheat with the darker damp grain spread openly on the very top and on a separate cloth in plain view, a brass hanging balance scale beside it, bright daylight.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae8a-eeda-7d53-9a85-768d247cf275",
+  "submitted_utc": "2026-12-25T18:51:10.2392406Z",
+  "completed_utc": "2026-12-25T18:51:35.3518492Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-ontop-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df85/MivLg58N13JRl2wzHxsmM_Hrajlqtd.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-ontop-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df85/K9ung7trWVBfaJYw-lt_C_lq6HKjvT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 735298990
+}

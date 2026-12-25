@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m102-ontopb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no legs, no hands, no text, no lettering, no insects. Medieval Middle Eastern bazaar stall under stone arches: a single large heap of wheat whose entire upper part is visibly wet: amber-brown soggy clumped wheat kernels with water droplets lying openly on top of the dry pale golden wheat below, clear horizontal boundary between wet top and dry base, a brass balance scale beside it, daylight.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2ae99-38d9-73d1-8195-cd643d82c22d",
+    "submitted_utc":  "2026-12-25T19:06:46.6790064Z",
+    "completed_utc":  "2026-12-25T19:06:59.1658922Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m102-ontopb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7dfe1/J38nduN5qFY2EDpEAYNEA_oxz0FVdR.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m102-ontopb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7dfe1/MPWTvH8kXzIkxoyBBt0z0_ZjT4oo2H.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1085213974
+}

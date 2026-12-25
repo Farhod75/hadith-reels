@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-market",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Seventh century Arabian open-air market in Medina at morning: one large conical heap of golden wheat grain on a woven palm-fibre mat on sandy ground, a wooden measuring bowl beside it, low mud-brick walls, palm-frond awnings, date palms in the distance, soft golden sunlight.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae8a-082f-77b2-9023-4238948cd227",
+  "submitted_utc": "2026-12-25T18:50:10.8453206Z",
+  "completed_utc": "2026-12-25T18:50:23.7334065Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-market-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df7e/a20sU2QbK9GjfTo04afvn_8x5dS2lW.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-market-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df7e/hR2pM2y6GdBDThn8i-Hp3_6Rfz7oXc.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 936827640
+}

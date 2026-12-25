@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-car",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm evening light, absolutely no people, no hands, no text, no lettering, no logos. Present day used-car market: an ordinary silver sedan seen from the side, a clearly visible dent and long scratch on its front door left openly in view, unrepaired, a blank white paper price card on the windshield, other parked cars softly blurred, mountains far behind.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae9c-2876-73a3-99a2-56fd618bd41a",
+  "submitted_utc": "2026-12-25T19:09:59.0398041Z",
+  "completed_utc": "2026-12-25T19:10:07.8950173Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-car-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7dff4/4IgyHPQSw8GhQHwAWt23p_ji6vMp5i.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-car-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7dff4/5qsGgCu2bNXY3smEdAJzK_x60Qpucu.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1833112967
+}

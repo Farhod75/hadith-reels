@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-tagb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm daylight, absolutely no people, no hands, no words, no letters, digits only. Close view of a present day market stall counter with fresh produce softly blurred behind. A cardboard sale price tag shows a small number 90 crossed out with a red line and below it a large number 50. That sale tag is peeled half away and tilted to the side, exposing underneath it on the same spot the original older price tag, which clearly shows a single large number 30, not crossed out. Both tags large, sharp and readable.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2ae9e-a45a-79e2-b5c0-687b5824112a",
+  "submitted_utc": "2026-12-25T19:12:41.8509400Z",
+  "completed_utc": "2026-12-25T19:12:54.7716347Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-tagb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7e005/pwm2rRpES-evhIlJagEdZ_WNFL4vJK.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-tagb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7e005/_e92fX1uWAWkiSsCg79h0_gtMcC6uc.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\m102-tagb-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7e005/30CHKqsV5tDIkg9z2X3pe_fdBZG9o7.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 877733598
+}

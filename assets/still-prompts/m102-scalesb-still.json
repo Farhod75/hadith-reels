@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "m102-scalesb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no legs, no hands, no text, no lettering, no insects. Medieval bazaar stall: a coarse burlap sack of grain fallen on its side and spilled open; only a thin top layer is good golden wheat, the rest pouring out from inside is grey sand and pebbles that had been hidden underneath, clearly contrasting, stone floor, daylight.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2ae99-80de-7931-82a2-e12735e044c0",
+    "submitted_utc":  "2026-12-25T19:07:05.0967428Z",
+    "completed_utc":  "2026-12-25T19:07:25.7168084Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\m102-scalesb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7dfe4/X5y7F6udXK2zByDypFzSh_X3LabLUd.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\m102-scalesb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7dfe4/3hb-emuupXF6mskRfDAf4_cyXqXMzU.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1663321247
+}

@@ -6902,6 +6902,69 @@
       "verified": true,
       "notes": "Prophetic era desert valley before sunrise: the opening, Allah has recorded the good and bad deeds. Bukhari 6491 (intending good and bad deeds). MODE B, no figures. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b6491-dawn.json"
+    },
+    "m102-market.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Prophetic era Medina market: a heap of grain on a woven mat, no people. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-market.json"
+    },
+    "m102-wet.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Prophetic era: the heap opened by a hollow, dark damp grain under the dry top. No hand. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-wet.json"
+    },
+    "m102-rain.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Prophetic era: rain falling on the market awning and sacks. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-rain.json"
+    },
+    "m102-ontop.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Medieval bazaar: damp grain spread openly on top, in plain view, beside balance scales. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-ontop.json"
+    },
+    "m102-scales.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Medieval: a grain sack with good wheat on top and sand and pebbles hidden under it: cheating. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-scales.json"
+    },
+    "m102-crate.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Present day market: a crate of apples tipped over, bruised apples hidden under good ones. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-crate.json"
+    },
+    "m102-tagb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Present day market: a sale tag 90 crossed to 50, torn away over the older real price 30: a fake discount. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m102-tagb.json"
     }
   }
 }

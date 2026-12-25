@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "7728b8ce-b899-4c01-83c6-7352dbbb023d",
+    "ref": "muslim #102",
+    "text_arabic": "أنَّ رَسولَ اللهِ صلَّى اللهُ عليه وسلَّم مَرَّ على صُبرةِ طَعامٍ فأدخَلَ يَدَه فيها ، فنالَت أصابِعُه بَلَلًا، فقال: ما هذا يا صاحِبَ الطَّعامِ؟ قال: أصابَتْه السَّماءُ يا رَسولَ اللهِ، قال: أفَلا جَعَلتَه فوقَ الطَّعامِ كَي يَراه النَّاسُ، مَن غَشَّ فليسَ مِنِّي.",
+    "proposed": {
+      "text_english": "The Messenger of Allah ﷺ passed by a pile of food, and he put his hand into it, and his fingers felt moisture. He said, \"What is this, O owner of the food?\" He said, \"It was struck by the rain, O Messenger of Allah.\" He said, \"Why did you not put it on top of the food so that the people could see it? Whoever deceives is not of me.\"",
+      "text_russian": "Поистине, Посланник Аллаха ﷺ проходил мимо кучи еды и опустил в неё свою руку, и пальцы его ощутили влагу. Он сказал: «Что это, о хозяин еды?» Тот ответил: «Её коснулся дождь, о Посланник Аллаха». Он сказал: «Так почему же ты не положил его поверх еды, чтобы люди это видели? Кто обманывает, тот не из меня».",
+      "text_uzbek_cyrillic": "Аллоҳнинг Расули ﷺ бир уюм таомнинг ёнидан ўтиб, қўлини унга тиқдилар, бармоқларига намлик тегди. Шунда: «Эй таом эгаси, бу нима?» — дедилар. У: «Унга ёмғир тегган, эй Аллоҳнинг Расули», — деди. У зот: «Уни одамлар кўриши учун таомнинг устига қўймадингми? Ким алдасa, у мендан эмас», — дедилар.",
+      "text_tajik": "Расули Аллоҳ ﷺ аз пеши тӯдаи таом гузашт, пас дасти худро дар он дохил кард ва ангуштонаш тар шуданд. Гуфт: \"Ин чист, эй соҳиби таом?\" Гуфт: \"Борон ба он расидааст, эй Расули Аллоҳ.\" Гуфт: \"Пас чаро онро болои таом нагузоштӣ, то мардум онро бинанд? Ҳар кӣ фиреб кунад, аз ман нест.\""
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-25T18:44:55+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-25T18:44:58+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-25T18:45:04+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-25T18:45:10+00:00"
+      }
+    }
+  }
+]

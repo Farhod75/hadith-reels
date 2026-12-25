@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-scales",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Medieval bazaar, close view of an antique brass hanging equal-arm balance scale with two round pans on chains; one pan holds grain, and a small flat dark stone is secretly stuck to the underside of that pan, clearly visible from a low angle, warm light, blurred sacks behind.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae8b-6925-7d90-a0cb-fe568844ecdb",
+  "submitted_utc": "2026-12-25T18:51:41.5515230Z",
+  "completed_utc": "2026-12-25T18:51:53.9756244Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-scales-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df86/e1EfLUeO7U_TDfPvHgqxR_Wwy5plGa.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-scales-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df86/0Jkzefaac_ZNdZOtgki7c_UpRCKSqj.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 341464967
+}

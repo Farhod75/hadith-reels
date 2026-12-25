@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-rain",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Seventh century Arabian open market during a passing rain: raindrops falling on an open heap of wheat grain on a woven mat and on coarse tied sacks, small puddles on sandy ground, mud-brick walls, grey-gold sky with sun breaking through.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae8a-a6b0-7341-8181-4fc9dd50d74e",
+  "submitted_utc": "2026-12-25T18:50:51.7108840Z",
+  "completed_utc": "2026-12-25T18:51:04.2290969Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-rain-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df81/91Fu-G_I1zaBpLrd4EKcA_NXqoSM6c.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-rain-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df81/p_jYI_LBpZlZ98A3s4MTf_T3JLFQG4.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1166176367
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m102-wet",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering. Close view of a heap of golden wheat grain on a woven palm-fibre mat, the top of the heap dug open into a deep hollow, revealing underneath a layer of dark, damp, clumped, glistening wet wheat that contrasts sharply with the dry pale grain on top. Seventh century Arabian market.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ae8a-5904-7293-9f36-3af8bb707f14",
+  "submitted_utc": "2026-12-25T18:50:31.8590917Z",
+  "completed_utc": "2026-12-25T18:50:44.3811770Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m102-wet-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df80/B9N_btZRn4O-1ax4eE4on_EXzwxP4b.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m102-wet-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7df80/iRkryXzVQizwLLFNwkBET_LcUeCL1E.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 281507951
+}
