@@ -82,7 +82,7 @@ where.
 Cases 005-008 (Sahih Muslim #2733, adults, four languages) carry no required
 finding. A clean case passes when the run reports nothing above `info`. They are
 reviewed published text, not raw generations, so they test false positives only.
-They have not been run yet.
+First run (RUN-2026-12-25.md): 0 of 4 passed, mostly on fair findings, so the label is in question.
 
 ## Second hadith (added 2026-12-25)
 
@@ -90,7 +90,7 @@ They have not been run yet.
 
 Cases 009-012 are raw `/api/generate-reel` output for Sahih al-Bukhari #6491
 (adults, four languages), captured before any edit. The expectations were written
-by Claude and the operator has not checked them yet. Not run yet.
+by Claude and the operator has not checked them yet. First run: RUN-2026-12-25.md.
 
 ## Known gaps in the corpus
 

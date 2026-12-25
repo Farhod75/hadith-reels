@@ -1,3 +1,10 @@
+## [2026-12-25e] - reel-producing eval run on twelve cases: FAIL
+
+- 001-004: 2 of 4 and one false positive; 009-012: 10 of 12 required; 005-008: 0 of 4 clean.
+- evals/RUN-2026-12-25.md.
+
+---
+
 ## [2026-12-25d] - reel-producing evals: four defect cases (#6491)
 
 - evals cases and expected 009-012: raw generations in EN/RU/UZ/TJ; expectations not yet checked by the operator; not run yet.
