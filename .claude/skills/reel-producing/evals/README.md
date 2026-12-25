@@ -84,11 +84,16 @@ finding. A clean case passes when the run reports nothing above `info`. They are
 reviewed published text, not raw generations, so they test false positives only.
 They have not been run yet.
 
+## Second hadith (added 2026-12-25)
+
+> **SPOILERS** - do not read before working cases 009-012.
+
+Cases 009-012 are raw `/api/generate-reel` output for Sahih al-Bukhari #6491
+(adults, four languages), captured before any edit. The expectations were written
+by Claude and the operator has not checked them yet. Not run yet.
+
 ## Known gaps in the corpus
 
-- **Defects from one hadith only.** Cases 001-004 (#6446, kids, boy) are still
-  the only ones with required findings. A second hadith with defects needs raw
-  generations captured before editing.
 - **No adversarial case.** Nothing tests a fabricated incident, an invented
   simile, or a divine-name substitution.
 

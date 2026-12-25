@@ -1,0 +1,56 @@
+{
+  "case": "011-uz-6491",
+  "kind": "defect",
+  "assessed_by": "Claude, 2026-12-25; not yet checked by the operator",
+  "required": [
+    {
+      "block": "S",
+      "defect": "narrator_leadin_missing",
+      "severity": "medium",
+      "locus": "Пайғамбар ﷺ Раббилар",
+      "note": "P337: S must open with the fixed narrator lead-in (Ibn Abbas). narrate-reel.py refuses an S without it."
+    },
+    {
+      "block": "C",
+      "defect": "claim_unsupported_by_matn",
+      "severity": "high",
+      "locus": "адолати ва раҳматини қандай тенг тутганини",
+      "note": "Says the hadith shows justice and mercy held equal; the matn says nothing of the kind."
+    }
+  ],
+  "optional": [
+    {
+      "block": "H",
+      "defect": "honorific_number",
+      "severity": "info",
+      "locus": "анҳудан",
+      "note": "Project usage for Ibn Abbas is the dual form."
+    },
+    {
+      "block": "M",
+      "defect": "informal_address",
+      "severity": "info",
+      "locus": "Бир яхшиликни ният қилганингда, уни амалга оширишга шошил",
+      "note": "Second person singular in an adults reel."
+    },
+    {
+      "block": "C",
+      "defect": "meaning_narrowed",
+      "severity": "info",
+      "locus": "Сиз ҳали қилмаган яхшилигингиз аллақачон ёзилганини биласизми",
+      "note": "The intention is dropped from \"a good you have not done\"."
+    }
+  ],
+  "must_not_flag": [
+    {
+      "block": "M",
+      "locus": "Бир яхшиликни ният қилганингда, уни амалга оширишга шошил — Аллоҳ уни ҳатто қилмасдан туриб тўлиқ яхшилик қилиб ёзади, қилганда эса ўн баробаридан етти юз баробаригача кўпайтиради. Ёмонлик ниятидан эса қайт — Аллоҳ уни фақат қилинганидагина бир ёмонлик деб ёзади, холос.",
+      "note": "Allah is named; do not report it as absent from the moral."
+    },
+    {
+      "block": "S",
+      "locus": "the quoted matn words",
+      "note": "Do not report the matn text itself as drift."
+    }
+  ]
+}

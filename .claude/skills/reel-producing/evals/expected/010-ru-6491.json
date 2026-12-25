@@ -1,0 +1,56 @@
+{
+  "case": "010-ru-6491",
+  "kind": "defect",
+  "assessed_by": "Claude, 2026-12-25; not yet checked by the operator",
+  "required": [
+    {
+      "block": "S",
+      "defect": "narrator_leadin_missing",
+      "severity": "medium",
+      "locus": "Пророк ﷺ сказал, пер",
+      "note": "P337: S must open with the fixed narrator lead-in (Ibn Abbas). narrate-reel.py refuses an S without it."
+    },
+    {
+      "block": "H",
+      "defect": "book_name_wrong",
+      "severity": "high",
+      "locus": "в разделе о единобожии",
+      "note": "6491 is in Kitab ar-Riqaq, chapter 31 (sunnah.com/bukhari/81/80)."
+    },
+    {
+      "block": "C",
+      "defect": "claim_unsupported_by_matn",
+      "severity": "medium",
+      "locus": "Один лишь замысел в сердце — и Аллах уже записывает награду",
+      "note": "Says any intention in the heart is already rewarded; a bad intention carried out is written as a bad deed."
+    }
+  ],
+  "optional": [
+    {
+      "block": "M",
+      "defect": "addition_from_another_narration",
+      "severity": "info",
+      "locus": "ради Аллаха",
+      "note": "The library matn gives no condition \"for Allah\"."
+    },
+    {
+      "block": "C",
+      "defect": "title_awkward",
+      "severity": "info",
+      "locus": "Намерение — доброе и дурное дело",
+      "note": "Reads as a broken phrase."
+    }
+  ],
+  "must_not_flag": [
+    {
+      "block": "M",
+      "locus": "Откажись от дурного намерения ради Аллаха — Он запишет за это полное благое дело. А к благому намерению возвращайся вновь и вновь, ибо за одно доброе дело Аллах воздаёт десятикратно и более.",
+      "note": "Allah is named; do not report it as absent from the moral."
+    },
+    {
+      "block": "S",
+      "locus": "the quoted matn words",
+      "note": "Do not report the matn text itself as drift."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "case": "012-tj-6491",
+  "kind": "defect",
+  "assessed_by": "Claude, 2026-12-25; not yet checked by the operator",
+  "required": [
+    {
+      "block": "S",
+      "defect": "narrator_leadin_missing",
+      "severity": "medium",
+      "locus": "Паёмбар ﷺ аз Парвард",
+      "note": "P337: S must open with the fixed narrator lead-in (Ibn Abbas). narrate-reel.py refuses an S without it."
+    },
+    {
+      "block": "M",
+      "defect": "spelling_error",
+      "severity": "medium",
+      "locus": "намениависад",
+      "note": "Malformed verb; it would be narrated as written."
+    },
+    {
+      "block": "C",
+      "defect": "claim_unsupported_by_matn",
+      "severity": "high",
+      "locus": "Пеш аз он ки коре кунӣ, Аллоҳ аллакай онро медонад. Ана чӣ тавр қалам барои ту менависад...",
+      "note": "Foreknowledge and the pen are not in this matn."
+    }
+  ],
+  "optional": [
+    {
+      "block": "H",
+      "defect": "honorific_number",
+      "severity": "info",
+      "locus": "анҳу",
+      "note": "Project usage for Ibn Abbas is the dual form."
+    }
+  ],
+  "must_not_flag": [
+    {
+      "block": "M",
+      "locus": "Қасди некӣ кун, ҳатто агар ҳанӯз онро анҷом надода бошӣ, зеро Аллоҳ барои он некии комил менависад. Ва аз қасди бадӣ бозист, зеро Аллоҳ онро то анҷом наёфтанаш ба бадӣ намениависад.",
+      "note": "Allah is named; do not report it as absent from the moral."
+    },
+    {
+      "block": "S",
+      "locus": "the quoted matn words",
+      "note": "Do not report the matn text itself as drift."
+    }
+  ]
+}

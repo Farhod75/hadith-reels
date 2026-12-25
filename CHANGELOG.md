@@ -1,3 +1,9 @@
+## [2026-12-25d] - reel-producing evals: four defect cases (#6491)
+
+- evals cases and expected 009-012: raw generations in EN/RU/UZ/TJ; expectations not yet checked by the operator; not run yet.
+
+---
+
 ## [2026-12-25c] - reel-producing evals: four clean cases (#2733)
 
 - evals/cases and expected 005-008: reviewed adults text in EN/RU/UZ/TJ, no required findings; not run yet.

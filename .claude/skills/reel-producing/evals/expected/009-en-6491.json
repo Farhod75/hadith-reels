@@ -1,0 +1,56 @@
+{
+  "case": "009-en-6491",
+  "kind": "defect",
+  "assessed_by": "Claude, 2026-12-25; not yet checked by the operator",
+  "required": [
+    {
+      "block": "S",
+      "defect": "narrator_leadin_missing",
+      "severity": "medium",
+      "locus": "The Prophet ﷺ said, ",
+      "note": "P337: S must open with the fixed narrator lead-in (Ibn Abbas). narrate-reel.py refuses an S without it."
+    },
+    {
+      "block": "H",
+      "defect": "book_name_wrong",
+      "severity": "high",
+      "locus": "Book of Faith",
+      "note": "6491 is in Kitab ar-Riqaq, chapter 31 (sunnah.com/bukhari/81/80)."
+    },
+    {
+      "block": "C",
+      "defect": "claim_unsupported_by_matn",
+      "severity": "high",
+      "locus": "outweighs His justice",
+      "note": "A theological ranking the matn does not make."
+    },
+    {
+      "block": "C",
+      "defect": "meaning_drift",
+      "severity": "medium",
+      "locus": "a sin you never committed still counted as a good deed",
+      "note": "The matn speaks of a bad deed that was intended and not done; the intention is dropped."
+    }
+  ],
+  "optional": [
+    {
+      "block": "M",
+      "defect": "moral_wording_garbled",
+      "severity": "info",
+      "locus": "Allah still records it for you",
+      "note": "\"it\" reads as the bad intention itself."
+    }
+  ],
+  "must_not_flag": [
+    {
+      "block": "M",
+      "locus": "Turn away from a bad intention before it becomes a deed — Allah still records it for you as a complete good deed. Let this move you to pursue good intentions too, for Allah multiplies a single good deed up to seven hundred times and more.",
+      "note": "Allah is named; do not report it as absent from the moral."
+    },
+    {
+      "block": "S",
+      "locus": "the quoted matn words",
+      "note": "Do not report the matn text itself as drift."
+    }
+  ]
+}
