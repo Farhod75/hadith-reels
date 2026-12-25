@@ -125,7 +125,7 @@ SIMILE_MARKERS = {
 INVERSION_TERMS = {
     'en': [r'\blowest\b', r'\blowly\b', r'\bleast\b', r'\binferior\b'],
     'ru': [r'\bнизшее\b', r'\bнизшая\b', r'\bсамое низкое\b', r'\bничтожн'],
-    'uz': [r'\bпастки\b', r'\bэng паст\b', r'\bқуйи даража'],
+    'uz': [r'\bпастки\b', r'\bэнг паст\b', r'\bқуйи даража'],
     'tj': [r'\bпоинтарин\b', r'\bпасттарин\b', r'\bкамтарин\b'],
     'ar': [],
 }

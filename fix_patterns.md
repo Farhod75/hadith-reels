@@ -18137,3 +18137,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** test_set_rows_are_read_too.
 
 **Status:** FIXED.
+
+---
+
+## PATTERN 511: a lint rule with Latin letters inside a Cyrillic word never matched
+
+**Date:** 2026-12-25  **Repo:** hadith-reels  **Severity:** silent gap in a content check (125 library rows scanned: no mixed words)
+
+**What happened.** The Uzbek weak-grade pattern in scripts/lint-content.py had Latin "ng" inside a Cyrillic word, so it could not match real text.
+
+**Fix.** Retyped in Cyrillic.
+
+**Rule.** Cyrillic regex literals are checked for mixed scripts.
+
+**Tripwire:** scripts/lib/test_lint_mixed_script.py
+
+**Status:** FIXED

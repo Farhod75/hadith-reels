@@ -1,3 +1,9 @@
+## [2026-12-25b] - P511: mixed-script word in lint-content.py
+
+- The Uzbek weak-grade rule had Latin letters inside a Cyrillic word; fixed, test added.
+
+---
+
 ## [2026-12-25] - Bukhari #6491 published (R462-R465)
 
 - Library: Sahih al-Bukhari #6491 (Ibn Abbas) sourced, translated, signed, verified, approved, promoted.
