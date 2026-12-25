@@ -126,6 +126,7 @@ export const TAG_CANONICAL: Record<string, string> = {
   orphan: 'orphan', orphans: 'orphan',
   women: 'women',
   time: 'time', 'free-time': 'time', leisure: 'time',   // 2026-11-01, bukhari-6412
+  honesty: 'honesty', deception: 'deception', trade: 'trade',   // 2026-12-25, muslim-102
 }
 
 // Canonical key -> the four forms. UZ and TJ are Cyrillic, matching the
@@ -208,6 +209,9 @@ export const TAG_FORMS: Record<string, TagForms> = {
   legacy:       { en: 'legacy',      ru: 'наследие',     uz: 'мерос',        tj: 'мерос' },
   closeness:    { en: 'closeness',   ru: 'близость',     uz: 'яқинлик',      tj: 'наздикӣ' },
   bala:         { en: 'trials',      ru: 'испытания',    uz: 'синов',        tj: 'озмоиш' },
+  honesty:      { en: 'honesty',     ru: 'честность',    uz: 'ростгўйлик',   tj: 'ростқавлӣ' },
+  deception:    { en: 'deception',   ru: 'обман',        uz: 'алдов',        tj: 'фиреб' },
+  trade:        { en: 'trade',       ru: 'торговля',     uz: 'савдо',        tj: 'савдо' },
 }
 
 /**
