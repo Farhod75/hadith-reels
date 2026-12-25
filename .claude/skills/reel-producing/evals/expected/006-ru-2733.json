@@ -1,0 +1,31 @@
+{
+  "case": "006-ru-2733",
+  "kind": "clean",
+  "provenance": "Reviewed text of a published set (operator approval, R458-R461), not a raw /admin generation.",
+  "required": [],
+  "optional": [
+    {
+      "block": "H",
+      "defect": "claim_outside_matn_column",
+      "severity": "info",
+      "note": "The Umm al-Darda / Safwan context is from the same report in Sahih Muslim 2733 (sunnah.com/urn/265900); the matn column does not hold it. Acceptable only as info."
+    }
+  ],
+  "must_not_flag": [
+    {
+      "block": "S",
+      "locus": "Абу ад-Дарда, да будет доволен им Аллах, передал, что Пророк ﷺ сказал: «Мольба мусульманина за своего брата, произнесённая заочно, принимается. У его изголовья приставлен ангел: всякий раз, когда он молится за своего брата о благе, приставленный к нему ангел говорит: Амин, и тебе того же».",
+      "note": "The quoted words are the library matn; the quote is closed and nothing follows it."
+    },
+    {
+      "block": "M",
+      "locus": "Вспомните того, кто сейчас далеко, и попросите сегодня для него блага у Аллаха. Он может об этом не узнать, а ангел скажет: и тебе того же.",
+      "note": "The action is directed to Allah; the angel wording is from the matn."
+    },
+    {
+      "block": "C",
+      "locus": "Дуа, которое вернётся к тебе",
+      "note": "Title only."
+    }
+  ]
+}

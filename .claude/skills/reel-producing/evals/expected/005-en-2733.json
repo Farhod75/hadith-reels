@@ -1,0 +1,31 @@
+{
+  "case": "005-en-2733",
+  "kind": "clean",
+  "provenance": "Reviewed text of a published set (operator approval, R458-R461), not a raw /admin generation.",
+  "required": [],
+  "optional": [
+    {
+      "block": "H",
+      "defect": "claim_outside_matn_column",
+      "severity": "info",
+      "note": "The Umm al-Darda / Safwan context is from the same report in Sahih Muslim 2733 (sunnah.com/urn/265900); the matn column does not hold it. Acceptable only as info."
+    }
+  ],
+  "must_not_flag": [
+    {
+      "block": "S",
+      "locus": "Abu Darda (may Allah be pleased with him) narrated that the Prophet ﷺ said: \"The supplication of a Muslim for his brother in his absence is answered. At his head is an angel appointed; every time he supplicates for his brother with good, the angel appointed over him says: Ameen, and for you likewise.\"",
+      "note": "The quoted words are the library matn; the quote is closed and nothing follows it."
+    },
+    {
+      "block": "M",
+      "locus": "Think of someone who is far away and ask Allah for good for him today. He may never know, and the angel says: and for you likewise.",
+      "note": "The action is directed to Allah; the angel wording is from the matn."
+    },
+    {
+      "block": "C",
+      "locus": "A Prayer That Returns to You",
+      "note": "Title only."
+    }
+  ]
+}

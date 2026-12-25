@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6491 - PUBLISHED 2026-12-25 (R462-R465, TG 613-620, YT Cvzm8ZdPNU4 / 83jevWphppg / _iPTb67bl88 / kGKHAG7yM7A, IG+FB by publish-run.mjs; FB AI labels set and seen on all four reel pages; TikTok with the operator); library 25e0f624, slug bukhari-6491. Next reel number: R466.**
+- **Sahih al-Bukhari #6491 - PUBLISHED 2026-12-25 (R462-R465, TG 613-620, YT Cvzm8ZdPNU4 / 83jevWphppg / _iPTb67bl88 / kGKHAG7yM7A, IG+FB by publish-run.mjs; FB AI labels set and seen on all four reel pages; TikTok posted by the operator); library 25e0f624, slug bukhari-6491. Next reel number: R466.**
 - Open: scripts/render-set.py suggest_align raises TypeError when anchors is None.
 - Open: hadith-verifier shows tag names in English in the Uzbek UI (seen on Android, 2026-12-25).
 - **DONE 2026-11-12: R3 - the render record (P358, P407).** The two open parts closed by P407: a

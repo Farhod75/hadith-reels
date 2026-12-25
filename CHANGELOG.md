@@ -1,3 +1,10 @@
+## [2026-12-25c] - reel-producing evals: four clean cases (#2733)
+
+- evals/cases and expected 005-008: reviewed adults text in EN/RU/UZ/TJ, no required findings; not run yet.
+- Bukhari #6491: TikTok posted by the operator.
+
+---
+
 ## [2026-12-25b] - P511: mixed-script word in lint-content.py
 
 - The Uzbek weak-grade rule had Latin letters inside a Cyrillic word; fixed, test added.
