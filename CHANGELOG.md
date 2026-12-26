@@ -1,3 +1,9 @@
+## [2026-12-26c] - Next.js 16.5.3
+
+- next and eslint-config-next 16.5.1 -> 16.5.3 (December 2026 security release); hadith-verifier 16.4.5 -> 16.5.3 the same day.
+
+---
+
 ## [2026-12-26b] - Bukhari #528 published (R474-R477)
 
 - TG 634-641, IG+FB, YouTube; TikTok by the operator. FB AI badge: not yet seen on the reel pages.
