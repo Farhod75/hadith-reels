@@ -6908,7 +6908,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Prophetic era Medina market: a heap of grain on a woven mat, no people. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-market.json"
     },
@@ -6917,7 +6917,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Prophetic era: the heap opened by a hollow, dark damp grain under the dry top. No hand. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-wet.json"
     },
@@ -6926,7 +6926,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Prophetic era: rain falling on the market awning and sacks. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-rain.json"
     },
@@ -6935,7 +6935,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Medieval bazaar: damp grain spread openly on top, in plain view, beside balance scales. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-ontop.json"
     },
@@ -6944,7 +6944,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Medieval: a grain sack with good wheat on top and sand and pebbles hidden under it: cheating. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-scales.json"
     },
@@ -6953,7 +6953,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Present day market: a crate of apples tipped over, bruised apples hidden under good ones. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-crate.json"
     },
@@ -6962,7 +6962,7 @@
       "lanes": [
         "adults"
       ],
-      "verified": false,
+      "verified": true,
       "notes": "Present day market: a sale tag 90 crossed to 50, torn away over the older real price 30: a fake discount. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-tagb.json"
     }

@@ -57,3 +57,17 @@ def test_state_survives_a_round_trip(tmp_path):
     tg.save_state(path, {"en": {"video": 196}})
     assert tg.load_state(path) == {"en": {"video": 196}}
     assert tg.load_state(str(tmp_path / "none.json")) == {}
+
+def test_fetch_failed_is_recorded_as_unknown_and_not_sent_again(tmp_path, monkeypatch):
+    """P512: the server reported fetch failed while Telegram had the video - a re-run doubled it."""
+    (tmp_path / "out").mkdir()
+    sent = []
+    monkeypatch.setattr(tg, "REPO", str(tmp_path))
+    monkeypatch.setattr(tg.am, "reel_ids", lambda n, root: {})
+    monkeypatch.setattr(tg, "plan_language", lambda *a, **k: {"lang": "en", "reel": "r.mp4", "full": "x", "split": False})
+    monkeypatch.setattr(tg, "call", lambda payload: (sent.append(1), (500, {"error": "Post failed: fetch failed"}))[1])
+    argv = ["--number", "1", "--slug", "s", "--langs", "en", "--post"]
+    assert tg.main(argv) == 2
+    assert tg.load_state(str(tmp_path / "out" / "tg-1.json")) == {"en": {"video": "unknown"}}
+    assert tg.main(argv) == 0
+    assert len(sent) == 1

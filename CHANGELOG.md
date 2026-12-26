@@ -1,3 +1,11 @@
+## [2026-12-25f] - Muslim #102 published (R466-R469); P512, P513
+
+- TG 621-629, IG+FB, YouTube, TikTok (operator). Tracker rows, stats, nasheed table, duplicate index, retro.
+- tg-post-set: "fetch failed" is recorded as unknown, not repeated (P512, test added).
+- FB AI badge: UZ and TJ seen on the reel page; EN and RU not yet (P513).
+
+---
+
 ## [2026-12-25e] - reel-producing eval run on twelve cases: FAIL
 
 - 001-004: 2 of 4 and one false positive; 009-012: 10 of 12 required; 005-008: 0 of 4 clean.

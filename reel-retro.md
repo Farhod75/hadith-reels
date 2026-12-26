@@ -2711,3 +2711,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** render-set suggest_align crashes with TypeError when anchors are None.
 **Operator corrections of the assistant:** the ladder sat too low in the frame.
 **The finding:** in the FB edit dialog an AI-label switch shown as on did not prove the label shows on the reel page; check the public page.
+
+---
+
+## R466-R469 - Sahih Muslim #102 - 2026-12-25
+**Shipped:** EN, RU, UZ, TJ - TG 621-629, IG, FB, YouTube; TikTok posted by the operator (720p copies).
+**Caught before publish** wet grain looked black; scales did not show cheating; the price tag sat under the subtitles; UZ voice read the word for cheats as another word (pronunciation rule added).
+**Escaped to publish** the EN Telegram video went out twice (post 622, deleted by the operator).
+**Root causes** weak truck-stop internet: Telegram accepted uploads that the server reported as fetch failed, and the script was re-run.
+**Prevention landed** tg-post-set records such a language as unknown and does not repeat it (P512).
+**Prevention deferred** none.
+**Operator corrections of the assistant:** the phone still was already used in an earlier set; UZ pronunciation.
+**The finding:** the FB AI-label switch read while the edit dialog was loading looks on; only the badge on the public page counts (P513).

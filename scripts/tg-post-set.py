@@ -172,6 +172,11 @@ def main(argv=None):
             continue
         c, d = call({'caption': p['short'] if p['split'] else p['full'], 'videoPath': p['reel']})
         if not (c == 200 and d.get('ok') and d.get('mode') == 'video'):
+            if 'fetch failed' in str(d.get('error')):   # P512: Telegram may have it already
+                state[l] = {'video': 'unknown'}
+                save_state(state_p, state)
+                note(l, 'UNKNOWN', c, d.get('error'), '- look in the channel before --redo %s' % l)
+                return 2
             note(l, 'VIDEO NOT POSTED', c, d.get('error')); return 2
         state[l] = {'video': d['message_id']}
         save_state(state_p, state)

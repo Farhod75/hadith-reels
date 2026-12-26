@@ -18153,3 +18153,35 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** scripts/lib/test_lint_mixed_script.py
 
 **Status:** FIXED
+
+---
+
+## PATTERN 512: a Telegram upload reported as failed had been delivered, and the re-run posted it twice
+
+**Date:** 2026-12-25  **Repo:** hadith-reels  **Severity:** duplicate post in the public channel
+
+**What happened.** On a slow connection (about 40 KB/s up) the local route answered "fetch failed" after 5 minutes. The English video arrived anyway, twice over two attempts (posts 621 and 622). The channel was checked too early and looked empty.
+
+**Fix.** scripts/tg-post-set.py records such a language as unknown, so a re-run skips it. --redo clears it after the channel has been checked.
+
+**Rule.** A timeout on a send is an unknown result, not a failure. Look at the target, after a pause, before sending again.
+
+**Tripwire:** test_fetch_failed_is_recorded_as_unknown_and_not_sent_again in scripts/lib/test_tg_post_set.py
+
+**Status:** FIXED
+
+---
+
+## PATTERN 513: the Facebook AI-label switch looked on while the badge was missing
+
+**Date:** 2026-12-25  **Repo:** hadith-reels  **Severity:** label reported as set when it was not visible
+
+**What happened.** For the EN and RU reels of Muslim #102 the edit dialog showed the AI-label switch on and disabled. The public reel pages had no badge. UZ and TJ, where the switch loaded as off and was turned on and saved, had it.
+
+**Fix.** The check is the badge text on the public reel page. The switch state is not evidence.
+
+**Rule.** Verify a setting where the viewer sees it.
+
+**Tripwire:** none - a manual step in a third-party page, no repo command runs it.
+
+**Status:** OPEN - EN and RU of #102 to be checked by the operator from the phone.
