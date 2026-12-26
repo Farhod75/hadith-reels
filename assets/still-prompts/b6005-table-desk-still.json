@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6005-table-desk",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering, no writing. A medieval study corner with a plastered wall and a wooden window: one low wide wooden table in the middle of the frame. ON TOP OF THE TABLE: on the left a small stack of completely blank cream paper sheets, two cut reed pens and a small clay inkwell; on the right one round flat bread lying on a clean folded linen cloth and a ceramic bowl of warm porridge with a small wooden spoon. All food is on the table top. Under and in front of the table only a clean floor and a small woven sitting cushion, no food on the floor.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b247-3b20-7811-8baa-fc7e9af009b6",
+  "submitted_utc": "2026-12-26T12:15:40.2118776Z",
+  "completed_utc": "2026-12-26T12:17:33.4814039Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6005-table-desk-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7f809/tBC5sf6u7Q4z_vaF7QwZk_7RiVES8c.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6005-table-desk-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7f809/VR564YWcK990vPbVhhnCf_0QZLdhe8.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1197313926
+}

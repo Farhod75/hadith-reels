@@ -1,0 +1,84 @@
+[
+  {
+    "candidate_id": "22103c24-e378-4699-af49-595d3cd37a04",
+    "ref": "bukhari #6005",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "дар биҳишт ин гуна хоҳем буд",
+              "why": "Arabic uses present tense (فِي الجَنَّةِ هَكَذا) meaning 'are like this', but translation renders it as future tense 'will be'."
+            },
+            {
+              "type": "changed",
+              "quote": "ишора карданд",
+              "why": "Arabic verb 'قال' (he said/gestured) is third person singular referring to the Prophet, but translation uses plural 'карданд' (they gestured)."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "5119bd8b27c56f02cab3138a82df8c12e83999f49f61c7a7d02c6e3d3c785a15",
+      "text_english": "a9a0d53a7b1cb8c91d0e35bf9f0080b70efe42da85b2243ba069ee0c50c91189",
+      "text_russian": "334e793b2e6eb1ad4d135b5097274ed762fc990929e3bf0c7a09ff80c3663f32",
+      "text_uzbek_cyrillic": "5519b225dd174e0adb0e591d335008a437cda1ececfa45bee12d257d5527b228",
+      "text_tajik": "bf468e0af66f28a6a3a5282a680c5cf705efd3daa421c9e80907201ff7c102df"
+    },
+    "checked_at": "2026-12-26T03:28:41+00:00"
+  }
+]

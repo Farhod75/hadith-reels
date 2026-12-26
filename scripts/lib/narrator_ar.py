@@ -57,6 +57,8 @@ _RAW = {
     u'معاذ بن جبل': 'Muadh ibn Jabal',
     u'النعمان بن بشير': "Nu'man ibn Bashir",
     u'سلمان الفارسي': 'Salman al-Farisi',
+    u'سهل بن سعد': "Sahl ibn Sa'd",
+    u'سهل بن سعد الساعدي': "Sahl ibn Sa'd",
     u'صهيب': 'Suhaib',
     u'صهيب الرومي': 'Suhaib',
     u'عمر بن الخطاب': 'Umar ibn al-Khattab',

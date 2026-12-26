@@ -76,8 +76,10 @@ function profileDir() {
 async function openBrowser() {
   const { chromium } = await import('@playwright/test');
   try {
-    return await chromium.launchPersistentContext(profileDir(),
+    const ctx = await chromium.launchPersistentContext(profileDir(),
       { channel: 'chrome', headless: false, viewport: { width: 1400, height: 900 } });
+    ctx.setDefaultTimeout(120000); // P515: slow uplink - Studio and the Meta composer load in over 30 s
+    return ctx;
   } catch (e) {
     throw new Error('cannot open the pinned profile - close the Playwright MCP browser first (browser_close). ' + e.message.split('\n')[0]);
   }

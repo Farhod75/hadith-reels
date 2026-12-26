@@ -18201,3 +18201,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** test_suggest_align_without_a_plan_align_returns_nothing
 
 **Status:** FIXED
+
+---
+
+## PATTERN 515: a slow link was reported as a logged-out Meta session, and Studio clicks gave up after 30 s
+
+**Date:** 2026-12-26  **Repo:** hadith-reels  **Severity:** publish stops half way through a set
+
+**What happened.** At about 110 KB/s up, the Meta composer had no upload button 6 s after opening, so the UZ step said "logged out or checkpoint". The session was signed in. YouTube Studio's Create click also hit the 30 s default.
+
+**Fix.** META_UP waits up to 90 s for the button before it judges the session; publish-run.mjs sets a 120 s default timeout on the pinned profile.
+
+**Rule.** Wait for the element before concluding anything from its absence.
+
+**Tripwire:** test_meta_upload_waits_for_the_composer_before_calling_it_logged_out
+
+**Status:** FIXED

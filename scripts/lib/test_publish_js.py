@@ -102,3 +102,8 @@ def test_yt_stops_on_googles_identity_check_before_typing():
     # P508: the dialog covered the title field; only the operator may answer it
     js = pj.yt_js(TEXTS, "en", "7536", "bukhari-7536", repo="R")
     assert js.index("/Verify it.s you/") < js.index("tb.nth(0).click()")
+
+
+def test_meta_upload_waits_for_the_composer_before_calling_it_logged_out():
+    # P515: on a slow link the composer took over 6 s and a signed-in session was reported as a checkpoint
+    assert pj.META_UP.index("waitFor({timeout:90000})") < pj.META_UP.index("logged out or checkpoint")

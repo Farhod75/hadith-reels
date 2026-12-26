@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6005-desk",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering, no writing. A medieval study corner with a plastered wall and a window: a very low wooden writing desk holding a small stack of completely blank cream paper sheets, two cut reed pens and a small clay inkwell; beside the desk a round flat bread and a ceramic bowl of warm porridge with a small wooden spoon, set ready for a child, a small woven floor cushion. No cutting board, no kitchen.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2b241-17dc-7ef0-96f6-6e23efdc8a36",
+    "submitted_utc":  "2026-12-26T12:08:59.5221750Z",
+    "completed_utc":  "2026-12-26T12:09:12.7475670Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6005-desk-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7f7d7/4CrdCY6vJHQZedF24yjce_d37Bxeg8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6005-desk-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7f7d7/ZYLKdNwjBJNqSsdQqcx1T_6cRq1BTw.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  924102939
+}

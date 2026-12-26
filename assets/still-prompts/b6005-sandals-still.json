@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6005-sandals",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh century Arabia: stone threshold of a mud-brick house with one adult pair and one child pair of brown leather thong sandals side by side. No people, no hands, no lettering.",
+  "note": "sidecar written by hand: the generating run was cut off before it wrote one; prompt is abridged",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6005-sandals-1.jpg"
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6005-sandals-2.jpg"
+    }
+  ],
+  "chosen": 1
+}

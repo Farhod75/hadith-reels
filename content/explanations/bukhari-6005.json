@@ -1,0 +1,41 @@
+{
+  "schema": 2,
+  "slug": "bukhari-6005",
+  "library_id": "29beffdb-b556-44ed-bd04-6e05993a8c59",
+  "collection": "Sahih al-Bukhari",
+  "hadith_number": "6005",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "66269",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-25",
+      "references_ar": "صحيح البخاري (8/ 9) (6005)، فتح الباري لابن حجر (10/ 436)، إرشاد الساري لشرح صحيح البخاري (8/ 172) (9/ 21).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/66269",
+          "raw": "raw/hadeethenc-66269-ar.json",
+          "raw_sha256": "c53c81fd20f7c0d3f4d17cf575a2cf9f0caa90f95b53da442298b294059d72b6",
+          "title": "أنا وكافل اليتيم في الجنة هكذا",
+          "hadeeth": "عَنْ سَهْلِ بْنِ سَعْدٍ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «أَنَا وَكَافِلُ اليَتِيمِ فِي الجَنَّةِ هَكَذَا» وَقَالَ بِإِصْبَعَيْهِ السَّبَّابَةِ وَالوُسْطَى.",
+          "explanation": "قال النبي صلى الله عليه وسلم: أنا ومن يكفل اليتيم ويقوم بأمره وبمصالحه نكون في الجنة هكذا، وأشار بأصبعيه السبابة، وهي التي يشار بها في تشهد الصلاة، والوسطى، وفرق بينهما شيئًا قليلًا، كما في رواية البخاري الأخرى، وهذا إثبات لقرب منزلة كافل اليتيم من منزلته عليه الصلاة والسلام في الجنة؛ لأنه ليس بين الوسطى والسبابة إصبع آخر، وفرق بينهما إشارة إلى أن بين درجته صلى الله عليه وسلم ودرجة كافل اليتيم قدر تفاوت ما بين السبابة والوسطى.",
+          "lessons": [
+            "فضل من يكفل يتيمًا، وهو مرافقة النبي صلى الله عليه وسلم في الجنة."
+          ],
+          "word_meanings": [
+            {
+              "word": "فرّج بينهما",
+              "meaning": " فرق بينهما."
+            }
+          ],
+          "attribution": "رواه البخاري",
+          "grade": "صحيح"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "22103c24-e378-4699-af49-595d3cd37a04",
+    "ref": "bukhari #6005",
+    "text_arabic": "أنا وكافِلُ اليَتيمِ في الجَنَّةِ هَكَذا ، وقال بإصبَعَيه السَّبَّابةِ والوُسطى.",
+    "proposed": {
+      "text_english": "I and the one who cares for an orphan will be in Paradise like this, and he gestured with his index and middle fingers.",
+      "text_russian": "Я и попечитель сироты будем в Раю вот так, — и он показал двумя пальцами: указательным и средним.",
+      "text_uzbek_cyrillic": "Мен ва етимни кафолатловчи киши жаннатда мана бундайдирмиз, деди ва шаҳодат бармоғи билан ўрта бармоғини ишора қилди.",
+      "text_tajik": "Ман ва сарпарасти ятим дар биҳишт чунинем, ва бо ангуштони шаҳодат ва миёнаи худ ишора карданд."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-26T03:26:06+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-26T03:26:11+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-26T03:26:21+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-26T03:26:27+00:00"
+      }
+    }
+  }
+]

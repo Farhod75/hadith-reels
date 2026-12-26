@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6005-backpack",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering, no writing. Present day bright home entryway in the morning: a small child school backpack in blue standing on a wooden bench, a new pair of small child sneakers, a true left and right pair, neatly on the floor below, and a closed lunch box beside the backpack, clean wall, warm sunlight through the open front door, plain items with no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b0c7-3512-7eb1-93c1-c7aa453d6b87",
+  "submitted_utc": "2026-12-26T05:16:14.2266017Z",
+  "completed_utc": "2026-12-26T05:16:27.4413340Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6005-backpack-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ee2a/QgXluw_7Nawif-_ZeB4jo_Cw51W46g.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6005-backpack-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ee2a/U2UWax6ZyVk68xt2FEuT5_SMSb8G3J.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1995509052
+}

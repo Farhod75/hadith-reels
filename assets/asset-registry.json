@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -6965,6 +6965,51 @@
       "verified": true,
       "notes": "Present day market: a sale tag 90 crossed to 50, torn away over the older real price 30: a fake discount. Muslim 102 (whoever cheats). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m102-tagb.json"
+    },
+    "b6005-sandals.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: adult and child sandals side by side on a mud-brick house threshold. No people. Bukhari 6005 (the orphan guardian). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6005-sandals.json"
+    },
+    "b6005-olives.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Paradise-like garden: two olive trees standing close with a small gap of light. Bukhari 6005 (the orphan guardian). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6005-olives.json"
+    },
+    "b6005-table-desk.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval study table: blank paper, reed pen, inkwell, porridge and flat bread on cloth for a child. Bukhari 6005 (the orphan guardian). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6005-table-desk.json"
+    },
+    "b6005-backpack.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day entryway: child backpack, lunch box and sneakers. Bukhari 6005 (the orphan guardian). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6005-backpack.json"
+    },
+    "b6005-table.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day family table with one extra child place set. Bukhari 6005 (the orphan guardian). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6005-table.json"
     }
   }
 }

@@ -2723,3 +2723,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** none.
 **Operator corrections of the assistant:** the phone still was already used in an earlier set; UZ pronunciation.
 **The finding:** the FB AI-label switch read while the edit dialog was loading looks on; only the badge on the public page counts (P513).
+
+---
+
+## R470-R473 - Sahih al-Bukhari #6005 - 2026-12-26
+**Shipped:** EN, RU, UZ, TJ - TG 630-633, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** bare toes in the sandals still; a writing board that looked like a cutting board; bread lying on the floor; a retired nasheed in the RU set (render gate).
+**Escaped to publish** TJ and UZ subtitles spell the honorific as it was voiced.
+**Root causes** weak uplink: 30 s and 6 s waits in the publish steps were too short.
+**Prevention landed** longer waits, one test (P515).
+**Prevention deferred** subtitle honorific (OPEN_ITEMS).
+**Operator corrections of the assistant:** none.
+**The finding:** the first still prompt did not say where the bread goes, and it went on the floor.

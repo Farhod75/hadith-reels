@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6005-olives",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering, no writing. A serene lush green garden of paradise-like beauty: exactly two tall olive trees of the same kind standing very close side by side, one slightly taller, a narrow small gap of bright golden light between their trunks, their crowns almost touching, soft green grass and small white flowers, luminous sky. Both whole trees inside the frame, centered.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b0b9-6bef-7f40-b152-a9663d81d79e",
+  "submitted_utc": "2026-12-26T05:01:10.3027819Z",
+  "completed_utc": "2026-12-26T05:01:23.9293329Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6005-olives-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7edd0/mKaqYdAeHn9zwaY3lYJPb_zlTZGIs6.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6005-olives-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7edd0/fA7ccLy8mf90_Zu7e2JAX_eYRexlta.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 710360978
+}

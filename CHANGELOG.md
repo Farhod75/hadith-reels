@@ -1,3 +1,12 @@
+## [2026-12-26] - Bukhari #6005 published (R470-R473); P515
+
+- TG 630-633, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four reel pages.
+- P513 follow-up: the EN and RU reels of Muslim #102 now show the badge.
+- publish-js META_UP and publish-run timeouts for a slow link (P515, test added).
+- Narrator Sahl ibn Sa'd; 8 narration takes published (Muslim #102, Bukhari #6005).
+
+---
+
 ## [2026-12-26] - HV tester invitation, detailed
 
 ### Added

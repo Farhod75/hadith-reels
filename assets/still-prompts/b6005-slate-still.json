@@ -1,0 +1,30 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6005-slate",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no text, no lettering, no writing. A medieval study corner with a plastered wall and wooden shelf: a completely blank smooth wooden writing board with a small rounded handle at the top leaning against the wall, a small clay inkwell, a cut reed pen, and beside them a round flat bread and a ceramic bowl of warm porridge with a small wooden spoon, set ready for a child, warm window light from the side.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  2,
+    "request_id":  "01a2b0bc-a791-7e42-bb93-8af624072acb",
+    "submitted_utc":  "2026-12-26T05:04:42.7173216Z",
+    "completed_utc":  "2026-12-26T05:05:04.1650943Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6005-slate-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7ede6/MvM6GiS92-afFtrKTWnOn_2mJFPMZj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6005-slate-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab7ede6/HbsWdkh5O1KVGYXHuesJR_4qtyo8zS.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1333843502
+}
