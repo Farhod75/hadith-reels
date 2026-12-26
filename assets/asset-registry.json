@@ -7010,6 +7010,51 @@
       "verified": true,
       "notes": "Present day family table with one extra child place set. Bukhari 6005 (the orphan guardian). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b6005-table.json"
+    },
+    "b528-door.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: clear stream past a mud-brick house door. No people. Bukhari 528 (the river at the door). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b528-door.json"
+    },
+    "b528-steps.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval river steps, brass ewer, folded cloth, water running over the stone. Bukhari 528 (the river at the door). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b528-steps.json"
+    },
+    "b528-basin.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: washbasin with clear water and soap. Bukhari 528 (the river at the door). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b528-basin.json"
+    },
+    "b528-mat.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: prayer mat in a calm room. Bukhari 528 (the river at the door). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b528-mat.json"
+    },
+    "b528-court.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral: mosque courtyard with clear ablution pool. Bukhari 528 (the river at the door). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b528-court.json"
     }
   }
 }

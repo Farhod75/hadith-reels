@@ -1,3 +1,11 @@
+## [2026-12-26b] - Bukhari #528 published (R474-R477)
+
+- TG 634-641, IG+FB, YouTube; TikTok by the operator. FB AI badge: not yet seen on the reel pages.
+- RU Telegram video arrived despite "fetch failed" (P512 held); only the text reply was sent afterwards.
+- #528 added to the library (also Muslim #667); 4 narration takes published.
+
+---
+
 ## [2026-12-26] - Bukhari #6005 published (R470-R473); P515
 
 - TG 630-633, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four reel pages.

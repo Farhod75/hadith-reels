@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b528-court",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright luminous midday, deep blue sky, absolutely no people, no hands, no text, no lettering, no calligraphy. A quiet mosque courtyard: a wide shallow rectangular ablution pool of perfectly clear still water reflecting white marble arches, clean pale stone paving, low stone seats along the pool edge. Peaceful and spotless. Pool in the lower half, arches above.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b37a-49aa-7180-ae9b-f11d623bfb24",
+  "submitted_utc": "2026-12-26T17:51:05.2754324Z",
+  "completed_utc": "2026-12-26T17:51:14.3025209Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b528-court-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffdb/XhdGeQKhzDIRh5yVlvq2k_kZK5J4BO.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b528-court-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffdb/YRa0ebUuizW4YWXp9jiYA_mw3pUYvB.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 412210481
+}

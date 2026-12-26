@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b528-basin",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright clean natural light, absolutely no people, no hands, no text, no lettering, no logos. Present day: a simple white ceramic washbasin filled to the brim with perfectly clear water, a single chrome tap with a thin stream falling into it making gentle ripples, a plain bar of white soap on a small dish, a fresh folded white towel beside it, light stone countertop, plain pale wall, no mirror. Basin centered.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b379-cc2f-76f3-a7e5-dded4558c949",
+  "submitted_utc": "2026-12-26T17:50:33.2610047Z",
+  "completed_utc": "2026-12-26T17:50:42.1415800Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b528-basin-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffd8/RbPq48xr-HNVuMTSWX5XP_L5QhtG8d.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b528-basin-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffd8/qXSfTDCgZNkH04xsy0bwn_rP5U2GJi.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1551414207
+}

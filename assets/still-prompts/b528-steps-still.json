@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b528-steps",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright clear midday light, absolutely no people, no hands, no footprints, no text, no lettering. Medieval Central Asia: wide worn stone steps leading down into a clear flowing river, on the top step one hammered brass ewer with a curved spout and a neatly folded plain white cotton cloth, the lower steps glistening wet with fresh water splashes and droplets, old baked brick embankment wall. Objects in the middle of the frame.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b37a-d278-7342-a48d-cbfa8ebf3098",
+  "submitted_utc": "2026-12-26T17:51:40.2999103Z",
+  "completed_utc": "2026-12-26T17:51:49.3011981Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b528-steps-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffde/8O1RRhY2FR_NYaBATWO9-_FytVDWdY.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b528-steps-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffde/9E8bsnQTx44NadU2UUJ5Y_yYjeruAd.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1886773872
+}

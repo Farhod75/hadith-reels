@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b528-door",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural daylight, absolutely no people, no hands, no animals, no text, no lettering. Seventh century Arabia: a simple single-storey sun-dried mud brick house with a flat roof and palm trunk beam ends, a plain rough palm wood plank door with no carving and no metal fittings. A clear shallow stream of fresh running water flows right past the doorstep, smooth pebbles visible under the water, two flat stepping stones at the door. Whole door and the water inside the frame, lower third calm water.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b379-1dbc-7fb3-9f2c-7f137054716a",
+  "submitted_utc": "2026-12-26T17:49:48.5357894Z",
+  "completed_utc": "2026-12-26T17:50:10.7358031Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b528-door-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffd4/Ffo8mR9MfZeCWhucu1w8h_hu3x897M.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b528-door-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffd4/NfXqry-va7oa7Q0PFQbyX_grgKekOw.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1733074811
+}

@@ -2735,3 +2735,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** subtitle honorific (OPEN_ITEMS).
 **Operator corrections of the assistant:** none.
 **The finding:** the first still prompt did not say where the bread goes, and it went on the floor.
+
+---
+
+## R474-R477 - Sahih al-Bukhari #528 - 2026-12-26
+**Shipped:** EN, RU, UZ, TJ - TG 634-641, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** six-toed wet footprints in a steps still (regenerated without them); UZ and TJ wording defects in the candidate translation.
+**Escaped to publish** TJ and UZ subtitles spell the honorific as it was voiced.
+**Root causes** slow Telegram upload through the dev server: one "fetch failed" for a video that had arrived.
+**Prevention landed** none new; P512 worked.
+**Prevention deferred** subtitle honorific (OPEN_ITEMS).
+**Operator corrections of the assistant:** the river source was unclear in still 2a; 2b chosen.
+**The finding:** a still that shows water needs to show where it comes from.

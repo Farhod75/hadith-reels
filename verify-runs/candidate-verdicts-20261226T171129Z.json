@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "1731ba5e-da92-43fe-b884-60a7acac8d55",
+    "ref": "bukhari #528",
+    "agreement": "pass",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "чирки бадани ӯ",
+              "why": "Arabic 'دَرَنِه' (his filth) does not explicitly mention 'body' (بدن); the addition is minor and implied by the word but not present in the source text."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "745331df0f479f58b22f634bdfafac86dc604a5436b59247a5bebb08c898f0d4",
+      "text_english": "c2cf1d4627955bbd439d7589580cd78dfc3b95e0d2ec6a4266d585bde7c3f6e0",
+      "text_russian": "9363cf295ab30b224933a919a7d6633151a879535bbd493f35dba8452753fefe",
+      "text_uzbek_cyrillic": "6066b0fe129e72187f6ae02ae5e4d6b4e0314a3867c93b3188d743efe6d4bca0",
+      "text_tajik": "35477f199f9c658bd4606059596c73b652631bc3904cf942511292b29b012b21"
+    },
+    "checked_at": "2026-12-26T17:12:10+00:00"
+  }
+]

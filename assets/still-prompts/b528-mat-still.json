@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b528-mat",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright soft daylight from the side, absolutely no people, no hands, no text, no lettering, no calligraphy, no pictures of buildings. Present day: a single plain deep green prayer mat with a simple geometric border, unrolled flat on a light wooden floor in a calm airy room, its top end pointing toward a plain blank cream wall, no door, no window and no sun in view, a small green houseplant in the corner. Camera slightly above, whole mat inside the frame.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b37a-0a28-7cd0-ad16-156b52d91b86",
+  "submitted_utc": "2026-12-26T17:50:49.1461146Z",
+  "completed_utc": "2026-12-26T17:50:57.9759694Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b528-mat-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffd9/BTr5EPuuZQPiNTAeKKtl-_fAMrfXZI.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b528-mat-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab7ffd9/pe7FCmlzelczICyzffh9x_1K3U6x7o.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 823274786
+}

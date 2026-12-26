@@ -1,0 +1,9 @@
+{
+  "reviewed_sha256": "3f0d18bbbfbf04f673ce9ed9cc816f162277c46e3c114f682b1a64b52a90de7e",
+  "signed_at": "2026-12-26T17:13:08+00:00",
+  "rows": 1,
+  "source": "out\\candidate-translations.json",
+  "refs": [
+    "bukhari #528"
+  ]
+}
