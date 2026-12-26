@@ -23,7 +23,8 @@ written here in the same session.
   Google Group https://groups.google.com/g/hadithverifier-testers then opt in at
   https://play.google.com/apps/testing/com.hadithverifier.app (12 testers x 14 days before
   production). Every new reel's Telegram/YouTube text carries the tester line
-  (scripts/lib/hv_android.py, P472). Public store link only after production.
+  (scripts/lib/hv_android.py, P472). Public store link only after production. Full step-by-step invitation
+  to send to people: docs/HV_TESTER_INVITE.md (RU/UZ/TJ/EN; includes the 5-15 min wait).
 - **HV public contact:** hadithverifier@gmail.com (the operator's personal email stays private).
 - **Sunnah.com API key:** received 2026-12-07, in `.env.local` as `SUNNAH_API_KEY` (HR only;
   never in a client bundle). Limits 5 req/s, 5,000/day. Muslim numbering on sunnah.com differs

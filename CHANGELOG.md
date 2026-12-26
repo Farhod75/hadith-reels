@@ -1,3 +1,11 @@
+## [2026-12-26] - HV tester invitation, detailed
+
+### Added
+
+- **docs/HV_TESTER_INVITE.md:** step-by-step Google Play closed-test invitation for HV in RU/UZ/TJ/EN (check account, join group, become a tester, WAIT 5-15 min, install, what to do if not available). Operator 2026-12-26: same as Al-Mudarris. Docs only.
+
+---
+
 ## [2026-12-25g] - P514: render-set without a plan-level align no longer crashes
 
 - scripts/render-set.py guard and message; one test.
