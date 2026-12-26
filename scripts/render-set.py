@@ -206,6 +206,8 @@ def suggest_align(anchors, lang_data, caps, tail_pad, step=0.01, passes=40):
     """PURE. P449: the plan's own anchor kinds first; when they cannot fit, the matn/moral
     boundary moves one clip at a time (the last matn anchor becomes moral, or the first moral
     one becomes matn) - #6019 needed exactly that. Same return as _fit_align."""
+    if not anchors:        # P514: only per-language aligns, no plan-level one
+        return None, None
     kinds = [a.partition(':')[0] for a in anchors]
     variants = [list(anchors)]
     for k in range(1, len(anchors)):
@@ -476,7 +478,9 @@ def main(argv=None):
               % (lang, nar, src, ('aligned, longest %.2fs' % need) if durations else ('%.2fs per clip' % need),
                  which, cfg['bed'], float(gain)))
         jobs.append((lang, scenes, cfg['bed'], float(gain), durations))
-    if align_stop and len(lang_data) == len(langs):
+    if align_stop and not align:
+        print('  no plan-level "align" to suggest from - move the anchors in langs.<lang>.align')
+    elif align_stop and len(lang_data) == len(langs):
         caps = [max(c, sc) for (_, c), (_, sc) in zip(std, slow)] if slow and len(slow) == len(std) else [c for _, c in std]
         sug, res = suggest_align(align, lang_data, caps, tail_pad)
         if sug:

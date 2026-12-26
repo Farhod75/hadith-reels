@@ -18185,3 +18185,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** none - a manual step in a third-party page, no repo command runs it.
 
 **Status:** OPEN - EN and RU of #102 to be checked by the operator from the phone.
+
+---
+
+## PATTERN 514: render-set crashed with TypeError instead of saying which anchors to move
+
+**Date:** 2026-12-25  **Repo:** hadith-reels  **Severity:** dry run dies on a traceback
+
+**What happened.** A plan with anchors only under langs.<lang>.align had no plan-level align. When one language stopped on P386, main() passed None to suggest_align().
+
+**Fix.** suggest_align() returns (None, None) for no anchors, and main() prints where to move them.
+
+**Rule.** A helper that runs only on the failure path gets a test with the optional input missing.
+
+**Tripwire:** test_suggest_align_without_a_plan_align_returns_nothing
+
+**Status:** FIXED

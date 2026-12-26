@@ -279,3 +279,7 @@ def test_a_language_can_carry_its_own_align():
     a = rs.aligned_durations(['start', 'matn:0.31', 'matn:0.52', 'moral'], 19.1, 21.2, 7.92, 40.9, 0.6)
     b = rs.aligned_durations(['start', 'matn:0.57', 'matn:0.85', 'moral'], 19.1, 21.2, 7.92, 40.9, 0.6)
     assert a[0] < b[0] and len(a) == len(b) == 4
+
+def test_suggest_align_without_a_plan_align_returns_nothing():
+    """P514: every language had its own align and the plan none - len(None) crashed the dry run."""
+    assert rs.suggest_align(None, _LANGS_6019, _CAPS, 1.0) == (None, None)

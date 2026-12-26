@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-427 patterns in 440 entries, frontier **P513**. The P-sequence is shared with
+428 patterns in 441 entries, frontier **P514**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -488,5 +488,6 @@ BEFORE changing it.
 - **P511** - a lint rule with Latin letters inside a Cyrillic word never matched
 - **P512** - a Telegram upload reported as failed had been delivered, and the re-run posted it twice
 - **P513** - the Facebook AI-label switch looked on while the badge was missing
+- **P514** - render-set crashed with TypeError instead of saying which anchors to move
 
-<!-- pattern-index-stamp entries=440 patterns=427 frontier=513 sha1=cbf054dfa2befa3813c4cd514a56de1dc5ea0c2c -->
+<!-- pattern-index-stamp entries=441 patterns=428 frontier=514 sha1=a3793e87becb1fc28c21eed5f4329e95cb72e934 -->

@@ -1,3 +1,9 @@
+## [2026-12-25g] - P514: render-set without a plan-level align no longer crashes
+
+- scripts/render-set.py guard and message; one test.
+
+---
+
 ## [2026-12-25f] - Muslim #102 published (R466-R469); P512, P513
 
 - TG 621-629, IG+FB, YouTube, TikTok (operator). Tracker rows, stats, nasheed table, duplicate index, retro.

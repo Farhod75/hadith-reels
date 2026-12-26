@@ -25,7 +25,6 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih Muslim #102 (Whoever Cheats Is Not of Us) - PUBLISHED 2026-12-25 (R466-R469, TG 621-629, YT Hhpof8w4K4Q / kaX9fWcccMY / xC9d-Bv_-4k / nWHAoOijvFM, IG+FB by publish-run.mjs; TikTok by the operator); library 1abab506, slug muslim-102. OPEN: FB AI badge on EN and RU (P513). Next reel number: R470.**
-- Open: scripts/render-set.py suggest_align raises TypeError when anchors is None.
 - Open (agent #13, run 2026-12-25 failed): operator to rule whether a moral must direct the action to Allah; check TJ draft #2733 H/M wording; re-label cases 005-008.
 - Open: hadith-verifier shows tag names in English in the Uzbek UI (seen on Android, 2026-12-25).
 - **DONE 2026-11-12: R3 - the render record (P358, P407).** The two open parts closed by P407: a
