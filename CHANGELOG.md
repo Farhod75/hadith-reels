@@ -1,3 +1,11 @@
+## [2026-12-27] - Bukhari #2078 published (R478-R481)
+
+- TG 642-645, IG+FB, YouTube, TikTok (operator).
+- FB AI label on in all four editors; badge seen on EN and RU, not yet on UZ and TJ.
+- #528 AI badge closed: seen on all four reel pages.
+
+---
+
 ## [2026-12-26c] - Next.js 16.5.3
 
 - next and eslint-config-next 16.5.1 -> 16.5.3 (December 2026 security release); hadith-verifier 16.4.5 -> 16.5.3 the same day.

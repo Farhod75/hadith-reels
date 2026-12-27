@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2078-purse",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural daylight, absolutely no people, no hands, no animals, no text, no lettering, no writing. Seventh century Arabia: close view of a worn old leather drawstring pouch lying open, limp and completely empty, turned partly inside out, with one single small worn copper coin beside it on a bare wooden market counter, soft shade with a shaft of sunlight, mud-brick wall behind.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b52f-7268-7150-846d-b3651d67b270",
+  "submitted_utc": "2026-12-27T01:48:34.7741985Z",
+  "completed_utc": "2026-12-27T01:48:48.6347574Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2078-purse-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b0c/zkqJ0x0VGu9Q2clQA9To__aHYQdPFl.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2078-purse-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b0c/0rDU2-fzo8QhflbZT__3Z_xSuZOSsb.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 987127112
+}

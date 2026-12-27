@@ -7055,6 +7055,51 @@
       "verified": true,
       "notes": "Moral: mosque courtyard with clear ablution pool. Bukhari 528 (the river at the door). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b528-court.json"
+    },
+    "b2078-stall.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Prophetic era: market counter, balance scales, coin pouches, tally sticks. No people. Bukhari 2078 (the merchant who pardoned debtors). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2078-stall.json"
+    },
+    "b2078-purse.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Empty leather pouch and one copper coin: the debtor in hardship. Bukhari 2078 (the merchant who pardoned debtors). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2078-purse.json"
+    },
+    "b2078-torn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Medieval: a debt document torn in two, pen, inkwell. Bukhari 2078 (the merchant who pardoned debtors). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2078-torn.json"
+    },
+    "b2078-door.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Open door into a lit garden: Allah pardoned him. Bukhari 2078 (the merchant who pardoned debtors). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2078-door.json"
+    },
+    "b2078-ledger.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": false,
+      "notes": "Moral, present day: shop debt notebook, 120 crossed out, 0 beside it (figures drawn in code over ledger-1). Bukhari 2078 (the merchant who pardoned debtors). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2078-ledger.json"
     }
   }
 }

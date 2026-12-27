@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2078-note",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural daylight, absolutely no people, no hands, no animals, no text, no lettering, no writing. Medieval Central Asia caravanserai merchant room with a fired-brick pointed arch niche: on a low wooden table one completely blank cream parchment sheet torn clean into two halves lying slightly apart, a cut reed pen, a small clay inkwell, a closed leather coin pouch, warm window light.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b52f-c55f-7702-9d2f-176190a877eb",
+  "submitted_utc": "2026-12-27T01:48:56.2189089Z",
+  "completed_utc": "2026-12-27T01:49:05.3533889Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2078-note-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b0e/67AIhox2Iue5LnEyxChww_s7ozHJWp.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2078-note-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b0e/C6-H_Rfg7l2XCZgCzEcXk_X33dzJaR.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 2096360497
+}

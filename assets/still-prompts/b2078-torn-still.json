@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2078-torn",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural daylight, absolutely no people, no hands, no text, no lettering, no writing. Close top-down view from slightly above of a low wooden table in a medieval Central Asian merchant room: the main subject, large in the middle of the frame, is one old cream parchment document that has been ripped in half - two separate pieces with rough jagged ragged torn edges facing each other, a clear strip of dark wood visible between them. Beside them a cut reed pen, a small clay inkwell and a closed leather coin pouch. Warm window light, fired-brick wall softly behind.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b532-0cd1-7041-852e-87d977579466",
+  "submitted_utc": "2026-12-27T01:51:25.4569343Z",
+  "completed_utc": "2026-12-27T01:51:34.8022853Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2078-torn-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b1d/n5kepf7nEnnkXDsihvPwn_g6i5iknn.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2078-torn-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b1d/tCjHdcl6g5MvKAN5aW5Hs_MwoDGnPu.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 427656413
+}

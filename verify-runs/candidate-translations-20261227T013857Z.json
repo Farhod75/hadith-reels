@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "20f0578c-9ce8-480f-a05f-af930a604fed",
+    "ref": "bukhari #2078",
+    "text_arabic": "كان تاجِرٌ يُدايِنُ النَّاسَ ، فإذا رَأى مُعسِرًا قال لفِتيانِه : تَجاوزوا عنه ؛ لَعَلَّ اللهَ أن يَتَجاوزَ عَنَّا، فتَجاوزَ اللهُ عنه.",
+    "proposed": {
+      "text_english": "There was a merchant who used to lend to people. Whenever he saw one in hardship, he would say to his young men: \"Overlook his debt; perhaps Allah will overlook our sins.\" So Allah overlooked his sins.",
+      "text_russian": "Был торговец, который давал людям в долг. И если он видел находящегося в затруднении, он говорил своим слугам: «Простите ему; быть может, Аллах простит нас». И Аллах простил его.",
+      "text_uzbek_cyrillic": "Бир савдогар одамларга қарз берарди. Қачонки қийналган (камбағал)ни кўрса, йигитларига: «Ундан кечингиз, шояд Аллоҳ биздан кечса», - дерди. Шунда Аллоҳ ундан кечди.",
+      "text_tajik": "Тоҷире буд, ки ба мардум қарз медод; чун касеро тангдаст медид, ба ғуломони худ мегуфт: «Аз ӯ гузашт кунед, шояд Аллоҳ аз мо гузарад». Пас Аллоҳ аз ӯ гузашт кард."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-27T01:38:47+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-27T01:38:49+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-27T01:38:52+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-27T01:38:57+00:00"
+      }
+    }
+  }
+]

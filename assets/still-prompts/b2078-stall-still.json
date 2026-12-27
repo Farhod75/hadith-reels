@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2078-stall",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural daylight, absolutely no people, no hands, no animals, no text, no lettering, no writing. Seventh century Arabia market: a merchant's low wooden counter under a woven palm-leaf awning, one small hand-held equal-arm bronze balance with two shallow round pans each hanging from three thin cords, resting on the counter, three drawstring pouches of soft brown leather, a few plain irregular silver coins beside them, a few notched wooden tally sticks, sunlit mud-brick lane behind. Objects in the middle of the frame.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b52f-1b4d-7c40-9d2e-2c6db339aeff",
+  "submitted_utc": "2026-12-27T01:48:12.4467384Z",
+  "completed_utc": "2026-12-27T01:48:26.4263357Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2078-stall-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b0a/NzObYWnW1MgeKBSDoddL1_jbWNWjah.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2078-stall-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b0a/CDndSbxJsamYosTMEAdZX_M0QEqjov.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1369175874
+}

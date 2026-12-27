@@ -2747,3 +2747,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** subtitle honorific (OPEN_ITEMS).
 **Operator corrections of the assistant:** the river source was unclear in still 2a; 2b chosen.
 **The finding:** a still that shows water needs to show where it comes from.
+
+---
+
+## R478-R481 - Sahih al-Bukhari #2078 - 2026-12-27
+**Shipped:** EN, RU, UZ, TJ - TG 642-645, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** parchment in the first "note" stills was not torn (regenerated); a blank ledger page with one line did not read as a forgiven debt (figures drawn in code); translation A/B disagreement on EN, TJ, UZ.
+**Escaped to publish** none seen.
+**Root causes** the image model does not follow "torn" or written figures reliably.
+**Prevention landed** none new.
+**Prevention deferred** subtitle honorific (OPEN_ITEMS).
+**Operator corrections of the assistant:** would an English speaker read the crossed blank page? It would not.
+**The finding:** a moral frame about money needs visible numbers.

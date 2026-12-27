@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2078-ledger",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural daylight, absolutely no people, no hands, no animals, no text, no lettering, no writing. Present day small neighbourhood grocery shop: on a wooden shop counter an open lined paper notebook whose ruled pages are completely blank except one single long straight red pen line drawn across one row, a capped red pen lying beside it, softly blurred shelves with plain unlabeled jars behind, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2b530-76b8-7f63-bdca-f73dde214a8e",
+  "submitted_utc": "2026-12-27T01:49:41.5958706Z",
+  "completed_utc": "2026-12-27T01:49:51.0929018Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2078-ledger-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b13/5VD-mOzaxBvwS8ndgE70X_uNCUC7nk.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2078-ledger-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab80b13/F7ePguBucuk2PEr_b17DZ_1UafP8nw.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 965978810
+}

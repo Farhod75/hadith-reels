@@ -1,0 +1,106 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #2078",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "Overlook his debt",
+              "why": "Arabic says 'تجاوزوا عنه' (overlook him/concerning him), not explicitly 'his debt'."
+            },
+            {
+              "type": "added",
+              "quote": "perhaps Allah will overlook our sins",
+              "why": "Arabic says 'لعل الله أن يتجاوز عنا' (perhaps Allah will overlook us), not specifying 'sins'."
+            },
+            {
+              "type": "added",
+              "quote": "So Allah overlooked his sins",
+              "why": "Arabic says 'فتجاوز الله عنه' (so Allah overlooked him), not specifying 'sins'."
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "our sins",
+              "why": "The Arabic says «يتجاوز عنا» (‘pardon us’), without specifying ‘sins’ as the object."
+            },
+            {
+              "type": "added",
+              "quote": "his sins",
+              "why": "The Arabic says «فتجاوز الله عنه» (‘so Allah pardoned him’), without explicitly mentioning his sins."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "fail"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "ба ғуломони худ мегуфт",
+              "why": "Arabic فِتيانِه means his young men/servants/lads, not specifically 'slaves' (ғуломон); this narrows/changes the meaning."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "97c7d486722c8e91bcebad369f1cf4b1cbdc35b9a2dc0a8198cacd63649d14bd",
+      "text_english": "447a53e35513457d4d0b967029db92d73b36ff417216be900544dae510f030da",
+      "text_russian": "898ae0332cb1ac5f0acd9922693e5bb432e80fa4e05f2841d502ba7dbbc5d78f",
+      "text_uzbek_cyrillic": "af7ac47ddfd7e8d3253570dc7bfbf67ef442355e5e651b4815f71558cdd65c2e",
+      "text_tajik": "8e6dbb8b94657fa3ca98c0ae50c4c4763566a4a3c73085c100ed34f40fd6058c"
+    },
+    "checked_at": "2026-12-27T01:39:50+00:00"
+  }
+]
