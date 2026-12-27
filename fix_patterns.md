@@ -18217,3 +18217,19 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** test_meta_upload_waits_for_the_composer_before_calling_it_logged_out
 
 **Status:** FIXED
+
+---
+
+## PATTERN 516: UZ and TJ subtitles spelled out the salawat
+
+**Date:** 2026-12-27  **Repo:** hadith-reels  **Severity:** subtitle shows the spoken words instead of the sign
+
+**What happened.** The UZ/TJ lead-in writes the salawat in words for TTS, and a ﷺ inside the matn is expanded before alignment; the SRT printed those words (TJ with one "l").
+
+**Fix.** collapse_salawat (scripts/lib/scribe_align.py) puts the sign on screen for uz/tj, keeps punctuation and a glued suffix, and keeps the sign after the word before it; stt-validate reads both forms as one.
+
+**Rule.** What TTS has to say and what the screen shows are separate texts.
+
+**Tripwire:** test_spoken_salawat_is_shown_as_the_sign, test_tajik_one_l_salawat_keeps_punctuation_and_suffix
+
+**Status:** FIXED (from the next set; published reels are unchanged)

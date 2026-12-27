@@ -53,3 +53,15 @@ def test_parenthesis_stays_on_one_cue():
     words = 'Abu Hurairah (may Allah be pleased with him) narrated that the Prophet said:'.split()
     c = sa.cues(words, [(i, i + 0.5) for i in range(len(words))])
     assert any('(may Allah be pleased with him)' in x[2] for x in c)
+
+def test_spoken_salawat_is_shown_as_the_sign():
+    w = 'Пайғамбар соллаллоҳу алайҳи ва саллам айтдилар:'.split()
+    words, times = sa.collapse_salawat(w, [(i, i + 0.5) for i in range(len(w))])
+    assert words == ['Пайғамбар', '\ufdfa', 'айтдилар:']
+    assert times[1] == (1, 4.5)
+
+
+def test_tajik_one_l_salawat_keeps_punctuation_and_suffix():
+    w = 'расул Салаллоҳу алайҳи васаллам -ро дид.'.split()
+    words, _ = sa.collapse_salawat(w, [(i, i + 0.5) for i in range(len(w))])
+    assert words == ['расул', '\ufdfa-ро', 'дид.']

@@ -104,6 +104,31 @@ def align(src_words, hyp):
     return times, D[n][m] / max(n, 1), ops.count('ds'), ops.count('dh')
 
 
+# P516: the UZ/TJ narration says the salawat in words; the screen shows the sign.
+SALAWAT = ('с[оа]л+аллоҳу', 'алайҳи', '(?:ва саллам|васал+ам)')
+SALAWAT_RE = re.compile(' '.join(SALAWAT))
+SUFFIXES = ('ни', 'нинг', 'га', 'дан', 'да')
+
+
+def collapse_salawat(words, times):
+    """Replace each spoken salawat with one '\ufdfa' token spanning its time; punctuation and a glued suffix stay."""
+    out_w, out_t, i = [], [], 0
+    bare = [re.sub(r'[^\w]', '', w.lower()) for w in words]
+    while i < len(words):
+        n = next((n for n in (4, 3) if i + n <= len(words) and SALAWAT_RE.fullmatch(' '.join(bare[i:i + n]))), 0)
+        if not n:
+            out_w.append(words[i]); out_t.append(times[i]); i += 1
+            continue
+        last = i + n - 1
+        token = re.match(r'^\W*', words[i]).group(0) + '\ufdfa' + re.search(r'\W*$', words[last]).group(0)
+        end = times[last][1]
+        j = last + 1
+        if j < len(words) and token.endswith('\ufdfa') and (words[j].startswith('-') or bare[j] in SUFFIXES):
+            token += words[j]; end = times[j][1]; j += 1
+        out_w.append(token); out_t.append((times[i][0], end)); i = j
+    return out_w, out_t
+
+
 def cues(words, times, max_words=6, max_chars=38, hold=()):
     """Group words into cues: break after . : ! ? », after , ; once 3 words are in, or at the size
     limit; then fold a one-word cue into its neighbour when the pair still fits. hold: indices after

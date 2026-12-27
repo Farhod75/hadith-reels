@@ -184,6 +184,8 @@ def norm(s):
     # never in the source.
     for sym in PROPHET_SYMBOLS:
         s = s.replace(sym, ' \u0001PBUH\u0001 ')
+    # P516: UZ/TJ drafts write the salawat in words while the subtitle shows the sign
+    s = re.sub(r'(?i)с[оа]л+аллоҳу\s+алайҳи\s+(?:ва\s+саллам|васал+ам)', ' \u0001PBUH\u0001 ', s)
     s = unicodedata.normalize('NFKC', s)
     s = s.replace('\u02bb', "'").replace('\u02bc', "'").replace('\u2019', "'")
     s = re.sub(r'[^\w\s\'\u0001]', ' ', s)

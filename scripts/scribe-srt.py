@@ -136,7 +136,12 @@ def main():
         print('  REFUSED: timings too uncertain to burn (limits cost %.2f, unmatched %.0f%%) - P078 stays for this reel'
               % (MAX_COST, MAX_UNMATCHED * 100))
         return 3
-    io.open(srt, 'w', encoding='utf-8', newline='\n').write(sa.to_srt(sa.cues(words, times, hold=hold_indices(words, spoken))))
+    hold = set()
+    if a.lang in ('uz', 'tj'):
+        words, times = sa.collapse_salawat(words, times)
+        # the sign stays with the word before it: alone at a cue start it flips the line right-to-left
+        hold = {i - 1 for i, w in enumerate(words) if '\ufdfa' in w}
+    io.open(srt, 'w', encoding='utf-8', newline='\n').write(sa.to_srt(sa.cues(words, times, hold=hold | hold_indices(words, spoken))))
     if not trial:
         io.open(stamp, 'w', encoding='utf-8', newline='').write(fp)
     print('  wrote %s' % os.path.relpath(srt, REPO))

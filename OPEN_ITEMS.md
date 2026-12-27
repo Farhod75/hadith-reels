@@ -25,7 +25,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #2078 (The Merchant Who Pardoned) - PUBLISHED 2026-12-27 (R478-R481, TG 642-645, YT 6zbQR9lES5M / 28qN16RhPMI / _uBq5NpCoXc / ycZ3O7XhlsU, IG+FB by publish-run.mjs; TikTok by the operator); library 64bebff8, slug bukhari-2078. No HadeethEnc explanation. FB reels EN 1372775554917099, RU 2718051911991835, UZ 1171284012351611, TJ 1832850131312962: check the AI badge on UZ and TJ.**
-- Open: TJ and UZ subtitles print the spoken form of the honorific (TJ with one "l") where the text has the sign; seen on Muslim #102 and Bukhari #6005.
+- FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
 - Open (agent #13, run 2026-12-25 failed): operator to rule whether a moral must direct the action to Allah; check TJ draft #2733 H/M wording; re-label cases 005-008.
 - Open: hadith-verifier shows tag names in English in the Uzbek UI (seen on Android, 2026-12-25).

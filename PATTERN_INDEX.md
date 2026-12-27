@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-429 patterns in 442 entries, frontier **P515**. The P-sequence is shared with
+430 patterns in 443 entries, frontier **P516**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -490,5 +490,6 @@ BEFORE changing it.
 - **P513** - the Facebook AI-label switch looked on while the badge was missing
 - **P514** - render-set crashed with TypeError instead of saying which anchors to move
 - **P515** - a slow link was reported as a logged-out Meta session, and Studio clicks gave up after 30 s
+- **P516** - UZ and TJ subtitles spelled out the salawat
 
-<!-- pattern-index-stamp entries=442 patterns=429 frontier=515 sha1=eed43e66cb68d92fe4300e28d33eb367013847a6 -->
+<!-- pattern-index-stamp entries=443 patterns=430 frontier=516 sha1=56c2f34b70563a068cd94107ec0e0078dfb579de -->

@@ -1,3 +1,9 @@
+## [2026-12-27b] - UZ/TJ subtitles show the salawat sign (P516)
+
+- Narration unchanged; EN and RU subtitles unchanged; published reels unchanged.
+
+---
+
 ## [2026-12-27] - Bukhari #2078 published (R478-R481)
 
 - TG 642-645, IG+FB, YouTube, TikTok (operator).
