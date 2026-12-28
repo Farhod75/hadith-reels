@@ -8,7 +8,8 @@ was sent to TTS), asks ElevenLabs Scribe v3 for word timings of each mp3 (cached
 re-asked only when the mp3 changes), lines our words up with Scribe's (lib/scribe_align.py) and
 writes <base>-narration.srt on render-reel's timeline: story, 0.5 s pause (P135), moral.
 It also writes render-reel's P211 stamp (<srt>.src), so render-reel keeps the file and a
-re-narration discards it. Exit 0 written or already fresh; 3 alignment too poor to burn; 2 error.
+re-narration discards it. Exit 0 written or already fresh; 3 alignment too poor to burn; 4 a watch-list
+word was heard as another word (P518, tts/heard-words.json); 2 error.
 Cost: Scribe at the speech-to-text rate, cents per reel.
 """
 import argparse, importlib.util, io, json, os, re, subprocess, sys, urllib.error, urllib.request, uuid
@@ -16,6 +17,7 @@ import argparse, importlib.util, io, json, os, re, subprocess, sys, urllib.error
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, 'scripts', 'lib'))
 import scribe_align as sa  # noqa: E402
+import heard_words as hw  # noqa: E402  P518
 
 FFPROBE = r'C:\ffmpeg\ffmpeg-master-latest-win64-gpl\bin\ffprobe.exe'
 PAUSE = 0.5                       # render-reel Step 4 apad (P135)
@@ -94,6 +96,21 @@ def scribe(path, lang, key):
     return words
 
 
+def wrong_words(lang, mp3s):
+    """P518: watch-list words, from the cached transcripts only - never a new paid call."""
+    rules, found = hw.load(lang), []
+    for mp3 in mp3s:
+        cache = mp3 + '.scribe.json'
+        if not rules or not os.path.exists(cache):
+            continue
+        text = io.open(mp3[:-4] + '.txt', encoding='utf-8-sig').read()
+        heard = ' '.join(w['text'] for w in json.load(io.open(cache, encoding='utf-8'))['words'])
+        found += hw.problems(text, heard, rules)
+    for f in found:
+        print('  WRONG WORD (P518) %s' % f)
+    return found
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--lang', required=True, choices=sorted(SCRIBE_LANG))
@@ -115,7 +132,7 @@ def main():
     fp = fingerprint(story, moral)
     stamp = srt + '.src'
     if not a.force and not trial and os.path.exists(srt) and os.path.exists(stamp) and io.open(stamp).read().strip() == fp:
-        print('scribe-srt %s %s: SRT fresh - kept' % (a.slug, a.lang)); return 0
+        print('scribe-srt %s %s: SRT fresh - kept' % (a.slug, a.lang)); return 4 if wrong_words(a.lang, (story, moral)) else 0
     spoken = _stt_validate().PROPHET_SPOKEN[a.lang]
     key = api_key()
     offset = duration(story) + PAUSE
@@ -145,7 +162,7 @@ def main():
     if not trial:
         io.open(stamp, 'w', encoding='utf-8', newline='').write(fp)
     print('  wrote %s' % os.path.relpath(srt, REPO))
-    return 0
+    return 4 if wrong_words(a.lang, (story, moral)) else 0
 
 
 if __name__ == '__main__':

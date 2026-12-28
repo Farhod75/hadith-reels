@@ -18261,11 +18261,14 @@ and partial retakes did not fix it. Short takes of the same sentences had read i
 control.
 
 **Fix.** The ending of the TJ story audio was spliced from a correct short take and one clause of the full
-take; the text is unchanged (P095). The dictionary rule was removed. **Deferred:** an automatic check of
-watch-list words in the Scribe transcript before a preview is shown.
+take; the text is unchanged (P095). The dictionary rule was removed.
+
+**Check.** tts/heard-words.json + scripts/lib/heard_words.py: scribe-srt.py exits 4 when a watch-list word
+is heard as another word, and render-set.py stops that language. Tests: scripts/lib/test_heard_words.py.
+It knows only listed words; reading the transcript stays the rule for the rest.
 
 **Lesson:** an alignment score does not check words. Read the transcript.
 
-**Tripwire:** none - no mechanical word check yet (deferred); read the Scribe transcript before a preview.
+**Tripwire:** none - scribe-srt.py exits 4 and render-set.py stops.
 
-**Status:** FIXED for this reel; check DEFERRED
+**Status:** FIXED

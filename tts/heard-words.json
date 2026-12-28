@@ -1,0 +1,8 @@
+{
+  "_doc": "P518: words the voice has said as another word. scribe-srt.py compares the Scribe transcript of each narration with our text: every time 'word' is in the text, a 'good' spelling must be heard and no 'bad' one. Add a word here when one is caught by ear.",
+  "tj": [
+    {"word": "сероб", "good": "سیراب", "bad": "سراب", "note": "sated with drink, heard as mirage (Muslim #2569)"},
+    {"word": "давон", "good": "دوان", "bad": "داوان", "note": "running (P441)"},
+    {"word": "дастонатро", "good": "دستانت", "bad": "دوستانت", "note": "your hands, heard as your friends (P441)"}
+  ]
+}

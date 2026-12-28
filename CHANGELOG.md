@@ -1,3 +1,9 @@
+## [2026-12-27d] - watch-list words checked in the narration (P518)
+
+- A word heard as another word now stops the render (tts/heard-words.json, Tajik: three words).
+
+---
+
 ## [2026-12-27c] - Muslim #2569 published (R482-R485); P517, P518
 
 - TG 646-653, IG+FB, YouTube; TikTok by the operator. FB AI label on in all four editors; badge seen on UZ and TJ, not yet on EN and RU.
