@@ -26,7 +26,7 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #6015 (The Rights of the Neighbor) - PUBLISHED 2026-12-28 (R486-R489, TG 654-657, YT emv3mc-hALM / 8Fv4MvJRtfs / GacJchRH5Bo / ySN79rDycEE, IG+FB by publish-run.mjs; FB AI labels set and seen on all four; TikTok posted by the operator); library 0da2f472, slug bukhari-6015. HadeethEnc: variant match 4965, not attached. Next reel: R490.**
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
-- Open (P522): nothing refuses a reel shorter than its narration; add the gate before the next publish.
+- DONE 2026-12-28 (P522): tg-post-set.py and publish-js.py refuse a reel shorter than its narration (scripts/lib/reel_gate.py).
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
 - FB «ИИ-контент» badge, #2569, checked 2026-12-28: shown on UZ and TJ, not on EN (reel 1510471184512309) and RU (30347542934936376) though the label is on in the editor; rechecked after the #6015 publish, still not shown.
 - Open (agent #13, run 2026-12-25 failed): moral rule ruled 2026-12-27 (naming Allah and tying the action to Him is enough); cases 005/007/008 re-labelled; TJ #2733 name ruled «Умми»; Arabic matn added to all cases; book-name check in lint-content.py done (P520; 46 of 130 library rows have no `book`, backfill-book.py fills it); rerun 2026-12-28 FAIL (RUN-2026-12-28.md): #2733 title ruled not a defect (2026-12-28); nafs richness still missed in 003 H, 004 S.

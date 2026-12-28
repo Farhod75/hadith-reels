@@ -37,6 +37,7 @@ import urllib.request
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lib'))
 import al_mudarris as am  # noqa: E402  P433
 import hv_android as ha  # noqa: E402  P472
+import reel_gate  # noqa: E402  P522
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -143,6 +144,11 @@ def main(argv=None):
         print('FAILED: %s' % e)
         return 1
     plans = [plan_language(args.number, args.slug, l, reel_id=ids.get(l)) for l in args.langs]
+    for i, p in enumerate(plans):          # P522
+        if 'error' not in p and p['lang'] not in state:
+            why = reel_gate.problem(os.path.join(REPO, p['reel']))
+            if why:
+                plans[i] = {'lang': p['lang'], 'error': why}
     bad = [p for p in plans if 'error' in p]
     print('tg-post-set %s (%s) - %s' % (args.number, args.slug, 'POST' if args.post else 'DRY RUN'))
     for p in plans:

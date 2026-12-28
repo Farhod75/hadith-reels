@@ -1,3 +1,9 @@
+## [2026-12-28d] - P522: duration gate before publishing
+
+- A reel shorter than its narration (or unreadable, or older than a re-narration) is refused by tg-post-set.py and publish-js.py / publish-run.mjs. New: scripts/lib/reel_gate.py.
+
+---
+
 ## [2026-12-28c] - Sahih al-Bukhari #6015 published (R486-R489)
 
 - TG 654-657, IG+FB, YouTube; TikTok posted by the operator. FB AI label set and seen on all four.

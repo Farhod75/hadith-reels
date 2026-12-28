@@ -18344,4 +18344,4 @@ against a 17.9 s narration and lost the moral. The agent's contact-sheet check m
 
 **Tripwire:** none yet - see OPEN_ITEMS.
 
-**Status:** OPEN
+**Status:** FIXED 2026-12-28 - scripts/lib/reel_gate.py: tg-post-set.py and publish-js.py (so publish-run.mjs) refuse a reel that is unreadable, shorter than its narration.mp3, or older than a re-narration. Before a TikTok hand-off: python scripts/lib/reel_gate.py --slug <slug>. Tripwire: scripts/lib/test_reel_gate.py.

@@ -66,6 +66,7 @@ def test_fetch_failed_is_recorded_as_unknown_and_not_sent_again(tmp_path, monkey
     monkeypatch.setattr(tg.am, "reel_ids", lambda n, root: {})
     monkeypatch.setattr(tg, "plan_language", lambda *a, **k: {"lang": "en", "reel": "r.mp4", "full": "x", "split": False})
     monkeypatch.setattr(tg, "call", lambda payload: (sent.append(1), (500, {"error": "Post failed: fetch failed"}))[1])
+    monkeypatch.setattr(tg.reel_gate, "problem", lambda reel: None)
     argv = ["--number", "1", "--slug", "s", "--langs", "en", "--post"]
     assert tg.main(argv) == 2
     assert tg.load_state(str(tmp_path / "out" / "tg-1.json")) == {"en": {"video": "unknown"}}

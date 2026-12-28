@@ -31,6 +31,9 @@ import os
 import shutil
 import sys
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lib'))
+import reel_gate  # noqa: E402  P522
+
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ['en', 'ru', 'uz', 'tj']
 YT_CHECKS_MS = 90000   # under the device bridge's ~140 s; a timeout leaves a Draft to finish by hand
@@ -252,6 +255,13 @@ def main(argv=None):
     texts = json.load(io.open(os.path.join(REPO, 'out', 'texts-%s.json' % a.number), encoding='utf-8'))
     d = a.dir or playwright_dir()
     up = os.path.join(d, 'upload')
+    short = []                              # P522: before any script is written
+    for l in a.langs.split(','):
+        why = reel_gate.problem(os.path.join(REPO, 'out', 'work', 'adults', slug, l, 'adults-%s-%s-reel.mp4' % (l, slug)))
+        if why:
+            short.append('%s  %s' % (l, why))
+    if short:
+        raise SystemExit('FAILED, nothing written:\n' + '\n'.join(short))
     for p in a.platform.split(','):
         for l in a.langs.split(','):
             if p == 'meta':
