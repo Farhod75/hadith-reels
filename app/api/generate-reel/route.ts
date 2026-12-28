@@ -105,6 +105,8 @@ RULES:
 3. moral MUST be practical AND directed to Allah. "What to do today" alone
    produced twenty consecutive generations with no mention of Allah in the
    moral — the action had no addressee because none was asked for (P155).
+   Use the hadith's own words for the people and the act (not "someone far
+   away" for "your brother"), and no colloquial verb a reader could dispute.
 4. title is drawn from the matn, not from what would make someone click. A title that promises more than the hadith states is fabrication in the most-read line of the reel.
 5. For Kids style: use simple, concrete language a child can follow. Do NOT invent
    a scene — describe the historical setting and the lesson in plain words

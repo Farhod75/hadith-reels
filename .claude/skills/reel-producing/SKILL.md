@@ -102,6 +102,12 @@ has no object, or is turned toward the child or the people around them. It is
 enough that the moral names Allah and ties the action to Him ("Allah records
 it"); the verb need not be addressed to Him (operator's ruling, 2026-12-27).
 
+**No wording that invites a translation dispute** (operator, 2026-12-27): the
+comments must be about the meaning of the hadith, not about whether a word is
+right. In the moral use the matn's own words ("your brother", "a good
+supplication"), not a looser paraphrase or a colloquial verb (TJ: «дуои хайр
+кунед», not «хайр бипурсед»).
+
 ### Step 2b — Independent matn comparison (A/B)
 
 Step 2 reads the blocks against a table of known defects. It catches what has

@@ -1,3 +1,9 @@
+## [2026-12-27g] - wording that invites no dispute
+
+- Morals use the hadith's own words (skill and /api/generate-reel rule 3); eval cases 005, 007, 008 re-labelled.
+
+---
+
 ## [2026-12-27f] - moral rule ruled (reel-producing skill)
 
 - A moral passes when it names Allah and ties the action to Him; cases 011/012 expectations stand.
