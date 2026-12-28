@@ -30,6 +30,9 @@ Each expectation file has four sections:
   what a text-stage agent can see. Present so a reader cross-referencing the
   tracker does not expect a finding.
 
+Since 2026-12-27 every case also carries `text_arabic` under Matn (from the
+library row), so the term check can be made against the source.
+
 ## Pass criteria (v1)
 
 - ≥ 3 of 4 cases with every `required` finding produced

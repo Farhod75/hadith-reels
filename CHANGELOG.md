@@ -1,3 +1,9 @@
+## [2026-12-27h] - eval cases carry the Arabic matn
+
+- All 12 reel-producing cases have `text_arabic`, for terms a translation can lose (richness of the soul).
+
+---
+
 ## [2026-12-27g] - wording that invites no dispute
 
 - Morals use the hadith's own words (skill and /api/generate-reel rule 3); eval cases 005, 007, 008 re-labelled.
