@@ -1,3 +1,9 @@
+## [2026-12-28b] - agent #13 eval rerun: FAIL
+
+- evals/RUN-2026-12-28.md; case 006 re-labelled; corpus answers removed from the SKILL.md example.
+
+---
+
 ## [2026-12-28] - a named book is checked against the library (P520)
 
 - lint-content.py --book: another book FAILS; an unknown name or empty column is a WARN.
