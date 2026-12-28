@@ -18358,4 +18358,6 @@ against a 17.9 s narration and lost the moral. The agent's contact-sheet check m
 
 **Test:** scripts/lib/test_upload_candidates.py::test_translation_origin_follows_the_entry_source
 
+**Tripwire:** none - the unit test covers it; no text pattern to watch for.
+
 **Status:** FIXED
