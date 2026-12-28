@@ -7217,6 +7217,42 @@
       "verified": true,
       "notes": "Moral, present day: two facing apartment doors open, a covered dish between them. Bukhari 6015 (the rights of the neighbour). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b6015-doors.json"
+    },
+    "b6465-well.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: a stone well rim worn into deep grooves by a rope, a leather bucket beside it. Bukhari 6465 (the most beloved deeds are the constant ones). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6465-well.json"
+    },
+    "b6465-pages.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a copyist's low desk, a reed pen and a tall stack of written leaves, built page by page. Bukhari 6465 (the most beloved deeds are the constant ones). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6465-pages.json"
+    },
+    "b6465-plant.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: a small watering can beside a healthy potted plant on a windowsill, a load one hand can carry. Bukhari 6465 (the most beloved deeds are the constant ones). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6465-plant.json"
+    },
+    "b6465-drop.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral: one drop of water falling into a smooth hollow it has worn in a stone. Bukhari 6465 (the most beloved deeds are the constant ones). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6465-drop.json"
     }
   }
 }

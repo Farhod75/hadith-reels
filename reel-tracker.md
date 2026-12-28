@@ -510,6 +510,10 @@
 | R487 | 2026-12-28 | Sahih al-Bukhari #6015 | Ibn Umar | Sahih | Akhlaq / Neighbor | #neighbor #akhlaq | RU | Adults | bukhari-6015 | adults-ru-bukhari-6015-story.mp3 | adults-ru-bukhari-6015-moral.mp3 | adults-ru-bukhari-6015-narration.mp3 | b6015-lane.mp4, b6015-wall.mp4, b6015-chest.mp4, b6015-doors.mp4 | adults-ru-bukhari-6015-bg-mixed.mp4 | vocal-nasheed-01.mp3 | YES | adults-ru-bukhari-6015-reel.mp4 | 18.1s | 4.6 MB | TG 655. YouTube https://youtube.com/shorts/8Fv4MvJRtfs. Title "Права соседа". IG+FB by publish-run.mjs, FB AI label set and seen; TikTok posted by the operator. |
 | R488 | 2026-12-28 | Sahih al-Bukhari #6015 | Ibn Umar | Sahih | Akhlaq / Neighbor | #neighbor #akhlaq | UZ | Adults | bukhari-6015 | adults-uz-bukhari-6015-story.mp3 | adults-uz-bukhari-6015-moral.mp3 | adults-uz-bukhari-6015-narration.mp3 | b6015-lane.mp4, b6015-wall.mp4, b6015-chest.mp4, b6015-doors.mp4 | adults-uz-bukhari-6015-bg-mixed.mp4 | aswati-Gentle-Reflection.mp3 | YES | adults-uz-bukhari-6015-reel.mp4 | 20.9s | 5.4 MB | TG 656. YouTube https://youtube.com/shorts/GacJchRH5Bo. Title "Қўшни ҳаққи". IG+FB by publish-run.mjs, FB AI label set and seen; TikTok posted by the operator. |
 | R489 | 2026-12-28 | Sahih al-Bukhari #6015 | Ibn Umar | Sahih | Akhlaq / Neighbor | #neighbor #akhlaq | TJ | Adults | bukhari-6015 | adults-tj-bukhari-6015-story.mp3 | adults-tj-bukhari-6015-moral.mp3 | adults-tj-bukhari-6015-narration.mp3 | b6015-lane.mp4, b6015-wall.mp4, b6015-chest.mp4, b6015-doors.mp4 | adults-tj-bukhari-6015-bg-mixed.mp4 | vocal-nasheed-06.mp3 | YES | adults-tj-bukhari-6015-reel.mp4 | 18.9s | 4.9 MB | TG 657. YouTube https://youtube.com/shorts/ySN79rDycEE. Title "Ҳаққи ҳамсоя". IG+FB by publish-run.mjs, FB AI label set and seen; TikTok posted by the operator. |
+| R490 | 2026-12-28 | Sahih al-Bukhari #6465 | Aisha | Sahih | Worship / Deeds | #deeds #worship | EN | Adults | bukhari-6465 | adults-en-bukhari-6465-story.mp3 | adults-en-bukhari-6465-moral.mp3 | adults-en-bukhari-6465-narration.mp3 | b6465-well.mp4, b6465-pages.mp4, b6465-plant.mp4, b6465-drop.mp4 | adults-en-bukhari-6465-bg-mixed.mp4 | path-to-jannah-bg.mp3 | YES | adults-en-bukhari-6465-reel.mp4 | 23.4s | | TG 658. YouTube https://youtube.com/shorts/PdfLDL96j7I. Title "The Most Beloved Deeds". IG+FB by publish-run.mjs, FB AI label set; TikTok by the operator. |
+| R491 | 2026-12-28 | Sahih al-Bukhari #6465 | Aisha | Sahih | Worship / Deeds | #deeds #worship | RU | Adults | bukhari-6465 | adults-ru-bukhari-6465-story.mp3 | adults-ru-bukhari-6465-moral.mp3 | adults-ru-bukhari-6465-narration.mp3 | b6465-well.mp4, b6465-pages.mp4, b6465-plant.mp4, b6465-drop.mp4 | adults-ru-bukhari-6465-bg-mixed.mp4 | vocal-nasheed-03.mp3 | YES | adults-ru-bukhari-6465-reel.mp4 | 24.1s | | TG 659. YouTube https://youtube.com/shorts/yGRhL_IAWWY. Title "Самые любимые дела". IG+FB by publish-run.mjs, FB AI label set; TikTok by the operator. |
+| R492 | 2026-12-28 | Sahih al-Bukhari #6465 | Aisha | Sahih | Worship / Deeds | #deeds #worship | UZ | Adults | bukhari-6465 | adults-uz-bukhari-6465-story.mp3 | adults-uz-bukhari-6465-moral.mp3 | adults-uz-bukhari-6465-narration.mp3 | b6465-well.mp4, b6465-pages.mp4, b6465-plant.mp4, b6465-drop.mp4 | adults-uz-bukhari-6465-bg-mixed.mp4 | vocal-nasheed-05.mp3 | YES | adults-uz-bukhari-6465-reel.mp4 | 27.9s | | TG 660. YouTube https://youtube.com/shorts/MS5nhCnZQco. Title "Энг суюкли амаллар". IG+FB by publish-run.mjs, FB AI label set; TikTok by the operator. |
+| R493 | 2026-12-28 | Sahih al-Bukhari #6465 | Aisha | Sahih | Worship / Deeds | #deeds #worship | TJ | Adults | bukhari-6465 | adults-tj-bukhari-6465-story.mp3 | adults-tj-bukhari-6465-moral.mp3 | adults-tj-bukhari-6465-narration.mp3 | b6465-well.mp4, b6465-pages.mp4, b6465-plant.mp4, b6465-drop.mp4 | adults-tj-bukhari-6465-bg-mixed.mp4 | aswati-Peaceful-Contemplation.mp3 | YES | adults-tj-bukhari-6465-reel.mp4 | 23.7s | | TG 661. YouTube https://youtube.com/shorts/7Q7aBBtgu90. Title "Амали дӯстдоштатарин". IG+FB by publish-run.mjs, FB AI label set; TikTok by the operator. |
 
 *Approximate dates for R001-R003 — confirm via Telegram channel history post-Hajj.
 
@@ -525,6 +529,7 @@
 | Sahih al-Bukhari #2078 | EN, RU, UZ, TJ | Adults | R478-R481. Narrated by Abu Hurairah, sahih, The Book of Sales (كتاب البيوع). The merchant who pardoned debtors; similar narrations Bukhari #3480, Muslim #1562. |
 | Sahih Muslim #2569 | EN, RU, UZ, TJ | Adults | R482-R485. Narrated by Abu Hurairah, sahih, hadith qudsi: I was ill and you did not visit Me. |
 | Sahih al-Bukhari #6015 | EN, RU, TJ, UZ | Adults | R486, R487, R488, R489. Ibn Umar |
+| Sahih al-Bukhari #6465 | EN, RU, TJ, UZ | Adults | R490, R491, R492, R493. Aisha |
 | Sahih al-Bukhari #6005 | EN, RU, TJ, UZ | Adults | R470, R471, R472, R473. Sahl ibn Sa'd |
 | Sahih Muslim #102 | EN, RU, TJ, UZ | Adults | R466, R467, R468, R469. Abu Hurairah |
 | Sahih Muslim #1054 | EN, RU, TJ, UZ | Adults | R410, R411, R412, R413. Abdullah ibn Amr |
@@ -763,17 +768,17 @@
 | ramadan-2-bg.mp3 | 9 | R025 | R014, R015, R016, R017, R018, R019, R020, R021, R025 |
 | vocal-nasheed-04.mp3 | 25 | R344 | R031, R047, R054, R062, R067, R074, R083, R084, R088, R096, R101, R107, R113, R126, R147, R214, R229, R245, R269, R272, R317, R329, R330, R336, R344 |
 | vocal-nasheed-01.mp3 | 27 | R487 | R028, R034, R044, R057, R065, R068, R077, R087, R102, R108, R129, R144, R201, R218, R232, R236, R264, R280, R292, R305, R311, R432, R452, R463, R467, R476, R487 |
-| vocal-nasheed-03.mp3 | 36 | R483 | R029, R035, R043, R058, R070, R081, R089, R092, R099, R140, R160, R192, R207, R224, R240, R253, R260, R268, R273, R284, R298, R307, R325, R419, R423, R427, R435, R439, R443, R447, R456, R459, R469, R473, R478, R483 |
-| vocal-nasheed-05.mp3 | 21 | R314 | R032, R036, R045, R059, R069, R082, R093, R098, R109, R131, R145, R153, R200, R215, R228, R248, R265, R281, R293, R304, R314 |
+| vocal-nasheed-03.mp3 | 37 | R491 | R029, R035, R043, R058, R070, R081, R089, R092, R099, R140, R160, R192, R207, R224, R240, R253, R260, R268, R273, R284, R298, R307, R325, R419, R423, R427, R435, R439, R443, R447, R456, R459, R469, R473, R478, R483, R491 |
+| vocal-nasheed-05.mp3 | 22 | R492 | R032, R036, R045, R059, R069, R082, R093, R098, R109, R131, R145, R153, R200, R215, R228, R248, R265, R281, R293, R304, R314, R492 |
 | vocal-nasheed-06.mp3 | 49 | R489 | R033, R039, R048, R060, R066, R073, R075, R100, R130, R137, R159, R191, R206, R220, R244, R249, R256, R261, R277, R288, R299, R312, R318, R326, R333, R348, R352, R360, R364, R368, R372, R376, R380, R384, R388, R392, R397, R400, R404, R408, R412, R416, R430, R451, R457, R464, R475, R481, R489 |
 | vocal-nasheed-07.mp3 | 35 | R482 | R037, R049, R055, R063, R072, R080, R086, R097, R105, R136, R158, R196, R217, R225, R241, R252, R257, R276, R285, R296, R306, R319, R323, R420, R424, R428, R436, R440, R444, R448, R455, R460, R468, R472, R482 |
 | light-of-my-heart-bg.mp3 | 24 | R486 | R010, R013, R024, R038, R078, R091, R094, R104, R106, R134, R161, R198, R216, R223, R242, R262, R270, R289, R450, R454, R462, R466, R470, R486 |
 | ramadan-bg.mp3 | 5 | R027 | R006, R007, R008, R009, R027 |
 | mubarak-bg.mp3 | 2 | R011 | R005, R011 |
 | nasheed-bg-1.mp3 | 2 | R022 | R012, R022 |
-| path-to-jannah-bg.mp3 | 30 | R485 | R004, R023, R095, R103, R128, R135, R189, R195, R208, R222, R243, R251, R258, R275, R295, R310, R320, R322, R418, R422, R426, R434, R438, R442, R446, R458, R471, R474, R480, R485 |
+| path-to-jannah-bg.mp3 | 31 | R490 | R004, R023, R095, R103, R128, R135, R189, R195, R208, R222, R243, R251, R258, R275, R295, R310, R320, R322, R418, R422, R426, R434, R438, R442, R446, R458, R471, R474, R480, R485, R490 |
 | ramadan-1-bg.mp3 | 1 | R026 | R026 |
-| aswati-Peaceful-Contemplation.mp3 | 49 | R484 | R114, R120, R138, R143, R148, R150, R163, R169, R170, R176, R178, R184, R203, R213, R219, R233, R237, R266, R271, R283, R297, R309, R324, R346, R349, R351, R358, R361, R363, R369, R370, R375, R378, R385, R387, R390, R395, R398, R402, R421, R425, R429, R437, R441, R445, R449, R461, R479, R484 |
+| aswati-Peaceful-Contemplation.mp3 | 50 | R493 | R114, R120, R138, R143, R148, R150, R163, R169, R170, R176, R178, R184, R203, R213, R219, R233, R237, R266, R271, R283, R297, R309, R324, R346, R349, R351, R358, R361, R363, R369, R370, R375, R378, R385, R387, R390, R395, R398, R402, R421, R425, R429, R437, R441, R445, R449, R461, R479, R484, R493 |
 | aswati-Gentle-Reflection.mp3 | 56 | R488 | R115, R121, R139, R142, R156, R165, R168, R171, R174, R179, R182, R193, R205, R212, R230, R234, R250, R255, R267, R278, R290, R300, R308, R321, R327, R332, R335, R338, R339, R340, R341, R342, R345, R354, R355, R356, R357, R362, R367, R373, R374, R379, R382, R389, R391, R394, R399, R403, R409, R413, R417, R431, R453, R465, R477, R488 |
 | aswati-Morning-Serenity.mp3 | 34 | R433 | R116, R124, R154, R162, R167, R172, R177, R180, R185, R190, R199, R202, R211, R221, R231, R235, R263, R279, R291, R301, R313, R328, R331, R334, R337, R343, R393, R396, R401, R405, R406, R410, R414, R433 |
 | aswati-Heartfelt-Gratitude.mp3 | 8 | R181 | R117, R123, R152, R164, R166, R173, R175, R181. RETIRED 2026-11-02 (operator): `lanes: []`, out of rotation; file kept on disk (P141). |
@@ -968,16 +973,16 @@ clips themselves need `-Duration 10` on generate-scene.ps1, which defaults to 5.
 
 | Metric | Value |
 |---|---|
-| Total reels posted | 489 |
+| Total reels posted | 493 |
 | Languages active | 4 (EN, RU, UZ, TJ) |
-| Adults reels | 429 |
+| Adults reels | 433 |
 | Kids reels | 52 |
 | Avg duration | ~40s |
 | Avg file size | ~13 MB |
-| Hadiths used (unique) | 121 |
+| Hadiths used (unique) | 122 |
 | Library rows | 100 (96 used, 4 unused - 2026-12-12) |
-| Hadith collections used | 7 (Sahih al-Bukhari ×271, Sahih Muslim ×152, Jami at-Tirmidhi ×30, Sunan Abu Dawud ×16, Sunan an-Nasai ×8, Sunan Ibn Majah ×8, Musnad Ahmad ×4) |
-| Companions cited | 33 (Abu Hurairah ×207, Anas ibn Malik ×56, Abdullah ibn Masud ×20, Abdullah ibn Amr ×20, Abu Bakra ×16, Jabir ibn Abdullah ×12, Abu Musa al-Ashari ×12, Aisha ×9, Umar ibn al-Khattab ×8, Adiy ibn Hatim ×8, Ibn Umar ×12, Abu Darda ×8, Suhaib ×8, Hudhayfah ibn al-Yaman ×8, Ibn Abbas ×8, Abu Said al-Khudri ×8, Abu Dharr ×5, Nu'man ibn Bashir ×4, Mu'awiyah ibn Jahimah ×4, Uthman ibn Affan ×4, Itban ibn Malik ×4, Salman al-Farisi ×4, Umm Salamah ×4, Jubayr ibn Mut'im ×4, Abu Malik al-Ashari ×4, Jarir ibn Abdullah ×4, Shaddad ibn Aws ×4, Abu Shuraih al-Adawi ×4, Ubadah ibn as-Samit ×4, Mu'awiyah ibn Abi Sufyan ×4, Hasan ibn Ali ×4, Abu Said al-Khudri and Abu Hurairah ×4, Sahl ibn Sa'd ×4) |
+| Hadith collections used | 7 (Sahih al-Bukhari ×275, Sahih Muslim ×152, Jami at-Tirmidhi ×30, Sunan Abu Dawud ×16, Sunan an-Nasai ×8, Sunan Ibn Majah ×8, Musnad Ahmad ×4) |
+| Companions cited | 33 (Abu Hurairah ×207, Anas ibn Malik ×56, Abdullah ibn Masud ×20, Abdullah ibn Amr ×20, Abu Bakra ×16, Jabir ibn Abdullah ×12, Abu Musa al-Ashari ×12, Aisha ×13, Umar ibn al-Khattab ×8, Adiy ibn Hatim ×8, Ibn Umar ×12, Abu Darda ×8, Suhaib ×8, Hudhayfah ibn al-Yaman ×8, Ibn Abbas ×8, Abu Said al-Khudri ×8, Abu Dharr ×5, Nu'man ibn Bashir ×4, Mu'awiyah ibn Jahimah ×4, Uthman ibn Affan ×4, Itban ibn Malik ×4, Salman al-Farisi ×4, Umm Salamah ×4, Jubayr ibn Mut'im ×4, Abu Malik al-Ashari ×4, Jarir ibn Abdullah ×4, Shaddad ibn Aws ×4, Abu Shuraih al-Adawi ×4, Ubadah ibn as-Samit ×4, Mu'awiyah ibn Abi Sufyan ×4, Hasan ibn Ali ×4, Abu Said al-Khudri and Abu Hurairah ×4, Sahl ibn Sa'd ×4) |
 
 **389 reels (329 adults) from 96 hadiths.** 96 of 101 library rows have been used (20 added 2026-11-18, two duplicates removed 2026-11-22, #6938 added 2026-11-23, #1145 added 2026-12-08, #1469 excerpt removed 2026-12-10, #2616 excerpt removed 2026-12-10);
 5 remain. Stage 0 is no longer blocked: the Sunnah API dependency (#3675) was
@@ -1093,5 +1098,6 @@ Then update:
 | 2026-12-26 | R474-R477 - Sahih al-Bukhari #528 (also Muslim #667) EN/RU/UZ/TJ adults, A River at Your Door (Abu Hurairah). Prayer / forgiveness. Scenes: door by a river (Prophet's era), river steps with a jug (middle ages), basin (our time), prayer mat, mosque courtyard (moral); MODE B, no figures, code motion. TG 634-641. | Farhod / Claude |
 | 2026-12-26 | R470-R473 - Sahih al-Bukhari #6005 EN/RU/UZ/TJ adults, Care for an Orphan (Sahl ibn Sa'd). Orphan / kindness. Scenes: sandals at a door (Prophet's era), two olive trees, writing table with bread (middle ages), child's backpack and sneakers (our time), family table with a child's place (moral); MODE B, no figures, no hands, code motion. TG 630-633. P515. | Farhod / Claude |
 | 2026-12-28 | R486-R489 - Sahih al-Bukhari #6015 EN/RU/UZ/TJ adults, The Rights of the Neighbor (Ibn Umar). Scenes: basket on a wall, lane, chest with a gift, two open doors with a shared meal; MODE B, no figures. | Farhod / Claude |
+| 2026-12-28 | R490-R493 - Sahih al-Bukhari #6465 EN/RU/UZ/TJ adults, The Most Beloved Deeds (Aisha). Scenes: well with rope grooves, stack of paper leaves, plant and watering can, a drop into a hollow stone; MODE B, no figures. | Farhod / Claude |
 | 2026-12-27 | R482-R485 - Sahih Muslim #2569 EN/RU/UZ/TJ adults, I Was Ill and You Did Not Visit Me (Abu Hurairah). Hadith qudsi; 77-100 s. TG 646-653. | Farhod / Claude |
 | 2026-12-27 | R478-R481 - Sahih al-Bukhari #2078 EN/RU/UZ/TJ adults, The Merchant Who Pardoned (Abu Hurairah). Trade / mercy. Scenes: market counter (Prophet's era), empty pouch, torn debt parchment (middle ages), open door to a garden, shop debt book (moral, our time). TG 642-645. | Farhod / Claude |

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6465-well",
+  "model": "fal-ai/flux-2",
+  "prompt": "Close view of an ancient limestone well mouth in an Arabian desert oasis, seventh century. A thick round stone collar whose inner rim is cut by many deep smooth narrow grooves worn by years of rope friction. One twisted palm-fibre rope lies in one of the grooves and goes down into the dark shaft. Beside the well on the stone stands a single round soft dark-brown leather bucket with a stitched seam and a wooden crosspiece handle at its mouth. Date palms blurred behind, clear midday blue sky. Vertical 9:16 photoreal, bright warm colours, soft side light, calm uncluttered lower third. No people, no hands, no animals, no text, no letters, no writing.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2bdf2-bfe0-7303-9c08-7ee03ff281ff",
+  "submitted_utc": "2026-12-28T18:38:51.9121846Z",
+  "completed_utc": "2026-12-28T18:39:05.8977071Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6465-well-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447a/5zLqa9iSgCvJxwscpZ9JT_cIvDaxDY.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6465-well-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447a/1n-_VMULyujaiLn1NhO45_fP7Q5rJ4.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6465-well-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447a/sgiHdVJWt5YlCNPIkILlZ_xVawqaS9.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1373581212
+}

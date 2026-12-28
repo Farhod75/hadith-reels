@@ -24,7 +24,9 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6015 (The Rights of the Neighbor) - PUBLISHED 2026-12-28 (R486-R489, TG 654-657, YT emv3mc-hALM / 8Fv4MvJRtfs / GacJchRH5Bo / ySN79rDycEE, IG+FB by publish-run.mjs; FB AI labels set and seen on all four; TikTok posted by the operator); library 0da2f472, slug bukhari-6015. HadeethEnc: variant match 4965, not attached. Next reel: R490.**
+- **Sahih al-Bukhari #6465 (The Most Beloved Deeds) - PUBLISHED 2026-12-28 (R490-R493, TG 658-661, YT PdfLDL96j7I / yGRhL_IAWWY / MS5nhCnZQco / 7Q7aBBtgu90, IG+FB by publish-run.mjs; FB AI labels set on all four, badge seen on EN, UZ, TJ, not yet on RU 2736401620145786; TikTok by the operator); library 94e3a984, slug bukhari-6465. Next reel: R494.**
+- Open (publish-run.mjs): a timeout of the Meta copyright check (before the share button) leaves the record "unknown"; it should be cleared like the other pre-button stops.
+- Open (tg-post-set.py): /api/telegram/post dies at 5 min on a slow uplink; #6465 RU was reported failed but had been posted (TG 659). Read the channel before any --redo.
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
 - DONE 2026-12-28 (P522): tg-post-set.py and publish-js.py refuse a reel shorter than its narration (scripts/lib/reel_gate.py).
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.

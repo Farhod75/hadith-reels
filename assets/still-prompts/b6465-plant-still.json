@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6465-plant",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day. A small simple green metal watering can with a thin spout standing next to one healthy young potted plant with glossy green leaves and a few fresh new shoots, terracotta pot, on a bright wide wooden windowsill. Blue sky and green trees softly blurred outside, clean modern home, morning-fresh daylight. Vertical 9:16 photoreal, bright warm colours, soft side light, calm uncluttered lower third. No people, no hands, no animals, no text, no letters, no writing.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2bdf3-4dc3-71f2-b709-6e79428d0988",
+  "submitted_utc": "2026-12-28T18:39:28.4682895Z",
+  "completed_utc": "2026-12-28T18:39:41.9668402Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6465-plant-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447e/E_mUExLtdvLkwDtxHQzue_AHYRZ0Gk.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6465-plant-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447e/KXrcr-v6hrD7uvqTjQwdZ_uogfwwME.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6465-plant-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447e/ULhO1_EkdMt4YsVNvptKb_6V3Nazl3.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1123978968
+}

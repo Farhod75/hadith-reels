@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6465-drop",
+  "model": "fal-ai/flux-2",
+  "prompt": "Macro view of a single clear water drop falling in mid-air just above a smooth round bowl-shaped hollow worn into a large pale limestone rock. The hollow holds a little clear water with concentric ripples. The stone around it is solid and rough, the hollow polished and deep. Green ferns softly blurred behind, sparkling daylight. Vertical 9:16 photoreal, bright warm colours, soft side light, calm uncluttered lower third. No people, no hands, no animals, no text, no letters, no writing.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2bdf3-982c-76f1-a337-bf1b46e2a5fc",
+  "submitted_utc": "2026-12-28T18:39:47.4734654Z",
+  "completed_utc": "2026-12-28T18:40:01.0088991Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6465-drop-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447f/BN3qTzJeZafPXpDmV1CKG_8DBMwd2S.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6465-drop-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447f/4pVVDyxQtkw_dx5gyS92I_bCppCnX9.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6465-drop-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8447f/vhTAfgdda_-NheXiQ6ruG_y7cwwQoL.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 134045173
+}

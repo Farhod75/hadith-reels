@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6465-pagesc",
+  "model": "fal-ai/flux-2",
+  "prompt": "A medieval copyist's low desk in a sunlit Abbasid-era library room. The desk is completely plain smooth unadorned wood, with flat undecorated front edge and no carving or ornament. A tall neat stack of many cream handmade paper leaves seen from the side, showing their edges, the top leaf completely blank. In front of the stack lie two thick dark reddish brown natural reed pens with visible reed nodes, each cut obliquely at one end into a flat slanted nib. No brush, no bristles, no metal tip. Beside them one small round brass inkwell filled with black ink. Shelf with bound leather books blurred behind, warm afternoon light. Vertical 9:16 photoreal, bright warm colours, soft side light, calm uncluttered lower third. No people, no hands, no text, no letters, no writing, no calligraphy, no patterns on the desk.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2bdfe-339e-7712-8a7a-656fb570f5d0",
+  "submitted_utc": "2026-12-28T18:51:22.6337007Z",
+  "completed_utc": "2026-12-28T18:51:31.8235014Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6465-pagesc-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab844c5/Hp-xYUw7bJ21ijx-i7N5B_WY5NTjjp.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6465-pagesc-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab844c5/07ta39IzTAPtWc_JtgBge_R3DnQzEN.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1883244837
+}

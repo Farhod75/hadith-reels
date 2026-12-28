@@ -2783,3 +2783,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** duration gate (P522).
 **Operator corrections of the assistant:** the TJ reel is not complete.
 **The finding:** compare durations, do not eyeball.
+
+---
+
+## R490-R493 - Sahih al-Bukhari #6465 - 2026-12-28
+**Shipped:** EN, RU, UZ, TJ - TG 658-661, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** claimed nasheed in the UZ bed (asset gate); TJ render killed with the timed-out tool call (lock left, re-rendered); script-like carving on a desk still (regenerated).
+**Escaped to publish** none known.
+**Root causes** render started with Start-Process inside a call that timed out, though the P522 retro had already named this.
+**Prevention landed** none for the render; the P522 duration gate passed on all four.
+**Prevention deferred** start long jobs with Invoke-CimMethod Win32_Process Create only.
+**Operator corrections of the assistant:** watering-can handle defect in the recommended still.
+**The finding:** a detached job must not be a child of the call that starts it.

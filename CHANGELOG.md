@@ -1,3 +1,10 @@
+## [2026-12-28e] - Sahih al-Bukhari #6465 published (R490-R493)
+
+- TG 658-661, IG+FB, YouTube; TikTok by the operator. FB AI label set on all four (badge not yet on RU).
+- Slow uplink: two Telegram sends timed out (one had arrived), one Meta copyright check timed out before sharing.
+
+---
+
 ## [2026-12-28d] - P522: duration gate before publishing
 
 - A reel shorter than its narration (or unreadable, or older than a re-narration) is refused by tg-post-set.py and publish-js.py / publish-run.mjs. New: scripts/lib/reel_gate.py.
