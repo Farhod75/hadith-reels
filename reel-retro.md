@@ -2775,7 +2775,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R486-R489 - Sahih al-Bukhari #6015 - 2026-12-28
-**Shipped:** EN, RU, UZ, TJ - TG 654-657, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 654-657, IG, FB, YouTube; TikTok posted by the operator.
 **Caught before publish** cut TJ reel (operator, P522); TJ translation reversed the meaning (fixed before signing); moral repeated the story end (lint).
 **Escaped to publish** none known.
 **Root causes** render run inside a timed call; previews judged by contact sheet.

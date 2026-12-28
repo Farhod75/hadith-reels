@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6015 (The Rights of the Neighbor) - PUBLISHED 2026-12-28 (R486-R489, TG 654-657, YT emv3mc-hALM / 8Fv4MvJRtfs / GacJchRH5Bo / ySN79rDycEE, IG+FB by publish-run.mjs; FB AI labels set and seen on all four; TikTok handed to the operator); library 0da2f472, slug bukhari-6015. HadeethEnc: variant match 4965, not attached. Next reel: R490.**
+- **Sahih al-Bukhari #6015 (The Rights of the Neighbor) - PUBLISHED 2026-12-28 (R486-R489, TG 654-657, YT emv3mc-hALM / 8Fv4MvJRtfs / GacJchRH5Bo / ySN79rDycEE, IG+FB by publish-run.mjs; FB AI labels set and seen on all four; TikTok posted by the operator); library 0da2f472, slug bukhari-6015. HadeethEnc: variant match 4965, not attached. Next reel: R490.**
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
 - Open (P522): nothing refuses a reel shorter than its narration; add the gate before the next publish.
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
