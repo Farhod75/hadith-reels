@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6015-lane",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. A narrow sandy lane of a seventh century Arabian town at dusk, two neighbouring plain mud brick houses sharing one wall, two low wooden plank doors side by side, both half open, warm light of a small clay oil lamp inside each doorway spilling onto the sand, date palm crowns behind the roofs, blue evening sky, calm neighbourly mood.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2bd4e-7736-7ce0-8b16-1bc14f3cc9fd",
+  "submitted_utc": "2026-12-28T15:39:25.1192525Z",
+  "completed_utc": "2026-12-28T15:39:34.5991539Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6015-lane-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84045/5uex-syoB8dnvgh07Q1w1_dOb6vM1o.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6015-lane-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84045/NkasaX0iuGM5KZIk_Bkir_Sd26a1xf.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1488589689
+}

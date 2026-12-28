@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-434 patterns in 447 entries, frontier **P520**. The P-sequence is shared with
+436 patterns in 449 entries, frontier **P522**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -495,5 +495,7 @@ BEFORE changing it.
 - **P518** - the voice said a different word and the alignment score looked fine
 - **P519** - the translation dry run called the paid model
 - **P520** - a wrong book name could not be caught from the text
+- **P521** - a hand edit to the asset registry blocked register-clips
+- **P522** - a render killed by a call timeout left a cut reel
 
-<!-- pattern-index-stamp entries=447 patterns=434 frontier=520 sha1=e974d8e682ed4729ef3056ba119ed787a69d9c7a -->
+<!-- pattern-index-stamp entries=449 patterns=436 frontier=522 sha1=beaabacc806e4c2dde42e5d7e685d5c6ceb3a66b -->

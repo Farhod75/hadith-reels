@@ -24,10 +24,11 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih Muslim #2569 (I Was Ill and You Did Not Visit Me) - PUBLISHED 2026-12-27 (R482-R485, TG 646-653, YT BVPDXMHsRAo / PikYV2dtams / r6SXRWDFTzs / J5abLZcg4jk, IG+FB by publish-run.mjs; TikTok by the operator); library 529f06eb, slug muslim-2569. No HadeethEnc explanation. FB AI badge: check EN 1510471184512309 and RU 30347542934936376; #2078 UZ 1171284012351611 and TJ 1832850131312962 still show none (label is on). translate-candidates.py calls the paid API even without --commit. Scribe word check landed (P518); add a word to tts/heard-words.json when one is caught by ear. Next reel: R486.**
+- **Sahih al-Bukhari #6015 (The Rights of the Neighbor) - PUBLISHED 2026-12-28 (R486-R489, TG 654-657, YT emv3mc-hALM / 8Fv4MvJRtfs / GacJchRH5Bo / ySN79rDycEE, IG+FB by publish-run.mjs; FB AI labels set and seen on all four; TikTok handed to the operator); library 0da2f472, slug bukhari-6015. HadeethEnc: variant match 4965, not attached. Next reel: R490.**
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
+- Open (P522): nothing refuses a reel shorter than its narration; add the gate before the next publish.
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
-- FB «ИИ-контент» badge, #2569, checked 2026-12-28: shown on UZ and TJ, not on EN (reel 1510471184512309) and RU (30347542934936376) though the label is on in the editor; recheck later.
+- FB «ИИ-контент» badge, #2569, checked 2026-12-28: shown on UZ and TJ, not on EN (reel 1510471184512309) and RU (30347542934936376) though the label is on in the editor; rechecked after the #6015 publish, still not shown.
 - Open (agent #13, run 2026-12-25 failed): moral rule ruled 2026-12-27 (naming Allah and tying the action to Him is enough); cases 005/007/008 re-labelled; TJ #2733 name ruled «Умми»; Arabic matn added to all cases; book-name check in lint-content.py done (P520; 46 of 130 library rows have no `book`, backfill-book.py fills it); rerun 2026-12-28 FAIL (RUN-2026-12-28.md): #2733 title ruled not a defect (2026-12-28); nafs richness still missed in 003 H, 004 S.
 - Open: hadith-verifier shows tag names in English in the Uzbek UI (seen on Android, 2026-12-25).
 - **DONE 2026-11-12: R3 - the render record (P358, P407).** The two open parts closed by P407: a

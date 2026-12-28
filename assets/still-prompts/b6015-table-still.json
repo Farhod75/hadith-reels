@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6015-table",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. Present day warm home dining room, a wooden family dining table with a clean tablecloth, four places set with plates of steaming pilaf close together and one more identical place freshly laid among them with its chair pulled out and waiting, evening window light, welcoming mood.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2bd4e-dbe5-7721-90f8-c1d5735492b0",
+  "submitted_utc": "2026-12-28T15:39:51.0982585Z",
+  "completed_utc": "2026-12-28T15:40:00.1217461Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6015-table-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84047/6A4ea1MdXplhTaoCBX-_l_bTV6cGlZ.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6015-table-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84047/9_N7n-d-Iydrgk345f8nw_BnWNuBls.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": null,
+  "seed": 1432540292
+}

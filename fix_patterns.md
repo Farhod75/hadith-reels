@@ -18311,3 +18311,37 @@ or an empty column, is a WARN.
 **Tripwire:** none - the check is in lint-content.py; --book must be passed (Workflow E).
 
 **Status:** FIXED
+
+---
+
+## PATTERN 521: a hand edit to the asset registry blocked register-clips
+
+**Date:** 2026-12-28  **Repo:** hadith-reels  **Severity:** pipeline
+
+**What happened.** A compact hand-written content_id block (f55c291) made register-clips.py refuse: the
+registry did not round-trip.
+
+**Fix.** The block reformatted to indent=2; JSON equality checked.
+
+**Lesson:** the registry is written by scripts, or in exactly their format.
+
+**Tripwire:** register-clips.py refuses a registry that does not round-trip.
+
+**Status:** FIXED
+
+---
+
+## PATTERN 522: a render killed by a call timeout left a cut reel
+
+**Date:** 2026-12-28  **Repo:** hadith-reels  **Severity:** content
+
+**What happened.** render-set.py --render ran inside a tool call that timed out. The TJ reel was 15.9 s
+against a 17.9 s narration and lost the moral. The agent's contact-sheet check missed it; the operator saw it.
+
+**Fix.** TJ re-rendered detached (18.9 s) before publishing.
+
+**Lesson:** a render runs detached and ends with a reel-vs-narration duration check.
+
+**Tripwire:** none yet - see OPEN_ITEMS.
+
+**Status:** OPEN

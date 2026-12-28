@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "e08ba9d4-d447-49da-a3c4-2e772131bddf",
+    "ref": "bukhari #6015",
+    "text_arabic": "ما زالَ جِبريلُ يوصيني بالجارِ ، حتَّى ظَنَنتُ أنَّه سَيورِّثُه.",
+    "proposed": {
+      "text_english": "Gabriel kept enjoining me concerning the neighbor until I thought he would make him an heir.",
+      "text_russian": "Джибриль не переставал наставлять меня о соседе, так что я подумал, что он сделает его наследником.",
+      "text_uzbek_cyrillic": "Жаброил менга қўшни ҳақида шунчалик кўп васият қилаверди, ҳатто уни меросхўр қилиб қўяди, деб ўйладим.",
+      "text_tajik": "Ҷибрил пайваста маро дар бораи ҳамсоя васият мекард, то ҷое ки гумон кардам, ӯро мерос диҳанда хоҳад буд."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-28T15:08:35+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-28T15:08:37+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-28T15:08:41+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-28T15:08:44+00:00"
+      }
+    }
+  }
+]

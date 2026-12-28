@@ -1,3 +1,10 @@
+## [2026-12-28c] - Sahih al-Bukhari #6015 published (R486-R489)
+
+- TG 654-657, IG+FB, YouTube; TikTok handed to the operator. FB AI label set and seen on all four.
+- P521: asset registry round-trip restored (indentation only). P522: a timed-out render left a cut TJ reel; re-rendered before publish.
+
+---
+
 ## [2026-12-28b] - agent #13 eval rerun: FAIL
 
 - evals/RUN-2026-12-28.md; case 006 re-labelled; corpus answers removed from the SKILL.md example.

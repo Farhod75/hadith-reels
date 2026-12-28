@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6015-chest",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. Present day bright modern apartment living room, on a rug stands an open carved wooden family heirloom chest filled with neatly folded embroidered fabrics, and an old brass house key resting on top; right beside the chest, set apart, a second equal share of neatly folded embroidered fabrics tied with a wide red ribbon, ready to be given, simple uncluttered composition, both bundles clearly visible.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2bd51-1eb6-7620-9527-802532ec041d",
+  "submitted_utc": "2026-12-28T15:42:19.2774119Z",
+  "completed_utc": "2026-12-28T15:42:28.4956540Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6015-chest-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84056/CyrtDedce_cO4CePd_l8c_7d1KIX1u.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6015-chest-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84056/K1xFXcyhVPddfq28kECNX_Aoo5oI0P.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1209399511
+}

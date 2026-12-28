@@ -2771,3 +2771,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** watch-list word check in the Scribe transcript.
 **Operator corrections of the assistant:** asked too many times before acting; heard two bad words where there were four.
 **The finding:** read the transcript, not the score.
+
+---
+
+## R486-R489 - Sahih al-Bukhari #6015 - 2026-12-28
+**Shipped:** EN, RU, UZ, TJ - TG 654-657, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** cut TJ reel (operator, P522); TJ translation reversed the meaning (fixed before signing); moral repeated the story end (lint).
+**Escaped to publish** none known.
+**Root causes** render run inside a timed call; previews judged by contact sheet.
+**Prevention landed** none in code.
+**Prevention deferred** duration gate (P522).
+**Operator corrections of the assistant:** the TJ reel is not complete.
+**The finding:** compare durations, do not eyeball.

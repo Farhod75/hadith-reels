@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6015-doors",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. Present day bright apartment building landing, two front doors directly facing each other, both standing open with warm light from inside each home, between them in the middle of the landing a small wooden table holding a large plate of home cooked food covered with a light embroidered cloth, simple composition, very clear, generous neighbourly mood.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2bd4f-0b82-7f90-ac84-f7607c91aa3b",
+  "submitted_utc": "2026-12-28T15:40:03.2944178Z",
+  "completed_utc": "2026-12-28T15:40:12.3601091Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6015-doors-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84049/q_y4vysWXHZvJxuksLzwl_jKOn7I0r.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6015-doors-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84049/c25mNAot7RqUoc5kouef9_qw22OMd2.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 129418314
+}

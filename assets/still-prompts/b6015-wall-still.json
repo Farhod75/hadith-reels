@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6015-wall",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. Medieval Bukhara, a low mud brick and clay plaster wall between two neighbouring courtyard houses, a woven willow basket full of ripe purple figs and red pomegranates resting on top of the wall, offered from one side to the other, an apricot tree with branches reaching over the wall, carved wooden door and wooden column porch beyond, golden morning sun.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2bd4e-ab7e-70c0-b1fb-a771c798ba2e",
+  "submitted_utc": "2026-12-28T15:39:38.6393360Z",
+  "completed_utc": "2026-12-28T15:39:47.8394755Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6015-wall-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84046/VZ7eLaPpMzURUDNptor2h_hJo3e7t9.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6015-wall-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab84046/XoIiGcZNYB_vporm3y2ir_NiBYt98R.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1269554450
+}

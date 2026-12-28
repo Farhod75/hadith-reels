@@ -172,7 +172,11 @@
         "source": "Pixabay, uploader I_read_quran",
         "basis": "Pixabay's royalty-free listing, uploader I_read_quran. The uploader is not established as the rights holder.",
         "doubt": "P301. vocal-nasheed-02.mp3 shares this provenance exactly and was withdrawn after a YouTube Content ID claim was first attributed to it. Suspected by association; nothing has been proven against the others, and nothing has been established in their favour either.",
-        "content_id": {"checked": "2026-12-27", "result": "claimed", "evidence": "YouTube Content ID blocked the Muslim #2569 EN Short (1:22, f1W9e4N95xM) globally: \"Beautiful nasheed without words\", Ahmed Al Imami, audio, no strike. The only music in that file."}
+        "content_id": {
+          "checked": "2026-12-27",
+          "result": "claimed",
+          "evidence": "YouTube Content ID blocked the Muslim #2569 EN Short (1:22, f1W9e4N95xM) globally: \"Beautiful nasheed without words\", Ahmed Al Imami, audio, no strike. The only music in that file."
+        }
       },
       "mood": "calm"
     },
@@ -7177,6 +7181,42 @@
       "verified": true,
       "notes": "Present day: the free water table, second view. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/m2569-waterb.json"
+    },
+    "b6015-lane.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: two neighbouring mud-brick doors at dusk, a lamp at each. Bukhari 6015 (the rights of the neighbour). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6015-lane.json"
+    },
+    "b6015-wall.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval Bukhara: a basket of figs and pomegranates on the wall between two courtyards. Bukhari 6015 (the rights of the neighbour). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6015-wall.json"
+    },
+    "b6015-chest.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: an open family chest and a second share tied with a ribbon: the heir. Bukhari 6015 (the rights of the neighbour). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6015-chest.json"
+    },
+    "b6015-doors.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: two facing apartment doors open, a covered dish between them. Bukhari 6015 (the rights of the neighbour). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6015-doors.json"
     }
   }
 }
