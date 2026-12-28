@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2078 (The Merchant Who Pardoned) - PUBLISHED 2026-12-27 (R478-R481, TG 642-645, YT 6zbQR9lES5M / 28qN16RhPMI / _uBq5NpCoXc / ycZ3O7XhlsU, IG+FB by publish-run.mjs; TikTok by the operator); library 64bebff8, slug bukhari-2078. No HadeethEnc explanation. FB reels EN 1372775554917099, RU 2718051911991835, UZ 1171284012351611, TJ 1832850131312962: check the AI badge on UZ and TJ.**
+- **Sahih Muslim #2569 (I Was Ill and You Did Not Visit Me) - PUBLISHED 2026-12-27 (R482-R485, TG 646-653, YT f1W9e4N95xM / PikYV2dtams / r6SXRWDFTzs / J5abLZcg4jk, IG+FB by publish-run.mjs; TikTok by the operator); library 529f06eb, slug muslim-2569. No HadeethEnc explanation. FB AI badge: check EN 1510471184512309 and RU 30347542934936376; #2078 UZ 1171284012351611 and TJ 1832850131312962 still show none (label is on). translate-candidates.py calls the paid API even without --commit. A Scribe word check before showing a preview is missing (P518). Next reel: R486.**
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
 - Open (agent #13, run 2026-12-25 failed): operator to rule whether a moral must direct the action to Allah; check TJ draft #2733 H/M wording; re-label cases 005-008.

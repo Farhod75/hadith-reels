@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-three",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. One image divided into three equal horizontal panels stacked top to bottom, separated by thin white lines. Top panel: a bedside table next to a made bed with a pillow, a glass thermometer, a blank pill blister, a cup of tea and a bowl of fresh apples and oranges. Middle panel: a plate with a hot home cooked meal of rice and vegetables and round bread on a tablecloth on a table. Bottom panel: a single clear glass being filled with fresh cool water, sparkling.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba42-6856-7a23-92b2-cf36997368d6",
+  "submitted_utc": "2026-12-28T01:27:23.4046772Z",
+  "completed_utc": "2026-12-28T01:27:32.1573126Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-three-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c4d/3xmmjZMBurYwyG3VxRNTu_p0NNksUY.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-three-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c4d/owp-Mn07vPeweKMKajSoF_ZzfExd8R.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1585974894
+}

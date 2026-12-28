@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-sickroom",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. Interior of a very humble seventh century Arabian room of sun dried mud bricks, ceiling of rough date palm trunks and palm fronds, sandy floor, a low simple sleeping mat woven of palm fibre with a brown tanned leather pillow stuffed with palm fibre and a folded coarse wool blanket turned back as if someone ill is resting nearby, a plain unglazed clay water jug and a small clay cup beside it, quiet tender light from a small window, no furniture, no glass, no metal lamps.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba40-777f-7583-8dea-6b83fc702a1b",
+  "submitted_utc": "2026-12-28T01:25:16.3118032Z",
+  "completed_utc": "2026-12-28T01:25:24.9540725Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-sickroom-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c40/Vs5qLfxp79eC4fkmY3HMW_HIGDyxNI.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-sickroom-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c40/g-jHFUAECBvR9uOCK97S4_G5cF0m06.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1656979308
+}

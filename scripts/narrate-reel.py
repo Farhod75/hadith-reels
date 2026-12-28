@@ -59,6 +59,10 @@ with io.open(draft, encoding='utf-8-sig', newline='') as fh:
     raw = fh.read()
 blocks = {}
 for line in raw.replace('\r\n', '\n').split('\n'):
+    # P517: an unlabelled line is the rest of a block that would be silently left unspoken.
+    if line.strip() and not (len(line) > 1 and line[1] == ':' and line[0] in 'SMHC'):
+        die('%s has a line without an S:/M:/H:/C: label (%r) - a block is broken over lines '
+            'and only its first line would be narrated' % (os.path.relpath(draft, ROOT), line[:40]))
     if len(line) > 2 and line[1] == ':' and line[0] in 'SMHC':
         blocks[line[0]] = line[2:].strip()
 for k in ('S', 'M'):

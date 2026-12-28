@@ -7100,6 +7100,87 @@
       "verified": false,
       "notes": "Moral, present day: shop debt notebook, 120 crossed out, 0 beside it (figures drawn in code over ledger-1). Bukhari 2078 (the merchant who pardoned debtors). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b2078-ledger.json"
+    },
+    "m2569-dawn.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Opening: the Day of Resurrection as a vast bare plain under a great luminous sky. No people. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-dawn.json"
+    },
+    "m2569-sickroom.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: mud-brick room, palm-fibre mat bed, leather pillow, clay water jug: someone lies ill. No people. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-sickroom.json"
+    },
+    "m2569-visit.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: doorway of the sick room from the lane at dusk, lamp lit inside, door open for a visitor. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-visit.json"
+    },
+    "m2569-bread.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval Samarkand courtyard: flatbread on a cloth on a low table. Bread never on the floor. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-bread.json"
+    },
+    "m2569-soup.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a second bowl of hot soup and bread set ready on a tray on the table for a neighbour. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-soup.json"
+    },
+    "m2569-water.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: hot city pavement, a free drinking-water stand with filled glasses. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-water.json"
+    },
+    "m2569-three.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day, three panels: bedside with medicine and fruit; bread and a warm meal on a tablecloth; a glass of water. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-three.json"
+    },
+    "m2569-sickroomb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: the same sick room, second view. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-sickroomb.json"
+    },
+    "m2569-waterb.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: the free water table, second view. Muslim 2569 (I was ill and you did not visit Me). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/m2569-waterb.json"
     }
   }
 }

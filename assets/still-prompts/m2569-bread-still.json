@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-bread",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. A medieval Samarkand courtyard with a carved wooden column and pale plaster wall, a low wooden table covered with a clean white embroidered tablecloth, on it two round Uzbek non flatbreads with thick raised golden rims and a flat center stamped with a small dotted pattern, a ceramic teapot beside them, morning sun, the bread lies only on the cloth on the table.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba41-3bb6-7bc3-973c-562be676ee36",
+  "submitted_utc": "2026-12-28T01:26:06.5510991Z",
+  "completed_utc": "2026-12-28T01:26:31.7780631Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-bread-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c46/AJ_4tc5GYby4gjf9Chgx6_tlyaYUSh.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-bread-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c46/JU2t-EIFSEwy2P5KSpayG_hVz2nLhj.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 419554984
+}

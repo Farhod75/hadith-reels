@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-dawn",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. A vast completely flat bare pale plain stretching to the far horizon, no buildings, no trees, no mountains, no footprints, under an immense luminous sky with layered clouds and soft golden white light from above, solemn and calm, the horizon low in the frame.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba40-17b3-7f90-bfd1-746d785eac63",
+  "submitted_utc": "2026-12-28T01:24:51.0873505Z",
+  "completed_utc": "2026-12-28T01:25:04.6159393Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-dawn-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c3e/YjIz62H5wrLpnoHav1Zn-_QlPIYoWH.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-dawn-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c3e/j1jntBhbsn6apEiXfyML8_WtQpwr1O.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 179477307
+}

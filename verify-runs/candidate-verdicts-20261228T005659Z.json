@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "b76a8706-e7a0-40a1-96fd-30158a976f1b",
+    "ref": "muslim #2569",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "Разве если бы ты напоил его, ты не нашёл бы это у Меня?",
+              "why": "Arabic 'أما إنَّك لو سَقَيتَه وجَدتَ ذلك عِندي' is a declarative statement ('Indeed, had you given him drink, you would have found that with Me'), not a negative rhetorical question; the translation adds an interrogative/negative form not present in the source."
+            }
+          ],
+          "confidence": "medium"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "d0221e20765523a911ba798a8cf0f0396329a453a263fc77cf75974d651bd61f",
+      "text_english": "87d1971a3a60964c72d2f9121cdc7e8278eeddd4704bda5c92329ac4a8d5242f",
+      "text_russian": "cc790fd0ebf3d82f2d3b4171e64410fc128e0efae804b2c9f47855f1d0bbb2de",
+      "text_uzbek_cyrillic": "3412dcf31e89231c4a56210c766492e84f10114c23d811dab1be358382333574",
+      "text_tajik": "2994e1ec45224768fc3e8a4859d381accf4c502e7029b225d3cba35cab98925f"
+    },
+    "checked_at": "2026-12-28T00:57:44+00:00"
+  }
+]

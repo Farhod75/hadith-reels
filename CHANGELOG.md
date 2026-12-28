@@ -1,3 +1,11 @@
+## [2026-12-27c] - Muslim #2569 published (R482-R485); P517, P518
+
+- TG 646-653, IG+FB, YouTube; TikTok by the operator. FB AI label on in all four editors; badge seen on UZ and TJ, not yet on EN and RU.
+- P517: a matn with paragraph breaks is narrated whole; an unlabelled draft line stops narration; /api/tts limit 1000 -> 1500.
+- P518: TJ narration read a word as another word (serob as sarob); tail spliced from takes that read it correctly.
+
+---
+
 ## [2026-12-27b] - UZ/TJ subtitles show the salawat sign (P516)
 
 - Narration unchanged; EN and RU subtitles unchanged; published reels unchanged.

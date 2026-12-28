@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-water",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. Present day sunny city pavement in hot summer, a small free drinking water table with a clean white cloth, a large glass water dispenser with ice and a tap, several filled clear glasses of cold water with condensation drops, green tree shade, blurred modern street behind with no readable signs.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba42-1bd0-7d23-b7f7-46a31dfa78f0",
+  "submitted_utc": "2026-12-28T01:27:03.9568060Z",
+  "completed_utc": "2026-12-28T01:27:16.6620162Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-water-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c4b/YIgJwMkzAi4LcVy6VM5Ej_gREMfLnV.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-water-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c4b/7Xvy6qpYdJY5zB13H11Xf_lYRFKPCx.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1094986839
+}

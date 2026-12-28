@@ -156,7 +156,8 @@ function cleanForTTS(text: string, lang: string): string {
 // (measured after the honorific expansion, which is what the provider receives);
 // crossing it is now a refusal that names the length, and nothing is narrated.
 // No reel has hit it: the longest of 112 narrated blocks on disk was 640.
-const TTS_TEXT_LIMIT = 1000
+// P517: 1500 - a full hadith qudsi (Muslim 2569) is 1058 in Uzbek. Still a refusal, never a cut.
+const TTS_TEXT_LIMIT = 1500
 
 // P354 (Sol R8): style, slug, section and lang become a path under out/work in
 // dev. Each is checked against what the pipeline actually sends, so a request

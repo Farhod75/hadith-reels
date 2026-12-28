@@ -108,3 +108,8 @@ def test_p468_salawat_after_the_noun_passes():
     drafts = {"uz": ["S: Мен Аллоҳнинг Расулини ﷺ кўрмадим.", "M: Пайғамбарни ﷺ", "H: h", "C: c"],
               "tj": ["S: Ман Расули Аллоҳро ﷺ надидам.", "M: m", "H: h", "C: c"]}
     assert md.mixed_in_drafts(drafts) == []
+
+
+def test_p517_paragraph_breaks_in_the_matn_stay_on_one_line():
+    q = md.quote_matn(u"first part?\n\nsecond part.", "ru")
+    assert "\n" not in q and u"first part? second part" in q

@@ -36,19 +36,19 @@ test('a normal block passes every check (and stops at the missing key)', async (
 })
 
 test('over the limit is refused with the length, never cut short', async () => {
-  const res = await call({ text: 'a'.repeat(1001), lang: 'en' })
+  const res = await call({ text: 'a'.repeat(1501), lang: 'en' })
   expect(res.status).toBe(413)
-  expect((await res.json()).error).toContain('1001')
+  expect((await res.json()).error).toContain('1501')
 })
 
 test('the limit is measured after the honorific is expanded', async () => {
-  // 990 + one glyph -> "Да благословит его Аллах и приветствует" (39) = 1029
-  const res = await call({ text: 'а'.repeat(990) + 'ﷺ', lang: 'ru' })
+  // 990 + one glyph -> "Да благословит его Аллах и приветствует" (39) = 1529
+  const res = await call({ text: 'а'.repeat(1490) + 'ﷺ', lang: 'ru' })
   expect(res.status).toBe(413)
 })
 
 test('exactly at the limit still passes', async () => {
-  const res = await call({ text: 'a'.repeat(1000), lang: 'en' })
+  const res = await call({ text: 'a'.repeat(1500), lang: 'en' })
   expect(res.status).toBe(503)
 })
 

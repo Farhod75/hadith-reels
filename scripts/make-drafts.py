@@ -51,7 +51,8 @@ N = '\r\n'
 
 
 def strip_inner_quotes(s):
-    return re.sub(u'[«»"“”„]', '', s).strip()
+    # P517: a matn with paragraph breaks stays on the one S: line - narrate-reel reads only that line.
+    return re.sub(r'\s+', ' ', re.sub(u'[«»"“”„]', '', s)).strip()
 
 
 def quote_matn(matn, lang):

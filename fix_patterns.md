@@ -18233,3 +18233,39 @@ Not yet proven on live Studio - first real run is Muslim 2285 EN.
 **Tripwire:** test_spoken_salawat_is_shown_as_the_sign, test_tajik_one_l_salawat_keeps_punctuation_and_suffix
 
 **Status:** FIXED (from the next set; published reels are unchanged)
+
+---
+## PATTERN 517: a long matn was narrated only up to its first paragraph break
+
+**Date:** 2026-12-27  **Repo:** hadith-reels  **Severity:** content (truncated narration, caught before publish)
+
+**What happened.** Muslim #2569 translations held paragraph breaks. make-drafts wrote them into the draft as
+they were, narrate-reel.py reads one line per label, so RU, UZ and TJ were voiced only partly. The full UZ and
+TJ blocks then exceeded the /api/tts limit of 1000 characters (HTTP 413).
+
+**Fix.** strip_inner_quotes collapses whitespace; narrate-reel.py dies on a non-blank unlabelled line;
+TTS_TEXT_LIMIT 1500. **Tests.** scripts/lib/test_make_drafts.py, tests/tts-route.spec.ts.
+
+**Tripwire:** none - narrate-reel.py and the two tests refuse it now.
+
+**Status:** FIXED
+
+---
+## PATTERN 518: the voice said a different word and the alignment score looked fine
+
+**Date:** 2026-12-27  **Repo:** hadith-reels  **Severity:** content (caught by the operator by ear)
+
+**What happened.** Muslim #2569 TJ: serob (sated with drink) was voiced as sarob (mirage) in all four places.
+scribe-srt reported alignment cost 0.13, so nobody read the transcript. A pronunciation dictionary rule, full
+and partial retakes did not fix it. Short takes of the same sentences had read it correctly, without a plain
+control.
+
+**Fix.** The ending of the TJ story audio was spliced from a correct short take and one clause of the full
+take; the text is unchanged (P095). The dictionary rule was removed. **Deferred:** an automatic check of
+watch-list words in the Scribe transcript before a preview is shown.
+
+**Lesson:** an alignment score does not check words. Read the transcript.
+
+**Tripwire:** none - no mechanical word check yet (deferred); read the Scribe transcript before a preview.
+
+**Status:** FIXED for this reel; check DEFERRED

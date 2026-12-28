@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-visit",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. A narrow sandy lane of a seventh century Arabian mud brick town at dusk, one plain low wooden plank door standing half open, warm light of a small clay oil lamp inside spilling onto the threshold, welcoming mood, date palm crowns behind the wall, blue evening sky.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba40-de4e-7653-b9eb-58260084decb",
+  "submitted_utc": "2026-12-28T01:25:42.6316810Z",
+  "completed_utc": "2026-12-28T01:25:59.4616475Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-visit-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c43/zyBZK7NbzMlb1UKBDQ5kQ_ZkegFFgB.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-visit-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c43/3RTBH7tgLdh3Di4dFMmNu_4khuSDo1.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 20799092
+}

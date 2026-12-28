@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "m2569-soup",
+  "model": "fal-ai/flux-2",
+  "prompt": "Cinematic vertical 9:16 photoreal, bright warm natural light, absolutely no people, no hands, no animals, no text, no lettering, no writing, no logos. A medieval Central Asian home, a round wooden tray on a low table with a clean cloth, on the tray one deep blue and white ceramic bowl of steaming vegetable and chickpea soup, a wooden spoon, one round Uzbek flatbread wrapped partly in a linen cloth, set ready to be carried to a neighbor, open carved wooden door behind, warm light.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 2,
+  "request_id": "01a2ba41-b56f-71d2-bc8e-fea096211d33",
+  "submitted_utc": "2026-12-28T01:26:37.7209306Z",
+  "completed_utc": "2026-12-28T01:26:46.2893917Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\m2569-soup-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c48/ocakhAbroQq07VJhFPlHW_xMP2gbLx.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\m2569-soup-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab82c48/k89F6qvGzZ0EAVZMDEgFn_RgC9fivy.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 160709518
+}

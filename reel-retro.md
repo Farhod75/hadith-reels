@@ -2759,3 +2759,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** subtitle honorific (OPEN_ITEMS).
 **Operator corrections of the assistant:** would an English speaker read the crossed blank page? It would not.
 **The finding:** a moral frame about money needs visible numbers.
+
+---
+
+## R482-R485 - Sahih Muslim #2569 - 2026-12-27
+**Shipped:** EN, RU, UZ, TJ - TG 646-653, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** truncated RU/UZ/TJ narration (P517); TJ serob voiced as sarob (operator, P518).
+**Escaped to publish** none known.
+**Root causes** draft lines split by paragraph breaks; transcript not read.
+**Prevention landed** P517 guards and tests.
+**Prevention deferred** watch-list word check in the Scribe transcript.
+**Operator corrections of the assistant:** asked too many times before acting; heard two bad words where there were four.
+**The finding:** read the transcript, not the score.
