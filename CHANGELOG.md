@@ -1,3 +1,9 @@
+## [2026-12-27f] - moral rule ruled (reel-producing skill)
+
+- A moral passes when it names Allah and ties the action to Him; cases 011/012 expectations stand.
+
+---
+
 ## [2026-12-27e] - translation dry run is free (P519); nasheed claim
 
 - translate-candidates.py: a run without --translate or --commit makes no model call and keeps the review file.

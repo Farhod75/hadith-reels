@@ -98,8 +98,9 @@ Check it term by term, not by reading for general sense:
 Hypothetical example: the matn says "charity" and one block says "a good deed".
 
 **Allah absent from the moral.** First drafts often give a moral whose action
-has no object, or is turned toward the child or the people around them. The
-action must be directed to Allah.
+has no object, or is turned toward the child or the people around them. It is
+enough that the moral names Allah and ties the action to Him ("Allah records
+it"); the verb need not be addressed to Him (operator's ruling, 2026-12-27).
 
 ### Step 2b — Independent matn comparison (A/B)
 

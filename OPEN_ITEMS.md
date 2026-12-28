@@ -27,7 +27,7 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 - **Sahih Muslim #2569 (I Was Ill and You Did Not Visit Me) - PUBLISHED 2026-12-27 (R482-R485, TG 646-653, YT BVPDXMHsRAo / PikYV2dtams / r6SXRWDFTzs / J5abLZcg4jk, IG+FB by publish-run.mjs; TikTok by the operator); library 529f06eb, slug muslim-2569. No HadeethEnc explanation. FB AI badge: check EN 1510471184512309 and RU 30347542934936376; #2078 UZ 1171284012351611 and TJ 1832850131312962 still show none (label is on). translate-candidates.py calls the paid API even without --commit. Scribe word check landed (P518); add a word to tts/heard-words.json when one is caught by ear. Next reel: R486.**
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
-- Open (agent #13, run 2026-12-25 failed): operator to rule whether a moral must direct the action to Allah; check TJ draft #2733 H/M wording; re-label cases 005-008.
+- Open (agent #13, run 2026-12-25 failed): moral rule ruled 2026-12-27 (naming Allah and tying the action to Him is enough); still: check TJ draft #2733 H/M wording; re-label cases 005-008.
 - Open: hadith-verifier shows tag names in English in the Uzbek UI (seen on Android, 2026-12-25).
 - **DONE 2026-11-12: R3 - the render record (P358, P407).** The two open parts closed by P407: a
   `.render.lock` per reel folder refuses a concurrent render, and the previous reel + render.json + SRT are
