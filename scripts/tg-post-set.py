@@ -19,6 +19,8 @@ Safety, all from P350 (the #2747 publish that died with the remote call that sta
     language already recorded there is REFUSED - a half-finished run is resumed, never
     repeated blind. --redo <lang> drops one language's record on purpose.
   - Stops at the first failure.
+  - P524: a send whose answer was lost is looked up on the channel's public page; when the post is
+    there its id is recorded and the run goes on, otherwise the language stays "unknown".
   - It is a long run: start it detached and read the log -
         Start-Process pwsh -ArgumentList '-NoProfile','-Command','python scripts/tg-post-set.py --number 2749 --slug muslim-2749 --post *> out/tg-2749.out' -WorkingDirectory (Get-Location).Path
 
@@ -26,11 +28,14 @@ Posting goes through the local dev server's /api/telegram/post (the bot token ne
 .env.local). The server must be running: `npm run dev` (port 3002).
 """
 import argparse
+import html
+import http.client
 import io
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -45,6 +50,46 @@ API = 'http://localhost:3002/api/telegram/post'
 CAPTION_LIMIT = 1024          # Telegram's limit for a video caption
 MESSAGE_LIMIT = 4096          # and for a text message (the reply)
 LANGS = ('en', 'ru', 'uz', 'tj')
+CHANNEL_PAGE = 'https://t.me/s/SahihHadithReels'   # public, no token
+
+
+def plain(text):
+    """Letters and digits only: the page adds tags and emoji images, the caption has neither."""
+    return ''.join(c for c in text if c.isalnum())
+
+
+def channel_posts(page):
+    """[(message id, has a video, plain text)] from the public channel page."""
+    parts = re.split(r'data-post="[^"/]+/(\d+)"', page)
+    posts = []
+    for mid, body in zip(parts[1::2], parts[2::2]):
+        m = re.search(r'class="tgme_widget_message_text[^>]*>(.*?)</div>', body, re.S)
+        text = html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1))) if m else ''
+        posts.append((int(mid), 'tgme_widget_message_video' in body, plain(text)))
+    return posts
+
+
+def read_channel():
+    req = urllib.request.Request(CHANNEL_PAGE, headers={'User-Agent': 'Mozilla/5.0'})
+    try:
+        return channel_posts(urllib.request.urlopen(req, timeout=60).read().decode('utf-8', 'replace'))
+    except (OSError, http.client.HTTPException):
+        return []
+
+
+def find_sent(caption, after, tries=6, pause=60):
+    """Ids of video posts newer than `after` that carry this caption. No known `after` = no answer:
+    an older post with the same text must never be taken for this one."""
+    key = plain(caption)[:120]
+    if after is None or not key:
+        return []
+    for i in range(tries):
+        if i:
+            time.sleep(pause)
+        hits = [mid for mid, video, text in read_channel() if mid > after and video and text.startswith(key)]
+        if hits:
+            return hits
+    return []
 
 
 def needs_split(caption):
@@ -112,7 +157,7 @@ def call(payload, api=API):
     req = urllib.request.Request(api, data=json.dumps(payload).encode('utf-8'),
                                  headers={'Content-Type': 'application/json'})
     try:
-        r = urllib.request.urlopen(req, timeout=600)
+        r = urllib.request.urlopen(req, timeout=2400)   # over the route's own 30 min (P524)
         return r.getcode(), json.loads(r.read().decode('utf-8'))
     except urllib.error.HTTPError as e:
         b = e.read().decode('utf-8', 'replace')
@@ -120,6 +165,9 @@ def call(payload, api=API):
             return e.code, json.loads(b)
         except ValueError:
             return e.code, {'error': b[:300]}
+    except (OSError, http.client.HTTPException) as e:
+        refused = isinstance(getattr(e, 'reason', e), ConnectionRefusedError)   # dev server not running
+        return 0, {'error': '%s' % e, 'sent': 'no' if refused else 'unknown'}
 
 
 def main(argv=None):
@@ -155,6 +203,8 @@ def main(argv=None):
         l = p['lang']
         if 'error' in p:
             print('  %s  CANNOT POST: %s' % (l, p['error']))
+        elif state.get(l, {}).get('video') == 'unknown':
+            print('  %s  unknown from an earlier run - --post looks for it in the channel, never sends it again' % l)
         elif l in state:
             print('  %s  already posted: %s - skipped (pass --redo %s to post again)' % (l, state[l], l))
         else:
@@ -174,19 +224,36 @@ def main(argv=None):
         log.write(' '.join(str(x) for x in a) + '\n'); log.flush(); print('  ' + ' '.join(str(x) for x in a))
     for p in plans:
         l = p['lang']
-        if l in state:
+        caption = p['short'] if p['split'] else p['full']
+        if l in state and state[l].get('video') != 'unknown':
             continue
-        c, d = call({'caption': p['short'] if p['split'] else p['full'], 'videoPath': p['reel']})
-        if not (c == 200 and d.get('ok') and d.get('mode') == 'video'):
-            if 'fetch failed' in str(d.get('error')):   # P512: Telegram may have it already
-                state[l] = {'video': 'unknown'}
+        if l in state:                                  # an earlier run lost the answer
+            hits = find_sent(caption, state[l].get('after'), tries=1)
+            if not hits:
+                note(l, 'STILL UNKNOWN - look in the channel before --redo %s' % l)
+                continue
+            d = {'message_id': hits[0]}
+        else:
+            posts = read_channel()
+            after = max(mid for mid, _, _ in posts) if posts else None
+            c, d = call({'caption': caption, 'videoPath': p['reel']})
+            hits = []
+            if not (c == 200 and d.get('ok') and d.get('mode') == 'video'):
+                if d.get('sent') != 'unknown' and 'fetch failed' not in str(d.get('error')):
+                    note(l, 'VIDEO NOT POSTED', c, d.get('error')); return 2
+                state[l] = {'video': 'unknown', 'after': after}      # P512: Telegram may have it already
                 save_state(state_p, state)
-                note(l, 'UNKNOWN', c, d.get('error'), '- look in the channel before --redo %s' % l)
-                return 2
-            note(l, 'VIDEO NOT POSTED', c, d.get('error')); return 2
+                note(l, 'answer lost:', c, d.get('error'), '- looking in the channel')
+                hits = find_sent(caption, after)
+                if not hits:
+                    note(l, 'UNKNOWN - not seen in the channel yet; run again later, or look before --redo %s' % l)
+                    return 2
+                d = {'message_id': hits[0]}
+        if len(hits) > 1:
+            note(l, 'WARNING: posted more than once:', hits)
         state[l] = {'video': d['message_id']}
         save_state(state_p, state)
-        note(l, 'video posted: message_id', d['message_id'])
+        note(l, 'video posted: message_id', d['message_id'], '(found in the channel)' if hits else '')
         if p['split']:
             c2, d2 = call({'caption': p['full'], 'replyTo': d['message_id']})
             if not (c2 == 200 and d2.get('ok')):
@@ -196,6 +263,10 @@ def main(argv=None):
             state[l]['reply'] = d2['message_id']
             save_state(state_p, state)
             note(l, 'full text reply posted: message_id', d2['message_id'])
+    lost = [p['lang'] for p in plans if state.get(p['lang'], {}).get('video') == 'unknown']
+    if lost:
+        note('NOT DONE - unknown:', ', '.join(lost))
+        return 2
     note('DONE', json.dumps(state))
     return 0
 

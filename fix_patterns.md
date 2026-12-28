@@ -18361,3 +18361,27 @@ against a 17.9 s narration and lost the moral. The agent's contact-sheet check m
 **Tripwire:** none - the unit test covers it; no text pattern to watch for.
 
 **Status:** FIXED
+---
+
+## PATTERN 524: a slow uplink turned a delivered post into an error, and an unsent one into "maybe posted"
+
+**Date:** 2026-12-28  **Repo:** hadith-reels  **Severity:** publishing stops and needs a manual check
+
+**What happened.** On Bukhari #6465 two Telegram sends ended in "fetch failed" after 5 minutes; RU had arrived
+(post 659), EN had not. publish-run.mjs then marked Meta RU "unknown" although it had stopped at the copyright
+check, before the share button.
+
+**Cause.** Node's fetch gives up 300 s after the request when no response headers have come, however much is
+still uploading. publish-run.mjs wrote "unknown" before the whole share step, not before the click.
+
+**Fix.** lib/slow-upload.ts sends the video over node:https with one 30-minute limit. tg-post-set.py notes the
+last channel post before sending; if the answer is lost it looks for a newer video with the same caption on
+t.me/s/SahihHadithReels, records its id and goes on. The share steps call pressing() right before the click.
+
+**Measured.** Against a local server that answers after 330 s: fetch failed at 307 s, sendForm returned 200 at 330 s.
+
+**Rule.** A record says "maybe sent" from the moment of sending, not earlier; and when the target can be read, read it.
+
+**Tripwire:** test_only_a_newer_video_with_this_caption_counts_as_sent, test_a_copyright_check_that_never_ends_stops_before_the_button, tests/slow-upload.spec.ts
+
+**Status:** FIXED

@@ -39,11 +39,11 @@ export function verdict(result) {
   return null;
 }
 
-async function step(page, dir, file, tries = 3) {
+async function step(page, dir, file, tries = 3, pressing = undefined) {
   // the generated files are one function expression each, written by publish-js.py on this machine
   const fn = (0, eval)('(' + fs.readFileSync(path.join(dir, file), 'utf8') + ')');
   for (let i = 1; ; i++) {
-    const result = await fn(page);
+    const result = await fn(page, pressing);
     const v = verdict(result);
     console.log(`  ${file}: ${JSON.stringify(result)}`);
     if (!v) return result;
@@ -55,16 +55,14 @@ async function meta(page, dir, n, l, pressing) {
   await step(page, dir, `metaup${n}-${l}.js`);
   await step(page, dir, `meta${n}-${l}.js`);
   await step(page, dir, `metacover${n}-${l}.js`);
-  pressing();
-  const r = await step(page, dir, 'metashare.js', 1);
+  const r = await step(page, dir, 'metashare.js', 1, pressing);
   return r.shared;
 }
 
 async function yt(page, dir, n, l, pressing) {
   const r = await step(page, dir, `yt${n}-${l}.js`);
   if (!r.checks) console.log('  checks still running - yt-finish waits for them');
-  pressing();
-  return await step(page, dir, 'yt-finish.js');
+  return await step(page, dir, 'yt-finish.js', 3, pressing);
 }
 
 function profileDir() {
@@ -142,17 +140,11 @@ async function main(argv) {
     for (const [p, l] of todo) {
       const key = `${p}-${l}`;
       console.log(key);
-      let pressed = false;
-      const pressing = () => { pressed = true; state[key] = { status: 'unknown', at: new Date().toISOString() }; save(); };
-      try {
-        const link = await (p === 'meta' ? meta : yt)(page, dir, n, l, pressing);
-        state[key] = { status: 'done', link, at: new Date().toISOString() };
-        save();
-      } catch (e) {
-        // the step said it stopped before the button: nothing went out, so a rerun may repeat it
-        if (pressed && /nothing shared|checks not complete|no cover|stalled|stays disabled/.test(e.message)) { delete state[key]; save(); }
-        throw e;
-      }
+      // P524: the step calls this right before its publish click; a stop before that leaves no record
+      const pressing = () => { state[key] = { status: 'unknown', at: new Date().toISOString() }; save(); };
+      const link = await (p === 'meta' ? meta : yt)(page, dir, n, l, pressing);
+      state[key] = { status: 'done', link, at: new Date().toISOString() };
+      save();
     }
   } finally {
     await ctx.close();

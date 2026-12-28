@@ -570,7 +570,8 @@ If you add or remove a route or module, change this list in the same commit.
 - `app/api/generate-video/route.ts`, `app/api/render-reel/route.ts` — admin-side
   video helpers. Production rendering is `render-reel.ps1` / `render-set.py` on the
   operator's machine, not these routes.
-- `app/api/telegram/post/route.ts` — posts to the channel (used by tg-post-set.py)
+- `app/api/telegram/post/route.ts` — posts to the channel (used by tg-post-set.py); the video goes
+  through `lib/slow-upload.ts`, which has no 300 s limit (P524)
 - `app/api/reels/route.ts`, `app/api/search/route.ts` — public read routes
 - `app/api/admin/verify`, `app/api/admin/logout` — the admin session (P353, P361)
 - `lib/voices.ts` — language/lane -> ElevenLabs voice. `lib/caption.ts` — caption

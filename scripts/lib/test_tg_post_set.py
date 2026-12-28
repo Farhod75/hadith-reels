@@ -67,8 +67,37 @@ def test_fetch_failed_is_recorded_as_unknown_and_not_sent_again(tmp_path, monkey
     monkeypatch.setattr(tg, "plan_language", lambda *a, **k: {"lang": "en", "reel": "r.mp4", "full": "x", "split": False})
     monkeypatch.setattr(tg, "call", lambda payload: (sent.append(1), (500, {"error": "Post failed: fetch failed"}))[1])
     monkeypatch.setattr(tg.reel_gate, "problem", lambda reel: None)
+    monkeypatch.setattr(tg, "read_channel", lambda: [(657, True, "older")])
+    monkeypatch.setattr(tg.time, "sleep", lambda s: None)
     argv = ["--number", "1", "--slug", "s", "--langs", "en", "--post"]
     assert tg.main(argv) == 2
-    assert tg.load_state(str(tmp_path / "out" / "tg-1.json")) == {"en": {"video": "unknown"}}
-    assert tg.main(argv) == 0
+    assert tg.load_state(str(tmp_path / "out" / "tg-1.json")) == {"en": {"video": "unknown", "after": 657}}
+    assert tg.main(argv) == 2                      # still unknown is not a finished set
     assert len(sent) == 1
+    monkeypatch.setattr(tg, "read_channel", lambda: [(657, True, "older"), (658, True, "x")])
+    assert tg.main(argv) == 0                      # P524: it was there all along
+    assert tg.load_state(str(tmp_path / "out" / "tg-1.json")) == {"en": {"video": 658}}
+    assert len(sent) == 1
+
+
+PAGE = (u'<div data-post="Ch/657" data-view="a"><a class="tgme_widget_message_video_player"></a>'
+        u'<div class="tgme_widget_message_text js-message_text" dir="auto">Old title<br/>text</div></div>'
+        u'<div data-post="Ch/658" data-view="b"><div class="tgme_widget_message_text js-message_text">New title &amp; more</div></div>'
+        u'<div data-post="Ch/659" data-view="c"><a class="tgme_widget_message_video_player"></a>'
+        u'<div class="tgme_widget_message_text js-message_text">New title &amp; more<br/>'
+        u'<i class="emoji"><b>\U0001F4D6</b></i> Bukhari #1</div></div>')
+
+
+def test_the_channel_page_is_read_by_id_video_and_text():
+    assert tg.channel_posts(PAGE) == [(657, True, "Oldtitletext"), (658, False, "Newtitlemore"),
+                                      (659, True, "NewtitlemoreBukhari1")]
+
+
+def test_only_a_newer_video_with_this_caption_counts_as_sent(monkeypatch):
+    monkeypatch.setattr(tg, "read_channel", lambda: tg.channel_posts(PAGE))
+    monkeypatch.setattr(tg.time, "sleep", lambda s: None)
+    cap = u"New title & more\n\U0001F4D6 Bukhari #1"
+    assert tg.find_sent(cap, 657) == [659]
+    assert tg.find_sent(cap, 659) == []            # nothing newer
+    assert tg.find_sent(cap, None) == []           # the channel was not read before sending
+    assert tg.find_sent("Old title text", 657) == []

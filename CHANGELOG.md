@@ -1,3 +1,10 @@
+## [2026-12-28g] - P524: publishing on a slow uplink
+
+- A Telegram video send may take up to 30 min (was cut at 5). If the answer is lost, tg-post-set.py finds the post on the public channel page and goes on.
+- publish-run.mjs marks a post "unknown" only from the publish click on; a copyright check that does not finish in 5 min stops with nothing shared.
+
+---
+
 ## [2026-12-28f] - P523: translation provenance
 
 - upload-candidates.py no longer credits HadeethEnc for a translation that came from another source.

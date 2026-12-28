@@ -26,8 +26,8 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #6465 (The Most Beloved Deeds) - PUBLISHED 2026-12-28 (R490-R493, TG 658-661, YT PdfLDL96j7I / yGRhL_IAWWY / MS5nhCnZQco / 7Q7aBBtgu90, IG+FB by publish-run.mjs; FB AI labels set on all four, badge seen on EN, UZ, TJ, not yet on RU 2736401620145786; TikTok by the operator); library 94e3a984, slug bukhari-6465. Next reel: R494.**
 - DONE 2026-12-28: #6465 explanation page (HadeethEnc 66227, Arabic only; EN/RU/UZ/TJ missing at the source).
-- Open (publish-run.mjs): a timeout of the Meta copyright check (before the share button) leaves the record "unknown"; it should be cleared like the other pre-button stops.
-- Open (tg-post-set.py): /api/telegram/post dies at 5 min on a slow uplink; #6465 RU was reported failed but had been posted (TG 659). Read the channel before any --redo.
+- DONE 2026-12-28 (P524): publish-run.mjs records "unknown" only from the publish click on; the Meta copyright check gets 5 min and stops with nothing shared.
+- DONE 2026-12-28 (P524): /api/telegram/post waits up to 30 min for a video, and tg-post-set.py looks for a lost answer on the public channel page before it says unknown. To confirm on the next real slow publish.
 - FIXED 2026-12-27 (P516): TJ and UZ subtitles now show the honorific sign.
 - DONE 2026-12-28 (P522): tg-post-set.py and publish-js.py refuse a reel shorter than its narration (scripts/lib/reel_gate.py).
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.

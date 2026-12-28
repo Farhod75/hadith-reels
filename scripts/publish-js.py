@@ -101,10 +101,13 @@ META_COVER = '''async (page) => {
   return 'cover picked - clear the chooser, then run metashare.js';
 }'''
 
-META_SHARE = '''async (page) => {
+# P524: pressing() runs right before the publish click, so publish-run.mjs records "unknown" only from there on
+META_SHARE = '''async (page, pressing = () => {}) => {
   const cov = await page.getByText('Изменить изображение').count();
   if (!cov) return {stop: 'no cover - never publish without one'};
-  await page.getByText('Нарушений авторских прав не обнаружено').first().waitFor({timeout:90000});
+  const clean = page.getByText('Нарушений авторских прав не обнаружено').first();
+  if (!(await clean.waitFor({timeout:300000}).then(() => true, () => false)))
+    return {stop: 'the copyright check did not finish in 5 min - nothing shared, run again'};
   // P477: while the cover upload hangs, Далее and Поделиться stay disabled ('Подождите, идет загрузка
   // миниатюры') - do not press on; re-pick the cover with metacover<N>-<lang>.js and run this again
   const enabled = async (name, s) => { for (let i = 0; i < s; i++) {
@@ -123,6 +126,7 @@ META_SHARE = '''async (page) => {
   const c = []; for (let i=0;i<await cbs.count();i++) c.push(await cbs.nth(i).isChecked());
   if (JSON.stringify(r)!==%s || JSON.stringify(c)!==%s) return {stop:'audience not as expected - nothing shared', r, c};
   if (!(await enabled('Поделиться', 30))) return {stop: 'Поделиться stays disabled - hover it to read why; nothing shared (P477)'};
+  pressing();
   await page.getByRole('button', {name:'Поделиться'}).last().click();
   await page.getByRole('button', {name:'Готово'}).first().waitFor({timeout:100000});
   await page.getByRole('button', {name:'Готово'}).first().click();
@@ -177,10 +181,11 @@ YT = '''async (page) => {
 }'''
 
 # P485: the press of Done (= publish) is its own file, run only after the operator's word.
-YT_FINISH = '''async (page) => {
+YT_FINISH = '''async (page, pressing = () => {}) => {
   await page.getByText(/Checks complete/i).first().waitFor({timeout:95000}).catch(()=>{});
   if (!(await page.getByText(/Checks complete/i).count())) return {wait: 'checks not complete - run this file again'};
   const link = await page.locator('ytcp-video-info a').first().innerText().catch(()=>null);
+  pressing();
   await page.locator('#done-button').click();
   await page.waitForTimeout(4000);
   const close = page.locator('#close-button');

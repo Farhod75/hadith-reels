@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-437 patterns in 450 entries, frontier **P523**. The P-sequence is shared with
+438 patterns in 451 entries, frontier **P524**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -498,5 +498,6 @@ BEFORE changing it.
 - **P521** - a hand edit to the asset registry blocked register-clips
 - **P522** - a render killed by a call timeout left a cut reel
 - **P523** - every uploaded translation was credited to HadeethEnc
+- **P524** - a slow uplink turned a delivered post into an error, and an unsent one into "maybe posted"
 
-<!-- pattern-index-stamp entries=450 patterns=437 frontier=523 sha1=ecd76fe070c6dcd795beb6def8a7fddd15b28d8f -->
+<!-- pattern-index-stamp entries=451 patterns=438 frontier=524 sha1=4474eebe5d6954672697a399044f30fa2c0b8b03 -->

@@ -2,6 +2,8 @@
 import importlib.util
 import json
 import os
+import shutil
+import subprocess
 
 import pytest
 
@@ -63,6 +65,25 @@ def test_meta_share_refuses_without_a_cover_and_checks_the_audience():
     assert "if (!cov) return {stop:" in js
     assert js.index("if (!cov)") < js.index("Поделиться")
     assert '"[false,false,true,true,false]"' in js and '"[false,true,false,false,false]"' in js
+
+
+def test_the_record_turns_unknown_only_at_the_publish_click():
+    # P524: a copyright-check timeout, before the button, was recorded as "may already be posted"
+    js = pj.meta_share_js()
+    assert js.count("pressing();") == 1 and pj.YT_FINISH.count("pressing();") == 1
+    assert js.index("audience not as expected") < js.index("pressing();") < js.index("{name:'Поделиться'}).last().click()")
+    assert pj.YT_FINISH.index("checks not complete") < pj.YT_FINISH.index("pressing();") < pj.YT_FINISH.index("#done-button")
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="node is not installed")
+def test_a_copyright_check_that_never_ends_stops_before_the_button():
+    code = """const fn = (0, eval)('(' + %s + ')'); let pressed = false;
+const page = {getByText: () => ({count: async () => 1, first: () => ({waitFor: async () => { throw new Error('Timeout'); }})})};
+console.log(JSON.stringify([await fn(page, () => { pressed = true; }), pressed]));""" % json.dumps(pj.meta_share_js())
+    out = subprocess.run(["node", "--input-type=module", "-e", code], capture_output=True, text=True,
+                         encoding="utf-8", check=True)
+    result, pressed = json.loads(out.stdout)
+    assert "nothing shared" in result["stop"] and pressed is False
 
 
 def test_meta_upload_and_cover_point_at_the_given_files():

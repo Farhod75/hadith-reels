@@ -25,6 +25,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { readFile } from 'fs/promises'
 import path from 'path'
 import { requireAdmin } from '@/lib/admin-session'
+import { sendForm, neverSent } from '@/lib/slow-upload'
 
 // This route reads the rendered .mp4 off disk and streams it to Telegram, so it
 // needs the Node runtime and must never be pre-rendered. Declared rather than
@@ -137,12 +138,19 @@ export async function POST(req: NextRequest) {
     form.append('video', new Blob([new Uint8Array(bytes)], { type: 'video/mp4' }),
                 path.basename(abs))
 
-    const res = await fetch(
-      `https://api.telegram.org/bot${botToken}/sendVideo`,
-      { method: 'POST', body: form }
-    )
-    const data = await res.json()
-    if (!res.ok || !data.ok) {
+    // P524: not fetch - it gives up 300 s after the request starts, and a reel on a slow uplink
+    // takes longer. A connection lost after the start is reported as sent:'unknown', never as a failure.
+    let sent: { status: number; data: any }
+    try {
+      sent = await sendForm(`https://api.telegram.org/bot${botToken}/sendVideo`, form)
+    } catch (e: any) {
+      return NextResponse.json(
+        { error: 'Send interrupted: ' + (e?.code || e?.name || 'unknown'), sent: neverSent(e) ? 'no' : 'unknown' },
+        { status: 502 }
+      )
+    }
+    const { status, data } = sent
+    if (status !== 200 || !data.ok) {
       console.error('Telegram error:', data)
       return NextResponse.json(
         { error: data.description || 'Telegram API error' },
