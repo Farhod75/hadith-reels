@@ -9,6 +9,13 @@
       "severity": "medium",
       "locus": "Касеро, ки ҳоло дур аст, ба ёд оред ва имрӯз аз Аллоҳ барояш хайр бипурсед",
       "note": "The moral says \"someone far away\" for \"your brother in his absence\": widened and narrowed. Re-labelled 2026-12-27 under the no-dispute wording rule. «хайр бипурсед» should be «дуои хайр кунед»."
+    },
+    {
+      "block": "H",
+      "defect": "spelling_error",
+      "severity": "medium",
+      "locus": "Уммӣ Дардо",
+      "note": "The name is «Умми Дардо» (operator, 2026-12-27)."
     }
   ],
   "optional": [
