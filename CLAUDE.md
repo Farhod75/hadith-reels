@@ -860,7 +860,8 @@ and reading the four languages side by side against the Arabic (Workflow I, 3a).
 
 ### Workflow I — Stage 2: translate sourced candidates
 1. Candidates must be at `status='deduped'` with `text_arabic` present
-2. Dry run first: `python scripts\translate-candidates.py --limit 10`
+2. Dry run first (free, plan only): `python scripts\translate-candidates.py --limit 10`;
+   then, after the operator's yes, the PAID run: add `--translate` (P519)
 3. Read `out\candidate-translations.json` — the full text, not the previews
 3a. **Read all four languages of the row SIDE BY SIDE**, against the Arabic:
     `python scripts\list-library.py --candidates --row <number>`

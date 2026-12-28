@@ -18272,3 +18272,22 @@ It knows only listed words; reading the transcript stays the rule for the rest.
 **Tripwire:** none - scribe-srt.py exits 4 and render-set.py stops.
 
 **Status:** FIXED
+
+---
+
+## PATTERN 519: the translation dry run called the paid model
+
+**Date:** 2026-12-27  **Repo:** hadith-reels  **Severity:** cost, and a review file could be overwritten
+
+**What happened.** translate-candidates.py without --commit translated every row through the paid API and
+rewrote out/candidate-translations.json. "Dry run" was read as free, so the call ran before the operator's yes.
+
+**Fix.** Without --translate or --commit it prints the plan and returns: no model call, no file.
+
+**Check.** scripts/lib/test_translate_dry_run.py.
+
+**Lesson:** a dry run spends nothing; a paid call needs its own flag.
+
+**Tripwire:** none - the script cannot call the model without the flag.
+
+**Status:** FIXED

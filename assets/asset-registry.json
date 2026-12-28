@@ -172,11 +172,7 @@
         "source": "Pixabay, uploader I_read_quran",
         "basis": "Pixabay's royalty-free listing, uploader I_read_quran. The uploader is not established as the rights holder.",
         "doubt": "P301. vocal-nasheed-02.mp3 shares this provenance exactly and was withdrawn after a YouTube Content ID claim was first attributed to it. Suspected by association; nothing has been proven against the others, and nothing has been established in their favour either.",
-        "content_id": {
-          "checked": null,
-          "result": null,
-          "evidence": null
-        }
+        "content_id": {"checked": "2026-12-27", "result": "claimed", "evidence": "YouTube Content ID blocked the Muslim #2569 EN Short (1:22, f1W9e4N95xM) globally: \"Beautiful nasheed without words\", Ahmed Al Imami, audio, no strike. The only music in that file."}
       },
       "mood": "calm"
     },

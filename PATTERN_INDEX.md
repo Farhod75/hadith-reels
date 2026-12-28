@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-432 patterns in 445 entries, frontier **P518**. The P-sequence is shared with
+433 patterns in 446 entries, frontier **P519**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -493,5 +493,6 @@ BEFORE changing it.
 - **P516** - UZ and TJ subtitles spelled out the salawat
 - **P517** - a long matn was narrated only up to its first paragraph break
 - **P518** - the voice said a different word and the alignment score looked fine
+- **P519** - the translation dry run called the paid model
 
-<!-- pattern-index-stamp entries=445 patterns=432 frontier=518 sha1=25e84e4c6be46596c3d77908495e046ab78c281b -->
+<!-- pattern-index-stamp entries=446 patterns=433 frontier=519 sha1=79784c5d5650c683210142f058fac692d6f44d9d -->

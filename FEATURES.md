@@ -263,7 +263,8 @@ Per-field provenance goes to `translation_meta`: `machine`, model, source
 field, timestamp. `text_uzbek_latin` is derived by `uzbek-translit.ts`, not
 translated (D4: Cyrillic canonical).
 
-    python scripts/translate-candidates.py --row 527      # dry run
+    python scripts/translate-candidates.py --row 527      # dry run: plan only, free (P519)
+    python scripts/translate-candidates.py --row 527 --translate   # paid: proposals to JSON
     python scripts/translate-candidates.py --limit 10     # D5 batch
     python scripts/translate-candidates.py --commit
 
@@ -294,7 +295,8 @@ every apostrophe variant to one result. Verified on #527: `oʻz`, `oʻqish`,
 `soʻngra` all carry U+02BB — the okina defect that reached five captions did not
 recur, and `audit-library.py` independently agrees.
 
-    python scripts/translate-candidates.py --row 527      # dry run
+    python scripts/translate-candidates.py --row 527      # dry run: plan only, free (P519)
+    python scripts/translate-candidates.py --row 527 --translate   # paid: proposals to JSON
     python scripts/translate-candidates.py --limit 10     # D5 batch
     python scripts/translate-candidates.py --commit
     npx tsx scripts/derive-uzbek-latin.ts                 # dry run

@@ -1,3 +1,10 @@
+## [2026-12-27e] - translation dry run is free (P519); nasheed claim
+
+- translate-candidates.py: a run without --translate or --commit makes no model call and keeps the review file.
+- vocal-nasheed-07 marked Content ID claimed (blocked the Muslim #2569 EN Short); the render gate now refuses it.
+
+---
+
 ## [2026-12-27d] - watch-list words checked in the narration (P518)
 
 - A word heard as another word now stops the render (tts/heard-words.json, Tajik: three words).

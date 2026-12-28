@@ -5,8 +5,9 @@ translate-candidates.py - Stage 2 of the sourcing pipeline.
 
 Reads hadith_candidates at status='deduped', translates the ARABIC MATN into
 EN / RU / UZ-Cyrillic / TJ, and writes the result back with per-field
-provenance. Dry-run by default: proposes to a JSON file for human reading,
-writes nothing until --commit.
+provenance. Dry-run by default (P519): lists what would be translated, makes no
+model call and writes no file. --translate (paid) proposes to a JSON file for
+human reading; the DB is written only with --commit.
 
 WHY FROM THE ARABIC, ALWAYS
   P075 built the current Tajik column by translating text_uzbek -> text_tajik.
@@ -27,7 +28,8 @@ WHAT IT DOES NOT DO
   It does not promote. Stage 5 does that, after the human gate.
 
 USAGE
-  python scripts/translate-candidates.py                    # dry run, all deduped
+  python scripts/translate-candidates.py                    # dry run: the plan only, free
+  python scripts/translate-candidates.py --row 527 --translate   # PAID: proposals to JSON
   python scripts/translate-candidates.py --row 527          # one hadith_number
   python scripts/translate-candidates.py --lang tj          # one language
   python scripts/translate-candidates.py --limit 10         # D5 batch size
@@ -444,6 +446,9 @@ def main():
                     help='retranslate fields that already have text')
     ap.add_argument('--commit', action='store_true',
                     help='write to the DB. Without this, nothing is written.')
+    ap.add_argument('--translate', action='store_true',
+                    help='P519: call the paid model and write the proposals to the '
+                         'review JSON. Without this or --commit: plan only')
     ap.add_argument('--library', action='store_true',
                     help='translate rows in hadith_library instead of candidates '
                     '(P151: for rows whose matn was corrected after promotion)')
@@ -479,7 +484,8 @@ def main():
     # P219: --apply and --sign make no model calls, so the model key is
     # only needed past this point. Demanding it earlier would block
     # applying reviewed text on a machine with no ANTHROPIC_API_KEY.
-    if not api_key:
+    paid = args.translate or args.commit
+    if paid and not api_key:
         print('FAILED: need ANTHROPIC_API_KEY in .env.local')
         return 2
 
@@ -508,6 +514,17 @@ def main():
     if not rows:
         print("no candidates at status='deduped'"
               + (f' for hadith_number={args.row}' if args.row else ''))
+        return 0
+
+    # P519: a dry run used to call the paid model and overwrite the review file.
+    if not paid:
+        print(f'DRY RUN - no model calls, no file written. {len(rows)} row(s):')
+        for row in rows:
+            todo = [l for l in langs if (row.get('text_arabic') or '').strip()
+                    and (args.overwrite or not (row.get(TARGETS[l]) or '').strip())]
+            print(f'  {row.get("collection")} #{row.get("hadith_number")}: '
+                  + (', '.join(todo) if todo else 'nothing to translate'))
+        print('  Add --translate (paid) to write the proposals for review.')
         return 0
 
     width = 74
