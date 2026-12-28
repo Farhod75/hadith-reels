@@ -83,6 +83,14 @@ def test_drop_ref_duplicates_same_number_other_collection_is_kept():
     assert len(kept) == 2 and dropped == []
 
 
+
+def test_translation_origin_follows_the_entry_source():
+    o = uc.translation_origin
+    assert o({"source_urls": {"sunnah": "https://sunnah.com/bukhari:6465"}}) == ("sunnah.com", "sunnah")
+    assert o({"source_urls": {"hadeethenc": "https://hadeethenc.com/en/browse/hadith/1"}}) == ("hadeethenc.com", "hadeethenc")
+    assert o({"source_urls": []}) == ("unknown", "unknown")
+    assert o({"translation_source": "hadeethenc.com"}) == ("hadeethenc.com", "hadeethenc")
+
 if __name__ == "__main__":
     fns = [(n, f) for n, f in sorted(globals().items()) if n.startswith("test_") and callable(f)]
     passed = failed = 0

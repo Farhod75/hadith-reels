@@ -18345,3 +18345,17 @@ against a 17.9 s narration and lost the moral. The agent's contact-sheet check m
 **Tripwire:** none yet - see OPEN_ITEMS.
 
 **Status:** FIXED 2026-12-28 - scripts/lib/reel_gate.py: tg-post-set.py and publish-js.py (so publish-run.mjs) refuse a reel that is unreadable, shorter than its narration.mp3, or older than a re-narration. Before a TikTok hand-off: python scripts/lib/reel_gate.py --slug <slug>. Tripwire: scripts/lib/test_reel_gate.py.
+
+---
+
+## PATTERN 523: every uploaded translation was credited to HadeethEnc
+
+**Found:** 2026-12-28, Bukhari #6465: a sunnah.com row got translation_meta provenance "hadeethenc.com".
+
+**Cause:** json_to_row defaulted provenance to "hadeethenc.com" and hard-coded source_field "hadeethenc".
+
+**Fix:** translation_origin() credits only the source the entry names (translation_source, else source_urls), else "unknown".
+
+**Test:** scripts/lib/test_upload_candidates.py::test_translation_origin_follows_the_entry_source
+
+**Status:** FIXED

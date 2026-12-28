@@ -1,3 +1,9 @@
+## [2026-12-28f] - P523: translation provenance
+
+- upload-candidates.py no longer credits HadeethEnc for a translation that came from another source.
+
+---
+
 ## [2026-12-28e] - Sahih al-Bukhari #6465 published (R490-R493)
 
 - TG 658-661, IG+FB, YouTube; TikTok by the operator. FB AI label set on all four (badge not yet on RU).

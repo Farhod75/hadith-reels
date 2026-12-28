@@ -179,6 +179,22 @@ _LANG_COLS = {
 }
 
 
+def translation_origin(c: dict):
+    """(provenance, source_field) of an entry's translations. P523: with no
+    translation_source every row was credited to HadeethEnc, also a
+    sunnah.com one. Only a source the entry itself names is credited."""
+    named = (c.get("translation_source") or "").strip()
+    urls = c.get("source_urls") or {}
+    text = " ".join(urls.values() if isinstance(urls, dict) else urls)
+    if named:
+        return named, "hadeethenc" if "hadeethenc" in named else "translation_source"
+    if "hadeethenc.com" in text:
+        return "hadeethenc.com", "hadeethenc"
+    if "sunnah.com" in text:
+        return "sunnah.com", "sunnah"
+    return "unknown", "unknown"
+
+
 def json_to_row(c: dict, now_iso: str):
     """Map one candidates.json entry to a hadith_candidates row.
     Returns (row, None) on success, or (None, "skip reason")."""
@@ -198,7 +214,7 @@ def json_to_row(c: dict, now_iso: str):
     if not ar:
         return None, "no text_arabic"
 
-    src = c.get("translation_source") or "hadeethenc.com"
+    src, src_field = translation_origin(c)
     meta = {}
     row = {
         "text_arabic":     ar,
@@ -222,7 +238,7 @@ def json_to_row(c: dict, now_iso: str):
         # Per-language provenance, because only ~38% of HadeethEnc rows carry
         # all four languages. A scalar source field would lie about the other 62%.
         meta[col] = {"at": now_iso, "provenance": src,
-                     "source_field": "hadeethenc", "lang": lang}
+                     "source_field": src_field, "lang": lang}
     if not meta:
         # P424: since P178 the HadeethEnc adapter carries no translations, so a
         # HadeethEnc candidate arrives with the Arabic only. It now enters at
