@@ -281,35 +281,65 @@ BOOK_CLAIM = [
     r'\bkitab\b',
     r'\bchapter\b',
     r'\bbab\b',
+    r'раздел\w*',
+    r'бўлим\w*',
 ]
 
+# P520: the kitab names an H block is likely to say, per language, so a named book can be
+# compared with the library row's `book` column (English, verbatim from the source page).
+BOOK_NAMES = {
+    'riqaq/zuhd': r'riqaq|softening|zuhd|смягча|смягчени|аскет|риқоқ|зуҳд|юмшат|нармкун',
+    'faith': r'\bfaith\b|belief|\biman\b|\bвер[аыеуо]\b|иман|иймон|имон',
+    'tawhid': r'tawh?id|oneness|monotheism|единобож|тавҳид|яккахуд',
+    'adab': r'\badab\b|manners|нравств|этикет|благовоспит|адаб',
+    'zakat': r'zakat|закят|закот|закят',
+    'prayer': r'prayer|salah|salat|молитв|намаз|намоз',
+    'fasting': r'fasting|\bsaw?um\b|\bsawm\b|\bпост[ае]?\b|рўза|рӯза',
+    'supplication': r'supplication|invocation|мольб|\bдуа\b|\bдуо',
+    'repentance': r'repent|tawbah|покаян|тавба',
+    'hajj': r'\bhajj\b|хадж|ҳаж',
+    'marriage': r'wedlock|nikah|marriage|брак|никах|никоҳ',
+    'sales': r'\bsales?\b|bargains|торгов|купл|савдо|байъ',
+    'knowledge': r'knowledge|\bilm\b|знани|\bилм',
+    'virtues': r'virtue|достоинств|фазилат|фазоил',
+    'jihad': r'jihad|джихад|жиҳод|ҷиҳод',
+    'purification': r'purification|очищени|таҳорат',
+}
 
-def check_book_claim(blocks):
-    """P287: the H block naming a book or chapter of the collection.
 
-    Sunan Abu Dawud #1488 shipped a UZ H block reading «дуо китобида», the Book
-    of Du'a. Du'a is the BAB; the KITAB is al-Witr. The library row's `book`
-    column was EMPTY, so the generator produced the subdivision out of nothing,
-    and the same defect then appeared in TJ. Every other check passed the blocks
-    clean, because a fabricated source is not a divine name, a seerah title, a
-    simile or an inversion.
+def book_names(text):
+    return {k for k, pat in BOOK_NAMES.items() if re.search(pat, text, re.IGNORECASE)}
 
-    Low precision by design. H is one short block and this fires at most once
-    per reel. A collection name on its own is not the problem - naming a
-    SUBDIVISION is, because the only authority for one is the `book` column and
-    a Tier 1 page.
+
+def check_book_claim(blocks, book=''):
+    """P287/P520: the H block naming a book or chapter of the collection.
+
+    The library row's `book` column is the only source for that name. With the
+    column passed (--book): the same kitab is silent, a different one FAILS, a
+    name this table does not know, or an empty column, is a WARN.
     """
     out = []
+    have = book_names(book or '')
     for line_no, line in blocks.get('H', []):
+        said = set()
+        hit = False
         for pat in BOOK_CLAIM:
-            if re.search(pat, line, re.IGNORECASE | re.UNICODE):
-                out.append(Finding(
-                    'WARN', 'book-claim', BLOCK_NAMES['H'], line_no, line,
-                    'names a book or chapter of the collection - the library '
-                    "row's `book` column is the only source for that, and it is "
-                    'often EMPTY. Confirm against it and a Tier 1 page, or cite '
-                    'the number alone'))
-                break
+            for m in re.finditer(pat, line, re.IGNORECASE | re.UNICODE):
+                hit = True
+                said |= book_names(line[max(0, m.start() - 45):m.end() + 45])
+        if not hit or (said & have):
+            continue
+        if said and have:
+            out.append(Finding(
+                'FAIL', 'book-claim', BLOCK_NAMES['H'], line_no, line,
+                'names another book: the text says %s, the library row says "%s"'
+                % (', '.join(sorted(said)), book)))
+        else:
+            out.append(Finding(
+                'WARN', 'book-claim', BLOCK_NAMES['H'], line_no, line,
+                'names a book or chapter that cannot be checked - library `book`: '
+                '"%s". Confirm on a Tier 1 page, or cite the number alone'
+                % (book or 'EMPTY')))
     return out
 
 
@@ -616,6 +646,8 @@ def main():
                     choices=['en', 'ru', 'uz', 'tj', 'ar'])
     ap.add_argument('--matn', default='',
                     help='hadith text from hadith_library (simile + quote-addition checks)')
+    ap.add_argument('--book', default='',
+                    help='hadith_library `book` column (book-claim check, P520)')
     args = ap.parse_args()
 
     try:
@@ -656,7 +688,7 @@ def main():
         ('divine-name-case',  lambda: check_divine_name_case(blocks, args.lang)),
         ('unnamed-authority', lambda: check_unnamed_authority(blocks, args.lang)),
         ('seerah-source',     lambda: check_seerah_source(blocks)),
-        ('book-claim',        lambda: check_book_claim(blocks)),
+        ('book-claim',        lambda: check_book_claim(blocks, args.book)),
         ('simile',            lambda: check_simile(blocks, args.lang, args.matn)),
         ('quote-addition',    lambda: check_quote_addition(blocks, args.lang, args.matn)),
         ('companion-honorific', lambda: check_companion_honorific(blocks, args.lang)),

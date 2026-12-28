@@ -791,7 +791,7 @@ and reading the four languages side by side against the Arabic (Workflow I, 3a).
 1. Generate story/moral/seerah in the admin
 2. Save the S:/M:/H:/C: blocks to `draft.txt` (gitignored)
 3. Pull the matn: `select text_<lang> from hadith_library where ...`
-4. Run: `python scripts\lint-content.py draft.txt --lang <lang> --matn "<matn>"`
+4. Run: `python scripts\lint-content.py draft.txt --lang <lang> --matn "<matn>" --book "<library book column, empty if none>"`
 5. Read every FAIL and WARN — they are heuristics, not verdicts.
    Two are STRUCTURAL (P128), added after the #2999 kids set:
    - `missing-block` WARN — a dropped label MERGES two blocks. TJ #2999 lost

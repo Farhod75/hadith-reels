@@ -191,7 +191,7 @@ suspected controlled-folder-access or a sync tool, root cause not yet found.
 ### Step 5 — Lint
 
 ```
-python scripts/lint-content.py draft.txt --lang <lang> --matn "<matn>"
+python scripts/lint-content.py draft.txt --lang <lang> --matn "<matn>" --book "<library book column, empty if none>"
 ```
 
 Report the output verbatim. A clean run means seven checks passed; the tool says

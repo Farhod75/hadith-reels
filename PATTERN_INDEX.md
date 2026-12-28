@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-433 patterns in 446 entries, frontier **P519**. The P-sequence is shared with
+434 patterns in 447 entries, frontier **P520**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -494,5 +494,6 @@ BEFORE changing it.
 - **P517** - a long matn was narrated only up to its first paragraph break
 - **P518** - the voice said a different word and the alignment score looked fine
 - **P519** - the translation dry run called the paid model
+- **P520** - a wrong book name could not be caught from the text
 
-<!-- pattern-index-stamp entries=446 patterns=433 frontier=519 sha1=79784c5d5650c683210142f058fac692d6f44d9d -->
+<!-- pattern-index-stamp entries=447 patterns=434 frontier=520 sha1=e974d8e682ed4729ef3056ba119ed787a69d9c7a -->

@@ -18291,3 +18291,23 @@ rewrote out/candidate-translations.json. "Dry run" was read as free, so the call
 **Tripwire:** none - the script cannot call the model without the flag.
 
 **Status:** FIXED
+
+---
+
+## PATTERN 520: a wrong book name could not be caught from the text
+
+**Date:** 2026-12-28  **Repo:** hadith-reels  **Severity:** content
+
+**What happened.** Generations for Bukhari #6491 named the Book of Faith / the section on tawhid; it is in
+ar-Riqaq. The reviewing agent had only the matn, and lint-content.py warned without the library value.
+
+**Fix.** lint-content.py takes --book (the library column): another kitab FAILS; a name it does not know,
+or an empty column, is a WARN.
+
+**Check.** scripts/lib/test_lint_book.py.
+
+**Lesson:** a source fact is checked against the source by a script, not by the reviewing model.
+
+**Tripwire:** none - the check is in lint-content.py; --book must be passed (Workflow E).
+
+**Status:** FIXED

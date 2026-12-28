@@ -278,7 +278,7 @@ Repeat 1–13 per language. EN → RU → UZ → TJ.
    UZ uses `text_uzbek_cyrillic`. `hadith_number` is TEXT — quote it.
    Using the caption instead compares generated text against generated text,
    and a wrong DB row stays invisible.
-8. `python scripts\lint-content.py draft.txt --lang <lang> --matn "<matn>"`
+8. `python scripts\lint-content.py draft.txt --lang <lang> --matn "<matn>" --book "<library book column, empty if none>"`
    Clean means the checks passed, not that the text is right. The count is
    printed from `len(checks)` and rises as checks are added — 9 as of P161.
 9. **Story narration**, then the moral's. Separate buttons, per block.

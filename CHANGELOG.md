@@ -1,3 +1,9 @@
+## [2026-12-28] - a named book is checked against the library (P520)
+
+- lint-content.py --book: another book FAILS; an unknown name or empty column is a WARN.
+
+---
+
 ## [2026-12-27h] - eval cases carry the Arabic matn
 
 - All 12 reel-producing cases have `text_arabic`, for terms a translation can lose (richness of the soul).
