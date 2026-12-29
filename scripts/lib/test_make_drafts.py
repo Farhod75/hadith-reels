@@ -70,6 +70,25 @@ def test_dialogue_uzbek_comma_after_the_quote():
     assert md.quote_dialogue(parts, matn, "uz") == u"«Кирмайди». Бир киши: «Хуш кўради», деди."
 
 
+def test_p525_a_lost_period_or_comma_comes_back_from_the_matn():
+    # Bukhari #6465: TJ went out without its periods, UZ without its commas
+    tj = u"Фармуд: «Давомдортаринаш, ҳарчанд кам бошад». Ва фармуд: «Он чиро ба ӯҳда гиред»."
+    parts = [["t", u"Фармуд:"], ["q", u"Давомдортаринаш, ҳарчанд кам бошад"], ["t", u"Ва фармуд:"], ["q", u"Он чиро ба ӯҳда гиред"]]
+    assert md.quote_dialogue(parts, tj, "tj", caption=True) == tj
+    uz = u'У зот: "Кам бўлса ҳам, давомли бўлгани", дедилар.'
+    parts = [["t", u"У зот:"], ["q", u"Кам бўлса ҳам давомли бўлгани"], ["t", u"дедилар"]]
+    assert md.quote_dialogue(parts, uz, "uz") == u"У зот: «Кам бўлса ҳам, давомли бўлгани», дедилар."
+
+
+def test_p525_a_mark_changed_on_purpose_or_moved_stays():
+    matn = u"I said, What is this? He said, Go."
+    parts = [["t", "I said:"], ["q", "What is this?"], ["t", "He said:"], ["q", "Go."]]
+    assert md.quote_dialogue(parts, matn, "en") == 'I said: "What is this?" He said: "Go."'
+    matn = u"Бир киши: Хуш кўради, деди."
+    parts = [["t", u"Бир киши:"], ["q", u"Хуш кўради"], ["t", u", деди."]]
+    assert md.quote_dialogue(parts, matn, "uz") == u"Бир киши: «Хуш кўради», деди."
+
+
 def test_dialogue_that_changes_a_word_is_refused():
     bad = [list(p) for p in EN91_PARTS]
     bad[4][1] = bad[4][1].replace("belittling", "despising")

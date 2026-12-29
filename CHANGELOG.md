@@ -1,3 +1,9 @@
+## [2026-12-29b] - P525: lost punctuation in dialogue captions
+
+- make-drafts.py puts back a period or comma that the stored matn has and the set file's dialogue pieces lost; in RU/UZ/TJ a comma now stands outside the guillemets like the period.
+
+---
+
 ## [2026-12-29] - Sahih al-Bukhari #2449 published (R494-R497)
 
 - TG 662-669, IG+FB, YouTube; TikTok by the operator. FB AI label on all four, badge seen on RU and UZ.

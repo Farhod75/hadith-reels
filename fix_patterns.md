@@ -18385,3 +18385,23 @@ t.me/s/SahihHadithReels, records its id and goes on. The share steps call pressi
 **Tripwire:** test_only_a_newer_video_with_this_caption_counts_as_sent, test_a_copyright_check_that_never_ends_stops_before_the_button, tests/slow-upload.spec.ts
 
 **Status:** FIXED
+---
+
+## PATTERN 525: periods and commas vanished after quotes in dialogue captions
+
+**Date:** 2026-12-29  **Repo:** hadith-reels  **Severity:** typography in published captions
+
+**What happened.** Bukhari #6465 went out without two periods in TJ and two commas in UZ; #5997 UZ had lost one comma.
+The library rows have them all.
+
+**Cause.** The dialogue pieces are typed into the set file by hand, and quote_dialogue compared letters and digits
+only, so a dropped mark passed. 5 lost marks in 76 published dialogue blocks.
+
+**Fix.** restore_marks() puts back what the stored matn has and the pieces lost. A mark changed on purpose (a colon
+for a comma) stays. In RU/UZ/TJ the comma stands outside the guillemets, like the period.
+
+**Rule.** A check that ignores something on purpose must say so, or repair it.
+
+**Tripwire:** test_p525_a_lost_period_or_comma_comes_back_from_the_matn, test_p525_a_mark_changed_on_purpose_or_moved_stays
+
+**Status:** FIXED

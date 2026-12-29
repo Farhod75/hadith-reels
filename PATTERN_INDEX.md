@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-438 patterns in 451 entries, frontier **P524**. The P-sequence is shared with
+439 patterns in 452 entries, frontier **P525**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -499,5 +499,6 @@ BEFORE changing it.
 - **P522** - a render killed by a call timeout left a cut reel
 - **P523** - every uploaded translation was credited to HadeethEnc
 - **P524** - a slow uplink turned a delivered post into an error, and an unsent one into "maybe posted"
+- **P525** - periods and commas vanished after quotes in dialogue captions
 
-<!-- pattern-index-stamp entries=451 patterns=438 frontier=524 sha1=4474eebe5d6954672697a399044f30fa2c0b8b03 -->
+<!-- pattern-index-stamp entries=452 patterns=439 frontier=525 sha1=c2ead4fc7a4030b55677c0115aad795ef26653c9 -->

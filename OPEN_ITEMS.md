@@ -26,6 +26,7 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #2449 (Ask Pardon Today) - PUBLISHED 2026-12-29 (R494-R497, TG 662-669 (video + full-text reply per language), YT nXQ7hwlyfRA / 3xp0ybE6phA / t95Gs8Qvrf4 / qqVlrbGUhQc, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 224856b1, slug bukhari-2449. Next reel: R498.**
 - Open: FB AI badge missing on #2449 EN 1200750009036468 and TJ 1466284608826762. Found 2026-12-29: where the editor opens with the switch already on it is locked (aria-disabled) and no badge shows; where it opened off and was turned on (RU, UZ), the badge shows. Same on #6465 RU and #2569 EN/RU. Recheck later; nothing to press.
+- DONE 2026-12-29 (P525): punctuation lost after quotes in UZ/TJ dialogue captions comes back from the matn. Published #6465 (UZ, TJ) and #5997 (UZ) captions are left as they are.
 - Open: #2449 has no explanation page. HadeethEnc 5438 (ar/en/ru) reads لأخيه where sunnah.com #2449 reads لأحد and has a typo (وإلم), so fetch-explanation.py refuses it.
 - DONE 2026-12-28: #6465 explanation page (HadeethEnc 66227, Arabic only; EN/RU/UZ/TJ missing at the source).
 - DONE 2026-12-28 (P524): publish-run.mjs records "unknown" only from the publish click on; the Meta copyright check gets 5 min and stops with nothing shared.

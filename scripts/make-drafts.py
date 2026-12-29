@@ -68,6 +68,41 @@ def letters(s):
     return ''.join(ch for ch in s.lower() if ch.isalnum())
 
 
+MARKS = '.,;:!?\u2026'
+
+
+def marks_after(text):
+    """{n: the punctuation standing after the n-th letter}. PURE."""
+    out, n = {}, 0
+    for ch in text:
+        if ch.isalnum():
+            n += 1
+        elif ch in MARKS:
+            out[n] = out.get(n, '') + ch
+    return out
+
+
+def restore_marks(parts, matn):
+    """P525: the pieces with the punctuation the stored matn has and they lost. A mark the set
+    file CHANGED (a colon for a comma before a quote) stays as written. PURE; the letters must
+    already be the matn's."""
+    want = marks_after(strip_inner_quotes(matn))
+    have = marks_after(''.join(t for _, t in parts))
+    lost = {n: m[len(have.get(n, '')):] for n, m in want.items()
+            if m != have.get(n, '') and m.startswith(have.get(n, ''))}
+    out, n = [], 0
+    for kind, text in parts:
+        chars = []
+        for i, ch in enumerate(text):
+            chars.append(ch)
+            n += ch.isalnum()
+            following = text[i + 1:i + 2]
+            if n in lost and not (following and following in MARKS) and (ch.isalnum() or ch in MARKS):
+                chars.append(lost.pop(n))
+        out.append((kind, ''.join(chars)))
+    return out
+
+
 def quote_dialogue(parts, matn, lang, caption=False):
     """P414: quote only the spoken parts of a dialogue matn. caption=True (P415): the caption
     convention - guillemets in every language, the period inside them in EN (lib/caption.ts)."""
@@ -79,7 +114,7 @@ def quote_dialogue(parts, matn, lang, caption=False):
         raise ValueError('%s: the dialogue pieces are not the stored matn letter for letter (P414) - '
                          'only the quotation marks may move' % lang)
     out = ''
-    for kind, text in parts:
+    for kind, text in restore_marks(parts, matn):
         t = strip_inner_quotes(text)
         if kind == 'q':
             if lang == 'en' and caption:
@@ -87,8 +122,8 @@ def quote_dialogue(parts, matn, lang, caption=False):
             elif lang == 'en':
                 piece = '"' + t + '"'
             else:
-                end = t.endswith('.')
-                piece = u'\u00ab' + (t[:-1] if end else t) + u'\u00bb' + ('.' if end else '')
+                end = t[-1:] if t[-1:] in ('.', ',') else ''      # both stand outside the guillemets
+                piece = u'\u00ab' + (t[:-1] if end else t) + u'\u00bb' + end
         else:
             piece = t
         if out and not piece[:1] in ',.;:!?':
