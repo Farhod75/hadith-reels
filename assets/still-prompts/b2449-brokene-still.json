@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-brokene",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "The same orange terracotta pot, now broken: its lower half stands like a jagged open bowl and its other pieces, large curved shards of the same pot, lie around it on dry packed earth in front of a plain bare mudbrick wall in ancient Arabia. No flowers, no table, no window, no curtain. Warm low side light, sorrowful mood.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-mendedc.jpg",
+                   "sha256":  "c70dba61674d05c0214e5a4dcd337d7c971653caf1f57804559b0050fdf049e2",
+                   "bytes":  299178
+               },
+    "submitted_utc":  "2026-12-29T19:56:47.1821014Z",
+    "completed_utc":  "2026-12-29T19:56:55.7722345Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-brokene.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8680d/b8swvsEEiFMcSUKKBIA9o_6b4103231f794e3ab9cd34e10704281e.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  1701933694
+}

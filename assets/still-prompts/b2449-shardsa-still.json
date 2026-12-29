@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-shardsa",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seventh century Arabia. A shattered clay pot: nothing of it is left standing, only a loose heap of about nine broken shards of unglazed orange terracotta lying on dry packed earth in front of a plain bare mudbrick wall. All shards have the same colour and the same wall thickness; some are large curved body pieces lying hollow side up, one is a short curved piece of the rounded rim, one is the small flat round base, and a few are small chips and clay dust around them. Low warm side light, quiet sorrowful mood. Vertical 9:16 photoreal photograph, wide empty margins on the left and right, calm uncluttered lower third. No intact pot, no standing vessel, no liquid, no beam, no wood, no window, no door, no people, no hands, no animals, no text, no writing.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c361-362b-76a1-93cf-ed2da9689c6f",
+    "submitted_utc":  "2026-12-29T19:57:37.2209679Z",
+    "completed_utc":  "2026-12-29T19:57:55.1353306Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-shardsa-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86813/UMlXNqEKhCo9JW1SUhKVk_sVfaswUc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-shardsa-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86813/1w7A8ZXjGpcGcbZaTvdi0_tsXkAfdN.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-shardsa-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86813/a7txJzQFE3UrvpgpVt_c__ysSZUTvG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2449-shardsa-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86813/zsWvRv-N8-Gs3edNylGgb_X9Br0dNg.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  36277022
+}

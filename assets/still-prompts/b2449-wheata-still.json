@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2449-wheata",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval storeroom, plain stone wall. In the middle of a plain wooden table stand two things side by side with wide space around them: a low round wooden bowl full of golden wheat grain with one deep rounded dent where grain has been scooped out, wheat grains clearly visible at the bottom of the dent, and right next to it one small plain round wooden grain measure, a straight-sided cylinder without a handle, filled with wheat grain level to its rim. Both objects are fully visible and small in the frame. Nothing under the table, nothing else in the room. A ray of warm light falls on the grain. Vertical 9:16 photoreal photograph, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c35f-6c54-7a62-86f8-9135b23c1a46",
+  "submitted_utc": "2026-12-29T19:55:40.2855942Z",
+  "completed_utc": "2026-12-29T19:55:57.1998662Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2449-wheata-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86807/OfqkwWD5FpBjA44eXgwIm_9BKkcpAl.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2449-wheata-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86807/rNKpxzepVfOLbW_dsavqZ_IYVLnn0X.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2449-wheata-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86807/PT_5E2VHoE1NBmPGixeWz_axlRoUnn.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2449-wheata-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86807/kEKJK5N00AtKxHlUNgFRe_DTi4TLwu.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 738604412
+}

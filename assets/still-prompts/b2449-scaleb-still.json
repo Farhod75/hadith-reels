@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-scaleb",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Remove all people from the blurred background, leaving only the empty stone arcade with no figures at all. Keep the balance, both empty pans, the leather purse, the bench, the light and the framing exactly the same.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-scale-1.jpg",
+                   "sha256":  "6b6e25b1000395ffa88feae3892f1a2d2da4474e2e5791ee457f19af5aaa44af",
+                   "bytes":  905764
+               },
+    "submitted_utc":  "2026-12-29T19:32:56.9796471Z",
+    "completed_utc":  "2026-12-29T19:33:04.2328526Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-scaleb.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8677e/0LPf5Ig-J3wjCF8Xmd0Uq_f673eb3f343f4847929733b81617a3c4.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  23230627
+}

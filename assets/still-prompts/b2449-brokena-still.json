@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-brokena",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seventh century Arabia. One round-bellied unglazed orange terracotta pot with a short wide rim has fallen and broken on dry packed earth in front of a plain bare mudbrick wall. The lower half of the pot still stands upright like a jagged open bowl, and four large curved shards of the same pot, same colour, same wall thickness, lie on the ground right around it, one of them a piece of the round rim. Empty inside, dry, no liquid. The wall is completely plain with nothing on it, no beam, no wood, no window, no door. Low warm side light, quiet sorrowful mood. Vertical 9:16 photoreal photograph, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c35e-6c37-7482-8f1e-62df44f16863",
+    "submitted_utc":  "2026-12-29T19:54:34.2671923Z",
+    "completed_utc":  "2026-12-29T19:54:51.5397933Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-brokena-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86801/WIZG4wCMHMCQAWDbS-wbb_tks1QvBg.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-brokena-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86800/a6X370bMZrgRo3mkSQK2f_budgCFDm.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-brokena-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86801/OWH096PORZu3T9tV8vh0Z_mGRkc8l9.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2449-brokena-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86801/0p1vPMpJ8ppjFXaBgIQ6u_vDRFX8Tl.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1817620450
+}

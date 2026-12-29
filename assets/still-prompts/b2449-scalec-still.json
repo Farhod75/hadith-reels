@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2449-scalec",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the small blurred white and dark shapes at the foot of the stone arch in the background, on both sides of the opening, so only clean empty stone remains. Keep the balance scale, the cords, both pans, the purse, the table and the framing exactly the same.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2449-scalea-3.jpg",
+    "sha256": "d330f07a98aa777bae6a6dc31d48b4557f88208e725b5f71e6ab3a4f9fecef26",
+    "bytes": 845808
+  },
+  "submitted_utc": "2026-12-29T19:59:49.5638630Z",
+  "completed_utc": "2026-12-29T20:00:01.2756344Z",
+  "output": {
+    "file": "out\\refs\\b2449-scalec.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab86820/d9lstszrnv5ljiWSYX3ZT_cc70d3048b3b4fc1b6a4f088ea3d5aee.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 2860478913
+}

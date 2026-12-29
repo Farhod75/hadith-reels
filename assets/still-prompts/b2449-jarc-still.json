@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-jarc",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Remove the black puddle. In its place the sand is simply wet: a patch of damp, slightly darker brown sand with visible sand grains, no liquid surface, no reflection, not black, not white. Keep the broken terracotta jar, the shards, the wall, the beam, the light and the framing exactly the same.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-jar-1.jpg",
+                   "sha256":  "41d96ecbef5d89308b2f9a6e8f41732b1f995fde377c3adec531c37e3a853346",
+                   "bytes":  1139290
+               },
+    "submitted_utc":  "2026-12-29T19:34:00.5167786Z",
+    "completed_utc":  "2026-12-29T19:34:12.6269582Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-jarc.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab86785/-onAFnGvMNsVfmabsg75m_765b68b7294d421eb969d1f0215ca04b.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2793967982
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-jar",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seventh century Arabia. In a small sunlit mudbrick courtyard with a palm-trunk wall beam, one hand-thrown unglazed terracotta water jar lies broken on the packed earth: the round body is cracked open into five or six large curved shards with rough matte edges, the narrow neck is snapped off beside it, and a dark wet patch of spilled water spreads from it over the dry ground. One broken jar only, nothing else on the ground. Quiet sorrowful mood, side light. Vertical 9:16 photoreal photograph, bright warm colours, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos, no decorative inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2bfe9-cd99-7740-a425-a2e7d7220963",
+    "submitted_utc":  "2026-12-29T03:48:19.5813018Z",
+    "completed_utc":  "2026-12-29T03:48:33.1843326Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-jar-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8515b/LjsqkKYUwptA4Hp7X05OZ_hRfwk76V.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-jar-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8515b/73lrz0S6l1TyTgpGVM0l6_tOM8WrEc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-jar-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8515b/0qc_daE0t5Y4hjlt4ztZY_AKojOWuI.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1218968000
+}

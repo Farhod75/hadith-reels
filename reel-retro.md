@@ -2795,3 +2795,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** start long jobs with Invoke-CimMethod Win32_Process Create only.
 **Operator corrections of the assistant:** watering-can handle defect in the recommended still.
 **The finding:** a detached job must not be a child of the call that starts it.
+
+---
+
+## R494-R497 - Sahih al-Bukhari #2449 - 2026-12-29
+**Shipped:** EN, RU, UZ, TJ - TG 662-669, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** translation: 'his brother' for لأحد (EN), 'companion' for the wronged man (RU, UZ, TJ); stills: shards of several vessels, a log hanging on nothing, an uneven balance, blurred people, a cropped wheelbarrow handle.
+**Escaped to publish** none known.
+**Root causes** the first stills sheet was sent after a small-size check; the defects showed only enlarged.
+**Prevention landed** none in code.
+**Prevention deferred** look at every pick at full size, top and bottom halves separately, before the first sheet goes out.
+**Operator corrections of the assistant:** fix still 1; look at all stills enlarged.
+**The finding:** a broken object needs one vessel, one hole and one matching piece in the prompt; 'shards' alone draws several pots.

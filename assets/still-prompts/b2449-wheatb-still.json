@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-wheatb",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Fill the inside of the scooped hollow with the same clearly visible wheat grains as around it, so the hollow is a rounded dent in the grain with grain at its bottom, no sand, no smooth surface. Keep the tub, the full wooden measure, the table, the wall, the light and the framing exactly the same.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-wheat-2.jpg",
+                   "sha256":  "331e34a339ac28fc1551396dcd867ae1295c2782cff4278c0b08e9c5283ebcba",
+                   "bytes":  886530
+               },
+    "submitted_utc":  "2026-12-29T19:33:11.1089586Z",
+    "completed_utc":  "2026-12-29T19:33:17.8277799Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-wheatb.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8677f/EcIX1Iny93j6nufkiY0Ul_5b054fcd30a9402eb395f3b20f6c75ea.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  3669304663
+}

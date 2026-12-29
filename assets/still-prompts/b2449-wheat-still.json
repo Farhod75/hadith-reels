@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-wheat",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval storeroom with a plain stone wall. A wide low round wooden tub is filled with golden wheat grains, and a deep smooth hollow has been scooped out of the grain on one side. Next to the tub on the same wooden table stands one small plain round wooden grain measure, a cylinder of bent wood without a handle, filled with wheat exactly level to its rim, clearly taken out of the tub. Plain undecorated wood, no markings. A ray of warm light on the grain. Vertical 9:16 photoreal photograph, bright warm colours, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos, no decorative inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2bfea-d792-7033-9c7e-a1590310e93d",
+    "submitted_utc":  "2026-12-29T03:49:28.3054935Z",
+    "completed_utc":  "2026-12-29T03:49:41.3965399Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-wheat-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85161/p2-gIMC4W9kadYIkLS3C3_Mh9i1FVc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-wheat-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85161/vqhmDPS-OIQ38D0DE1x2P_Hk6XsT4U.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-wheat-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85161/k9Tu6OGVZLlyXY-IzOK6__VmOtOkf0.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  976867977
+}

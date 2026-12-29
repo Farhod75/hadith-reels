@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-mendedd",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day. On a light plain wooden kitchen table near a large bright window with a white curtain stands one old unglazed terracotta water jar with a round body and a narrow flared neck. The jar was broken into large shards and glued back together: six or seven thin irregular dark brown crack lines run across its round body where the shards meet, one tiny chip missing at a seam, matte earthy surface, no gold, no yellow, no shine in the cracks, no paint, no pattern. The jar stands whole and upright and holds a few fresh white flowers with green leaves. Clear soft morning daylight, hopeful tender mood, nothing else on the table. Vertical 9:16 photoreal photograph, calm uncluttered lower third. No people, no hands, no text, no letters.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2c34b-ffa8-7823-adb6-6933749faac0",
+    "submitted_utc":  "2026-12-29T19:34:26.8674716Z",
+    "completed_utc":  "2026-12-29T19:34:40.0330772Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-mendedd-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86787/rKAqqvn8Lt7FOLdKnH8mg_BNknCSSU.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-mendedd-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86787/6naqB093JtPd90RarQiOd_grXruVgo.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-mendedd-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86787/TUlNFjJKqk_Z28VPvmVOG_tW1sslWS.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1423780921
+}

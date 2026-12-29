@@ -1,3 +1,10 @@
+## [2026-12-29] - Sahih al-Bukhari #2449 published (R494-R497)
+
+- TG 662-669, IG+FB, YouTube; TikTok by the operator. FB AI label on all four, badge seen on RU and UZ.
+- publish-run.mjs with the P524 step order: 8 of 8 posts in one run.
+
+---
+
 ## [2026-12-28g] - P524: publishing on a slow uplink
 
 - A Telegram video send may take up to 30 min (was cut at 5). If the answer is lost, tg-post-set.py finds the post on the public channel page and goes on.

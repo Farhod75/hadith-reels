@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-scalea",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Islamic market, a plain dark wooden table seen straight from the front. In the centre stands a symmetrical equal-arm balance scale: a simple vertical wooden post, on its top one straight thin brass beam that is perfectly horizontal, and from its two ends two identical shallow round brass pans hang at exactly the same height on three thin cords of exactly the same length. Both pans are completely empty. On the table below lies one small flat empty brown leather drawstring purse, its mouth open. No coins anywhere, no weights. Frontal symmetrical view, undecorated wood and brass, an empty blurred stone arcade far behind, soft cool daylight, silent empty mood. Vertical 9:16 photoreal photograph, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c35e-f141-7db1-b95d-a9e8fc1d7594",
+    "submitted_utc":  "2026-12-29T19:55:08.7948765Z",
+    "completed_utc":  "2026-12-29T19:55:25.7095772Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-scalea-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86804/1V1vuaRkbqNdIyCPPpaf-_KUleMY7t.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-scalea-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86804/UafW4h219KBbJAAF0b5Yf_v6vi116R.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-scalea-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86804/ohfTnG7IVFW-y2HsS1FPM_wEzi84JF.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2449-scalea-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86804/15xfW0_5j2Huy2ZnM67OQ_nmmvvboE.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1029175595
+}

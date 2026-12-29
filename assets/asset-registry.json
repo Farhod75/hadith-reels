@@ -7253,6 +7253,60 @@
       "verified": true,
       "notes": "Moral: one drop of water falling into a smooth hollow it has worn in a stone. Bukhari 6465 (the most beloved deeds are the constant ones). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b6465-drop.json"
+    },
+    "b2449-holea.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: one clay pot with a hole broken in its side, the piece lying before it - a wrong done to another. Bukhari 2449 (seek pardon today from the one you wronged). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2449-holea.json"
+    },
+    "b2449-staffs.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: two walking staffs leaning together on a mudbrick wall - the two men have met. Bukhari 2449 (seek pardon today from the one you wronged). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2449-staffs.json"
+    },
+    "b2449-scalec.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a money changer's balance with empty pans and an empty purse - neither dinar nor dirham. Bukhari 2449 (seek pardon today from the one you wronged). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2449-scalec.json"
+    },
+    "b2449-wheata.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a level measure of grain taken out of a tub - deeds taken in proportion. Bukhari 2449 (seek pardon today from the one you wronged). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2449-wheata.json"
+    },
+    "b2449-stonesa.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: a wheelbarrow heaped with heavy stones - another's sins loaded on him. Bukhari 2449 (seek pardon today from the one you wronged). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2449-stonesa.json"
+    },
+    "b2449-mendedc.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: the broken jar mended, with fresh flowers. Bukhari 2449 (seek pardon today from the one you wronged). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2449-mendedc.json"
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-shardsb",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Close low view of the scattered shards of one completely shattered round terracotta pot on the dusty ground of ancient Arabia, plain cracked mudbrick wall blurred behind. Curved broken pieces with rough fresh edges, one piece with part of the rolled rim, small crumbs of clay between them. Unglazed matte orange clay. The pot is entirely in pieces. Low warm side light, quiet sorrowful mood. Vertical 9:16 photoreal photograph, wide empty margins on the left and right, calm uncluttered lower third. No intact pot, no standing vessel, no liquid, no beam, no wood, no window, no door, no people, no hands, no animals, no text, no writing.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2c361-cb1a-70c0-9352-193efacc1bfa",
+    "submitted_utc":  "2026-12-29T19:58:15.6175417Z",
+    "completed_utc":  "2026-12-29T19:58:28.2702963Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-shardsb-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86816/CDjJ0E-6fQxLLyThq2FvW_QB82bUoY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-shardsb-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86816/tTZdHtteRE_Y2Jdbf0n_3_6u9EcYVO.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-shardsb-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86816/PMV-u2w-qGoHIxv9wyZ-6_Jxqbq0fW.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1224652839
+}

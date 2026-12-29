@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2449-staffs",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh century Arabia. Exactly two plain long wooden walking staffs, peeled natural branches, slightly crooked, without metal and without handles, lean side by side against a rough mudbrick house wall, their upper ends touching each other and crossing slightly, as if two men had come and sat down together. Two staffs only. Shade of a date palm falls over the wall, warm late afternoon sunlight, peaceful reconciled mood. No doorway in the frame. Vertical 9:16 photoreal photograph, bright warm colours, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos, no decorative inscriptions.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2bfea-2a45-74b3-bbb3-40240fe5ea74",
+  "submitted_utc": "2026-12-29T03:48:43.9232997Z",
+  "completed_utc": "2026-12-29T03:48:56.7682969Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2449-staffs-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8515d/3PO1eQ8YNqTBbGXrecx3q_y2b8t16u.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2449-staffs-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8515d/Ud2bREX7EqjHAmbQHILNS_LIKOBIfQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2449-staffs-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8515d/RRc5O5SbwsKF1l7Xf2wWq_P8OGIDWv.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1670709524
+}

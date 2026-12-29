@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-mended",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day. A bright modern kitchen table of light plain wood near a large window with white curtain. On it stands one round unglazed terracotta jar that was broken and has been carefully mended: thin irregular visible seams of matte clay-coloured glue run between the joined shards all over its body, no gold in the seams, the jar is whole and upright again and holds a small bunch of fresh white flowers with green leaves. Clear soft morning daylight, hopeful tender mood, nothing else on the table. Vertical 9:16 photoreal photograph, bright warm colours, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos, no decorative inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2bfeb-873b-75d1-9eb1-c42738cbd879",
+    "submitted_utc":  "2026-12-29T03:50:13.2352618Z",
+    "completed_utc":  "2026-12-29T03:50:26.3459909Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-mended-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85166/PnzGvrGMu0jMpyCH4PxN4_qr1Cd3Ry.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-mended-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85166/nXLj7KVy8MrKBpQnoHukl_wz4h8lT5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-mended-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85166/VBme0UzApTiB92pKN-YTp_ugpva52G.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  354816621
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2449-holea",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh century Arabia. Exactly one round unglazed orange terracotta pot stands on dry packed earth in front of a plain cracked mudbrick wall. A large jagged hole is broken out of the front of its belly and rim, showing the dark empty inside and the thickness of the clay wall. The one big curved piece that broke out, matching the hole in shape and size, lies on the ground right in front of the pot, with a few small crumbs of clay. Only this one pot, no second vessel. Low warm side light, quiet sorrowful mood. Vertical 9:16 photoreal photograph, wide empty margins left and right, calm uncluttered lower third. No liquid, no people, no hands, no animals, no wood, no text.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c363-71d2-7932-945d-12854291e625",
+  "submitted_utc": "2026-12-29T20:00:03.4183245Z",
+  "completed_utc": "2026-12-29T20:00:24.8537734Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2449-holea-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86822/sE7vcYB10sT_HAB_hLKLL_rCcpQxoG.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2449-holea-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86822/qaHuc-0HYfzvhW6HQop-M_YdKY5euF.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2449-holea-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86822/kRNqbcuGVdiKquZL7fQsF_E4XxglfU.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2449-holea-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86822/6EYADTOSX4-8SOsU6qJWT_GufduGvi.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 2059053306
+}

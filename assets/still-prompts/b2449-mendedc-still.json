@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2449-mendedc",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "The jar stays orange terracotta with the same network of cracks. Only change the colour of the crack lines from shiny gold to matte dark brown dried clay. Every crack line must stay visible. Keep the jar colour and shape, the white flowers, the table, the window and the framing exactly the same.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2449-mended-2.jpg",
+    "sha256": "8bb45cc04dcfe931c752eb40c174a207e2fea932ecab3df1fd10551d7ac994e9",
+    "bytes": 892874
+  },
+  "submitted_utc": "2026-12-29T19:34:14.5374916Z",
+  "completed_utc": "2026-12-29T19:34:24.6027401Z",
+  "output": {
+    "file": "out\\refs\\b2449-mendedc.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab86786/FL1zYaSUoYxkYeAdnY_D5_9f76d4b43ab84c5ebd5a97676e8c295c.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 2241353193
+}

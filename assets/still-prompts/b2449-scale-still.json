@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-scale",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Islamic market, a money changer bench of plain dark wood. On it stands an equal-arm balance: one straight thin brass beam hanging from a simple wooden stand, two shallow round brass pans each hung on three thin cords, both pans completely empty and level. In front of it lies one small brown leather drawstring purse, open and flat, completely empty. No coins anywhere, no weights, nothing in the pans. Plain undecorated wood and brass. Blurred stone arcade behind, cool empty silent mood, soft daylight. Vertical 9:16 photoreal photograph, bright warm colours, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos, no decorative inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2bfea-863b-7a82-8eb1-14f9a8bdbdd3",
+    "submitted_utc":  "2026-12-29T03:49:07.4792796Z",
+    "completed_utc":  "2026-12-29T03:49:20.2854366Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-scale-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8515f/ct2Ny0WfZxTRBVYpk6C5X_Ggzf37Yt.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-scale-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8515f/zyAp44btpQvTv33eUI6PK_nB9UwEew.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-scale-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8515f/enoOPXujqRcdBzwPf1bHL_6mvmhsKY.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1122737912
+}

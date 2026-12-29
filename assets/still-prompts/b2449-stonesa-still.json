@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2449-stonesa",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day. One ordinary modern steel wheelbarrow, seen from the side and fully visible from its front wheel to the ends of both handles, small in the centre of the frame with wide empty space on both sides, stands on a grey paved path. It has one black rubber wheel at the front, two legs at the back, two handles with black grips. It is heaped far above its rim with large heavy rough grey stones. A plain concrete wall behind, overcast light, heavy burdened mood. Plain metal, no labels. Vertical 9:16 photoreal photograph, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c35f-e728-7ec0-84aa-93e6e5a6c602",
+  "submitted_utc": "2026-12-29T19:56:11.7469667Z",
+  "completed_utc": "2026-12-29T19:56:28.5796532Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2449-stonesa-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8680a/rMznp6_9a9GQqfpVj4dei_dgbZuALO.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2449-stonesa-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8680a/5boJcwn6g49SSf-jl6Wi__0sr3hzVM.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2449-stonesa-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8680a/8UzqqMor0XVNhCiOm6T0c_vqT4Kpux.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2449-stonesa-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8680a/Q8P9OkjJiU8N2ER80P6Xl_ZpP21TCC.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1942910005
+}

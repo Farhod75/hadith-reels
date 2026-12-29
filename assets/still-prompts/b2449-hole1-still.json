@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-hole1",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Make this one pot visibly broken: a big jagged hole is smashed in the front of its belly, reaching up through the rim, the dark empty inside is visible through the hole. On the ground in front of it lie only two or three curved pieces that fell out of this hole. Remove all the other large shards on the left and right. Same clay colour, same wall, same light, same framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-brokena-2.jpg",
+                   "sha256":  "cc38277984327de46bddc43d553f5f3580f69b759dd10558efed068daa85c1e1",
+                   "bytes":  1208061
+               },
+    "submitted_utc":  "2026-12-29T19:59:29.9193288Z",
+    "completed_utc":  "2026-12-29T19:59:38.4537239Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-hole1.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8681d/-4vaQ4y7n9AiAsGL8z1dK_9470617ded184a31a8d129579fedad44.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  1793474102
+}

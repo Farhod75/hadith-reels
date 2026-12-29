@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-mendedb",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Change the golden seams on the jar to matte pale clay-coloured mortar seams, slightly lighter than the terracotta, not shiny, no gold, no metal. Keep the jar shape, the crack pattern, the white flowers, the table, the window and the framing exactly the same.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-mended-2.jpg",
+                   "sha256":  "8bb45cc04dcfe931c752eb40c174a207e2fea932ecab3df1fd10551d7ac994e9",
+                   "bytes":  892874
+               },
+    "submitted_utc":  "2026-12-29T19:33:20.5006771Z",
+    "completed_utc":  "2026-12-29T19:33:26.1694174Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-mendedb.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab86780/5rM62qSLdpd2rtnaSNIGX_6a3d0372843b4af3bdc6b23ce2ac2620.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2209415764
+}

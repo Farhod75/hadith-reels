@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2449-stones",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day. One modern steel wheelbarrow with a single black rubber front tyre and two handles, seen from the side, stands on a grey paved path, heaped high far above its rim with large heavy rough grey stones, the tyre squashed flat under the load. A plain concrete wall behind, overcast light, heavy burdened mood. The wheelbarrow has one wheel at the front, two legs at the back, two handles. No labels, no brand. Vertical 9:16 photoreal photograph, bright warm colours, calm uncluttered lower third. No people, no hands, no faces, no animals, no text, no letters, no writing, no logos, no decorative inscriptions.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2bfeb-2e43-76b3-a299-fbca30574107",
+    "submitted_utc":  "2026-12-29T03:49:50.4101317Z",
+    "completed_utc":  "2026-12-29T03:50:03.4010791Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2449-stones-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85164/fjmZiCNQgu2_Tv0-BeLdi_7VFoA1Qw.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2449-stones-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85164/0LTXolYR3xYSJvywY5Jar_NwXi5jro.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2449-stones-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab85164/qRtx1e4DinEno1Bxfl22Y_Mq8dLSNs.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  862675331
+}

@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2449-jarb",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Replace the dark black puddle with a patch of plain clear spilled water soaking into the sand: transparent, just damp darker sand with a light sky reflection, no black, no oil. Keep the broken terracotta jar, the shards, the wall, the beam, the light and the framing exactly the same.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2449-jar-1.jpg",
+                   "sha256":  "41d96ecbef5d89308b2f9a6e8f41732b1f995fde377c3adec531c37e3a853346",
+                   "bytes":  1139290
+               },
+    "submitted_utc":  "2026-12-29T19:32:46.7246048Z",
+    "completed_utc":  "2026-12-29T19:32:54.4714314Z",
+    "output":  {
+                   "file":  "out\\refs\\b2449-jarb.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8677d/cDQIz1ZFmHa-tc7VOZ59Q_50ce03a2ff214df590db12673d236eec.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2532757782
+}
