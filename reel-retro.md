@@ -2823,7 +2823,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R502-R505 - Sahih al-Bukhari #6000 - 2026-12-30
-**Shipped:** EN, RU, UZ, TJ - TG 674-681, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 674-681, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** machine translation: misspelt TJ words, RU 'hoof over the foal'; hands still with four hands and wrong fingers (replaced by father and son from behind); subtitles covered the foal (still moved up); UZ cover title over the birds; a UZ subtitle line over a scene change.
 **Escaped to publish** none known.
 **Root causes** stills were checked without the subtitle band; a two-word clause before a comma does not end a line.

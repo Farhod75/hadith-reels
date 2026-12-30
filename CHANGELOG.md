@@ -1,6 +1,6 @@
 ## [2026-12-30] - Sahih al-Bukhari #6000 published (R502-R505)
 
-- TG 674-681, IG+FB, YouTube; TikTok handed to the operator. FB AI label on all four, badge seen on all four.
+- TG 674-681, IG+FB, YouTube; TikTok by the operator. FB AI label on all four, badge seen on all four.
 - No explanation page: HadeethEnc 4291 carries Muslim's wording.
 
 ---

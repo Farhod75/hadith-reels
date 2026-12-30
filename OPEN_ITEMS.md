@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6000 (A Hundred Parts of Mercy) - PUBLISHED 2026-12-30 (R502-R505, TG 674-681 (video + full-text reply per language), YT Pvq4IenvqMs / 5EQD_GpRrJ8 / r_K18juFKCE / Mlk3QfRbgPU, no claims; IG+FB by publish-run.mjs; TikTok handed to the operator); library 3cbb2111, slug bukhari-6000. Next reel: R506.**
+- **Sahih al-Bukhari #6000 (A Hundred Parts of Mercy) - PUBLISHED 2026-12-30 (R502-R505, TG 674-681 (video + full-text reply per language), YT Pvq4IenvqMs / 5EQD_GpRrJ8 / r_K18juFKCE / Mlk3QfRbgPU, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 3cbb2111, slug bukhari-6000. Next reel: R506.**
 - Open: #6000 has no explanation page. HadeethEnc 4291 (ar/en/ru) carries Muslim's wording (الدابة, الخلائق) and more narrations, so fetch-explanation.py refuses it.
 - Open: a subtitle line can still run over a scene change at a comma after two words (#6000 UZ, split by hand in the SRT). scribe-srt.py should start a new line at each scene's first word from out/set-<n>.json.
 - Open: generate-image.ps1 accepts -Count 5, but fal-ai/flux-2 answers 422; the limit is 4.
