@@ -28,6 +28,7 @@
 # Stdlib only: os, sys, json, argparse, urllib.
 # ============================================================
 import os
+import re
 import sys
 import json
 import argparse
@@ -67,6 +68,43 @@ def parse_ref(ref: str):
         raise ValueError(f"bad ref '{ref}' (expected collection:number)")
     c, n = ref.split(":", 1)
     return c.strip().lower(), n.strip()
+
+
+def load_refs(value, provider="sunnah", source="mock"):
+    """P527: a refs file, or the refs themselves ("bukhari:6000,muslim:2752").
+    Sample refs only for a mock run without --refs; anything else that is not
+    found raises ValueError instead of quietly fetching other hadiths."""
+    path = value or "out/source-refs.txt"
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as f:
+            return [l.strip() for l in f if l.strip() and not l.startswith("#")]
+    if value:
+        parts = [p.strip() for p in value.split(",") if p.strip()]
+        shape = r"\d+" if provider == "hadeethenc" else r"[A-Za-z]+:\d+[a-z]?"
+        if parts and all(re.fullmatch(shape, p) for p in parts):
+            return parts
+        raise ValueError(f"--refs {value}: no such file, and not a list of refs")
+    if provider == "sunnah" and source == "mock":
+        return ["bukhari:1", "muslim:223"]
+    raise ValueError(f"{path} not found: pass --refs")
+
+
+def quoted_matn(text: str) -> str:
+    """P527: the words inside the quotes, for the Dorar lookup only. sunnah.com
+    puts the isnad in the same field, and Dorar finds nothing for a query that
+    starts with it. More or fewer than one quoted span: the text unchanged."""
+    s = re.sub("[\u200e\u200f]", "", text or "")
+    spans = [x.strip() for x in re.findall(r'"([^"]+)"', s) if len(x.split()) > 2]
+    return spans[0] if len(spans) == 1 else text
+
+
+def same_citation(cand: dict, cards: list) -> list:
+    """Dorar cards that carry the candidate's own collection and number."""
+    coll = canonical_collection(cand.get("collection") or "")
+    num = str(cand.get("hadith_number") or "")
+    return [c for c in cards if coll and num
+            and canonical_collection(c.get("source") or "") == coll
+            and (c.get("number") or "").strip() == num]
 
 
 def read_library(url: str, key: str) -> list:
@@ -146,8 +184,11 @@ def apply_dorar_verdict(cand: dict, res: dict):
 def confirm_via_dorar(cand: dict):
     """Network: fetch Dorar for this matn and confirm grade. Degrades gracefully."""
     try:
-        cards = parse_dorar(fetch_dorar(cand["text_arabic"]))
-        res = confirm_grade(cand["text_arabic"], cards)
+        matn = quoted_matn(cand["text_arabic"])
+        cards = parse_dorar(fetch_dorar(matn))
+        res = confirm_grade(matn, same_citation(cand, cards))
+        if not res["matched"]:
+            res = confirm_grade(matn, cards)
     except Exception as e:
         cand["grade_confirmed"] = False
         cand["grade_note"] = f"dorar fetch error: {e}"
@@ -158,7 +199,9 @@ def confirm_via_dorar(cand: dict):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", choices=["mock", "live"], default="mock")
-    ap.add_argument("--refs", default="out/source-refs.txt")
+    ap.add_argument("--refs", default=None,
+                    help="a refs file (default out/source-refs.txt) or the refs "
+                         "themselves: bukhari:6000,muslim:2752")
     ap.add_argument("--no-dorar", action="store_true", help="skip Dorar grade confirmation")
     ap.add_argument("--provider", choices=["sunnah", "hadeethenc"], default="sunnah",
                     help="acquisition source. hadeethenc is keyless and supplies "
@@ -172,6 +215,11 @@ def main():
         ap.error("--provider hadeethenc requires Dorar: it is the only source of "
                  "collection + hadith number for these candidates")
 
+    try:
+        refs = load_refs(args.refs, args.provider, args.source)
+    except ValueError as e:
+        ap.error(str(e))
+
     env = {**load_env(), **os.environ}
     url, key = env.get("NEXT_PUBLIC_SUPABASE_URL"), env.get("SUPABASE_SERVICE_ROLE_KEY")
     if not url or not key:
@@ -183,13 +231,6 @@ def main():
     if args.provider == "sunnah" and args.source == "live" and not api_key:
         print("❌ --source live needs SUNNAH_API_KEY in .env.local")
         sys.exit(1)
-
-    try:
-        with open(args.refs, encoding="utf-8") as f:
-            refs = [l.strip() for l in f if l.strip() and not l.startswith("#")]
-    except FileNotFoundError:
-        refs = ["66511", "66515"] if args.provider == "hadeethenc" else ["bukhari:1", "muslim:223"]
-        print(f"ℹ {args.refs} not found — using sample refs: {refs}")
 
     print("📚 Reading live hadith_library (dedup baseline, read-only)...")
     library = read_library(url, key)

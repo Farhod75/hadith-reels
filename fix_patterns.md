@@ -18421,3 +18421,26 @@ first sign and the start of the second, so "he lies" stood on the broken-promise
 **Tripwire:** test_p526_a_line_ends_at_a_semicolon in scripts/lib/test_scribe_align.py
 
 **Status:** FIXED
+---
+
+## PATTERN 527: the sourcing script fetched other hadiths, and never got Dorar's grade
+
+**Date:** 2026-12-29  **Repo:** hadith-reels  **Severity:** wrong candidates offered for upload, hand edits on every set
+
+**What happened.** `source-candidates.py --refs bukhari:6000` printed one line and fetched bukhari:1 and muslim:223
+instead. With a correct refs file, a sunnah.com candidate came back "no matching card", so the grade was
+confirmed by hand for #33.
+
+**Cause.** A missing refs file fell back to sample refs in live runs too. And the Dorar query was the whole
+sunnah.com field, isnad first; Dorar answers such a query with 403 or no card.
+
+**Fix.** --refs takes a file or the refs themselves; anything else is an error, and the samples stay for a mock run
+only. Dorar is asked for the quoted matn, and the card with the candidate's own collection and number is preferred.
+The stored text is not changed.
+
+**Rule.** A live run never replaces its input with a sample.
+
+**Tripwire:** test_p527_refs_given_directly_or_refused, test_p527_dorar_is_asked_for_the_matn_without_the_isnad,
+test_p527_the_card_with_the_same_citation_comes_first
+
+**Status:** FIXED

@@ -1,3 +1,10 @@
+## [2026-12-29e] - P527: sourcing one hadith by its reference
+
+- source-candidates.py --refs accepts "bukhari:6000" directly; a missing file is an error, not a sample run.
+- Dorar is asked for the matn without the isnad, so the grade of a sunnah.com candidate is confirmed by the script.
+
+---
+
 ## [2026-12-29d] - Sahih al-Bukhari #33 published (R498-R501)
 
 - TG 670-673, IG+FB, YouTube; TikTok by the operator. FB AI label on all four, badge seen on UZ.

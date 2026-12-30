@@ -54,6 +54,31 @@ def test_queue_status_new():
     assert out["queue_status"] == "new"
 
 
+# ---- P527: refs and the Dorar query ----
+def test_p527_refs_given_directly_or_refused():
+    assert sc.load_refs("bukhari:6000, muslim:2752a", source="live") == ["bukhari:6000", "muslim:2752a"]
+    assert sc.load_refs("66511", provider="hadeethenc") == ["66511"]
+    for bad in ("out/no-such-file.txt", "6000"):
+        try:
+            sc.load_refs(bad, source="live")
+            assert False, "should have raised"
+        except ValueError:
+            pass
+
+def test_p527_dorar_is_asked_for_the_matn_without_the_isnad():
+    full = 'حدثنا الحكم بن نافع سمعت رسول الله يقول \u200f"\u200f جعل الله الرحمة مائة جزء \u200f"\u200f.'
+    assert sc.quoted_matn(full) == "جعل الله الرحمة مائة جزء"
+    two = 'قال "جعل الله الرحمة" ثم قال "مائة جزء عنده"'
+    assert sc.quoted_matn(two) == two
+    assert sc.quoted_matn("بلا علامات") == "بلا علامات"
+
+def test_p527_the_card_with_the_same_citation_comes_first():
+    cards = [{"source": "صحيح الجامع", "number": "3095"}, {"source": "صحيح البخاري", "number": "6000"}]
+    cand = {"collection": "bukhari", "hadith_number": "6000"}
+    assert sc.same_citation(cand, cards) == [cards[1]]
+    assert sc.same_citation({"collection": "", "hadith_number": ""}, cards) == []
+
+
 # ---- Dorar authority verdict (pure) ----
 def test_dorar_daif_overrides_and_drops():
     cand = {"grade": "sahih", "text_arabic": "..."}  # Sunnah said sahih

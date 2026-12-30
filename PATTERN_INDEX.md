@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-440 patterns in 453 entries, frontier **P526**. The P-sequence is shared with
+441 patterns in 454 entries, frontier **P527**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -501,5 +501,6 @@ BEFORE changing it.
 - **P524** - a slow uplink turned a delivered post into an error, and an unsent one into "maybe posted"
 - **P525** - periods and commas vanished after quotes in dialogue captions
 - **P526** - a subtitle line ran over a scene change at a semicolon
+- **P527** - the sourcing script fetched other hadiths, and never got Dorar's grade
 
-<!-- pattern-index-stamp entries=453 patterns=440 frontier=526 sha1=292676e34d10ce797d9e14cd3750eadb987828be -->
+<!-- pattern-index-stamp entries=454 patterns=441 frontier=527 sha1=b8eddd2d5d84a02c85b9c8be3fad647b59f8fc18 -->
