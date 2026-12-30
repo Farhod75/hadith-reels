@@ -67,6 +67,30 @@ def test_tajik_one_l_salawat_keeps_punctuation_and_suffix():
     assert words == ['расул', '\ufdfa-ро', 'дид.']
 
 
+def test_p528_a_line_starts_at_the_first_word_of_a_scene():
+    # Bukhari #6000 UZ: a two-word clause before a comma let one line run into the next scene
+    words = "раҳм қилади, ҳатто бия туёғини кўтаради.".split()
+    times = [(i * 0.5, i * 0.5 + 0.4) for i in range(len(words))]
+    b = sa.find_phrase(words, "ҳатто бия")
+    assert sa.cues(words, times)[0][2] != "раҳм қилади,"
+    lines = [t for _, _, t in sa.cues(words, times, breaks={b})]
+    assert lines[0] == "раҳм қилади," and lines[1].startswith("ҳатто бия")
+    # a one-word scene start is neither folded back nor rebalanced
+    w = "one two three four five six seven.".split()
+    lines = [t for _, _, t in sa.cues(w, [(i, i + 0.5) for i in range(7)], breaks={6})]
+    assert lines[-1] == "seven." and ' '.join(lines) == ' '.join(w)
+
+
+def test_p528_scene_phrases_come_from_the_set_file():
+    s = {'scenes': [{'name': 'a'}, {'name': 'b', 'at': {'uz': 'ҳатто бия'}}, {'name': 'c', 'at': 'moral:0.5'}]}
+    assert sa.scene_phrases(s, 'uz') == ['ҳатто бия'] and sa.scene_phrases(s, 'en') == []
+
+
+def test_p529_generate_image_asks_for_four_at_most():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'generate-image.ps1')
+    assert '[ValidateRange(1,4)][int]$Count' in open(p, encoding='utf-8-sig').read()
+
+
 def test_p526_a_line_ends_at_a_semicolon():
     # Bukhari #33 TJ: one line ran from 'he lies;' into the next scene's 'when he promises'
     words = "дурӯғ мегӯяд; чун ваъда диҳад, хилоф мекунад;".split()

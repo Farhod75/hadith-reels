@@ -12,7 +12,7 @@ re-narration discards it. Exit 0 written or already fresh; 3 alignment too poor 
 word was heard as another word (P518, tts/heard-words.json); 2 error.
 Cost: Scribe at the speech-to-text rate, cents per reel.
 """
-import argparse, importlib.util, io, json, os, re, subprocess, sys, urllib.error, urllib.request, uuid
+import argparse, glob, importlib.util, io, json, os, re, subprocess, sys, urllib.error, urllib.request, uuid
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, 'scripts', 'lib'))
@@ -111,6 +111,31 @@ def wrong_words(lang, mp3s):
     return found
 
 
+def set_phrases(slug, lang):
+    """P528: the words the story scenes start on, from the set file of this slug ([] without one)."""
+    for p in glob.glob(os.path.join(REPO, 'out', 'set-*.json')):
+        d = json.load(io.open(p, encoding='utf-8-sig'))
+        if d.get('slug') == slug:
+            return sa.scene_phrases(d, lang)
+    return []
+
+
+def late_scenes(srt_text, phrases):
+    """P528: scene phrases that do not start a subtitle line of this SRT. PURE."""
+    words, starts = [], set()
+    for block in re.split(r'\n\s*\n', srt_text.replace('\r\n', '\n').strip()):
+        starts.add(len(words))
+        words += ' '.join(block.split('\n')[2:]).split()
+    out = []
+    for ph in phrases:
+        try:
+            if sa.find_phrase(words, ph) not in starts:
+                out.append(ph)
+        except ValueError:
+            out.append(ph)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--lang', required=True, choices=sorted(SCRIBE_LANG))
@@ -132,11 +157,15 @@ def main():
     fp = fingerprint(story, moral)
     stamp = srt + '.src'
     if not a.force and not trial and os.path.exists(srt) and os.path.exists(stamp) and io.open(stamp).read().strip() == fp:
-        print('scribe-srt %s %s: SRT fresh - kept' % (a.slug, a.lang)); return 4 if wrong_words(a.lang, (story, moral)) else 0
+        print('scribe-srt %s %s: SRT fresh - kept' % (a.slug, a.lang))
+        for ph in late_scenes(io.open(srt, encoding='utf-8-sig').read(), set_phrases(a.slug, a.lang)):
+            print('  NOTE (P528): no line starts at the scene words %r - fix the SRT or run with --force' % ph)
+        return 4 if wrong_words(a.lang, (story, moral)) else 0
     spoken = _stt_validate().PROPHET_SPOKEN[a.lang]
     key = api_key()
     offset = duration(story) + PAUSE
-    words, times, worst = [], [], []
+    words, times, worst, breaks = [], [], [], set()
+    phrases = set_phrases(a.slug, a.lang)
     for mp3, off in ((story, 0.0), (moral, offset)):
         text = io.open(mp3[:-4] + '.txt', encoding='utf-8-sig').read().strip()
         text = re.sub(r'\s*(ﷺ|\ufdfa)\s*', ' %s ' % spoken, text)
@@ -145,6 +174,12 @@ def main():
         src = text.split()
         t, cost, miss_s, miss_h = sa.align(src, scribe(mp3, a.lang, key))
         worst.append((cost, (miss_s + miss_h) / float(max(len(src), 1))))
+        if a.lang in ('uz', 'tj'):
+            src, t = sa.collapse_salawat(src, t)
+        if mp3 == story:
+            breaks = {sa.find_phrase(src, ph) for ph in phrases}
+        else:
+            breaks.add(len(words))
         words += src
         times += [(s + off, e + off) for s, e in t]
     cost = max(c for c, _ in worst); miss = max(m for _, m in worst)
@@ -155,10 +190,9 @@ def main():
         return 3
     hold = set()
     if a.lang in ('uz', 'tj'):
-        words, times = sa.collapse_salawat(words, times)
         # the sign stays with the word before it: alone at a cue start it flips the line right-to-left
         hold = {i - 1 for i, w in enumerate(words) if '\ufdfa' in w}
-    io.open(srt, 'w', encoding='utf-8', newline='\n').write(sa.to_srt(sa.cues(words, times, hold=hold | hold_indices(words, spoken))))
+    io.open(srt, 'w', encoding='utf-8', newline='\n').write(sa.to_srt(sa.cues(words, times, hold=hold | hold_indices(words, spoken), breaks=breaks)))
     if not trial:
         io.open(stamp, 'w', encoding='utf-8', newline='').write(fp)
     print('  wrote %s' % os.path.relpath(srt, REPO))

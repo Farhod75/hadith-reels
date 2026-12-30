@@ -1,3 +1,11 @@
+## [2026-12-30b] - P528, P529: subtitles follow the scenes; four stills per call
+
+- scribe-srt.py starts a new subtitle line at the first word of each scene (from out/set-<n>.json) and at the moral.
+- generate-image.ps1 accepts at most 4 variants.
+- Narrator Miqdam ibn Ma'dikarib added (lib/refs.ts, narrator_ar.py) for Bukhari #2072.
+
+---
+
 ## [2026-12-30] - Sahih al-Bukhari #6000 published (R502-R505)
 
 - TG 674-681, IG+FB, YouTube; TikTok by the operator. FB AI label on all four, badge seen on all four.

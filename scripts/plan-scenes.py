@@ -43,21 +43,7 @@ LANGS = ('en', 'ru', 'uz', 'tj')
 LEAD = 0.08  # the picture changes this long before its first word
 
 
-def norm(word):
-    return re.sub(r'[^\w]', '', word.lower().replace('ё', 'е'))
-
-
-def find_phrase(words, phrase):
-    """Index of the one place in words where phrase starts. PURE."""
-    have = [(i, norm(w)) for i, w in enumerate(words) if norm(w)]
-    want = [norm(w) for w in phrase.split() if norm(w)]
-    if not want:
-        raise ValueError('empty phrase')
-    hits = [have[i][0] for i in range(len(have) - len(want) + 1)
-            if [w for _, w in have[i:i + len(want)]] == want]
-    if len(hits) != 1:
-        raise ValueError('phrase %r found %d times in the story - it must be found once' % (phrase, len(hits)))
-    return hits[0]
+norm, find_phrase = sa.norm, sa.find_phrase  # P528: scribe-srt.py breaks the subtitles on the same words
 
 
 def anchors(scenes, lang, words, times, story_seconds):

@@ -129,13 +129,39 @@ def collapse_salawat(words, times):
     return out_w, out_t
 
 
-def cues(words, times, max_words=6, max_chars=38, hold=()):
+def norm(word):
+    return re.sub(r'[^\w]', '', word.lower().replace('ё', 'е'))
+
+
+def find_phrase(words, phrase):
+    """Index of the one place in words where phrase starts. PURE."""
+    have = [(i, norm(w)) for i, w in enumerate(words) if norm(w)]
+    want = [norm(w) for w in phrase.split() if norm(w)]
+    if not want:
+        raise ValueError('empty phrase')
+    hits = [have[i][0] for i in range(len(have) - len(want) + 1)
+            if [w for _, w in have[i:i + len(want)]] == want]
+    if len(hits) != 1:
+        raise ValueError('phrase %r found %d times in the story - it must be found once' % (phrase, len(hits)))
+    return hits[0]
+
+
+def scene_phrases(set_data, lang):
+    """The words each story scene starts on, from out/set-<n>.json. PURE."""
+    ats = [c.get('at') for c in set_data.get('scenes') or []]
+    return [a[lang] for a in ats if isinstance(a, dict) and a.get(lang)]
+
+
+def cues(words, times, max_words=6, max_chars=38, hold=(), breaks=()):
     """Group words into cues: break after . : ; ! ? » (P526), after , once 3 words are in, or at the size
     limit; then fold a one-word cue into its neighbour when the pair still fits. hold: indices after
-    which a size break is not allowed (the spoken honorific, P423)."""
+    which a size break is not allowed (the spoken honorific, P423). breaks: indices that always start a
+    new cue - the first word of a scene (P528)."""
     out, cur = [], []
     depth = 0
     for k, w in enumerate(words):
+        if k in breaks and cur:
+            out.append(cur); cur = []; depth = max(depth, 0)
         cur.append(k)
         depth += w.count('(') - w.count(')')
         text = ' '.join(words[c] for c in cur)
@@ -149,7 +175,7 @@ def cues(words, times, max_words=6, max_chars=38, hold=()):
     # a one-word clause end left behind by a size break: rebalance with the cue before it
     for i in range(1, len(out)):
         prev, c = out[i - 1], out[i]
-        if (len(c) == 1 and len(prev) >= 4 and re.search(r'[.:!?»,;]["»]?$', words[c[0]])
+        if (len(c) == 1 and c[0] not in breaks and len(prev) >= 4 and re.search(r'[.:!?»,;]["»]?$', words[c[0]])
                 and not re.search(r'[.:!?»,;]["»]?$', words[prev[-1]])):
             cuts = [j for j in range(1, len(prev)) if prev[j - 1] not in hold]
             if not cuts:
@@ -159,7 +185,7 @@ def cues(words, times, max_words=6, max_chars=38, hold=()):
     merged = []
     for c in out:
         prev = merged[-1] if merged else None
-        fits = prev is not None and len(' '.join(words[x] for x in prev + c)) <= max_chars + 8
+        fits = prev is not None and c[0] not in breaks and len(' '.join(words[x] for x in prev + c)) <= max_chars + 8
         if fits and (len(c) == 1 and not re.search(r'[.!?»]$', words[prev[-1]]) or len(prev) == 1):
             merged[-1] = prev + c
         else:

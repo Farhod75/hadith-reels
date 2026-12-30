@@ -18444,3 +18444,36 @@ The stored text is not changed.
 test_p527_the_card_with_the_same_citation_comes_first
 
 **Status:** FIXED
+---
+
+## PATTERN 528: a subtitle line ran over a scene change at a two-word clause
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** subtitle out of step with the picture, fixed by hand on #6000 UZ
+
+**What happened.** On Bukhari #6000 UZ one line held "show mercy," of the nest scene and the first words of the mare scene.
+The SRT was split by hand. P526 had closed the same defect for semicolons only.
+
+**Cause.** cues() knew punctuation and size, not scenes. A comma ends a line only from three words on.
+
+**Fix.** scribe-srt.py reads the scenes' "at" words from out/set-<n>.json and starts a new line at each of them, and at the
+moral. The phrase search moved from plan-scenes.py to scribe_align.py, so the picture and the line change on the
+same word. An SRT that is kept as fresh is checked, and a scene that starts inside a line is named.
+
+**Rule.** The set file says where a scene starts; nothing else guesses it.
+
+**Tripwire:** test_p528_a_line_starts_at_the_first_word_of_a_scene, test_p528_scene_phrases_come_from_the_set_file
+
+**Status:** FIXED (trial on the cached #6000 word timings: all four languages break at the scene words; next real render confirms)
+---
+
+## PATTERN 529: generate-image.ps1 offered five variants, the API takes four
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** a failed call (422), nothing charged
+
+**Cause.** ValidateRange(1,5) was written for an older FLUX model; fal-ai/flux-2 answers 422 to num_images 5.
+
+**Fix.** ValidateRange(1,4).
+
+**Tripwire:** test_p529_generate_image_asks_for_four_at_most
+
+**Status:** FIXED

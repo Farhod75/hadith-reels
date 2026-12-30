@@ -26,8 +26,8 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #6000 (A Hundred Parts of Mercy) - PUBLISHED 2026-12-30 (R502-R505, TG 674-681 (video + full-text reply per language), YT Pvq4IenvqMs / 5EQD_GpRrJ8 / r_K18juFKCE / Mlk3QfRbgPU, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 3cbb2111, slug bukhari-6000. Next reel: R506.**
 - Open: #6000 has no explanation page. HadeethEnc 4291 (ar/en/ru) carries Muslim's wording (الدابة, الخلائق) and more narrations, so fetch-explanation.py refuses it.
-- Open: a subtitle line can still run over a scene change at a comma after two words (#6000 UZ, split by hand in the SRT). scribe-srt.py should start a new line at each scene's first word from out/set-<n>.json.
-- Open: generate-image.ps1 accepts -Count 5, but fal-ai/flux-2 answers 422; the limit is 4.
+- DONE 2026-12-30 (P528): a subtitle line starts at each scene's first word (scribe-srt.py reads out/set-<n>.json).
+- DONE 2026-12-30 (P529): generate-image.ps1 takes at most 4 variants.
 - Open: FB AI badge. 2026-12-30: on all four #6000 reels the editor opened with the switch off; turned on and saved, the badge showed within minutes. Reels whose editor opens with the switch already on (locked) may show it hours later or not at all. Still missing: #33 EN 3446493515561514, RU 1195614360116482, TJ 1827817474941670 (about 17 hours); 30347542934936376, 1510471184512309, 1832850131312962, 1171284012351611 (3 days). Nothing to press there.
 - DONE 2026-12-29 (P525): punctuation lost after quotes in UZ/TJ dialogue captions comes back from the matn. Published #6465 (UZ, TJ) and #5997 (UZ) captions are left as they are.
 - Open: #2449 has no explanation page. HadeethEnc 5438 (ar/en/ru) reads لأخيه where sunnah.com #2449 reads لأحد and has a typo (وإلم), so fetch-explanation.py refuses it.

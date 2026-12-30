@@ -2,7 +2,7 @@
 ================================================================================
  generate-image.ps1  —  text-to-image (image-first workflow, step A)
 ================================================================================
- Generates 1-5 still images from a prompt via fal.ai FLUX, downloads them to
+ Generates 1-4 still images from a prompt via fal.ai FLUX, downloads them to
  out\refs\ for REVIEW. You pick the good one(s), then animate with
  generate-scene.ps1 -Image (image-to-video).
 
@@ -20,7 +20,7 @@
    -Name    base filename -> out\refs\<Name>-1.jpg, -2.jpg, ...
    -Prompt  the image prompt (apply the scene-prompt spec guardrails: MODE B,
             themes not figures, era-accurate)
-   -Count   how many variants to generate (1-5, default 3) -- review, keep best
+   -Count   how many variants to generate (1-4, default 3; fal answers 422 to 5, P529) -- review, keep best
    -Model   fal model id (default fal-ai/flux-2 -- see the note at line 34)
 
  COST: ~$0.03/megapixel. A few 9:16 stills per call is a few cents.
@@ -30,7 +30,7 @@
 param(
   [Parameter(Mandatory)][string]$Name,
   [Parameter(Mandatory)][string]$Prompt,
-  [ValidateRange(1,5)][int]$Count = 3,
+  [ValidateRange(1,4)][int]$Count = 3,
   # P198/2026-10-04: default moved from fal-ai/flux-pro/v1.1 to fal-ai/flux-2.
   # FLUX 2 shipped in Nov 2025 and nothing in this project noticed for eleven
   # months. The test that settled it: the m2963 steps prompt asked for a camera
