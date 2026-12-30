@@ -1,3 +1,9 @@
+## [2026-12-29c] - P526: a subtitle line ends at a semicolon
+
+- scribe_align.cues breaks after ';' whatever the length, so a line no longer runs over a scene change.
+
+---
+
 ## [2026-12-29b] - P525: lost punctuation in dialogue captions
 
 - make-drafts.py puts back a period or comma that the stored matn has and the set file's dialogue pieces lost; in RU/UZ/TJ a comma now stands outside the guillemets like the period.

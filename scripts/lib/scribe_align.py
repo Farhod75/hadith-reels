@@ -130,7 +130,7 @@ def collapse_salawat(words, times):
 
 
 def cues(words, times, max_words=6, max_chars=38, hold=()):
-    """Group words into cues: break after . : ! ? », after , ; once 3 words are in, or at the size
+    """Group words into cues: break after . : ; ! ? » (P526), after , once 3 words are in, or at the size
     limit; then fold a one-word cue into its neighbour when the pair still fits. hold: indices after
     which a size break is not allowed (the spoken honorific, P423)."""
     out, cur = [], []
@@ -141,7 +141,7 @@ def cues(words, times, max_words=6, max_chars=38, hold=()):
         text = ' '.join(words[c] for c in cur)
         # never break a size limit inside parentheses - '(may Allah be pleased with him)' stays on one cue
         size_break = (len(cur) >= max_words or len(text) >= max_chars) and depth <= 0 and k not in hold
-        if (re.search(r'[.:!?»)]["»]?$', w) and depth <= 0 or (re.search(r'[,;]$', w) and len(cur) >= 3 and depth <= 0)
+        if (re.search(r'[.:;!?»)]["»]?$', w) and depth <= 0 or (re.search(r',$', w) and len(cur) >= 3 and depth <= 0)
                 or size_break or len(text) >= max_chars + 30):
             out.append(cur); cur = []; depth = max(depth, 0)
     if cur:

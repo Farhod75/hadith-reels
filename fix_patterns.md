@@ -18405,3 +18405,19 @@ for a comma) stays. In RU/UZ/TJ the comma stands outside the guillemets, like th
 **Tripwire:** test_p525_a_lost_period_or_comma_comes_back_from_the_matn, test_p525_a_mark_changed_on_purpose_or_moved_stays
 
 **Status:** FIXED
+---
+
+## PATTERN 526: a subtitle line ran over a scene change at a semicolon
+
+**Date:** 2026-12-29  **Repo:** hadith-reels  **Severity:** subtitle out of step with the picture, caught before publish
+
+**What happened.** Bukhari #33 lists three signs separated by semicolons. In EN and TJ one line held the end of the
+first sign and the start of the second, so "he lies" stood on the broken-promise scene.
+
+**Cause.** cues() broke after ';' only when three words were already in the line.
+
+**Fix.** ';' ends a line like '.' and ':'; the comma keeps the three-word rule.
+
+**Tripwire:** test_p526_a_line_ends_at_a_semicolon in scripts/lib/test_scribe_align.py
+
+**Status:** FIXED

@@ -65,3 +65,11 @@ def test_tajik_one_l_salawat_keeps_punctuation_and_suffix():
     w = 'расул Салаллоҳу алайҳи васаллам -ро дид.'.split()
     words, _ = sa.collapse_salawat(w, [(i, i + 0.5) for i in range(len(w))])
     assert words == ['расул', '\ufdfa-ро', 'дид.']
+
+
+def test_p526_a_line_ends_at_a_semicolon():
+    # Bukhari #33 TJ: one line ran from 'he lies;' into the next scene's 'when he promises'
+    words = "дурӯғ мегӯяд; чун ваъда диҳад, хилоф мекунад;".split()
+    times = [(i * 0.5, i * 0.5 + 0.4) for i in range(len(words))]
+    lines = [text for _, _, text in sa.cues(words, times)]
+    assert lines == ["дурӯғ мегӯяд;", "чун ваъда диҳад,", "хилоф мекунад;"]
