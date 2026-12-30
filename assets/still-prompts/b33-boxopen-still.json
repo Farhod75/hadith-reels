@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b33-boxopen",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day. On a plain grey table in front of a plain light wall stands one small dark grey steel cash box with its hinged lid wide open to the back. The box is completely empty, bare metal bottom visible, no tray, no money. The small lock on the front is scratched and bent from being forced. One small box only, no key, nothing else on the table. Cold flat light, mood of betrayal and loss. No labels, no keypad. Vertical 9:16 photoreal photograph filling the whole frame, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no insects, no text, no letters, no numbers, no writing, no logos.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c403-07be-7e30-a4d2-0eba25125f9d",
+    "submitted_utc":  "2026-12-29T22:54:22.3186496Z",
+    "completed_utc":  "2026-12-29T22:54:55.7379605Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b33-boxopen-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c39/c-HbQXznadJy0r0AXfbjz_i57jicdJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b33-boxopen-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c39/yUoJ2HLDfbSv-sVFm0oha_CjaS3byu.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b33-boxopen-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c39/bVxeWiG3XNlHis9smutL-_cMqnPr5d.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b33-boxopen-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c39/-lTVEq4ElcK1dXyYqwm0a_q4gLC892.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2065529099
+}

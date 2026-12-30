@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b33-stick",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Islamic house, a plain wooden table by a bare stone wall. On it stands one simple clear glass bowl with straight thin walls, half filled with clean still water. One straight thin wooden stick leans in the bowl: its upper half stands out of the water above the rim, its lower half is under water. Because of refraction the stick looks sharply broken and shifted sideways exactly at the water line, as in a physics photograph. One stick only. Camera at the level of the water surface, side view. Soft daylight, cool deceptive mood. Vertical 9:16 photoreal photograph filling the whole frame, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no insects, no text, no letters, no numbers, no writing, no logos.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c402-29c5-70f0-bdfa-135a5c77013d",
+    "submitted_utc":  "2026-12-29T22:53:25.4980914Z",
+    "completed_utc":  "2026-12-29T22:53:42.3399005Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b33-stick-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c32/S5cxkVykjuqpkL9fX-Ec7_glNofy7q.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b33-stick-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c32/EtU5b60609C600bpJj3hJ_6cnG6iZe.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b33-stick-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c32/VY6XN7SlVJvzLagF6_7mx_wSPhYRAn.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b33-stick-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c32/gLeJXCZGSBUYs5uUw4rqx_PAj74FIm.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2053231530
+}

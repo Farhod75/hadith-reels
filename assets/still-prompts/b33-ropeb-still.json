@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b33-ropeb",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval stone courtyard, a large flat worn sandstone slab seen from above at an angle. On the slab lies one thick natural hemp rope that has been torn into two pieces: the left piece enters from the left edge and ends in a frayed torn tip, the right piece enters from the right edge and ends in a frayed torn tip, and the two tips face each other in the middle of the frame with a clear empty gap of bare stone between them. Both pieces lie flat on the stone. Exactly one break, two frayed ends, loose fibres, no knots, no posts. Warm low side light, disappointed quiet mood. Vertical 9:16 photoreal photograph filling the whole frame, calm uncluttered lower third. No people, no hands, no animals, no text, no writing.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c404-f694-7b11-8468-b10d8a88a490",
+  "submitted_utc": "2026-12-29T22:56:28.7942142Z",
+  "completed_utc": "2026-12-29T22:56:58.4600653Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b33-ropeb-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c45/OtJMmgGCqkn7JsEMzlp-U_IJ7ouU8H.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b33-ropeb-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c45/ey_EVKsbwLL14S1pDrcdw_CzGzjVKX.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b33-ropeb-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c45/8ZdBr3uSLJiNY84lNH_Sn_5rCAHbZb.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b33-ropeb-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c45/AITnPaKWWV8uebvPPqy1J_S9lpOjmT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 237095135
+}

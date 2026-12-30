@@ -24,8 +24,8 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2449 (Ask Pardon Today) - PUBLISHED 2026-12-29 (R494-R497, TG 662-669 (video + full-text reply per language), YT nXQ7hwlyfRA / 3xp0ybE6phA / t95Gs8Qvrf4 / qqVlrbGUhQc, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 224856b1, slug bukhari-2449. Next reel: R498.**
-- Open: FB AI badge missing on #2449 EN 1200750009036468 and TJ 1466284608826762. Found 2026-12-29: where the editor opens with the switch already on it is locked (aria-disabled) and no badge shows; where it opened off and was turned on (RU, UZ), the badge shows. Same on #6465 RU and #2569 EN/RU. Recheck later; nothing to press.
+- **Sahih al-Bukhari #33 (Three Signs of a Hypocrite) - PUBLISHED 2026-12-29 (R498-R501, TG 670-673, YT B-QSjFG-rxA / jNGvaKf4TvU / z7r8-3EfW9g / YzX8nuEKYPM, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 71d9a29d, slug bukhari-33. Explanation page: HadeethEnc 65123, Arabic only. Next reel: R502.**
+- Open: FB AI badge. 2026-12-29: a reel whose editor opens with the switch already on (locked) shows the badge later, within about 3 hours: #2449 EN and TJ and 2736401620145786 have it now. Still missing after 2 days: 30347542934936376, 1510471184512309, 1832850131312962, 1171284012351611. Recheck #33 EN 3446493515561514, RU 1195614360116482, TJ 1827817474941670 in the next session, in the page feed.
 - DONE 2026-12-29 (P525): punctuation lost after quotes in UZ/TJ dialogue captions comes back from the matn. Published #6465 (UZ, TJ) and #5997 (UZ) captions are left as they are.
 - Open: #2449 has no explanation page. HadeethEnc 5438 (ar/en/ru) reads لأخيه where sunnah.com #2449 reads لأحد and has a typo (وإلم), so fetch-explanation.py refuses it.
 - DONE 2026-12-28: #6465 explanation page (HadeethEnc 66227, Arabic only; EN/RU/UZ/TJ missing at the source).

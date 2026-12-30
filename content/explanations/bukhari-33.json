@@ -1,0 +1,52 @@
+{
+  "schema": 2,
+  "slug": "bukhari-33",
+  "library_id": "71d9a29d-898c-41f7-8b2a-6eec8e97fa70",
+  "collection": "Sahih al-Bukhari",
+  "hadith_number": "33",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "65123",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2026-12-29",
+      "references_ar": "صحيح البخاري (1/ 16) (33)، صحيح مسلم (1/ 78) (59)، إكمال المعلم (1/315)، المفهم (2/15)، فتح الباري لابن حجر (1/ 89).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/65123",
+          "raw": "raw/hadeethenc-65123-ar.json",
+          "raw_sha256": "9f2629bb2da7aa0929aa29327c88f06d9eb2e39a48b3d8266effe6fe288c0f93",
+          "title": "آية المنافق ثلاث",
+          "hadeeth": "عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: \"آيَةُ المُنَافِقِ ثَلاَثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ\".",
+          "explanation": "أخبر النبي صلى الله عليه وسلم أن علامات المنافق ثلاث علامات، وهي هنا ليست على سبيل الحصر، لوجود علامات أخرى في القرآن وفي صحيح السنة، وهي: أنه إذا تحدث أخبر بخلاف الحقيقة قصدًا، وإذا وعد الناس لم يفِ بوعده، وإذا اؤتُمن على شيء بأن يكون أمينًا عليه، كالوديعة مثلًا، خان الأمانة ولم يراعها،\nوقيل: هو محمول على من غلبت عليه هذه الخصال وتهاون بها واستخف بأمرها، فإن من كان كذلك كان فاسد الاعتقاد غالبًا.",
+          "lessons": [
+            "التحذير من ارتكاب هذه الخصال.",
+            "بيان بعض علامات المنافق للتحذير منه.",
+            "على المسلم أن يتصف بعكس هذه الأوصاف.",
+            "أهمية الصدق والوفاء بالوعد والأمانة."
+          ],
+          "word_meanings": [
+            {
+              "word": "آية",
+              "meaning": " علامة."
+            },
+            {
+              "word": "أخلف",
+              "meaning": " نقض وعده."
+            },
+            {
+              "word": "خان",
+              "meaning": " غدر."
+            }
+          ],
+          "attribution": "متفق عليه",
+          "grade": "صحيح"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

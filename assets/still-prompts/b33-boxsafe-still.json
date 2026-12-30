@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b33-boxsafe",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day. On a clean light wooden table near a bright window with a white curtain stands one small dark grey steel cash box, whole, undamaged, its lid tightly closed. A simple round key lock is on its front. On top of the closed lid, in the middle, lies one small plain metal key. One box and one key only, nothing else on the table. Clear warm morning light, calm honest trustworthy mood. No labels, no keypad, no handle ornament. Vertical 9:16 photoreal photograph filling the whole frame, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no insects, no text, no letters, no numbers, no writing, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c403-b1a3-7641-a48e-4faba21c46c5",
+  "submitted_utc": "2026-12-29T22:55:05.8224361Z",
+  "completed_utc": "2026-12-29T22:55:22.6193624Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b33-boxsafe-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c3c/LvXoZPhILISemhiAi3CSy_oyeA7rTW.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b33-boxsafe-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c3c/Ttn-yH24Hv3Omtwd7VTko_z1h4QIuf.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b33-boxsafe-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c3c/tovvzOGL567xIgpX7d1Lv_Qqb9zLb4.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b33-boxsafe-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c3c/1wzPC45AQJrDMleefSy7L_GgTGtDLV.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 2126413790
+}

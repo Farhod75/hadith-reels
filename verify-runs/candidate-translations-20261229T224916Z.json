@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "f64f66c2-cde9-4746-a9a9-58bb920b33fe",
+    "ref": "bukhari #33",
+    "text_arabic": "آيَةُ الْمُنَافِقِ ثَلاَثٌ إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ.",
+    "proposed": {
+      "text_english": "The sign of the hypocrite is three: when he speaks, he lies; when he promises, he breaks it; and when he is entrusted, he betrays.",
+      "text_russian": "Признаков лицемера три: когда говорит — лжёт, когда обещает — нарушает, когда ему доверяют — предаёт.",
+      "text_uzbek_cyrillic": "Мунофиқнинг белгиси учтадир: гапирганда ёлғон гапиради, ваъда берганда ваъдасига хилоф қилади, омонат қўйилганда хиёнат қилади.",
+      "text_tajik": "Нишонаи мунофиқ се аст: чун сухан гӯяд, дурӯғ гӯяд; чун ваъда кунад, хилоф кунад; ва чун амонат супоранд, хиёнат кунад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-29T22:49:08+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-29T22:49:09+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-29T22:49:12+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-29T22:49:16+00:00"
+      }
+    }
+  }
+]

@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b33-rope",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval stone courtyard. One thick old natural hemp rope is stretched horizontally across the middle of the frame between two plain wooden posts that stand near the left and right sides, and it has just snapped in the middle: two frayed torn ends with loose fibres hang down with a clear empty gap between them. One rope, one break, both ends clearly visible. Plain sandstone wall blurred behind. Warm late light, tense disappointed mood. Vertical 9:16 photoreal photograph filling the whole frame, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no insects, no text, no letters, no numbers, no writing, no logos.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c402-8d0c-7a81-ab39-5a259c13f730",
+    "submitted_utc":  "2026-12-29T22:53:50.9293733Z",
+    "completed_utc":  "2026-12-29T22:54:11.8846322Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b33-rope-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c34/HfdGiJDPK80tsn-CgDa7V_wTxXCjvE.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b33-rope-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c34/9xawezx9Hq9i-jm7YS-ET_XXlPnWtQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b33-rope-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c34/NNOyKo9FkSrka6H-YR-8Y_oRt9ziSy.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b33-rope-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c34/5Ely2HHi5QmR3-rwqTSj4_T8g2JtEs.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  589022816
+}

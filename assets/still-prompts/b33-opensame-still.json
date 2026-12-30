@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b33-opensame",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "The same steel box, now with its hinged lid swung fully open to the back and the inside completely empty, dark bare metal, nothing in it. The one key now sits in the round lock on the front. Nothing on the table. Change the light to cold grey daylight, mood of loss. Keep the same box shape and colour, the same lock, the same table and window and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b33-boxsafe-2.jpg",
+    "sha256": "5d83b5194e86aac0d77f84e2a8620b734159ff87a595a1b83630fd5ab233ba1d",
+    "bytes": 751555
+  },
+  "submitted_utc": "2026-12-29T22:56:21.0525260Z",
+  "completed_utc": "2026-12-29T22:56:27.7852148Z",
+  "output": {
+    "file": "out\\refs\\b33-opensame.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab86c42/0Kn-EqZLW0T4PGJdFtSd5_e8bc3391802b4151aa86c3fc893b5fd3.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 3428509566
+}

@@ -1,3 +1,10 @@
+## [2026-12-29d] - Sahih al-Bukhari #33 published (R498-R501)
+
+- TG 670-673, IG+FB, YouTube; TikTok by the operator. FB AI label on all four, badge seen on UZ.
+- Explanation page content from HadeethEnc 65123 (Arabic only).
+
+---
+
 ## [2026-12-29c] - P526: a subtitle line ends at a semicolon
 
 - scribe_align.cues breaks after ';' whatever the length, so a line no longer runs over a scene change.

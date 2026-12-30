@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b33-ingot",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval goldsmith bench of plain dark wood, bare stone wall blurred behind. In the centre lies exactly one small thick smooth rectangular bar of metal that looks like shining yellow gold. One corner of the bar has been cut off with a knife, and the cut and a wide scrape next to it show that inside it is not gold at all but dull dark grey lead, only covered with a thin yellow skin of gold. False gold. The contrast between bright yellow surface and dull grey inside is very clear. One bar only, nothing else on the bench. Warm side light, deceptive mood. Completely smooth and plain metal: no coin design, no engraving, no letters, no numbers, no pattern. Vertical 9:16 photoreal photograph filling the whole frame, the object fully visible with wide empty margins on both sides, calm uncluttered lower third. No people, no hands, no text, no writing.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c407-915d-7d92-a1ab-7e690e51b109",
+    "submitted_utc":  "2026-12-29T22:59:19.3000989Z",
+    "completed_utc":  "2026-12-29T22:59:44.9157056Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b33-ingot-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c56/8wEgjq4c1jm40nN8Qb0uM_ntC9zYub.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b33-ingot-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c56/Wf2GEk8Z5KQdFrkKV6MIZ_sKUNZD5D.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b33-ingot-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c56/dQoIcBBeBr6HFpgM8RQsi_YDAqgEtM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b33-ingot-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c56/L71zfx8p2MoVVtBrcUIAV_rMiauqEg.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  444189092
+}

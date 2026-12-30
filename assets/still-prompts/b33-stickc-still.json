@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b33-stickc",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Optical illusion of refraction, side view exactly at the water surface. A simple straight-sided cylindrical clear glass vessel stands on a plain wooden table, two thirds full of clean still water. One thick straight wooden stick stands in it at a slant. Above the water the stick is in one place, below the water the stick appears displaced far to the side and thicker, so it looks completely broken into two separate pieces at the water line. Strong clear refraction as in a school physics photograph. One stick only. Medieval stone wall blurred behind, soft daylight. Vertical 9:16 photoreal photograph filling the whole frame, wide empty margins, calm uncluttered lower third. No people, no hands, no text, no numbers, no measuring marks.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c405-8ca8-77e3-bef8-0315ad113000",
+    "submitted_utc":  "2026-12-29T22:57:07.4413232Z",
+    "completed_utc":  "2026-12-29T22:57:40.6846326Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b33-stickc-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c4a/ZHedJKZbDAfBjCJUTR2U7_14OlVU1G.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b33-stickc-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c4a/ysoNqHEMG--FzsqhSk3rI_agDLrtcY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b33-stickc-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c4a/shdn0t0mobc3ieG1uX7hQ_RFTcCIfU.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b33-stickc-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86c4a/p4Tl63H28PNQl5mHMz00J_yIr4M4aI.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1607353834
+}

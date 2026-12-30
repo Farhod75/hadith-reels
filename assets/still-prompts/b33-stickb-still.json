@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b33-stickb",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Make the refraction strong and obvious: the part of the stick under the water is shifted clearly to the left by twice the thickness of the stick, so at the water line the stick looks cut in two with a visible sideways gap between the upper and the lower part. Keep the bowl, the water, the upper part of the stick, the table, the wall, the light and the framing exactly the same.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b33-stick-2.jpg",
+                   "sha256":  "1078b7f2e083ab26e1734ce35566715df65eecbbff038f94dace2ae6dad4888f",
+                   "bytes":  781622
+               },
+    "submitted_utc":  "2026-12-29T22:56:11.4201536Z",
+    "completed_utc":  "2026-12-29T22:56:19.1234626Z",
+    "output":  {
+                   "file":  "out\\refs\\b33-stickb.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab86c41/xYeOOW3yeRTSey3mJdMAV_ce2b70c04b3d449ea24bf2399a781d32.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  1725788725
+}

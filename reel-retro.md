@@ -2807,3 +2807,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** look at every pick at full size, top and bottom halves separately, before the first sheet goes out.
 **Operator corrections of the assistant:** fix still 1; look at all stills enlarged.
 **The finding:** a broken object needs one vessel, one hole and one matching piece in the prompt; 'shards' alone draws several pots.
+
+---
+
+## R498-R501 - Sahih al-Bukhari #33 - 2026-12-29
+**Shipped:** EN, RU, UZ, TJ - TG 670-673, IG, FB, YouTube; TikTok by the operator.
+**Caught before publish** a subtitle line ran over a scene change in EN and TJ.
+**Escaped to publish** none known.
+**Root causes** cues() broke at a semicolon only from three words on.
+**Prevention landed** P526, with a test.
+**Prevention deferred** none.
+**Operator corrections of the assistant:** none.
+**The finding:** the FB AI badge comes hours later on reels whose label was already on; judge it in the page feed the next day, not right after posting.

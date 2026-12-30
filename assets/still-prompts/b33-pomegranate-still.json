@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b33-pomegranate",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh century Arabia. On a plain flat stone slab in front of a bare mudbrick wall lies exactly one large pomegranate split into two halves. The left half lies cut side down and shows only its beautiful smooth shiny red skin. The right half faces the viewer and shows that the inside is completely spoiled: the seeds are dull dark brown and dry, the flesh is grey brown and shrunken. Beautiful outside, rotten inside. Two halves only, nothing else on the stone. Warm side light, uneasy quiet mood. Vertical 9:16 photoreal photograph filling the whole frame, everything important well inside the frame with wide empty margins on the left and right, calm uncluttered lower third. No people, no hands, no faces, no animals, no insects, no text, no letters, no numbers, no writing, no logos.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c401-b8da-72c1-a3dd-fc32bad08a96",
+  "submitted_utc": "2026-12-29T22:52:56.0581552Z",
+  "completed_utc": "2026-12-29T22:53:13.4352883Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b33-pomegranate-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c2f/WDQmb8KlKrfIXd4iBOFRQ_lgjTVaY3.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b33-pomegranate-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c2f/Bwg2Cmx3y6_XaHIZt025O_1kWyy9L8.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b33-pomegranate-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c2f/Mh3OLKLv28pgAc1tihFHG_9jmO5jxd.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b33-pomegranate-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c2f/G6e4MSjVDmodKnPycScJO_LQQGQSsZ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 246152580
+}

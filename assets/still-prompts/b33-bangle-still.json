@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b33-bangle",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval market bench of plain dark wood, bare stone wall blurred behind. In the centre lies exactly one plain smooth round thick bracelet ring that shines like yellow gold, but on its front part the thin gilding has peeled and flaked away in one wide patch, and there the real metal is dull brown rusty iron. False gold. The contrast between bright gold and rusty iron is very clear. One bracelet only, a complete round ring, nothing else on the bench. Warm side light, deceptive mood. Completely smooth and plain metal: no coin design, no engraving, no letters, no numbers, no pattern. Vertical 9:16 photoreal photograph filling the whole frame, the object fully visible with wide empty margins on both sides, calm uncluttered lower third. No people, no hands, no text, no writing.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c408-18db-7b70-b8c9-e01eccd83e80",
+  "submitted_utc": "2026-12-29T22:59:54.3817800Z",
+  "completed_utc": "2026-12-29T23:00:11.2356875Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b33-bangle-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c58/TepBhfLUvpDgrRGTf6xjh_fqRg2uTm.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b33-bangle-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c58/Tz5b7ij9epo9G3XdEnqUn_uIhG3X3X.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b33-bangle-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c58/_Es4CQ8VtETYm4Qe9gYsg_oaOz3xbk.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b33-bangle-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86c58/G8pPH8WCsPPYgH9yDmalF_xWPzUVnD.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 1728891070
+}
