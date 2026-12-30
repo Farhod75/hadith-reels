@@ -2819,3 +2819,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** none.
 **Operator corrections of the assistant:** none.
 **The finding:** the FB AI badge comes hours later on reels whose label was already on; judge it in the page feed the next day, not right after posting.
+
+---
+
+## R502-R505 - Sahih al-Bukhari #6000 - 2026-12-30
+**Shipped:** EN, RU, UZ, TJ - TG 674-681, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** machine translation: misspelt TJ words, RU 'hoof over the foal'; hands still with four hands and wrong fingers (replaced by father and son from behind); subtitles covered the foal (still moved up); UZ cover title over the birds; a UZ subtitle line over a scene change.
+**Escaped to publish** none known.
+**Root causes** stills were checked without the subtitle band; a two-word clause before a comma does not end a line.
+**Prevention landed** none in code; P527 (sourcing by reference) shipped the day before.
+**Prevention deferred** new subtitle line at each scene's first word (OPEN_ITEMS).
+**Operator corrections of the assistant:** TJ 'байтал' for mare.
+**The finding:** check a still with the subtitle band (about 72-82% of the height) and the cover title (45-60%) in mind before the sheet goes out.

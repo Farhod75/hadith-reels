@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6000-mare",
+  "model": "fal-ai/flux-2",
+  "prompt": "A bright green mountain meadow in medieval Central Asia, snow peaks far behind. Side view of one chestnut mare standing beside her newborn foal. The small foal lies resting on the grass right next to her front legs with its thin legs folded. The mare lowers her head and looks down at the foal, and she lifts one front leg high, knee sharply bent, the raised hoof clearly in the air well above the grass and away from the foal, careful not to touch it. Her other three legs stand firmly on the ground. Anatomically correct: the mare has exactly four legs, the foal has exactly four legs, one mare and one foal only. No saddle, no bridle, no rope. Gentle careful loving mood, soft bright side daylight, the whole mare from ears to hooves and the whole foal inside the frame. Vertical 9:16 photoreal photograph filling the whole frame, main subject fully visible with wide margins on both sides, calm uncluttered lower third. No text, no writing, no letters.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c49b-ccc2-7821-bae3-27e4ee7984c8",
+  "submitted_utc": "2026-12-30T01:41:13.7630822Z",
+  "completed_utc": "2026-12-30T01:41:30.9478351Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6000-mare-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab87020/5UqLsG6Xs-8hm0mxzA7dQ_FSSYzh95.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6000-mare-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab87020/0i75uTzBssIpgPEmWHnVL_vdbbkwZA.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6000-mare-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab87020/Ltu3MmpYCD7xN_DfqCojp_0xRLrxOw.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6000-mare-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab87020/tCgAYJZaWpe5igIrIdxBK_JhnJoByz.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 5,
+  "seed": 1878284391
+}

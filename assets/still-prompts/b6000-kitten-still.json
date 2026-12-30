@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6000-kitten",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a quiet clean paved courtyard of a modern apartment building on a sunny summer day, modern balconies and parked bicycles softly blurred behind. One small thirsty ginger street kitten drinks clear water from one plain round white ceramic bowl standing on the paving stones. One human right hand with a plain light grey sleeve enters from the right edge and has just set the bowl down, the fingers still touching the rim of the bowl. The hand has exactly five fingers with natural proportions. One hand only, one kitten only, one bowl only, the kitten has four legs and one tail. Kind gentle mood, bright natural colours. The face and body of the person are outside the frame. Vertical 9:16 photoreal photograph filling the whole frame, main subject fully visible with wide margins on both sides, calm uncluttered lower third. No text, no writing, no letters.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c495-88e5-7bc0-9cbb-f3e190a36c2d",
+  "submitted_utc": "2026-12-30T01:34:23.5938173Z",
+  "completed_utc": "2026-12-30T01:35:00.9431176Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6000-kitten-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff9/l82FXCOY7VfyYmF1PD9Dj_gg9ZU66N.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6000-kitten-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff9/c-EHl4dBrO3HTgBEmfSK0_dstlbW67.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6000-kitten-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff9/j9j7pgttH4FzpXkuenw-H_6dX97zj4.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6000-kitten-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff9/Q2JkJdSlNKQ4Y7IjgMxoH_nWatomxc.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 928735321
+}

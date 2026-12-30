@@ -7352,6 +7352,51 @@
       "verified": true,
       "notes": "Moral, present day: the same box whole and closed, its key on the lid - a trust kept. Bukhari 33 (three signs of a hypocrite). MODE B, no figures, no hands. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b33-boxsafe.json"
+    },
+    "b6000-rain.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: rain and light over a green valley near Taif - one part of mercy sent down to the earth. Bukhari 6000 (a hundred parts of mercy). MODE B, no faces; two figures from behind in the last scene, one hand in the kitten scene. The ninety-nine parts are not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6000-rain.json"
+    },
+    "b6000-nest.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a swallow feeds three chicks in a wall niche - creatures show mercy to one another. Bukhari 6000 (a hundred parts of mercy). MODE B, no faces; two figures from behind in the last scene, one hand in the kitten scene. The ninety-nine parts are not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6000-nest.json"
+    },
+    "b6000-mare.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a mare lifts her hoof away from her lying foal. Bukhari 6000 (a hundred parts of mercy). MODE B, no faces; two figures from behind in the last scene, one hand in the kitten scene. The ninety-nine parts are not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6000-mare.json"
+    },
+    "b6000-kitten.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a bowl of water for a street kitten - mercy to His creatures. One hand. Bukhari 6000 (a hundred parts of mercy). MODE B, no faces; two figures from behind in the last scene, one hand in the kitten scene. The ninety-nine parts are not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6000-kitten.json"
+    },
+    "b6000-walk.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a son supports his old father on a park path, seen from behind. Bukhari 6000 (a hundred parts of mercy). MODE B, no faces; two figures from behind in the last scene, one hand in the kitten scene. The ninety-nine parts are not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b6000-walk.json"
     }
   }
 }

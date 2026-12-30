@@ -1,3 +1,10 @@
+## [2026-12-30] - Sahih al-Bukhari #6000 published (R502-R505)
+
+- TG 674-681, IG+FB, YouTube; TikTok handed to the operator. FB AI label on all four, badge seen on all four.
+- No explanation page: HadeethEnc 4291 carries Muslim's wording.
+
+---
+
 ## [2026-12-29e] - P527: sourcing one hadith by its reference
 
 - source-candidates.py --refs accepts "bukhari:6000" directly; a missing file is an error, not a sample run.

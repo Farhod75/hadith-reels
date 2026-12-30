@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6000-walk",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a bright green city park on a sunny summer morning, a clean paved path under tall leafy trees, modern apartment buildings softly blurred far behind. Seen from behind at a respectful distance, exactly two people walk slowly side by side away from the camera: on the left an old bent grey-haired father in a long plain beige coat and dark trousers, leaning on one simple wooden walking cane in his left hand, and on the right his tall adult son in a plain navy jacket and dark trousers, who supports the old man by the elbow with his arm and leans slightly toward him, matching his slow step. Only backs are visible, no faces. Two people only, one cane only, each person has two arms and two legs. Tender respectful merciful mood, warm soft side sunlight, fresh green colours. Vertical 9:16 photoreal photograph filling the whole frame, both people fully visible from head to shoes with wide margins on both sides, calm uncluttered lower third. No text, no writing, no letters, no signs.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c49d-311b-7282-890c-7e4177fbf366",
+  "submitted_utc": "2026-12-30T01:42:45.1349349Z",
+  "completed_utc": "2026-12-30T01:43:02.1917487Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6000-walk-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8702a/wN2UtAUqg0-D7qlLKrWJg_DHjrT6V9.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6000-walk-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8702a/pDRxw8m252q0ijJj2mamC_XYnUPftJ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6000-walk-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8702a/thrjdm_Y2FTBWJd_HJD8E_nvj3jVCU.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6000-walk-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8702a/onpq6F1O6EnoRQHV6w8Xh_2xFJA2Wp.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 1533570652
+}

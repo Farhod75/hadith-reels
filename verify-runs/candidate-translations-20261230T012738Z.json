@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "ed71d491-f67e-430c-b5c9-a683e031de5e",
+    "ref": "bukhari #6000",
+    "text_arabic": "جَعَلَ اللَّهُ الرَّحْمَةَ مِائَةَ جُزْءٍ، فَأَمْسَكَ عِنْدَهُ تِسْعَةً وَتِسْعِينَ جُزْءًا، وَأَنْزَلَ فِي الأَرْضِ جُزْءًا وَاحِدًا، فَمِنْ ذَلِكَ الْجُزْءِ يَتَرَاحَمُ الْخَلْقُ، حَتَّى تَرْفَعَ الْفَرَسُ حَافِرَهَا عَنْ وَلَدِهَا خَشْيَةَ أَنْ تُصِيبَهُ.",
+    "proposed": {
+      "text_english": "Allah made mercy into a hundred parts. He kept with Him ninety-nine parts, and sent down one part to the earth. From that part, creatures show mercy to one another, such that the mare lifts her hoof from her foal for fear of harming it.",
+      "text_russian": "Аллах разделил милость на сто частей, девяносто девять частей удержал у Себя, а одну часть ниспослал на землю. И от этой части творения милосердны друг к другу, так что лошадь поднимает свое копыто над своим детёнышем, боясь причинить ему вред.",
+      "text_uzbek_cyrillic": "Аллоҳ раҳматни юз бўлакка бўлди, тўқсон тўққиз бўлагини Ўз ҳузурида тутиб қолди ва бир бўлагини ерга туширди. Ўша бўлакдан махлуқот бир-бирига раҳм қилади, ҳатто бия боласига тегиб кетишидан қўрқиб, туёғини ундан кўтаради.",
+      "text_tajik": "Аллоҳ раҳматро сад ҷузъ қарор дод, нуваду нуҳ ҷузъашро назди Худ нигоҳ дошт ва як ҷузъро ба замин нозил кард. Пас аз ҳамон як ҷузъ махлуқот якдигарро раҳм мекунанд, то он ҷо ки асп саммашро аз фарзандаш бардорад, аз тарси он ки ба ӯ осебе расад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T01:27:24+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T01:27:26+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T01:27:32+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T01:27:37+00:00"
+      }
+    }
+  }
+]

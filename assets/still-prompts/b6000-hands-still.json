@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6000-hands",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a bright modern living room by a large window with green plants softly blurred behind. Close view of exactly two hands of two different people resting on a soft beige knitted blanket on the lap of an elderly person. One old wrinkled hand lies palm down on the blanket, and one younger adult hand rests gently on top of it, holding it with care. Exactly two hands in the whole picture, each with five fingers in natural proportions, long plain sleeves on both arms, no rings, no watch. Warm mercy, respect and tenderness, soft side daylight. No faces, no other hands. Vertical 9:16 photoreal photograph filling the whole frame, main subject fully visible with wide margins on both sides, calm uncluttered lower third. No text, no writing, no letters.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c496-4790-7583-9978-4b5c882c8743",
+    "submitted_utc":  "2026-12-30T01:35:12.3834421Z",
+    "completed_utc":  "2026-12-30T01:35:29.1748299Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6000-hands-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86ffc/Rqr8X7RbGgo9mLwxv_0Vl_L3O6CQ2M.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6000-hands-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86ffc/i88SRLz0CPgPaEkJbS5Nz_6FOLyVpV.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6000-hands-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86ffc/pcMU1UJ8FQw9xw9gfrS0C_dpnOdZRc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6000-hands-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab86ffc/6YnBkICUKM-JesubFzhgS_FwQgmQqj.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  233077440
+}

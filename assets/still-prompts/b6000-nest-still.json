@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6000-nest",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval sun-warmed sandstone wall of an old Central Asian caravanserai with one small arched niche in it. In the niche sits one round nest of dry grass and twigs with exactly three small chicks, their beaks wide open. One adult barn swallow with dark blue back, rust-red throat and long forked tail clings to the rim of the nest and bends down to put food into the beak of the nearest chick. The adult has two wings folded on its back, one head, one tail. Tender caring mood, warm side sunlight, green leaves of a grapevine beside the niche. No people, no carvings, no patterns on the wall. Vertical 9:16 photoreal photograph filling the whole frame, main subject fully visible with wide margins on both sides, calm uncluttered lower third. No text, no writing, no letters.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c494-9ed0-77b1-8c0e-f77a14dae8fb",
+  "submitted_utc": "2026-12-30T01:33:23.6603854Z",
+  "completed_utc": "2026-12-30T01:33:48.6632117Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6000-nest-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff2/pbl1N7HKYMk06EljvOwzy_SXYOXy0L.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6000-nest-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff2/qmUJMDZOoloHNn4Hv__vs_eQ1vkwiO.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6000-nest-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff2/Ifd3fkHZnAqa-2T9q2hC1_uhMqqcSB.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6000-nest-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86ff2/Qh6OmPhooCjDrkAdr7-3a_NQef3X3X.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 1677376964
+}

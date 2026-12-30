@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6000-rain",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh century Arabia, a wide mountain valley near Taif after a long dry season. Soft silver curtains of gentle rain fall from high bright clouds onto the valley, sunlight breaks through the clouds from the side, and the ground below is turning fresh green with grass and small wild flowers, a thin clear stream runs between rounded granite rocks and a few acacia trees. Feeling of mercy, relief and generosity, bright fresh colours. No people, no animals, no buildings, no rainbow, no lightning. Vertical 9:16 photoreal photograph filling the whole frame, main subject fully visible with wide margins on both sides, calm uncluttered lower third. No text, no writing, no letters.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c494-0f0f-7080-b5e7-6b6d3511abc9",
+  "submitted_utc": "2026-12-30T01:32:46.3196374Z",
+  "completed_utc": "2026-12-30T01:33:07.8093946Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6000-rain-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86fee/REavPYaAr1QLXi06rXQW-_V9AMpd2i.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6000-rain-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86fee/HdX0VBHu373B6Nfx6GbGo_71rYzsG4.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6000-rain-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86fee/-WlM3aC_3fI_7RmriDhLz_X9EYk72i.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6000-rain-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab86fee/TYOokWeQkuDv04skEIdpL_1AL81GGT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 860855693
+}

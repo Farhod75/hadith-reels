@@ -24,8 +24,11 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #33 (Three Signs of a Hypocrite) - PUBLISHED 2026-12-29 (R498-R501, TG 670-673, YT B-QSjFG-rxA / jNGvaKf4TvU / z7r8-3EfW9g / YzX8nuEKYPM, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 71d9a29d, slug bukhari-33. Explanation page: HadeethEnc 65123, Arabic only. Next reel: R502.**
-- Open: FB AI badge. 2026-12-29: a reel whose editor opens with the switch already on (locked) shows the badge later, within about 3 hours: #2449 EN and TJ and 2736401620145786 have it now. Still missing after 2 days: 30347542934936376, 1510471184512309, 1832850131312962, 1171284012351611. Recheck #33 EN 3446493515561514, RU 1195614360116482, TJ 1827817474941670 in the next session, in the page feed.
+- **Sahih al-Bukhari #6000 (A Hundred Parts of Mercy) - PUBLISHED 2026-12-30 (R502-R505, TG 674-681 (video + full-text reply per language), YT Pvq4IenvqMs / 5EQD_GpRrJ8 / r_K18juFKCE / Mlk3QfRbgPU, no claims; IG+FB by publish-run.mjs; TikTok handed to the operator); library 3cbb2111, slug bukhari-6000. Next reel: R506.**
+- Open: #6000 has no explanation page. HadeethEnc 4291 (ar/en/ru) carries Muslim's wording (الدابة, الخلائق) and more narrations, so fetch-explanation.py refuses it.
+- Open: a subtitle line can still run over a scene change at a comma after two words (#6000 UZ, split by hand in the SRT). scribe-srt.py should start a new line at each scene's first word from out/set-<n>.json.
+- Open: generate-image.ps1 accepts -Count 5, but fal-ai/flux-2 answers 422; the limit is 4.
+- Open: FB AI badge. 2026-12-30: on all four #6000 reels the editor opened with the switch off; turned on and saved, the badge showed within minutes. Reels whose editor opens with the switch already on (locked) may show it hours later or not at all. Still missing: #33 EN 3446493515561514, RU 1195614360116482, TJ 1827817474941670 (about 17 hours); 30347542934936376, 1510471184512309, 1832850131312962, 1171284012351611 (3 days). Nothing to press there.
 - DONE 2026-12-29 (P525): punctuation lost after quotes in UZ/TJ dialogue captions comes back from the matn. Published #6465 (UZ, TJ) and #5997 (UZ) captions are left as they are.
 - Open: #2449 has no explanation page. HadeethEnc 5438 (ar/en/ru) reads لأخيه where sunnah.com #2449 reads لأحد and has a typo (وإلم), so fetch-explanation.py refuses it.
 - DONE 2026-12-28: #6465 explanation page (HadeethEnc 66227, Arabic only; EN/RU/UZ/TJ missing at the source).
