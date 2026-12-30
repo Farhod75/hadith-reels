@@ -97,3 +97,8 @@ def test_p526_a_line_ends_at_a_semicolon():
     times = [(i * 0.5, i * 0.5 + 0.4) for i in range(len(words))]
     lines = [text for _, _, text in sa.cues(words, times)]
     assert lines == ["дурӯғ мегӯяд;", "чун ваъда диҳад,", "хилоф мекунад;"]
+
+
+def test_p530_uzbek_latin_is_written_one_row_at_a_time():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'derive-uzbek-latin.ts')
+    assert 'if (commit && !number)' in open(p, encoding='utf-8').read()

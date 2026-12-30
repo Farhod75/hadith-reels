@@ -3,7 +3,6 @@
 // Derived, never translated — see uzbek-translit.ts for okina vs tutuq.
 //
 //   npx tsx scripts/derive-uzbek-latin.ts                          # dry run, candidates
-//   npx tsx scripts/derive-uzbek-latin.ts --commit                 # write candidates
 //   npx tsx scripts/derive-uzbek-latin.ts --number 1161             # one candidate row
 //   npx tsx scripts/derive-uzbek-latin.ts --number 1161 --commit
 //   npx tsx scripts/derive-uzbek-latin.ts --library                # dry run, library
@@ -31,6 +30,8 @@ const library = process.argv.includes('--library')
 const numIdx = process.argv.indexOf('--number')
 const number = numIdx !== -1 ? process.argv[numIdx + 1] : null
 if (numIdx !== -1 && !number) { console.error('--number needs a value'); process.exit(1) }
+// P530: an unscoped --commit rewrote 80 candidate rows on 2026-12-30. A write names its row.
+if (commit && !number) { console.error('--commit needs --number <hadith number> (P530)'); process.exit(1) }
 // P325: --number used to be REFUSED for candidates. The refusal was
 // arbitrary - the query below applies .eq('hadith_number', number) to
 // WHICHEVER table is selected, so scoping already worked and was simply not

@@ -894,7 +894,7 @@ and reading the four languages side by side against the Arabic (Workflow I, 3a).
 7. Derive the Uzbek Latin from the canonical Cyrillic — never translate it,
    never transliterate by hand (D4):
    `npx tsx scripts/derive-uzbek-latin.ts`          # dry run, read the Latin
-   `npx tsx scripts/derive-uzbek-latin.ts --commit`
+   `npx tsx scripts/derive-uzbek-latin.ts --number <n> --commit`   # one row, ON THE OPERATOR'S COMMAND only (P530)
    It calls `deriveBothScripts` in `scripts/lib/uzbek-translit.ts`, which is
    tested for okina (U+02BB after o/g) vs tutuq (U+02BC elsewhere) and folds
    every apostrophe variant to one result. Any ambiguity flags in the output

@@ -18477,3 +18477,25 @@ same word. An SRT that is kept as fresh is checked, and a scene that starts insi
 **Tripwire:** test_p529_generate_image_asks_for_four_at_most
 
 **Status:** FIXED
+---
+
+## PATTERN 530: an unscoped --commit rewrote the Uzbek Latin of 80 candidate rows
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** staging rows overwritten; hadith_library and the site not touched
+
+**What happened.** For Bukhari #2072 the agent ran `derive-uzbek-latin.ts --commit` without --number. It wrote
+text_uzbek_latin on all 80 rows of hadith_candidates that carry Cyrillic. P325 had named this hazard and left it possible,
+and Workflow I step 7 printed the unscoped command.
+
+**Damage.** 15 promoted rows whose library Latin is empty by the operator's rule were filled; they are empty again, and so
+is #2072. 46 rows equal their library copy. The other 18 rows have no matching library text, so whether their Latin
+was edited by hand before cannot be told; each is promoted, rejected or an old duplicate, and nothing reads their Latin.
+
+**Fix.** --commit refuses to run without --number. CLAUDE.md shows the one-row command and says it is run on the
+operator's command only.
+
+**Rule.** A write names its row.
+
+**Tripwire:** test_p530_uzbek_latin_is_written_one_row_at_a_time
+
+**Status:** FIXED

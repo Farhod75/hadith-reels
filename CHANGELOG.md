@@ -1,3 +1,9 @@
+## [2026-12-30c] - P530: Uzbek Latin is written one row at a time
+
+- derive-uzbek-latin.ts --commit needs --number. An unscoped run had rewritten the Latin of 80 candidate rows; the 15 that were empty by rule are empty again. The library was not touched.
+
+---
+
 ## [2026-12-30b] - P528, P529: subtitles follow the scenes; four stills per call
 
 - scribe-srt.py starts a new subtitle line at the first word of each scene (from out/set-<n>.json) and at the moral.
