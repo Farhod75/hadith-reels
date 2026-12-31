@@ -1,3 +1,10 @@
+## [2026-12-31d] - Explanation page for Sahih al-Bukhari #2554
+
+- HadeethEnc 5819 in Arabic, English, Russian, Uzbek and Tajik, unchanged and credited, on the operator's yes.
+- #6077: TikTok posted by the operator.
+
+---
+
 ## [2026-12-31c] - Sahih al-Bukhari #6077 published (R514-R517)
 
 - TG 694-697, IG+FB, YouTube; TikTok handed to the operator. FB AI label on for all four.

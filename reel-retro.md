@@ -2861,7 +2861,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R514-R517 - Sahih al-Bukhari #6077 - 2026-12-31
-**Shipped:** EN, RU, UZ, TJ - TG 694-697, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 694-697, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** the machine Tajik said 'three days and nights' for three nights and added words in brackets; faces visible in all four first stills of the men turning away; the same men seen from behind looked like friends on a walk; a phone held screen outwards; an edit of the shoes that took away one leg and a foot; a push-in that would have cut the boots at the frame edge (zoom 1.0 + 0.04).
 **Escaped to publish** none known.
 **Root causes** the narrator was not in lib/refs.ts when the candidate was uploaded, so promote skipped the row and the name was set on the candidate by hand; "seen from behind" and "turned away from each other" cannot both show in one frame without covering the faces.

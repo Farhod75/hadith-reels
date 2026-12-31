@@ -16,6 +16,7 @@ import x_bukhari_1521 from '@/content/explanations/bukhari-1521.json'
 import x_bukhari_1773 from '@/content/explanations/bukhari-1773.json'
 import x_bukhari_1903 from '@/content/explanations/bukhari-1903.json'
 import x_bukhari_1969 from '@/content/explanations/bukhari-1969.json'
+import x_bukhari_2554 from '@/content/explanations/bukhari-2554.json'
 import x_bukhari_2654 from '@/content/explanations/bukhari-2654.json'
 import x_bukhari_2989 from '@/content/explanations/bukhari-2989.json'
 import x_bukhari_31 from '@/content/explanations/bukhari-31.json'
@@ -103,6 +104,7 @@ export const EXPLANATIONS: Record<string, Explanation> = {
   'bukhari-1773': x_bukhari_1773 as Explanation,
   'bukhari-1903': x_bukhari_1903 as Explanation,
   'bukhari-1969': x_bukhari_1969 as Explanation,
+  'bukhari-2554': x_bukhari_2554 as Explanation,
   'bukhari-2654': x_bukhari_2654 as Explanation,
   'bukhari-2989': x_bukhari_2989 as Explanation,
   'bukhari-31': x_bukhari_31 as Explanation,
