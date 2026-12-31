@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2072-mail",
+  "model": "fal-ai/flux-2",
+  "prompt": "An ancient armourer workshop with rough stone walls, no people. In the centre one complete short-sleeved mail shirt made of thousands of small interlocking riveted round iron rings, each ring linked through four others, hangs evenly on a simple T-shaped wooden stand, hip length, open neck, both sleeves the same length. Beside it a low iron anvil stands on a thick wooden block with one plain iron hammer resting on top, and one shallow clay dish of loose iron rings next to the hammer. A small charcoal forge glows orange in the background. Soft daylight from the side mixes with the warm glow, rich blue-grey and amber colours. Dignified, quiet, patient craftsmanship. No person, no mannequin head, no helmet, no sword, no crown, no plate armour, no symbols, plain unmarked surfaces. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the middle and upper part of the frame, fully inside the frame and not cropped; the lower quarter of the frame is plain and simple. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c8ee-c342-7541-80f0-cd44a087c58b",
+  "submitted_utc": "2026-12-30T21:50:20.0210206Z",
+  "completed_utc": "2026-12-30T21:50:45.6225508Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2072-mail-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c78/GBlZPMDKCz4UbYVSqjuNl_wjLdoaVP.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2072-mail-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c78/GpqOGcPNHghCxJnkA8CfG_ciP7srh7.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2072-mail-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c78/W9p7UxeOK9UT6_ozEu7m1_DTyq7FAO.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2072-mail-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c78/HhYrJBi0w0m32aCAoWI9H_6eULDABg.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1169537159
+}

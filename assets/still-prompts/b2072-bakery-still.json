@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2072-bakery",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a small bright neighbourhood bakery in the early morning, white tiled wall. Exactly one baker stands in the centre of the picture seen strictly from behind, face not visible, wearing a plain white t-shirt, a light grey apron tied at the back and a plain white cap. He stands at a wide wooden work table and both his hands are in front of him, hidden by his body, kneading dough. On the table to his left, on a clean white cloth, lie three fresh round golden plain flatbreads with a flat patterned centre and a puffy rim, no cheese, no topping. To his right stands one open paper sack of white flour without any print. A stone oven glows warm orange in the wall ahead. One person only. Honest hard work, hopeful mood, warm light, fresh colours. The floor and his legs fill the lower part of the frame. Vertical 9:16 photorealistic cinematic photograph filling the whole frame from edge to edge, natural proportions, sharp detail. Main objects fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c908-0bed-79c2-bdfb-593829b9d8ed",
+  "submitted_utc": "2026-12-30T22:17:57.0261888Z",
+  "completed_utc": "2026-12-30T22:18:13.8081011Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2072-bakery-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1d/wHTa-_uaNaKhsLq81-Fpj_5vaTO64J.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2072-bakery-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1d/vIS4nCGk_6d79m4XR5Md0_Z84lWE2i.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2072-bakery-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1d/WNieUUMKJXGWw5XScx7TD_wdrLC3jJ.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2072-bakery-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1d/FCnytQ5n-jANmDN7AJSW7_M3X161b2.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 5,
+  "seed": 448710218
+}

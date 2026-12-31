@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": "dc37d331-6a2f-427f-9d3e-86ded890c217",
+    "ref": "bukhari #2072",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "от труда своих рук (оба употребления)",
+              "why": "В обоих случаях арабское «يَدِهِ» означает «его руки» в единственном числе; в переводе «рук» стоит во множественном числе."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "19af5ab1b89a43d2433732b0675e5ec8383fdb91f24a1c2e94005b77adee46ea",
+      "text_english": "7061504bb3ad47b565d69d8a37f5b8f2a7ab3e173e29cc587d5624ea63ae06cc",
+      "text_russian": "76717883fd195a984b0856516550cd1b587084cbbef4f64883ff907e9e3513b6",
+      "text_uzbek_cyrillic": "464d8868513d5052191a1e34e7f7fb8beb79e01c62eeadb027c3186b24b7d64f",
+      "text_tajik": "153cf201fee5366a305f054abeedaab1e04a1dfcf2c65ca95109de6268cfbe80"
+    },
+    "checked_at": "2026-12-30T21:47:49+00:00"
+  }
+]

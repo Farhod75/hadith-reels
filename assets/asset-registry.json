@@ -7397,6 +7397,51 @@
       "verified": true,
       "notes": "Moral, present day: a son supports his old father on a park path, seen from behind. Bukhari 6000 (a hundred parts of mercy). MODE B, no faces; two figures from behind in the last scene, one hand in the kitten scene. The ninety-nine parts are not depicted. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b6000-walk.json"
+    },
+    "b2072-dates.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: a farmer, from behind, picks dates in a Medina palm grove beside a palm-frond basket. Bukhari 2072 (food from the work of one's own hand). MODE B, no faces; one man from behind in two scenes. The Prophet David is not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2072-dates.json"
+    },
+    "b2072-bowls.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a woodcarver's own meal - two flatbreads and milk on a cloth on the table, his bowls and spoons on the shelf. No people. Bukhari 2072 (food from the work of one's own hand). MODE B, no faces; one man from behind in two scenes. The Prophet David is not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2072-bowls.json"
+    },
+    "b2072-mail.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A mail shirt, anvil and rings in a forge under the words about the Prophet David (Quran 21:80, 34:10-11; not in this hadith). No person shown. Bukhari 2072 (food from the work of one's own hand). MODE B, no faces; one man from behind in two scenes. The Prophet David is not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2072-mail.json"
+    },
+    "b2072-bakery.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a baker kneads dough, seen from behind. Bukhari 2072 (food from the work of one's own hand). MODE B, no faces; one man from behind in two scenes. The Prophet David is not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2072-bakery.json"
+    },
+    "b2072-chair.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: supper on the table, a work jacket and hard hat on the chair. Bukhari 2072 (food from the work of one's own hand). MODE B, no faces; one man from behind in two scenes. The Prophet David is not depicted. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/scene-prompts/b2072-chair.json"
     }
   }
 }

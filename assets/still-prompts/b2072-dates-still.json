@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2072-dates",
+  "model": "fal-ai/flux-2",
+  "prompt": "A green date palm grove in seventh century Medina, Arabia, on a bright sunny morning, low mud-brick garden wall and dark volcanic hills far behind. Exactly one farmer, seen strictly from behind, face not visible, in a plain loose off-white cotton tunic and a simple plain white turban, kneels beside a palm trunk and lays a cluster of ripe brown dates on its yellow stalk into one round basket hand-woven from dry palm fronds. The basket already holds many ripe dates. One person only, two arms, two legs, one basket only. Honest calm work, thankful peaceful mood, warm side light through the green fronds, period-correct handmade objects only, nothing modern. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the middle and upper part of the frame, fully inside the frame and not cropped; the lower quarter of the frame is plain and simple. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c8ed-cb45-7532-b542-4b6478a881b4",
+  "submitted_utc": "2026-12-30T21:49:16.0051100Z",
+  "completed_utc": "2026-12-30T21:49:33.5017306Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2072-dates-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c71/nxUtjUZbHWLgVX9bE4SwO_iySUSTT3.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2072-dates-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c71/nyZpeT-47yHJXRMsQfQ_m_EITUoSIc.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2072-dates-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c71/MupbYH8aIm_oB5GpPk9yi_fewX3TRO.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2072-dates-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88c71/z3rBsc97fD1jT-QzB03bk_zXMZG37j.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 34842702
+}

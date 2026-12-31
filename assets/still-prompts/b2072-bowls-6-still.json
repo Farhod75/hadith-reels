@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2072-bowls-6",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Erase only the small tool with the wooden handle at the lower left edge of the picture. The table must stay exactly as it is: old, dark brown, rough weathered unpainted wood with visible grain and cracks, dark shadow under it. Do not repaint or change the table. Keep the linen cloth, two flatbreads, turquoise bowl of milk, wood shavings, shelf, bowls, spoons, light and colours unchanged.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2072-bowls-1.jpg",
+    "sha256": "62a6820d09e814f6369cd82591e4b3043a11761ab25eb2317d205b6fb5e8400c",
+    "bytes": 1066662
+  },
+  "submitted_utc": "2026-12-30T22:23:15.2772898Z",
+  "completed_utc": "2026-12-30T22:23:23.0803506Z",
+  "output": {
+    "file": "out\\refs\\b2072-bowls-6.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab88d3c/FX_69u9sOtTBwZ6SrONT-_a4976f9c4ae349aa8199591eaaa2e97e.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 3349362339
+}

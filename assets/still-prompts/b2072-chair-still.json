@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2072-chair",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a cosy bright family kitchen in the evening. In the centre stands a wooden dining table with a clean light cloth and a hot simple supper: one white bowl of steaming soup, one round golden flatbread and one plate of sliced tomatoes and cucumbers. In front of the table stands one wooden chair turned slightly toward the viewer; a worn blue work jacket hangs over its back and one plain yellow construction hard hat rests on its seat, just taken off after a day of work. The table with the food is above and behind the chair and clearly visible. Warm lamp light, a green plant on the window sill. No people, no hands. A meal earned by honest labour, thankful warm mood, rich colours. The hard hat and jacket are plain, no logo, no stickers. Vertical 9:16 photorealistic cinematic photograph filling the whole frame from edge to edge, natural proportions, sharp detail. Main objects fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c908-7882-75c1-b093-77946778528b",
+  "submitted_utc": "2026-12-30T22:18:24.7297330Z",
+  "completed_utc": "2026-12-30T22:18:54.0835015Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2072-chair-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d21/-cTKLJ_7H6L8B2Ffb683B_ug9suSLc.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2072-chair-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d21/5aFtunkzl02xT3OxLm6_Q_uebtyEDJ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2072-chair-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d21/iHJiFj34QJ2lM0krEWnSL_YyFEbSFK.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2072-chair-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d21/Gu3c1JU6Yh_HtwSOkNj1f_bvLE7lRm.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 665994335
+}

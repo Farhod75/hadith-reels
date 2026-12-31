@@ -24,11 +24,13 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6000 (A Hundred Parts of Mercy) - PUBLISHED 2026-12-30 (R502-R505, TG 674-681 (video + full-text reply per language), YT Pvq4IenvqMs / 5EQD_GpRrJ8 / r_K18juFKCE / Mlk3QfRbgPU, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 3cbb2111, slug bukhari-6000. Next reel: R506.**
+- **Sahih al-Bukhari #2072 (Food from the Work of Your Own Hand) - PUBLISHED 2026-12-30 (R506-R509, TG 682-685, YT a2Y1cHSn-To / pvMgY-kghR4 / 9FeC0gD5OW8 / sRKGwanrvtE, no claims; IG+FB by publish-run.mjs; TikTok handed to the operator); library 46c94668, slug bukhari-2072. Next reel: R510.**
+- Open: #2072 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
+- Open: 18 old hadith_candidates rows had text_uzbek_latin rewritten on 2026-12-30 (P530); earlier hand edits, if any, cannot be recovered. Staging only, nothing reads it.
 - Open: #6000 has no explanation page. HadeethEnc 4291 (ar/en/ru) carries Muslim's wording (الدابة, الخلائق) and more narrations, so fetch-explanation.py refuses it.
 - DONE 2026-12-30 (P528): a subtitle line starts at each scene's first word (scribe-srt.py reads out/set-<n>.json).
 - DONE 2026-12-30 (P529): generate-image.ps1 takes at most 4 variants.
-- Open: FB AI badge. 2026-12-30: on all four #6000 reels the editor opened with the switch off; turned on and saved, the badge showed within minutes. Reels whose editor opens with the switch already on (locked) may show it hours later or not at all. Still missing: #33 EN 3446493515561514, RU 1195614360116482, TJ 1827817474941670 (about 17 hours); 30347542934936376, 1510471184512309, 1832850131312962, 1171284012351611 (3 days). Nothing to press there.
+- Open: FB AI badge. On the #6000 reels (2026-12-30) the editor opened with the switch off; turned on and saved, the badge showed within minutes. On the #2072 reels the same evening the switch opened already on and locked, and no badge 10 minutes after posting: EN 2419206662188058, RU 2208899403098942, UZ 2401560620641035, TJ 1184851630797978. Still missing: #33 EN 3446493515561514, RU 1195614360116482, TJ 1827817474941670 (1 day); 30347542934936376, 1510471184512309, 1832850131312962, 1171284012351611 (3 days). Nothing to press on a locked switch.
 - DONE 2026-12-29 (P525): punctuation lost after quotes in UZ/TJ dialogue captions comes back from the matn. Published #6465 (UZ, TJ) and #5997 (UZ) captions are left as they are.
 - Open: #2449 has no explanation page. HadeethEnc 5438 (ar/en/ru) reads لأخيه where sunnah.com #2449 reads لأحد and has a typo (وإلم), so fetch-explanation.py refuses it.
 - DONE 2026-12-28: #6465 explanation page (HadeethEnc 66227, Arabic only; EN/RU/UZ/TJ missing at the source).

@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2072-bench",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A medieval Central Asian carpenter workshop with whitewashed clay walls in soft bright side daylight. On a sturdy plain wooden table covered with a clean simple blue-striped linen cloth stands the carpenter\u0027s own modest meal: exactly two round golden flatbreads side by side on the cloth and one glazed turquoise clay bowl of white milk. Right behind the table stands one newly made wooden cradle of light walnut wood, whole and finished, and beside it on the table edge lie one wooden mallet and one iron chisel with a wooden handle, with fresh curly wood shavings around them. No people, no hands. Honest work and an earned meal, warm grateful mood, bright natural colours, medieval handmade objects only, no nails box, no modern tools. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the middle and upper part of the frame, fully inside the frame and not cropped; the lower quarter of the frame is plain and simple. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c8ee-4cc8-72e3-9388-0805884a343f",
+    "submitted_utc":  "2026-12-30T21:49:49.6897032Z",
+    "completed_utc":  "2026-12-30T21:50:07.2573123Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2072-bench-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c74/QdumFcdu-rbH7znq0-EoZ_QeW1xmZK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2072-bench-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c74/p8IWSBWbtYHrPBJ200s_a_eBWLJP5Y.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2072-bench-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c74/mpVWGoeE8GnB5TDEKRRtU_nHCKSUaD.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2072-bench-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c74/gItq-2elDsuRLoztUcpOm_LXevXdbT.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1487424691
+}

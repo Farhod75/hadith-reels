@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2072-supper",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a cosy bright home kitchen in the evening. On a wooden table with a clean light cloth stands a hot family supper: one large white bowl of steaming soup with vegetables, one round golden bread on a wooden board and one plate of fresh tomatoes and cucumbers. On the near corner of the same table, clearly visible beside the food, rest one plain yellow construction hard hat and one pair of worn leather work gloves, a left and a right glove, just taken off after work. Warm lamp light, a green plant on a shelf behind. No people, no hands. The meal was earned by honest labour, thankful warm family mood, rich colours. The hard hat has no logo and no stickers. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the middle and upper part of the frame, fully inside the frame and not cropped; the lower quarter of the frame is plain and simple. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c8ef-d109-74f1-85bc-ff8d3c2cd903",
+    "submitted_utc":  "2026-12-30T21:51:29.0931807Z",
+    "completed_utc":  "2026-12-30T21:51:45.9533287Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2072-supper-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7e/iuetBjSbfSX7pSzkKXD4x_nhE4uDx7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2072-supper-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7e/ETVzj7f8IivXqwaZCGVxz_jxxW4sCs.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2072-supper-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7e/3jYZR4XOb6b2AexMOwIFp_AFbSmQ7S.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2072-supper-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7e/aRWv2q3kUJU-Qevotj4A3_MP4U7W47.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  743859247
+}

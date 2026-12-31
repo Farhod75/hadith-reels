@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "dc37d331-6a2f-427f-9d3e-86ded890c217",
+    "ref": "bukhari #2072",
+    "text_arabic": "مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ، وَإِنَّ نَبِيَّ اللَّهِ دَاوُدَ ـ عَلَيْهِ السَّلاَمُ ـ كَانَ يَأْكُلُ مِنْ عَمَلِ يَدِهِ.",
+    "proposed": {
+      "text_english": "No one has ever eaten any food better than that which he eats from the work of his own hand, and indeed the Prophet of Allah, Dawud, peace be upon him, used to eat from the work of his own hand.",
+      "text_russian": "Никто никогда не ел пищи лучше той, которую он ел от труда своих рук, и поистине, пророк Аллаха Дауд, мир ему, ел от труда своих рук.",
+      "text_uzbek_cyrillic": "Ҳеч ким ўз қўли меҳнатидан еганидан яхшироқ таом ҳеч қачон емаган. Аллоҳнинг набийи Довуд (алайҳиссалом) ҳам ўз қўли меҳнатидан ер эди.",
+      "text_tajik": "Ҳеҷ кас ҳаргиз таоме нахӯрдааст, ки беҳтар аз хӯрдани он чи аз кори дасти худ ба даст овардааст бошад, ва ҳамоно Паёмбари Аллоҳ Довуд — алайҳиссалом — аз кори дасти худ мехӯрд."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T21:43:27+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T21:43:28+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T21:43:32+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-30T21:43:36+00:00"
+      }
+    }
+  }
+]

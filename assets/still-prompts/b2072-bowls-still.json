@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2072-bowls",
+  "model": "fal-ai/flux-2",
+  "prompt": "A medieval Central Asian woodcarver workshop with clay walls, soft bright side daylight. On a sturdy rough wooden table covered with a clean plain undyed linen cloth stands the craftsman's own modest meal in the centre of the picture: exactly two round golden flatbreads side by side on the cloth and one glazed turquoise clay bowl of white milk. Behind the meal, on a simple wooden shelf on the wall in the upper half of the frame, stand his finished handmade works: one row of plain round carved walnut bowls and three carved wooden spoons. On the bare table edge lies one small forged iron carving knife with a wooden handle among curly wood shavings. No people, no hands. Honest work and an earned meal, warm grateful mood, rich natural colours, medieval handmade objects only, nothing modern, no screws. Vertical 9:16 photorealistic cinematic photograph filling the whole frame from edge to edge, natural proportions, sharp detail. Main objects fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c907-9107-7471-8374-107442da8fda",
+  "submitted_utc": "2026-12-30T22:17:25.0171437Z",
+  "completed_utc": "2026-12-30T22:17:42.4087054Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2072-bowls-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1a/dsJOLJwwIa0G95rka_r-0_KlvApsO0.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2072-bowls-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1a/n_NW0-PC-jZyriRaL8-q3_q3ONTA4g.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2072-bowls-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1a/Jn5jFB2xPL-SvVqhqwIVv_qZxnJ317.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2072-bowls-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab88d1a/7FIXEThQpR-ghFa43TG5U_A4WO4oKG.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 6,
+  "seed": 1905279856
+}

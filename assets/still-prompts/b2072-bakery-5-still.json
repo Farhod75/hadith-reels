@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2072-bakery-5",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Repair only the oven in the wall: a complete symmetrical semicircular stone arch whose left and right ends both rest on the same straight stone ledge, with a warm fire inside. Keep everything else exactly the same: the baker from behind, the cap, the apron, the table, the two breads on the white cloth, the dough, the flour sack, the white tiles and the light.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2072-bakery-1.jpg",
+    "sha256": "ea605161d37356ac75e103762da0dabcff236b4e96f6bf597fa9026c7f2dca59",
+    "bytes": 972412
+  },
+  "submitted_utc": "2026-12-30T22:21:58.8616070Z",
+  "completed_utc": "2026-12-30T22:22:08.3651384Z",
+  "output": {
+    "file": "out\\refs\\b2072-bakery-5.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab88d34/MDPpCNwlclGnTklLHmBn__b3cadd04dbad44528682aa284cf0edd2.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 1057063642
+}

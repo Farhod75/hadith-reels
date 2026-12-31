@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2072-baker",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a clean bright small bakery early in the morning with white tiled walls and a modern steel oven glowing inside. Exactly one baker, seen strictly from behind, face not visible, in a plain white t-shirt, white apron tied at the back and a plain white baker cap, holds one long wooden peel with both hands and slides fresh golden round flatbreads out of the oven. Beside him on a wooden table covered with a clean white cloth lie several fresh round flatbreads in one neat row. One person only, two arms, one peel only. Honest hard work, hopeful energetic mood, warm light, fresh colours. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the middle and upper part of the frame, fully inside the frame and not cropped; the lower quarter of the frame is plain and simple. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c8ef-5d3d-7540-aaa5-d0a7206dc2bf",
+    "submitted_utc":  "2026-12-30T21:50:59.4564319Z",
+    "completed_utc":  "2026-12-30T21:51:16.3452048Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2072-baker-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7b/OdBhrhlmm9w3y6S2l_tnn_VjwM6mKs.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2072-baker-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7b/Y_l93RQII61PYOJ-TTuHq_B2gNAmvA.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2072-baker-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7b/SLoYUYh6OhUF74--t-bXs_fVYM2oc0.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2072-baker-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab88c7b/XDfia028UcSE9i0Drl4CC_VTv5Ty84.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1043566952
+}

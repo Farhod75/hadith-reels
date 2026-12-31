@@ -1,3 +1,10 @@
+## [2026-12-30d] - Sahih al-Bukhari #2072 published (R506-R509)
+
+- TG 682-685, IG+FB, YouTube; TikTok handed to the operator. FB AI label on all four (switch locked), badge not visible yet.
+- P528 confirmed on a real render: every scene starts a new subtitle line, no hand edits.
+
+---
+
 ## [2026-12-30c] - P530: Uzbek Latin is written one row at a time
 
 - derive-uzbek-latin.ts --commit needs --number. An unscoped run had rewritten the Latin of 80 candidate rows; the 15 that were empty by rule are empty again. The library was not touched.

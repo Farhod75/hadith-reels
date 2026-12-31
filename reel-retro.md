@@ -2831,3 +2831,16 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** new subtitle line at each scene's first word (OPEN_ITEMS).
 **Operator corrections of the assistant:** TJ 'байтал' for mare.
 **The finding:** check a still with the subtitle band (about 72-82% of the height) and the cover title (45-60%) in mind before the sheet goes out.
+
+---
+
+## R506-R509 - Sahih al-Bukhari #2072 - 2026-12-30
+**Shipped:** EN, RU, UZ, TJ - TG 682-685, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** EN plural 'hands' for the singular يده (changed to 'hand'; RU «своих рук» kept by the operator's ruling); modern cribs in a medieval workshop, two peels and a blank lower frame in the bakery, dirty gloves beside food; a Kontext edit that repainted the old table white; EN cover title over the farmer's head.
+**Escaped to publish** none known.
+**Root causes** 'lower quarter plain' in a FLUX prompt draws a blank band; an edit prompt that does not name what must stay changes it.
+**Prevention landed** P528, P529, P530.
+**Prevention deferred** none.
+**Operator corrections of the assistant:** none.
+**The finding:** the agent ran derive-uzbek-latin --commit without a row and rewrote 80 staging rows (P530); read a script's scope before --commit. The seam-repeat warning on the moral was shown to the operator only after narration; show lint warnings with the texts.
+**Books map:** Ar-Raheeq EN p.119 (the emigrant who asked for the market and lived by his own labour, Bukhari) and p.41 (the Prophet as a shepherd) - context only, not narrated.

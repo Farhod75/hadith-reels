@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2072-bowls-5",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the metal tool with the wooden handle lying at the lower left on the cloth and table edge; show plain cloth and plain old wooden table there. Keep everything else exactly the same: the two flatbreads, the turquoise bowl of milk, the wood shavings, the shelf with two bowls and three spoons, the light and the colours.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2072-bowls-1.jpg",
+    "sha256": "62a6820d09e814f6369cd82591e4b3043a11761ab25eb2317d205b6fb5e8400c",
+    "bytes": 1066662
+  },
+  "submitted_utc": "2026-12-30T22:20:10.0100353Z",
+  "completed_utc": "2026-12-30T22:21:57.5396170Z",
+  "output": {
+    "file": "out\\refs\\b2072-bowls-5.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab88d29/JUM3oIWcEnQWNA_g47vKW_5256b7ceef6d4049859ffea10cb0d836.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 2293736099
+}
