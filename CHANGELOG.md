@@ -1,3 +1,9 @@
+## [2026-12-30g] - P533: make-covers.py --title-at
+
+- The cover title can be moved per language, so that it does not cover a person or an object.
+
+---
+
 ## [2026-12-30f] - The YouTube reel on every hadith page
 
 - hadithreels.com/hadith/<collection>/<number> plays the reel in the page's language; a library card with a reel gets a Reel button.

@@ -18545,3 +18545,16 @@ card of the same citation; without one the upload is refused. sunnah.com's Engli
 **Tripwire:** test_p532_isnad_is_marked_and_trimmed_only_on_request
 
 **Status:** FIXED
+---
+
+## PATTERN 533: the cover title always sat in the middle, over the person or the book
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** weak covers; seen on #6000 UZ, #2072 EN and #2554 UZ/TJ
+
+**Cause.** make-covers.py drew the title at a fixed height (980 of 1920 px). The only way out was another scene.
+
+**Fix.** --title-at lang=pixels moves the title and its dark band, per language, 500 to 1400 px. Without it nothing changes.
+
+**Tripwire:** test_p533_the_title_place_is_per_language_and_bounded
+
+**Status:** FIXED

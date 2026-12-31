@@ -208,7 +208,21 @@ def missing_glyphs(font, text):
     return sorted({c for c in text if not c.isspace() and ink(c) == notdef})
 
 
-def compose(frame_path, title, label, source, dest):
+TITLE_AT = 980            # middle of the title block, in pixels of 1920
+TITLE_MIN, TITLE_MAX = 500, 1400
+
+
+def parse_title_at(items):
+    """P533: {lang: y} from lang=pixels; refuses a place where the title leaves the feed crop."""
+    out = {}
+    for lang, v in parse_overrides(items).items():
+        if lang not in LANGS or not v.isdigit() or not TITLE_MIN <= int(v) <= TITLE_MAX:
+            raise ValueError('--title-at takes lang=%d..%d, got %s=%s' % (TITLE_MIN, TITLE_MAX, lang, v))
+        out[lang] = int(v)
+    return out
+
+
+def compose(frame_path, title, label, source, dest, title_at=TITLE_AT):
     from PIL import Image, ImageChops, ImageDraw, ImageFilter
     im = Image.open(frame_path).convert('RGB')
     s = max(W / float(im.width), H / float(im.height))
@@ -218,7 +232,7 @@ def compose(frame_path, title, label, source, dest):
 
     shade = Image.new('L', (W, H), 60)                     # whole frame a little darker
     band = Image.new('L', (W, H), 0)
-    ImageDraw.Draw(band).rectangle((0, 560, W, 1360), fill=150)
+    ImageDraw.Draw(band).rectangle((0, max(title_at - 420, 0), W, title_at + 380), fill=150)
     band = band.filter(ImageFilter.GaussianBlur(70))
     alpha = ImageChops.lighter(shade, band)
     im = Image.composite(Image.new('RGB', (W, H), (0, 0, 0)), im, alpha)
@@ -235,7 +249,7 @@ def compose(frame_path, title, label, source, dest):
         raise SystemExit('FAILED: the font cannot draw %s' % ' '.join(bad))
     lh = int(size * 1.18)
     block = lh * len(lines)
-    y = 980 - block // 2
+    y = title_at - block // 2
 
     lf = load_font(52)                                       # language label, above the title
     lw = d.textlength(label, font=lf)
@@ -269,7 +283,11 @@ def main(argv=None):
     ap.add_argument('--langs', nargs='*', choices=LANGS, default=list(DEFAULT_LANGS))
     ap.add_argument('--scene', nargs='*', help='lang=part-of-clip-name, e.g. uz=iftar')
     ap.add_argument('--at', type=float, default=2.0, help='seconds into the clip (default 2.0)')
+    ap.add_argument('--title-at', nargs='*', dest='title_at',
+                    help='P533: lang=pixels, the middle of the title on the 1920 px cover (default %d), '
+                         'e.g. uz=520 to keep a person or an object clear' % TITLE_AT)
     a = ap.parse_args(argv)
+    places = parse_title_at(a.title_at)
 
     set_path = find_one('set-%s.json' % a.number)
     st = json.load(io.open(set_path, encoding='utf-8')) if set_path else None
@@ -296,7 +314,8 @@ def main(argv=None):
         frame = os.path.join(tmp, '%s.png' % lang)
         grab_frame(clip, a.at, frame)
         dest = cover_dest(a.number, lang, leg_dirs)
-        lines, size = compose(frame, title, LABEL[lang], source_line(a.number, lang), dest)
+        lines, size = compose(frame, title, LABEL[lang], source_line(a.number, lang), dest,
+                              places.get(lang, TITLE_AT))
         print('%s  %-50s <- %s @%.1fs  (%d line(s), %dpx, %d KB)' % (
             lang.upper(), os.path.relpath(dest, REPO), picks[lang], a.at, len(lines), size,
             os.path.getsize(dest) // 1024))

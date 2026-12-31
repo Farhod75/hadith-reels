@@ -98,3 +98,14 @@ def test_a_clip_used_twice_in_the_plan_is_one_scene():
     clips = ['b-dawn-s.mp4', 'b-ink-s.mp4', 'b-garden-s.mp4', 'b-embers-s.mp4', 'b-garden-s.mp4', 'b-today-s.mp4']
     out = mc.pick_scenes(clips, ['en', 'ru'], {'en': 'dawn', 'ru': 'garden'})
     assert out['ru'] == 'b-garden-s.mp4'
+
+
+def test_p533_the_title_place_is_per_language_and_bounded():
+    assert mc.parse_title_at(['uz=520', 'tj=560']) == {'uz': 520, 'tj': 560}
+    assert mc.parse_title_at(None) == {}
+    for bad in ('uz=100', 'uz=1900', 'xx=600', 'uz=top'):
+        try:
+            mc.parse_title_at([bad])
+            assert False, 'should have raised'
+        except ValueError:
+            pass
