@@ -19,6 +19,8 @@ reads, plus:
       {"name": "apricot", "still": 2, "focus_y": 0.5, "note": "...", "at": "moral:0.55"}
     ]
 
+"zoom": [1.0, 0.04] on a scene is a weak push-in, for an object near the edge of the frame (P536).
+
 "at" is where the scene starts: none for the first; for a scene over the story, the words it
 starts on, per language, as they stand in the narrated text; or "moral" / "moral:F" (P386).
 The phrase times come from Scribe's word timings lined up with our own text (lib/scribe_align.py),
@@ -74,12 +76,13 @@ def clip_name(prefix, scene):
 def motion_plan(s):
     return {'scenes': {clip_name(s['prefix'], c): {
         'still': 'out/refs/%s-%d.jpg' % (clip_name(s['prefix'], c), c['still']),
-        'mode': c.get('mode', 'in'), 'focus_y': c.get('focus_y', 0.5)} for c in s['scenes']}}
+        'mode': c.get('mode', 'in'), 'focus_y': c.get('focus_y', 0.5),
+        **({'zoom': c['zoom']} if c.get('zoom') else {})} for c in s['scenes']}}
 
 
 def clips_spec(s):
     return {'common': s['clips_note'], 'clips': [{
-        'file': clip_name(s['prefix'], c) + '.mp4', 'sidecar': clip_name(s['prefix'], c),
+        'file': clip_name(s['prefix'], c) + '.mp4', 'still_sidecar': clip_name(s['prefix'], c),
         'note': c['note']} for c in s['scenes']]}
 
 

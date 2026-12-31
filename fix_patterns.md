@@ -18597,3 +18597,19 @@ is still refused, and so is a clip listed twice. `verified` is not compared and 
 **Tripwire:** test_p535_* in scripts/lib/test_register_clips.py
 
 **Status:** FIXED
+
+---
+
+## PATTERN 536: plan-scenes.py wrote a clip spec that had to be corrected by hand
+
+**Date:** 2026-12-31  **Repo:** hadith-reels  **Severity:** friction; a second run lost the hand edits
+
+**Cause.** clips-<n>.json got `sidecar`, which register-clips.py reads as a Kling scene prompt. The scenes this script plans
+are always FLUX stills in code motion, and those need `still_sidecar`. The weak push-in for an object near the frame edge
+could only be typed into motion-<n>.json, so the next --write removed it.
+
+**Fix.** The clip spec carries `still_sidecar`. A scene in the set file may carry "zoom": [start, growth].
+
+**Tripwire:** test_motion_and_clips_use_the_prefix, test_p536_*
+
+**Status:** FIXED

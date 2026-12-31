@@ -43,4 +43,12 @@ def test_anchors_refuse_a_broken_scene_list(scenes):
 def test_motion_and_clips_use_the_prefix():
     s = {'prefix': 'b1', 'clips_note': 'n', 'scenes': [{'name': 'road', 'still': 2, 'note': 'x'}]}
     assert ps.motion_plan(s)['scenes']['b1-road']['still'] == 'out/refs/b1-road-2.jpg'
-    assert ps.clips_spec(s)['clips'] == [{'file': 'b1-road.mp4', 'sidecar': 'b1-road', 'note': 'x'}]
+    assert ps.clips_spec(s)['clips'] == [{'file': 'b1-road.mp4', 'still_sidecar': 'b1-road', 'note': 'x'}]
+
+
+def test_p536_a_scene_zoom_reaches_the_motion_plan_and_is_absent_otherwise():
+    s = {'prefix': 'b1', 'clips_note': 'n', 'scenes': [
+        {'name': 'road', 'still': 1, 'note': 'x', 'zoom': [1.0, 0.04]}, {'name': 'well', 'still': 1, 'note': 'y'}]}
+    m = ps.motion_plan(s)['scenes']
+    assert m['b1-road']['zoom'] == [1.0, 0.04]
+    assert 'zoom' not in m['b1-well']

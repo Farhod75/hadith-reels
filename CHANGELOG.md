@@ -1,3 +1,10 @@
+## [2026-12-31e] - P536: plan-scenes.py writes still_sidecar and keeps a scene's zoom
+
+- clips-<n>.json needs no hand edit for FLUX stills; "zoom" is set per scene in the set file.
+- Google Play testers read from Play Console: Hadith Verifier 7 of 12, Al-Mudarris 7 of 12.
+
+---
+
 ## [2026-12-31d] - Explanation page for Sahih al-Bukhari #2554
 
 - HadeethEnc 5819 in Arabic, English, Russian, Uzbek and Tajik, unchanged and credited, on the operator's yes.
