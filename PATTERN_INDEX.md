@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-448 patterns in 461 entries, frontier **P534**. The P-sequence is shared with
+449 patterns in 462 entries, frontier **P535**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -509,5 +509,6 @@ BEFORE changing it.
 - **P532** - a sourced candidate went to staging with the isnad in its matn and no narrator
 - **P533** - the cover title always sat in the middle, over the person or the book
 - **P534** - the library narration would have put companions' words in the Prophet's mouth
+- **P535** - one new clip could not join a registered set
 
-<!-- pattern-index-stamp entries=461 patterns=448 frontier=534 sha1=f80ba287b1579b52cf546c55b18b86fc1ef5eaa1 -->
+<!-- pattern-index-stamp entries=462 patterns=449 frontier=535 sha1=0a63ba27bf3ca1e856379cab452f098bc638486a -->

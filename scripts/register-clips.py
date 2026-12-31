@@ -24,7 +24,10 @@ Two modes, both DRY RUN unless --commit:
   --verify <prefix>           at set close, set verified:true on every scene whose key starts
                               with the prefix (e.g. m2749-), after the operator's lg.
 
-Refuses (and writes nothing) when: a key is already registered, a clip file is missing from
+P535: a clip that is already registered exactly as the spec describes it is skipped, so one new clip can
+be added by re-running the set's spec. `verified` is not compared and never changed here.
+
+Refuses (and writes nothing) when: a key is already registered with a DIFFERENT entry, a clip file is missing from
 out/backgrounds/new/, or the registry would not round-trip byte for byte (indent, ensure_ascii,
 line endings and the trailing newline are detected, never assumed). Runs audit-assets.py --audit
 after a commit.
@@ -68,16 +71,21 @@ def plan_register(data, spec, new_dir=NEW_DIR):
         f = c.get('file', '')
         if not f.endswith('.mp4'):
             problems.append('%r is not an .mp4' % f); continue
-        if f in scenes or f in add:
-            problems.append('%s is already registered' % f); continue
-        if not os.path.exists(os.path.join(new_dir, f)):
-            problems.append('%s is not in out/backgrounds/new/' % f); continue
+        if f in add:
+            problems.append('%s is in the spec twice' % f); continue
         note = (c.get('note', '').strip() + ' ' + common).strip()
         entry = {'classification': 'scene', 'lanes': list(c.get('lanes', ['adults'])), 'verified': False, 'notes': note}
         if c.get('sidecar'):
             entry['prompt_sidecar'] = 'assets/scene-prompts/%s.json' % c['sidecar']
         if c.get('still_sidecar'):  # code-motion sets: the FLUX still's sidecar, not a Kling scene prompt
             entry['prompt_sidecar'] = 'assets/still-prompts/%s-still.json' % c['still_sidecar']
+        if f in scenes:  # P535: unchanged -> skip, changed -> a human decides
+            old = dict(scenes[f]); old.pop('verified', None)
+            if old != {k: v for k, v in entry.items() if k != 'verified'}:
+                problems.append('%s is already registered with a different entry' % f)
+            continue
+        if not os.path.exists(os.path.join(new_dir, f)):
+            problems.append('%s is not in out/backgrounds/new/' % f); continue
         add[f] = entry
     return add, problems
 
@@ -108,6 +116,11 @@ def main(argv=None):
             print('  REFUSED: ' + p)
         if problems:
             print('FAILED: nothing written'); return 1
+        skipped = len(spec.get('clips', [])) - len(add)
+        if skipped:
+            print('  = %d clip(s) already registered, unchanged' % skipped)
+        if not add:
+            print('nothing new to register'); return 0
         for k, e in add.items():
             side = e.get('prompt_sidecar')
             side_ok = side and os.path.exists(os.path.join(REPO, side))

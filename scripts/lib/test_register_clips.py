@@ -45,3 +45,20 @@ def test_raw_take_can_be_registered_out_of_rotation(tmp_path):
 def test_verify_takes_only_the_unverified_under_the_prefix():
     assert rc.plan_verify(REG, "m2749-") == ["m2749-dua.mp4"]
     assert rc.plan_verify(REG, "m2747-") == []
+
+
+def test_p535_one_new_clip_joins_a_registered_set(tmp_path):
+    (tmp_path / "m1-new.mp4").write_bytes(b"x")
+    old = {"file": "m1-old.mp4", "note": "N"}
+    reg = {"scenes": {"m1-old.mp4": {"classification": "scene", "lanes": ["adults"], "verified": True, "notes": "N C"}}}
+    add, problems = rc.plan_register(reg, {"common": "C", "clips": [old, {"file": "m1-new.mp4", "note": "M"}]}, new_dir=str(tmp_path))
+    assert problems == [] and list(add) == ["m1-new.mp4"]
+    assert reg["scenes"]["m1-old.mp4"]["verified"] is True
+
+
+def test_p535_a_changed_entry_and_a_double_are_still_refused(tmp_path):
+    (tmp_path / "m1-new.mp4").write_bytes(b"x")
+    reg = {"scenes": {"m1-old.mp4": {"classification": "scene", "lanes": ["adults"], "verified": True, "notes": "N C"}}}
+    clips = [{"file": "m1-old.mp4", "note": "other"}, {"file": "m1-new.mp4"}, {"file": "m1-new.mp4"}]
+    _, problems = rc.plan_register(reg, {"common": "C", "clips": clips}, new_dir=str(tmp_path))
+    assert len(problems) == 2

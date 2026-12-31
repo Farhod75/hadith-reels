@@ -67,6 +67,8 @@ _RAW = {
     u'المقدام بن معدي كرب': "Miqdam ibn Ma'dikarib",
     u'المقدام بن معدي كرب الكندي': "Miqdam ibn Ma'dikarib",
     u'عثمان بن عفان': 'Uthman ibn Affan',
+    u'أبو أيوب': 'Abu Ayyub al-Ansari',
+    u'أبو أيوب الأنصاري': 'Abu Ayyub al-Ansari',
 }
 TABLE = {normalize(k): v for k, v in _RAW.items()}
 

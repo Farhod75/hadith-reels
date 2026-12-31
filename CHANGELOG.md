@@ -1,3 +1,10 @@
+## [2026-12-31b] - P535: register-clips.py adds one new clip to a registered set
+
+- Clips already registered with the same entry are skipped; a changed entry is still refused.
+- New narrator in lib/refs.ts and narrator_ar.py: Abu Ayyub al-Ansari.
+
+---
+
 ## [2026-12-31] - Sahih al-Bukhari #2554 published (R510-R513)
 
 - TG 686-693, IG+FB, YouTube; TikTok handed to the operator. FB AI badge seen on all four.

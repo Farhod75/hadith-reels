@@ -71,6 +71,7 @@ export const NARRATORS: Record<string, Forms> = {
   // P501: one matn, two companions - 'pair' gives the dual honorific
   'Abu Said al-Khudri and Abu Hurairah': { ru: 'Абу Саид аль-Худри и Абу Хурайра', uz: 'Абу Саид ал-Худрий ва Абу Ҳурайра', tj: 'Абӯсаиди Худрӣ ва Абӯҳурайра', h: 'pair' },
   "Miqdam ibn Ma'dikarib": { ru: 'Микдам ибн Мадикариб',   uz: 'Миқдом ибн Маъдикариб', tj: 'Миқдом ибни Маъдикариб' },
+  'Abu Ayyub al-Ansari':   { ru: 'Абу Айюб аль-Ансари',    uz: 'Абу Айюб ал-Ансорий',   tj: 'Абӯайюби Ансорӣ' },
   'Hasan ibn Ali':         { ru: 'Хасан ибн Али',          uz: 'Ҳасан ибн Али',         tj: 'Ҳасан ибни Алӣ', h: 'pair' },
 }
 

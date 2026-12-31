@@ -18582,3 +18582,18 @@ with five words cut out showed it. The check used compares word by word and catc
 **Tripwire:** test_p534_* in scripts/lib/test_narrate_library.py
 
 **Status:** FIXED
+
+---
+
+## PATTERN 535: one new clip could not join a registered set
+
+**Date:** 2026-12-31  **Repo:** hadith-reels  **Severity:** friction; a replaced scene meant a second, hand-made spec
+
+**Cause.** register-clips.py refused the whole spec when any clip in it was already registered.
+
+**Fix.** A clip registered exactly as the spec describes it is skipped, and the new ones are added. A clip whose entry differs
+is still refused, and so is a clip listed twice. `verified` is not compared and not changed.
+
+**Tripwire:** test_p535_* in scripts/lib/test_register_clips.py
+
+**Status:** FIXED
