@@ -79,6 +79,26 @@ def test_p527_the_card_with_the_same_citation_comes_first():
     assert sc.same_citation({"collection": "", "hadith_number": ""}, cards) == []
 
 
+# ---- P532: the isnad does not enter the matn ----
+def test_p532_isnad_is_marked_and_trimmed_only_on_request():
+    full = 'حَدَّثَنَا مُسَدَّدٌ، عَنْ نَافِعٍ أن رسول الله قال \u200f"\u200f كلكم راع فمسئول عن رعيته \u200f"\u200f.'
+    c = {"text_arabic": full, "text_english": "Narrated"}
+    sc.settle_matn(c, False)
+    assert c["matn_intro_stripped"] is False and c["text_arabic"] == full
+    assert "text_english" not in c and c["source_english"] == "Narrated"
+    c = {"text_arabic": full}
+    sc.settle_matn(c, True)
+    assert c["text_arabic"] == "كلكم راع فمسئول عن رعيته." and c["matn_intro_stripped"] is True
+    assert c["text_arabic_source"] == full
+    cand = {"collection": "bukhari", "hadith_number": "2554"}
+    card = {"source": "صحيح البخاري", "number": "2554", "rawi": "عبد الله بن عمر"}
+    assert sc.card_narrator(cand, [card]) == "Ibn Umar"
+    assert sc.card_narrator(cand, [card, dict(card, rawi="أبو هريرة")]) is None
+    clean = {"text_arabic": "كلكم راع"}
+    sc.settle_matn(clean, False)
+    assert "matn_intro_stripped" not in clean
+
+
 # ---- Dorar authority verdict (pure) ----
 def test_dorar_daif_overrides_and_drops():
     cand = {"grade": "sahih", "text_arabic": "..."}  # Sunnah said sahih

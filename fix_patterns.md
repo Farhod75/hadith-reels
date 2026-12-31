@@ -18526,3 +18526,22 @@ a published set is in out/work, so the push cannot go out without the tidy. Noth
 **Tripwire:** check_out_tidy in scripts/audit-docs.py; test_p531_* in test_tidy_out.py and test_publish_run.py
 
 **Status:** FIXED
+---
+
+## PATTERN 532: a sourced candidate went to staging with the isnad in its matn and no narrator
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** one paid translation of the wrong text; caught before the library
+
+**What happened.** Bukhari #2554 was uploaded straight from source-candidates.py. text_arabic held the whole chain, narrator
+was empty, and sunnah.com's English filled text_english. The translator rendered the isnad in RU and UZ, garbled it in TJ and
+skipped EN. On #2072 the same three things had been put right by hand in a throwaway script, so nothing remembered them.
+
+**Fix.** source-candidates.py marks a text that opens with the chain and upload-candidates.py refuses it. --matn-only stores
+the quoted words, on request only: a story told around one quotation would lose its story. The narrator comes from Dorar's
+card of the same citation; without one the upload is refused. sunnah.com's English moves to source_english (P178).
+
+**Rule.** A correction made by hand twice belongs in the script.
+
+**Tripwire:** test_p532_isnad_is_marked_and_trimmed_only_on_request
+
+**Status:** FIXED

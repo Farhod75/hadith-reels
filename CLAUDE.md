@@ -1002,6 +1002,9 @@ category).
 grade.** No SUNNAH_API_KEY, no HadeethEnc id. `upload-candidates.py` says so in
 its own header and `sourcing-pipeline-design.md:148,155` says so in the table.
 
+0. With a sunnah.com number in hand (P527, P532): `python scripts\source-candidates.py --source live --refs bukhari:2554 --matn-only`,
+   read `out/candidates.json` (matn without the isnad, narrator filled), then `upload-candidates.py --from-json out\candidates.json`
+   and `--commit`. Leave --matn-only out when a story surrounds the quoted words.
 1. Write one Dorar query per line — a distinctive phrase of the Arabic matn:
    `out/source-queries.txt`
 2. DRY RUN (default, no writes):

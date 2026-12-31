@@ -1,3 +1,9 @@
+## [2026-12-30f] - P532: the isnad stays out of a sourced matn
+
+- source-candidates.py: --matn-only, the narrator from Dorar, a mark on a text that still carries the chain; upload-candidates.py refuses such rows.
+
+---
+
 ## [2026-12-30e] - P531: out/ sorted, folders included; the push checks it
 
 - tidy-out.py sorts the folders of out/ too: 96 -> 12; seven published sets moved from work/ to published/.

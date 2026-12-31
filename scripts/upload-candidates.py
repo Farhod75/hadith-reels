@@ -214,6 +214,9 @@ def json_to_row(c: dict, now_iso: str):
     if not ar:
         return None, "no text_arabic"
 
+    if "sunnah.com" in str(c.get("source_urls") or "") and not c.get("narrator"):
+        return None, "no narrator - Dorar did not name one; fill it in candidates.json (P532)"
+
     src, src_field = translation_origin(c)
     meta = {}
     row = {

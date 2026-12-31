@@ -38,6 +38,7 @@ _here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(_here, "lib"))
 sys.path.insert(0, _here)
 from source_sunnah import fetch_hadith, parse_sunnah_hadith, API_BASE, MOCK_BASE  # noqa: E402
+from narrator_ar import to_english  # noqa: E402  (P532)
 from source_dorar import fetch_dorar, parse_dorar, confirm_grade  # noqa: E402
 from dedup import find_duplicates, canonical_collection  # noqa: E402
 # P178: fetch_langs is deliberately not imported. It pulled four language
@@ -98,6 +99,33 @@ def quoted_matn(text: str) -> str:
     return spans[0] if len(spans) == 1 else text
 
 
+ISNAD_START = re.compile("^\\W*(?:\u062d\u062f\u062b\u0646|\u0623\u062e\u0628\u0631\u0646|\u0627\u062e\u0628\u0631\u0646|\u0648\u062d\u062f\u062b\u0646|\u0633\u0645\u0639\u062a )")
+
+
+def starts_with_isnad(text: str) -> bool:
+    """P532: haddathana / akhbarana at the head means the chain is still in the matn."""
+    return bool(ISNAD_START.match(re.sub("[\u064b-\u0652\u0670\u0640\u200e\u200f]", "", text or "")))
+
+
+def settle_matn(cand: dict, matn_only: bool) -> None:
+    """P532: sunnah.com keeps the isnad and the matn in one field. The quoted words
+    become the matn only when a human asked for it (--matn-only): a story told around
+    one quotation would lose its story. Otherwise the row is marked, and
+    upload-candidates.py refuses it. sunnah.com's English goes too (P178): a filled
+    text_english makes translate-candidates.py skip that language."""
+    text = cand.get("text_arabic") or ""
+    if matn_only:
+        matn = quoted_matn(text)
+        if matn != text:
+            cand["text_arabic_source"] = text
+            cand["text_arabic"] = matn.rstrip(" .") + "."
+            cand["matn_intro_stripped"] = True
+    if starts_with_isnad(cand.get("text_arabic")):
+        cand["matn_intro_stripped"] = False
+    if cand.get("text_english"):
+        cand["source_english"] = cand.pop("text_english")
+
+
 def same_citation(cand: dict, cards: list) -> list:
     """Dorar cards that carry the candidate's own collection and number."""
     coll = canonical_collection(cand.get("collection") or "")
@@ -105,6 +133,13 @@ def same_citation(cand: dict, cards: list) -> list:
     return [c for c in cards if coll and num
             and canonical_collection(c.get("source") or "") == coll
             and (c.get("number") or "").strip() == num]
+
+
+def card_narrator(cand: dict, cards: list):
+    """P532: the narrator on Dorar's cards of this very citation, or None when they
+    name nobody or do not agree."""
+    names = {to_english((c.get("rawi") or "").strip()) for c in same_citation(cand, cards)} - {"", None}
+    return names.pop() if len(names) == 1 else None
 
 
 def read_library(url: str, key: str) -> list:
@@ -193,6 +228,8 @@ def confirm_via_dorar(cand: dict):
         cand["grade_confirmed"] = False
         cand["grade_note"] = f"dorar fetch error: {e}"
         return None
+    if not cand.get("narrator"):
+        cand["narrator"] = card_narrator(cand, cards)
     return apply_dorar_verdict(cand, res)
 
 
@@ -207,6 +244,9 @@ def main():
                     help="acquisition source. hadeethenc is keyless and supplies "
                          "the Arabic matn and a deep link, NOT translations (P178); "
                          "refs are HadeethEnc ids.")
+    ap.add_argument("--matn-only", action="store_true",
+                    help="P532: store the quoted words as the matn, without the isnad. "
+                         "Read the Arabic first: not for a story told around one quotation")
     args = ap.parse_args()
 
     # P172: HadeethEnc candidates have no citation until Dorar supplies one, so
@@ -268,6 +308,11 @@ def main():
             if drop_reason:
                 dropped.append({"ref": ref, "reason": drop_reason})
                 continue
+        if args.provider == "sunnah":
+            settle_matn(cand, args.matn_only)
+            if cand.get("matn_intro_stripped") is False:
+                print(f"   ⚠ {ref}: the isnad is still in text_arabic, upload will refuse it - "
+                      "read it, then re-run with --matn-only or trim by hand (P532)")
         results.append(annotate_candidate(cand, library))
 
     os.makedirs("out", exist_ok=True)
