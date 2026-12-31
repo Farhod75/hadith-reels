@@ -1,3 +1,12 @@
+## [2026-12-30e] - P531: out/ sorted, folders included; the push checks it
+
+- tidy-out.py sorts the folders of out/ too: 96 -> 12; seven published sets moved from work/ to published/.
+- 58 chosen stills returned from refs/_unused/; a name taken in the archive gets a date; one undo script per run.
+- audit-docs.py fails while a published set is still in out/work.
+- publish-run.mjs finds the record of a tidied set, so a published set is not offered again.
+
+---
+
 ## [2026-12-30d] - Sahih al-Bukhari #2072 published (R506-R509)
 
 - TG 682-685, IG+FB, YouTube; TikTok handed to the operator. FB AI label on all four (switch locked), badge not visible yet.

@@ -78,3 +78,51 @@ def test_refs_logs_go_to_the_log_archive_and_other_files_stay():
     assert to.classify_ref('b6019-doors.log', set(), set())[0] == os.path.join('_archive', 'logs', 'refs')
     assert to.classify_ref('x.done', set(), set())[0] == os.path.join('_archive', 'logs', 'refs')
     assert to.classify_ref('notes.txt', set(), set())[0] is None
+
+
+def test_p531_a_folder_goes_to_its_set_and_tool_folders_stay():
+    known, slugs = {'2449', '6015', '91'}, {'hv-five-nights', 'hv-rajab-fake', 'bukhari-2449'}
+    assert to.classify_dir('publish-js-2449', known, slugs, 0)[:2] == ('set', '2449')
+    assert to.classify_dir('prev6015', known, slugs, 0)[:2] == ('set', '6015')
+    assert to.classify_dir('m91-frames', known, slugs, 0)[:2] == ('set', '91')
+    assert to.classify_dir('hv5-frames-en', known, slugs, 0)[:2] == ('slug', 'hv-five-nights')
+    assert to.classify_dir('hv-rajab-fake-frames-uz', known, slugs, 0)[:2] == ('slug', 'hv-rajab-fake')
+    for name in ('backgrounds', 'refs', 'work', 'published', 'talking', 'views', 'source-cache'):
+        assert to.classify_dir(name, known, slugs, 999)[0] == 'keep'
+    assert to.classify_dir('tmpf', known, slugs, 30)[0] == 'archive'
+    assert to.classify_dir('tmpf', known, slugs, 0)[0] == 'keep'
+
+
+def test_p531_the_folder_of_a_set_in_work_stays_and_a_date_is_not_a_number():
+    to.UNPUBLISHED.clear()
+    to.UNPUBLISHED.add('2100')
+    try:
+        assert to.classify_dir('publish-js-2100', {'2449'}, set(), 30)[0] == 'keep'
+    finally:
+        to.UNPUBLISHED.clear()
+    assert to.set_number('sol-audit-2026-11-03', {'2026', '11', '03'}) is None
+
+
+def test_p531_old_unrecognised_files_leave_the_top():
+    assert to.classify('k4.done', set(), 0)[0] is None
+    assert to.classify('k4.done', set(), 30)[0] == os.path.join('_archive', 'misc')
+    assert to.classify('source-queries.txt', set(), 99)[0] is None
+    assert to.classify('source-queries-river.txt', set(), 99)[0] == os.path.join('_archive', 'misc')
+
+
+def test_p531_the_chosen_still_of_a_code_motion_scene_is_used(tmp_path):
+    d = tmp_path / 'assets' / 'still-prompts'
+    d.mkdir(parents=True)
+    (d / 'b2072-mail-still.json').write_text('{"chosen": 2}', encoding='utf-8')
+    (d / 'b2072-bench-still.json').write_text('{"chosen": null}', encoding='utf-8')
+    assert to.used_refs(str(tmp_path)) == {'b2072-mail-2.jpg'}
+
+
+def test_p531_a_name_taken_in_the_archive_gets_a_date(tmp_path):
+    src, taken = tmp_path / 'push.log', tmp_path / 'a' / 'push.log'
+    taken.parent.mkdir()
+    src.write_text('new'); taken.write_text('old')
+    os.utime(str(src), (1798675200, 1798675200))
+    got = to.free_name(str(taken), str(src))
+    assert os.path.basename(got).startswith('push-2026') and not os.path.exists(got)
+    assert to.free_name(str(tmp_path / 'b.log'), str(src)) == str(tmp_path / 'b.log')

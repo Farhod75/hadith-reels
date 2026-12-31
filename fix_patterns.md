@@ -18499,3 +18499,30 @@ operator's command only.
 **Tripwire:** test_p530_uzbek_latin_is_written_one_row_at_a_time
 
 **Status:** FIXED
+---
+
+## PATTERN 531: out/ filled up again - the tidy was tied to one closing script and never looked at folders
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** hygiene; one latent double-post
+
+**What happened.** The operator opened out/ and found 96 folders and 305 loose files, and seven published sets still in
+out/work. P444 had made docs-set.py run the tidy at set close; from #6465 on the sets were closed by a hand-made script
+that did not call it, and nobody noticed.
+
+**Causes.** (1) The caller could be skipped in silence. (2) tidy-out.py never touched subfolders. (3) A published HV short
+has no number in its slug, so it stayed in work/. (4) A name already in the archive was skipped, so such files stayed for good.
+(5) used_refs() read scene sidecars only; sets moved in code have none, so 58 chosen stills had gone to refs/_unused/.
+(6) A stray kids/camel-test.mp4 counted as set "4". (7) Moving publish-<n>.json made publish-run.mjs call a published
+set unpublished: it would have offered all eight posts again.
+
+**Fix.** Folders are sorted (set -> its _files/, other -> _archive/dirs/, KEEP_DIRS stay); the tracker's slug column
+decides for work/; a taken name gets a date; the "chosen" still of a still sidecar is used, and the 58 are back in refs/;
+each run keeps its own undo script; publish-run.mjs looks for the record in the published folder; audit-docs.py fails while
+a published set is in out/work, so the push cannot go out without the tidy. Nothing was deleted: 23042 files before,
+23045 after (the run writes its own log and undo script).
+
+**Rule.** A step that must happen at every close is checked by the gate, not remembered by a script.
+
+**Tripwire:** check_out_tidy in scripts/audit-docs.py; test_p531_* in test_tidy_out.py and test_publish_run.py
+
+**Status:** FIXED

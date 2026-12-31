@@ -16,10 +16,14 @@
 #   commit-msgs/     commit_msg_*.txt, msg_*.txt
 #   misc/            the rest that is clearly ours (txt/json/md not read by any tool)
 # and out/deliverables/ for files meant for the operator (FB cover and avatar, the Sol audit zip, loose mp4/jpg).
+# P531: the subfolders of out/ too. KEEP_DIRS stay (tools read them); a folder that names a published
+# set (publish-js-2449, prev6015, qa528, hv5-frames-en) goes into that set's _files/; the rest goes to
+# _archive/dirs/ once it is two days old. A work/ folder is published when the tracker names its slug
+# (the HV shorts have no number); one with no reel and untouched for a week goes to _archive/work-old/.
 # P444: out/refs/ too - a still that no scene was animated from (assets/scene-prompts/*.json "image")
 # and the registry does not name goes to out/refs/_unused/ once its set is published; logs and .done
 # markers in refs/ go to _archive/logs/refs/. docs-set.py runs --apply at every set close.
-import csv, io, os, re, sys, shutil
+import csv, io, os, re, sys, shutil, time
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(REPO, 'out')
@@ -28,7 +32,12 @@ KEEP_EXACT = {'candidate-translations.json', 'candidate-translations.reviewed.js
               'candidates-dorar.json', 'candidates-dropped.json', 'candidates.json', 'matn-number-report.json',
               'matn-verify-report.json', 'diacritic-audit.json', 'he-refs.txt', 'source-queries.txt',
               'source-refs.txt', 'tajik-translations.json', 'uzbek-scripts.json', 'model-probe.json',
-              'model-probe.txt', 'last-parse-failure.txt', '_tidy_plan.csv', '_tidy_undo.ps1'}
+              'model-probe.txt', 'last-parse-failure.txt', '_tidy_plan.csv', '_tidy_undo.ps1',
+              'hadeethenc-map.tsv', '_devserver.pid'}
+KEEP_DIRS = {'backgrounds', 'refs', 'work', 'published', '_archive', '_legacy', 'deliverables', 'fonts',
+             'library-narration', 'source-cache', 'talking', 'views'}
+DIR_ALIAS = {'hv5': 'hv-five-nights', 'hvr': 'hv-rajab-fake'}   # their page frames, before the slug was used
+DIR_AGE, WORK_AGE, LOOSE_AGE = 2, 7, 14                          # days
 LIVE_SET_FILE = re.compile(r'^(caption-(\d+)(-[a-z]{2})?(-tg-video)?\.(txt|json)|draft-[a-z-]+?-(\d+)-[a-z]{2}\.txt|'
                            r'set-(\d+)\.json|tg-(\d+)\.(json|log)|clips-(\d+)\.json|render-[a-z-]+?-(\d+)\.(json|log)|'
                            r'platform-(\d+)\.md|cover-(\d+)-[a-z]{2}\.jpg)$')   # P374: covers + platform texts
@@ -39,6 +48,47 @@ LOG = {'.log', '.err', '.out'}
 def published_numbers():
     t = io.open(os.path.join(REPO, 'reel-tracker.md'), encoding='utf-8-sig').read()
     return set(re.findall(r'^\| R\d+ \| [\d-]+ \| [^|#]*#(\d+) \|', t, re.M))
+
+
+def published_slugs():
+    """P531: the slug column of the tracker - the HV shorts carry no hadith number in theirs."""
+    t = io.open(os.path.join(REPO, 'reel-tracker.md'), encoding='utf-8-sig').read()
+    rows = [[c.strip() for c in l.split('|')] for l in t.splitlines() if re.match(r'^\| R\d+ \|', l)]
+    return {c[10] for c in rows if len(c) > 10 and re.match(r'^[a-z][a-z0-9-]+$', c[10])}
+
+
+def hv_slug(name, slugs):
+    """hv-five-nights-en.html, hv-rajab-page.html, hv5-frames-en -> the slug of that HV short, or None. PURE."""
+    for alias, slug in DIR_ALIAS.items():
+        if name.startswith(alias + '-') and slug in slugs:
+            return slug
+    hits = [s for s in slugs if s.startswith('hv-') and name.startswith('-'.join(s.split('-')[:2]) + '-')]
+    return hits[0] if len(hits) == 1 else None
+
+
+def classify_dir(name, known, slugs, age_days):
+    """P531. PURE. (kind, value, why) for one folder at the top of out/: kind is keep, set, slug or archive."""
+    if name in KEEP_DIRS:
+        return 'keep', None, 'a tool reads it'
+    hv = hv_slug(name, slugs)
+    if hv:
+        return 'slug', hv, 'published HV short'
+    num = set_number(name, known | UNPUBLISHED)
+    if num in UNPUBLISHED:
+        return 'keep', None, 'set %s in work - stays' % num
+    if num:
+        return 'set', num, 'published set %s' % num
+    if age_days < DIR_AGE:
+        return 'keep', None, 'changed in the last %d days - stays' % DIR_AGE
+    return 'archive', os.path.join('_archive', 'dirs'), 'no tool reads it'
+
+
+def newest_age(path):
+    """Days since the newest file under path changed (the folder itself when it is empty)."""
+    if os.path.isfile(path):
+        return (time.time() - os.path.getmtime(path)) / 86400.0
+    t = [os.path.getmtime(os.path.join(r, f)) for r, _, fs in os.walk(path) for f in fs]
+    return (time.time() - (max(t) if t else os.path.getmtime(path))) / 86400.0
 
 
 def in_preparation(top_names, known):
@@ -56,13 +106,14 @@ def in_preparation(top_names, known):
 
 def set_number(name, known):
     stem = re.sub(r'^w\d+_', '', name)                     # w47_reg2749.py -> reg2749.py
+    stem = re.sub(r'\d{4}-\d{2}-\d{2}', '', stem)           # P531: a date is not a hadith number
     found = [n for n in re.findall(r'(?<!\d)(\d{2,5})(?!\d)', stem) if n in known]
     return found[0] if len(set(found)) == 1 else None
 
 
-def classify(name, known):
+def classify(name, known, age_days=0):
     ext = os.path.splitext(name)[1].lower()
-    if name in KEEP_EXACT or name.startswith('source-queries') or name.startswith('proposed-'):
+    if name in KEEP_EXACT:
         return None, 'tool input/output - stays'
     m = LIVE_SET_FILE.match(name)
     num = set_number(name, known | UNPUBLISHED)
@@ -75,6 +126,8 @@ def classify(name, known):
         # mid-run moved #6405's runner and logs while Kling was writing. They go with the set's
         # files when the tracker publishes it.
         return None, 'unpublished set %s, in work - stays' % num
+    if name.startswith(('source-queries', 'proposed-')) and age_days < LOOSE_AGE:
+        return None, 'tool input, recent - stays'
     if name.startswith('fb-') or ext in ('.zip', '.mp4', '.jpg', '.png'):
         return 'deliverables', 'for the operator'
     if name.startswith('commit_msg') or name.startswith('msg_') or re.match(r'^_?commit_?msg', name):
@@ -85,6 +138,8 @@ def classify(name, known):
         return os.path.join('_archive', 'scripts'), 'one-off script'
     if ext in ('.txt', '.json', '.md', '.csv'):
         return os.path.join('_archive', 'misc'), 'not read by any tool'
+    if age_days >= LOOSE_AGE:                                 # P531
+        return os.path.join('_archive', 'misc'), 'unrecognised, untouched for two weeks'
     return None, 'unrecognised - left in place'
 
 
@@ -96,6 +151,14 @@ def used_refs(repo=REPO):
     "image") or that the asset registry names. These stay in out/refs/."""
     import glob, json
     used = set()
+    # P531: a scene moved in code has no scene sidecar; its still is the "chosen" one of the still sidecar
+    for f in glob.glob(os.path.join(repo, 'assets', 'still-prompts', '*-still.json')):
+        try:
+            d = json.load(io.open(f, encoding='utf-8-sig'))
+        except (ValueError, OSError):
+            continue
+        if isinstance(d, dict) and isinstance(d.get('chosen'), int):
+            used.add('%s-%d.jpg' % (os.path.basename(f)[:-len('-still.json')].lower(), d['chosen']))
     for f in glob.glob(os.path.join(repo, 'assets', 'scene-prompts', '*.json')):
         try:
             d = json.load(io.open(f, encoding='utf-8-sig'))
@@ -142,42 +205,104 @@ def number_to_slugdir(num, slugs):
     return hits[0] if len(hits) == 1 else None
 
 
-def plan_work_moves(known):
+def stale_work(style):
+    """P531: names in work/<style>/ with no finished reel, no set file and nothing changed for a week."""
+    d, out = os.path.join(OUT, 'work', style), set()
+    for s in os.listdir(d) if os.path.isdir(d) else []:
+        p = os.path.join(d, s)
+        reel = any(f.endswith('-reel.mp4') for _, _, fs in os.walk(p) for f in fs)
+        num = re.search(r'(\d+)$', s)
+        if not reel and newest_age(p) >= WORK_AGE and not (num and os.path.exists(os.path.join(OUT, 'set-%s.json' % num.group(1)))):
+            out.add(s)
+    return out
+
+
+def plan_work_moves(known, slugs=()):
     moves = []
+    root = os.path.join(OUT, 'work')
+    for name in sorted(os.listdir(root)) if os.path.isdir(root) else []:        # P531: work/audition, a stray file
+        if name not in ('adults', 'kids') and newest_age(os.path.join(root, name)) >= WORK_AGE:
+            moves.append((os.path.join('work', name), os.path.join('_archive', 'work-old', name), 'old test'))
     for style in ('adults', 'kids'):
         d = os.path.join(OUT, 'work', style)
         if not os.path.isdir(d):
             continue
         for s in sorted(os.listdir(d)):
             src = os.path.join('work', style, s)
-            m = re.search(r'(\d+)$', s)
-            if s.startswith('nonexistent') or s.endswith('-9999'):
+            m = re.search(r'(\d+)$', s) if os.path.isdir(os.path.join(OUT, src)) else None
+            if s in slugs or (m and m.group(1) in known):
+                moves.append((src, os.path.join('published', style, s), 'published set'))
+            elif s in stale_work(style):
+                moves.append((src, os.path.join('_archive', 'work-old', style, s), 'no reel, untouched for a week'))
+            elif s.startswith('nonexistent') or s.endswith('-9999'):
                 moves.append((src, os.path.join('_legacy', 'work-tests', style, s), 'test folder'))
             elif m and m.group(1) in UNPUBLISHED:
                 continue                                    # current, not yet published - stays in work/
-            elif m and m.group(1) in known:
-                moves.append((src, os.path.join('published', style, s), 'published set'))
     return moves
+
+
+def free_name(target, src):
+    """P531: push.log is already in the archive -> push-20261230.log. A skip left such files at the top for good."""
+    if not os.path.exists(target):
+        return target
+    stem, ext = os.path.splitext(target)
+    stem += time.strftime('-%Y%m%d', time.localtime(os.path.getmtime(src)))
+    k, out = 1, stem + ext
+    while os.path.exists(out):
+        k += 1
+        out = '%s-%d%s' % (stem, k, ext)
+    return out
+
+
+def plan_dir_moves(known, slugs, slugdirs):
+    """P531: (source, destination folder, why) for the folders at the top of out/."""
+    moves, kept = [], []
+    for name in sorted(os.listdir(OUT)):
+        p = os.path.join(OUT, name)
+        if not os.path.isdir(p):
+            continue
+        kind, val, why = classify_dir(name, known, slugs, newest_age(p))
+        if kind == 'keep':
+            kept.append((name, why))
+        elif kind == 'archive':
+            moves.append((name, val, why))
+        else:
+            sd = number_to_slugdir(val, slugdirs) if kind == 'set' else next(((st, val) for st in slugdirs.get(val, ())), None)
+            moves.append((name, os.path.join('published', sd[0], sd[1], '_files') if sd else os.path.join('_archive', 'sets', val), why))
+    return moves, kept
+
+
+def restore_refs(used):
+    """P531: chosen stills an earlier run put in refs/_unused/ go back to refs/."""
+    d = os.path.join(OUT, 'refs', '_unused')
+    return [(os.path.join('refs', '_unused', n), 'refs', 'chosen still') for n in (sorted(os.listdir(d)) if os.path.isdir(d) else [])
+            if n.lower() in used and not os.path.exists(os.path.join(OUT, 'refs', n))]
 
 
 def main():
     apply = '--apply' in sys.argv
     known = published_numbers()
     slugs = slug_dirs()
+    pub = published_slugs()
     for style in ('adults', 'kids'):
         d = os.path.join(OUT, 'work', style)
         for s in (os.listdir(d) if os.path.isdir(d) else []):
-            m = re.search(r'(\d+)$', s)
-            if m and m.group(1) not in known and not s.endswith('-9999'):
+            m = re.search(r'(\d+)$', s) if os.path.isdir(os.path.join(d, s)) else None
+            if m and m.group(1) not in known and not s.endswith('-9999') and s not in stale_work(style):
                 UNPUBLISHED.add(m.group(1))
     UNPUBLISHED.update(in_preparation(os.listdir(OUT), known))   # P373
     rows, counts = [], {}
-    work_moves = plan_work_moves(known)
+    work_moves = plan_work_moves(known, pub)
+    dir_moves, dirs_kept = plan_dir_moves(known, pub, slugs)
     for name in sorted(os.listdir(OUT)):
         p = os.path.join(OUT, name)
         if not os.path.isfile(p):
             continue
-        dest, why = classify(name, known)
+        hv = hv_slug(name, pub)
+        if hv and slugs.get(hv):
+            dest, why = os.path.join('published', sorted(slugs[hv])[0], hv, '_files'), 'published HV short'
+        else:
+            dest, why = classify(name, known, newest_age(p))
         if dest and dest.startswith(os.path.join('_archive', 'sets')):
             num = dest.split(os.sep)[-1]
             sd = number_to_slugdir(num, slugs)
@@ -195,6 +320,7 @@ def main():
     refs_dir = os.path.join(OUT, 'refs')
     if os.path.isdir(refs_dir):
         used = used_refs()
+        ref_rows += restore_refs(used)
         for name in sorted(os.listdir(refs_dir)):
             if not os.path.isfile(os.path.join(refs_dir, name)):
                 continue
@@ -204,9 +330,14 @@ def main():
                 ref_rows.append((os.path.join('refs', name), dest, why))
     with io.open(os.path.join(OUT, '_tidy_plan.csv'), 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh); w.writerow(['file', 'to', 'why']); w.writerows(rows); w.writerows(work_moves)
-        w.writerows(ref_rows)
+        w.writerows(ref_rows); w.writerows(dir_moves)
     print('published sets known from the tracker: %d; in work, not yet published: %s' % (len(known), ', '.join(sorted(UNPUBLISHED)) or '-'))
     print('work/ set folders to move: %d (%s)' % (len(work_moves), ', '.join(sorted(set(m[2] for m in work_moves)))))
+    print('folders at the top of out/: %d to move, %d stay (%s)' % (
+        len(dir_moves), len(dirs_kept), ', '.join(n for n, _ in dirs_kept)))
+    if '--list' in sys.argv:
+        for m in work_moves + dir_moves:
+            print('   %s -> %s  (%s)' % m)
     for k in sorted(counts):
         print('  %-24s %d' % (k, counts[k]))
     left = [r for r in rows if not r[1]]
@@ -227,20 +358,26 @@ def main():
         except OSError as e:
             print('COULD NOT MOVE %s: %s (a file is open? close it and re-run)' % (src, e)); continue
         undo.append("Move-Item -LiteralPath '%s' -Destination '%s'" % (d.replace("'", "''"), s.replace("'", "''")))
-    for name, dest, _ in rows + ref_rows:
+    for name, dest, _ in rows + ref_rows + dir_moves:
         if not dest:
             continue
         d = os.path.join(OUT, dest); os.makedirs(d, exist_ok=True)
-        target = os.path.join(d, os.path.basename(name))
-        if os.path.exists(target):
-            print('SKIP (exists): ' + target); continue
+        target = free_name(os.path.join(d, os.path.basename(name)), os.path.join(OUT, name))
         try:
             shutil.move(os.path.join(OUT, name), target)
         except OSError as e:
             print('COULD NOT MOVE %s: %s' % (name, e)); continue
         undo.append("Move-Item -LiteralPath '%s' -Destination '%s'" % (target.replace("'", "''"), os.path.join(OUT, name).replace("'", "''")))
+    up = os.path.join(OUT, '_tidy_undo.ps1')
+    if not undo:
+        print('nothing moved; the last undo script is kept')
+        return 0
+    if os.path.exists(up):                                          # P531: one undo script per run
+        old = os.path.join(OUT, '_archive', 'logs')
+        os.makedirs(old, exist_ok=True)
+        shutil.move(up, os.path.join(old, '_tidy_undo-%s.ps1' % time.strftime('%Y%m%d-%H%M%S', time.localtime(os.path.getmtime(up)))))
     io.open(os.path.join(OUT, '_tidy_undo.ps1'), 'w', encoding='utf-8-sig').write('\r\n'.join(reversed(undo)) + '\r\n')
-    print('moved %d files; undo: out\\_tidy_undo.ps1' % len(undo))
+    print('moved %d files and folders; undo: out\\_tidy_undo.ps1' % len(undo))
     return 0
 
 

@@ -535,6 +535,21 @@ def check_verify_runs():
         warn('verify-runs', '%d report(s) from the last day not committed yet' % len(fresh))
 
 
+def check_out_tidy():
+    """P531: a set the tracker calls published must have left out/work/. P444 hung the tidy on docs-set.py;
+    sets closed by another script never ran it, and out/ filled up again without a word."""
+    if not os.path.isdir(os.path.join(ROOT, 'out', 'work')):
+        return
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('tidy_out', os.path.join(ROOT, 'scripts', 'tidy-out.py'))
+    t = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(t)
+    left = [m[0] for m in t.plan_work_moves(t.published_numbers(), t.published_slugs()) if m[2] == 'published set']
+    if left:
+        fail('out', '%d published set(s) still in out/work: %s - run python scripts/tidy-out.py --apply'
+             % (len(left), ', '.join(os.path.basename(x) for x in left)))
+
+
 def check_session_hook_parts():
     """Every part of the session-start output must have a handler, and fit.
 
@@ -648,6 +663,7 @@ def main():
     check_upskilling_due()
     check_pattern_index()
     check_verify_runs()
+    check_out_tidy()
     check_session_hook_parts()
     check_tripwires()
 

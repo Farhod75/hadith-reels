@@ -30,6 +30,21 @@ export function plan(platforms, langs, state) {
   return { todo, unknown };
 }
 
+// P531: tidy-out moves publish-<n>.json into the set's published folder. Without looking there a published
+// set reads as "nothing posted yet" and would go out twice. A set-<n>.json in out/ is a set in work: its own file.
+export function findState(out, n) {
+  const top = path.join(out, `publish-${n}.json`);
+  if (fs.existsSync(top) || fs.existsSync(path.join(out, `set-${n}.json`))) return top;
+  for (const style of ['adults', 'kids']) {
+    const root = path.join(out, 'published', style);
+    for (const slug of fs.existsSync(root) ? fs.readdirSync(root) : []) {
+      const f = path.join(root, slug, '_files', `publish-${n}.json`);
+      if (fs.existsSync(f)) return f;
+    }
+  }
+  return top;
+}
+
 // what a step returned: null = go on, "wait" = run it again, otherwise the reason to stop
 export function verdict(result) {
   if (!result || typeof result !== 'object') return null;
@@ -117,7 +132,7 @@ async function main(argv) {
   const langs = opt('--langs', LANGS.join(',')).split(',');
   if (platforms.some((p) => !PLATFORMS.includes(p)) || langs.some((l) => !LANGS.includes(l)))
     throw new Error('platform: meta, yt - TikTok is posted from the phone. langs: en, ru, uz, tj');
-  const stateFile = path.join(REPO, 'out', `publish-${n}.json`);
+  const stateFile = findState(path.join(REPO, 'out'), n);
   const state = fs.existsSync(stateFile) ? JSON.parse(fs.readFileSync(stateFile, 'utf8')) : {};
   const { todo, unknown } = plan(platforms, langs, state);
   if (unknown.length) throw new Error(`may already be posted: ${unknown.join(', ')} - check the platform, then edit ${path.relative(REPO, stateFile)}`);

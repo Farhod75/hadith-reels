@@ -52,6 +52,8 @@ writes out/_tidy_undo.ps1 - nothing is deleted) now does it at every set close:
 - a published set's work/{style}/{slug} -> published/{style}/{slug}, its loose files into
   that folder's `_files/`; a set not yet published keeps its work/ folder, and its live files
   (captions, drafts, set/render/tg/clips JSON) stay at the top of out/ where the tools read them;
+- folders at the top of out/ (P531): publish-js-<n>, prev<n>, qa<n>, frames of a published set -> that set's
+  `_files/`; other folders -> out/_archive/dirs/; the folders the tools read stay (KEEP_DIRS in the script);
 - one-off scripts, logs and commit messages -> out/_archive/{scripts,logs,commit-msgs,misc}/;
 - files meant for the operator -> out/deliverables/.
 Still at the top, against P106's data/: candidates*.json, candidate-translations.json and the

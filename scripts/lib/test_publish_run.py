@@ -42,3 +42,18 @@ def test_the_texts_file_is_written_before_the_steps_are_generated():
     with open(_RUN, encoding='utf-8') as f:
         src = f.read()
     assert src.index("'scripts/parse-platform.py'") < src.index("'scripts/publish-js.py'")
+
+
+def test_p531_the_record_of_a_tidied_set_is_found(tmp_path):
+    import pathlib, subprocess
+    mjs = pathlib.Path(__file__).resolve().parents[1] / 'publish-run.mjs'
+    files = tmp_path / 'published' / 'adults' / 'bukhari-2072' / '_files'
+    files.mkdir(parents=True)
+    (files / 'publish-2072.json').write_text('{}')
+
+    def ask():
+        code = "import(%r).then(m => console.log(m.findState(%r, '2072')))" % (mjs.as_uri(), str(tmp_path))
+        return pathlib.Path(subprocess.check_output(['node', '-e', code], text=True, encoding='utf-8').strip())
+    assert ask() == files / 'publish-2072.json'
+    (tmp_path / 'set-2072.json').write_text('{}')            # the same number in work again: its own record
+    assert ask() == tmp_path / 'publish-2072.json'

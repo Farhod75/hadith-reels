@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-444 patterns in 457 entries, frontier **P530**. The P-sequence is shared with
+445 patterns in 458 entries, frontier **P531**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -505,5 +505,6 @@ BEFORE changing it.
 - **P528** - a subtitle line ran over a scene change at a two-word clause
 - **P529** - generate-image.ps1 offered five variants, the API takes four
 - **P530** - an unscoped --commit rewrote the Uzbek Latin of 80 candidate rows
+- **P531** - out/ filled up again - the tidy was tied to one closing script and never looked at folders
 
-<!-- pattern-index-stamp entries=457 patterns=444 frontier=530 sha1=9abbddf252e45bb4e573d49cc7ec11865a9a46bb -->
+<!-- pattern-index-stamp entries=458 patterns=445 frontier=531 sha1=08da2d3d9f2e94e134513845bc0c9ebd2d5e73fa -->
