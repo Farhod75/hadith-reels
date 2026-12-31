@@ -9,7 +9,7 @@
 
 ## [2026-12-30d] - Sahih al-Bukhari #2072 published (R506-R509)
 
-- TG 682-685, IG+FB, YouTube; TikTok handed to the operator. FB AI label on all four (switch locked), badge not visible yet.
+- TG 682-685, IG+FB, YouTube; TikTok by the operator. FB AI label on all four (switch locked), badge not visible yet.
 - P528 confirmed on a real render: every scene starts a new subtitle line, no hand edits.
 
 ---

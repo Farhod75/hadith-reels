@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2072 (Food from the Work of Your Own Hand) - PUBLISHED 2026-12-30 (R506-R509, TG 682-685, YT a2Y1cHSn-To / pvMgY-kghR4 / 9FeC0gD5OW8 / sRKGwanrvtE, no claims; IG+FB by publish-run.mjs; TikTok handed to the operator); library 46c94668, slug bukhari-2072. Next reel: R510.**
+- **Sahih al-Bukhari #2072 (Food from the Work of Your Own Hand) - PUBLISHED 2026-12-30 (R506-R509, TG 682-685, YT a2Y1cHSn-To / pvMgY-kghR4 / 9FeC0gD5OW8 / sRKGwanrvtE, no claims; IG+FB by publish-run.mjs; TikTok by the operator); library 46c94668, slug bukhari-2072. Next reel: R510.**
 - Open: #2072 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
 - Open: 18 old hadith_candidates rows had text_uzbek_latin rewritten on 2026-12-30 (P530); earlier hand edits, if any, cannot be recovered. Staging only, nothing reads it.
 - Open: #6000 has no explanation page. HadeethEnc 4291 (ar/en/ru) carries Muslim's wording (الدابة, الخلائق) and more narrations, so fetch-explanation.py refuses it.

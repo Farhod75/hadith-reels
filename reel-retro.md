@@ -2835,7 +2835,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R506-R509 - Sahih al-Bukhari #2072 - 2026-12-30
-**Shipped:** EN, RU, UZ, TJ - TG 682-685, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 682-685, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** EN plural 'hands' for the singular يده (changed to 'hand'; RU «своих рук» kept by the operator's ruling); modern cribs in a medieval workshop, two peels and a blank lower frame in the bakery, dirty gloves beside food; a Kontext edit that repainted the old table white; EN cover title over the farmer's head.
 **Escaped to publish** none known.
 **Root causes** 'lower quarter plain' in a FLUX prompt draws a blank band; an edit prompt that does not name what must stay changes it.
