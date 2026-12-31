@@ -78,6 +78,11 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
   42 rows, 37,319 characters; 57 (row, language) pairs held back by
   scripts/narration-exclusions.json until their text is fixed. Waits for the operator's
   yes on that count; then `--narrate --max-chars 38000` and `publish-narration.py --commit`.
+  **2026-12-30: DONE** - 148 takes, 35,316 characters, every take compared with its text word by word (Scribe).
+  Still without Listen, each waiting for its text: Muslim #28 (the editor's note on a second version is inside the
+  matn), Tirmidhi #2616 (over the 1000-char limit; the route takes 1500 since P517), #2396, #4250, Ahmad #6626,
+  Bukhari #5971, #6009, Nasai #3104 (triage 2026-11-04), and Bukhari #6446 in TJ only ("ghani" for "ghina").
+  Bukhari #2554 gets its audio from its own reel.
 - **Not a finding, worth recording:** HR IS deployed - hadith-reels.vercel.app and
   www.hadithreels.com - with SUPABASE_SERVICE_ROLE_KEY, ANTHROPIC_API_KEY and
   ADMIN_PASSWORD set. Earlier notes here said "HR is not deployed"; they were wrong.

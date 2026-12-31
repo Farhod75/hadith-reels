@@ -18558,3 +18558,27 @@ card of the same citation; without one the upload is refused. sunnah.com's Engli
 **Tripwire:** test_p533_the_title_place_is_per_language_and_bounded
 
 **Status:** FIXED
+
+---
+
+## PATTERN 534: the library narration would have put companions' words in the Prophet's mouth
+
+**Date:** 2026-12-30  **Repo:** hadith-reels  **Severity:** integrity; caught before any audio was bought
+
+**What happened.** The plan for the last Listen takes opened six hadiths with "... narrated that the Prophet said:" although
+the matn begins with somebody else speaking: "O Messenger of Allah, we consider jihad ..." (#1520), "It was said ..." (#99),
+also #527, #6423, #6570, #6938. P418 had solved this for reels; narrate-library.py was written earlier (P370) and never got it.
+Three takes also carried [brackets], which the voice model can take for a stage direction.
+
+**Fix.** The six rows are in the `report` list of narration-exclusions.json and use the P418 lead-in. A row whose English matn
+opens with other people's words and is not listed is skipped with the reason. Brackets are removed, their words are read.
+The published takes were scanned with the same rule: 12 such rows, all with the right lead-in already.
+
+**Also.** The first check of the audio passed everything, because scribe_align merges words and hides a gap. A control
+with five words cut out showed it. The check used compares word by word and catches three missing words.
+
+**Rule.** Read the texts before paying for the voice, and test a check on a broken sample before trusting its zero.
+
+**Tripwire:** test_p534_* in scripts/lib/test_narrate_library.py
+
+**Status:** FIXED

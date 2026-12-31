@@ -20,9 +20,11 @@ def row(id_, coll, num, **kw):
     return r
 
 
-def lead(narrator, lang):
+def lead(narrator, lang, mode='prophet'):
     if narrator == 'Unknown':
         raise KeyError(narrator)
+    if mode == 'report':
+        return '%s reported (%s):' % (narrator, lang)
     return '%s said (%s):' % (narrator, lang)
 
 
@@ -84,3 +86,21 @@ def test_exclusions_file_parses_and_defaults_to_all_languages():
     assert ex[('f9401679-728a-4352-9196-7557bb955f33', 'uz')]
     assert ('f9401679-728a-4352-9196-7557bb955f33', 'en') not in ex
     assert ('ce411224-c8ef-4dff-a733-53e19c8256b5', 'ru') in ex
+
+
+def test_p534_a_companions_words_are_never_put_in_the_prophets_mouth():
+    r = row('q', 'Sahih al-Bukhari', '1520', text_english='O Messenger of Allah, shall we not perform jihad? He said: No.')
+    jobs, skips = jobs_for([r])
+    assert jobs == [] and all('P534' in why for _, _, why in skips)
+    jobs, _ = nl.plan([r], {}, lead, {}, set(), {'q'})
+    assert len(jobs) == 4 and jobs[0]['text'].startswith('Abu Hurairah reported (en): "O Messenger')
+    for opening in ('Which deed is most beloved to Allah? He said: Prayer on time.', 'It was said: O Messenger of Allah',
+                    'The Messenger of Allah came to me in the morning and said: No servant'):
+        assert nl.NOT_HIS_WORDS.search(opening), opening
+    for his in ('Shall I not inform you of the greatest of the major sins? - three times.', 'Avoid the seven destructive sins. They said'):
+        assert not nl.NOT_HIS_WORDS.search(his), his
+
+
+def test_p534_brackets_are_not_sent_to_the_voice():
+    jobs, _ = jobs_for([row('b', 'Sahih al-Bukhari', '1', text_english='was to [attain] some gain.')])
+    assert jobs[0]['text'].endswith('"was to attain some gain."')

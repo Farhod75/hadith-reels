@@ -1,3 +1,11 @@
+## [2026-12-30h] - Listen for the rest of the library (P534)
+
+- 148 takes (38 hadiths, 35,316 characters) narrated and published; nothing was missing in a word-by-word comparison.
+- narrate-library.py no longer says "the Prophet said" before a matn that opens with a companion's words (P418 form,
+  `report` list in narration-exclusions.json); brackets are not sent to the voice; `--skip <slug>`.
+
+---
+
 ## [2026-12-30g] - P533: make-covers.py --title-at
 
 - The cover title can be moved per language, so that it does not cover a person or an object.

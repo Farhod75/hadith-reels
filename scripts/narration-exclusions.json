@@ -17,6 +17,17 @@
     {"id": "80d4f0c4-8a74-4d4c-9dc1-482b8c92400f", "ref": "Jami at-Tirmidhi #2396", "reason": "grade disputed - hasan gharib; Zubair Ali Zai da'if (triage 2026-11-04)"},
     {"id": "b91dc905-ff3d-4140-9d65-49d45e7148cb", "ref": "Sahih Muslim #2699", "reason": "matn-vs-number gate MISMATCH (triage 2026-11-04)"},
     {"id": "8cf484b6-cc65-4491-b68a-4098761f51be", "ref": "Sunan Ibn Majah #4250", "reason": "grade disputed - many weak verdicts on Dorar (2026-11-04)"},
-    {"id": "c8ffd22e-5402-461e-8735-65599694f597", "ref": "Jami at-Tirmidhi #1987", "reason": "fragment - missing the third clause (2026-11-04)"}
+    {"id": "c8ffd22e-5402-461e-8735-65599694f597", "ref": "Jami at-Tirmidhi #1987", "reason": "fragment - missing the third clause (2026-11-04)"},
+    {"id": "6ead00f9-5f29-4ba8-ac47-f2d2e6dd6deb", "ref": "Sahih Muslim #28", "reason": "the editor's note on a second version (and in a narration...) sits inside the matn and would be read as the Prophet's words (P534)"},
+    {"id": "737240f9-992e-4320-8808-969b59932ab8", "ref": "Sahih al-Bukhari #6446", "langs": ["tj"], "reason": "TJ says ghani (a rich person) for ghina (richness) - fix the word first (P534)"}
+  ],
+  "_report": "P534: the matn opens with the companion's own account, so the lead-in stops at narrated (P418 report form).",
+  "report": [
+    {"id": "8f2216e6-e8bb-400b-b190-1597402de7c8", "ref": "Sahih al-Bukhari #99"},
+    {"id": "c7da2a71-a3fd-4900-8aa6-b6875db33564", "ref": "Sahih al-Bukhari #527"},
+    {"id": "6090cd9f-a069-48e5-b452-4b2ff2238df9", "ref": "Sahih al-Bukhari #1520"},
+    {"id": "359b5114-acde-4d3a-9f05-b63f757dd11e", "ref": "Sahih al-Bukhari #6423"},
+    {"id": "a81fb9be-5bcf-45ca-9cc7-f1844c8e6097", "ref": "Sahih al-Bukhari #6570"},
+    {"id": "1dc461d8-ce3e-421d-8497-64625155de43", "ref": "Sahih al-Bukhari #6938"}
   ]
 }

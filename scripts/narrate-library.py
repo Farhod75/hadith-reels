@@ -82,6 +82,25 @@ def quote_matn(matn, lang):
     return u'«' + body + u'».'
 
 
+def unbracket(s):
+    """P534: eleven_v4 can take [words in brackets] for a stage direction and drop them.
+    The translator's added words are read, the brackets are not."""
+    return re.sub(r'\[([^\]]*)\]', r'\1', s)
+
+
+# P534: the English matn opens with somebody speaking to or about the Prophet, not with his words.
+NOT_HIS_WORDS = re.compile(
+    r"^\W*(O Messenger|O Prophet|It was said|I (said|asked|heard|came)|We (said|were)|A man|"
+    r"The (Messenger of Allah|Prophet))\b|^[^.!]{0,120}\?\W+He said\b", re.I)
+
+
+def load_report(path=os.path.join(HERE, 'narration-exclusions.json')):
+    """P418/P534: ids whose matn opens with the companion's own account."""
+    if not os.path.exists(path):
+        return set()
+    return {e['id'] for e in json.load(io.open(path, encoding='utf-8')).get('report', [])}
+
+
 def load_exclusions(path=os.path.join(HERE, 'narration-exclusions.json')):
     if not os.path.exists(path):
         return {}
@@ -93,7 +112,7 @@ def load_exclusions(path=os.path.join(HERE, 'narration-exclusions.json')):
     return out
 
 
-def plan(rows, index_items, leadin_fn, exclusions, in_production):
+def plan(rows, index_items, leadin_fn, exclusions, in_production, report=frozenset()):
     """-> (jobs, skips). A job: {id, ref, slug, lang, text}. Pure: no I/O."""
     keys = {}
     for r in rows:
@@ -118,15 +137,18 @@ def plan(rows, index_items, leadin_fn, exclusions, in_production):
                 why = 'excluded: ' + exclusions[(r['id'], lang)]
             elif slug in in_production:
                 why = 'reel in production (out/work/adults/%s)' % slug
+            elif r['id'] not in report and NOT_HIS_WORDS.search(r.get('text_english') or ''):
+                why = "opens with someone else's words: add the row to \"report\" (P534)"
             if why:
                 skips.append((ref, lang, why))
                 continue
             try:
-                lead = leadin_fn(r['narrator'], lang)
+                lead = (leadin_fn(r['narrator'], lang, 'report') if r['id'] in report
+                        else leadin_fn(r['narrator'], lang))
             except KeyError:
                 skips.append((ref, lang, 'no lead-in for narrator %r' % r.get('narrator')))
                 continue
-            text = lead + ' ' + quote_matn(r[COLS[lang]], lang)
+            text = lead + ' ' + quote_matn(unbracket(r[COLS[lang]]), lang)
             if len(text) > TTS_LIMIT:
                 skips.append((ref, lang, '%d chars > %d (P354)' % (len(text), TTS_LIMIT)))
                 continue
@@ -183,6 +205,8 @@ def main(argv=None):
     ap.add_argument('--max-chars', type=int, default=0, help='spend cap for --narrate')
     ap.add_argument('--langs', nargs='*', choices=LANGS, default=list(LANGS))
     ap.add_argument('--limit', type=int, default=0, help='at most this many takes')
+    ap.add_argument('--skip', nargs='*', default=[], metavar='SLUG',
+                    help='sets another chat is producing, e.g. bukhari-2554')
     a = ap.parse_args(argv)
 
     import narrator_leadin as nl
@@ -198,8 +222,8 @@ def main(argv=None):
         index = {}
     work = os.path.join(REPO, 'out', 'work', 'adults')
     in_prod = set(os.listdir(work)) if os.path.isdir(work) else set()
-    jobs, skips = plan(rows, index.get('items', {}), lambda n, l: nl.leadin(n, l, table),
-                       load_exclusions(), in_prod)
+    jobs, skips = plan(rows, index.get('items', {}), lambda n, l, mode='prophet': nl.leadin(n, l, table, mode),
+                       load_exclusions(), in_prod | set(a.skip), load_report())
     jobs = [j for j in jobs if j['lang'] in a.langs]
     if a.limit:
         jobs = jobs[:a.limit]

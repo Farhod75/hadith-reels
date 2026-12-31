@@ -676,7 +676,9 @@ If you add or remove a route or module, change this list in the same commit.
 - `narrate-library.py` — Listen for rows with no reel (P370): records the reel S block
   (lead-in + quoted matn) via /api/tts into out/library-narration/, which
   publish-narration.py reads. Dry run unless `--narrate --max-chars N` (paid). Rows in
-  `scripts/narration-exclusions.json` are never read aloud - fix the row, then remove it.
+  `scripts/narration-exclusions.json` are never read aloud - fix the row, then remove it. Its `report` list
+  names rows whose matn opens with the companion's words; the lead-in then stops at "reported" (P534).
+  `--skip <slug>` leaves out a set that another chat is producing.
 - `list-library.py` — unused library rows; `--notes` adds every line of reel-tracker.md and
   OPEN_ITEMS.md that mentions each number (P372) - run it before choosing a set;
   `--row N` (`--candidates`) is the four-language side-by-side read.
