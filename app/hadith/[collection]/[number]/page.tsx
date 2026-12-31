@@ -13,6 +13,8 @@ import { UI } from '@/lib/ui-strings'
 import { COLLECTIONS, NARRATORS } from '@/lib/refs'
 import { EXPLANATIONS } from '@/lib/explanations-registry'
 import { EXPLAIN_UI, collectionFromSlug, type SiteLang, type Explanation } from '@/lib/explanations'
+import { videoId } from '@/lib/videos'
+import HadithVideo from '@/components/HadithVideo'
 
 export const dynamic = 'force-dynamic'
 
@@ -92,6 +94,7 @@ export default async function HadithPage({ params, searchParams }: { params: Par
   const { row, explanation, collection, number } = d
   const tr = row ? translation(row, lang) : null
   const self = `/hadith/${(await params).collection.toLowerCase()}/${number}`
+  const video = videoId(`${(await params).collection}-${number}`, lang)
 
   return (
     <main lang={UI[lang].htmlLang} className="min-h-screen bg-gray-50">
@@ -132,6 +135,10 @@ export default async function HadithPage({ params, searchParams }: { params: Par
             <p className="text-base text-gray-800 leading-relaxed">{tr.text}</p>
             {tr.fallback && <p className="text-xs text-gray-400 mt-1">{t.translationFallback}</p>}
           </div>
+        )}
+
+        {video && (
+          <HadithVideo key={video} id={video} title={`${local(COLLECTIONS, collection, lang)} №${number}`} play={t.playReel} open={t.openReel} />
         )}
 
         {/* P389: the reel narrated part of a longer hadith - the full text, as the source translated it */}

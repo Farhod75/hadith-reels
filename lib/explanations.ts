@@ -93,7 +93,7 @@ export const EXPLAIN_UI: Record<SiteLang, {
   sourceOf: string; verbatim: string; references: string; original: string
   noLang: string; noExplanation: string; checkSource: string; translationFallback: string
   fullHadith: string; excerptNote: string; events: string; translationPending: string; seeAlso: string
-  partHeading: string; partNote: string
+  partHeading: string; partNote: string; playReel: string; openReel: string
 }> = {
   en: {
     back: '← Hadith Reels',
@@ -116,6 +116,8 @@ export const EXPLAIN_UI: Record<SiteLang, {
     seeAlso: 'See also',
     partHeading: 'Part of the hadith explained',
     partNote: 'The explanation below is for this part of the hadith, as the source gives it.',
+    playReel: 'Play the reel',
+    openReel: 'Open on YouTube ↗',
   },
   ru: {
     back: '← Hadith Reels',
@@ -138,6 +140,8 @@ export const EXPLAIN_UI: Record<SiteLang, {
     seeAlso: 'См. также',
     partHeading: 'Часть хадиса, к которой дано разъяснение',
     partNote: 'Разъяснение ниже относится к этой части хадиса — так, как её приводит источник.',
+    playReel: 'Смотреть рилс',
+    openReel: 'Открыть на YouTube ↗',
   },
   uz: {
     back: '← Hadith Reels',
@@ -160,6 +164,8 @@ export const EXPLAIN_UI: Record<SiteLang, {
     seeAlso: 'Яна қаранг',
     partHeading: 'Шарҳ берилган қисм',
     partNote: 'Қуйидаги шарҳ ҳадиснинг манбада келтирилган шу қисмига тегишли.',
+    playReel: 'Рилсни кўриш',
+    openReel: 'YouTube’да очиш ↗',
   },
   tj: {
     back: '← Hadith Reels',
@@ -182,5 +188,7 @@ export const EXPLAIN_UI: Record<SiteLang, {
     seeAlso: 'Инчунин нигаред',
     partHeading: 'Қисме, ки шарҳ дода шудааст',
     partNote: 'Шарҳи зерин ба ҳамин қисми ҳадис тааллуқ дорад, чунон ки манбаъ овардааст.',
+    playReel: 'Тамошои рилс',
+    openReel: 'Дар YouTube кушодан ↗',
   },
 }

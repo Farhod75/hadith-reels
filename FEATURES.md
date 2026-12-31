@@ -8,6 +8,13 @@ the source has them. EN / RU / UZ / TJ toggle; a language the source lacks says 
 the languages it has. A library card with an explanation gets a "📖 Шарҳ" button. A hadith
 with none says it has not been added - nothing is generated (HARD RULE 8) (P387).
 
+### The reel on the hadith page (`components/HadithVideo.tsx`, `scripts/site-videos.py`)
+
+The hadith page plays that hadith's YouTube reel in the page's language, and a library card with a reel gets a
+"🎬" button. `content/videos.json` maps hadith and language to the video; `site-videos.py --write` builds it from our
+own channel at every set close. The newest adults reel is used; HV shorts about fabricated reports are never shown as
+a reel of the hadith they cite. The page loads one still picture; the player (youtube-nocookie.com) is created on click.
+
 ### Public site in four languages (`lib/ui-strings.ts`)
 
 The EN / RU / UZ / TJ toggle changes the whole page, not only the hadith text: tabs, search,

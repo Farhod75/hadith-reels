@@ -5,6 +5,7 @@ import { UI } from '@/lib/ui-strings'
 import { TAG_CANONICAL, TAG_FORMS } from '@/lib/tags'
 import { COLLECTIONS, NARRATORS } from '@/lib/refs'
 import { hasExplanation, hadithPagePath } from '@/lib/explanations'
+import { hasVideo } from '@/lib/videos'
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 // P360: no 'ar'. AR is out of scope (P118) - nothing in the library is an Arabic
@@ -196,6 +197,12 @@ function HadithCard({ hadith, lang, audioUrl }: { hadith: Hadith; lang: Lang; au
           <a href={hadith.source_url} target="_blank" rel="noopener noreferrer"
             className="text-xs px-3 py-1.5 rounded-lg border border-gray-200 text-gray-500 hover:bg-gray-50 transition-colors">
             {UI[lang].source}
+          </a>
+        )}
+        {hasVideo(hadith.collection, hadith.hadith_number, lang) && (
+          <a href={hadithPagePath(hadith.collection, hadith.hadith_number, lang)} data-testid="reel-link"
+            className="text-xs px-3 py-1.5 rounded-lg border border-indigo-200 text-indigo-700 hover:bg-indigo-50 transition-colors">
+            {UI[lang].reel}
           </a>
         )}
         {/* P387: the hadith's explanation page - only when a sourced explanation exists */}

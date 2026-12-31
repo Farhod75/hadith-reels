@@ -26,3 +26,19 @@ test('an unknown collection is a 404, not an empty page', async ({ page }) => {
   const res = await page.goto(`${BASE_URL}/hadith/riyad/1`)
   expect(res?.status()).toBe(404)
 })
+
+test('the reel plays in the page language, and YouTube loads only on click', async ({ page }) => {
+  await page.goto(`${BASE_URL}/hadith/bukhari/2072?lang=ru`)
+  const video = page.getByTestId('hadith-video')
+  await expect(video.locator('iframe')).toHaveCount(0)
+  await video.getByRole('button').click()
+  await expect(video.locator('iframe')).toHaveAttribute('src', /youtube-nocookie\.com\/embed\/pvMgY-kghR4/)
+  await page.goto(`${BASE_URL}/hadith/bukhari/2072?lang=tj`)
+  await expect(page.getByTestId('hadith-video').getByRole('link')).toHaveAttribute('href', /sRKGwanrvtE/)
+})
+
+test('a hadith without a reel shows no player', async ({ page }) => {
+  await page.goto(`${BASE_URL}/hadith/bukhari/6938?lang=ru`)
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  await expect(page.getByTestId('hadith-video')).toHaveCount(0)
+})

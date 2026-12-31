@@ -535,6 +535,20 @@ def check_verify_runs():
         warn('verify-runs', '%d report(s) from the last day not committed yet' % len(fresh))
 
 
+def check_site_videos():
+    """A reel the tracker links on YouTube must be on its hadith page: content/videos.json is written at set
+    close by site-videos.py, and a step nobody checks is a step that gets skipped (P531)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('site_videos', os.path.join(ROOT, 'scripts', 'site-videos.py'))
+    v = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(v)
+    table = json.loads(read(v.OUT))
+    miss = sorted({k[0] for k in v.tracker_links(read(TRACKER)) if k[1] not in table.get(k[0], {})})
+    if miss:
+        fail('site', '%d hadith(s) with a YouTube link in the tracker have no reel on the site: %s - run python '
+             'scripts/site-videos.py --write' % (len(miss), ', '.join(miss[:6])))
+
+
 def check_out_tidy():
     """P531: a set the tracker calls published must have left out/work/. P444 hung the tidy on docs-set.py;
     sets closed by another script never ran it, and out/ filled up again without a word."""
@@ -664,6 +678,7 @@ def main():
     check_pattern_index()
     check_verify_runs()
     check_out_tidy()
+    check_site_videos()
     check_session_hook_parts()
     check_tripwires()
 

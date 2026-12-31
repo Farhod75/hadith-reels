@@ -670,6 +670,9 @@ If you add or remove a route or module, change this list in the same commit.
   2026-10-04, the .txt containing the row's translation) to the public Supabase bucket
   `narration` and rewrites its index.json; the public library's Listen plays it (P362).
   Dry run unless `--commit`; unchanged files skipped. **Run at every set close.**
+- `site-videos.py` — content/videos.json: the YouTube reel each hadith page shows, per language, read from our
+  channel. Dry run unless `--write`. **Run at every set close**, after the tracker rows and before the commit;
+  audit-docs.py fails the push when a reel linked in the tracker is missing from it.
 - `narrate-library.py` — Listen for rows with no reel (P370): records the reel S block
   (lead-in + quoted matn) via /api/tts into out/library-narration/, which
   publish-narration.py reads. Dry run unless `--narrate --max-chars N` (paid). Rows in

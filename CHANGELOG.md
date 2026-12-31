@@ -1,3 +1,12 @@
+## [2026-12-30f] - The YouTube reel on every hadith page
+
+- hadithreels.com/hadith/<collection>/<number> plays the reel in the page's language; a library card with a reel gets a Reel button.
+- scripts/site-videos.py reads our channel (read only) and writes content/videos.json: 122 hadiths, 487 reels; 260 tracker links checked, none disagree. No reel: bukhari-1773; bukhari-1 has no TJ.
+- YouTube is loaded on click only (youtube-nocookie.com); CSP frame-src allows that host alone.
+- audit-docs.py fails when a reel linked in the tracker is missing from content/videos.json.
+
+---
+
 ## [2026-12-30f] - P532: the isnad stays out of a sourced matn
 
 - source-candidates.py: --matn-only, the narrator from Dorar, a mark on a text that still carries the chain; upload-candidates.py refuses such rows.
