@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b6077-turn4",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "A wide loose shawl of plain cloth now falls from each turban over the side of the head down to the shoulder and completely hides the face of both men, so that no face, no nose and no beard is visible, only cloth. Keep everything else exactly the same: the two men standing back to back with folded arms, the dark blue robe and white turban on the left, the ochre robe and grey turban on the right, the gap between them, the stone bridge, the stream, the willow trees, the light, the colours and the framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b6077-turn-4.jpg",
+                   "sha256":  "e585c89a771a188e0d5995044ed71a3589f842d9a61547faae7949135f767335",
+                   "bytes":  1166820
+               },
+    "submitted_utc":  "2026-12-31T20:44:26.2634427Z",
+    "completed_utc":  "2026-12-31T20:44:33.3018316Z",
+    "output":  {
+                   "file":  "out\\refs\\b6077-turn4.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8acab/l3KEIRF4Q-nuYqFw930n5_5412425caa5b4c91874b762b7cae3589.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  4152313418
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6077-houses",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh century Arabia, a green upland valley near Taif at blue dusk. Two simple old houses of plain mud brick and rough stone with flat roofs stand facing each other across a narrow empty earth lane. In the house on the left one small square window glows with warm golden oil light. In the house on the right the small square window is completely dark. The lane between the two houses is empty and silent, low green shrubs and pomegranate bushes along the walls, soft blue hills behind, a clear evening sky with a few first stars. No people, no animals, no minaret, no dome, no glass, no wires. Feeling of a silent quarrel between two neighbours, cold distance, sadness. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2cdd4-649c-7fc0-8012-ab097d04ba4b",
+  "submitted_utc": "2026-12-31T20:39:38.0266149Z",
+  "completed_utc": "2026-12-31T20:39:54.6348462Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6077-houses-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac8f/Bsur03JsMAUQMDRvsO-cm_hrDE9X1P.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6077-houses-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac8f/1-L8SKuSvjVGEHHlkmw_m_gY4Q5JaP.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6077-houses-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac8f/7cH6jT76Yc9vu70vC8zGx_MYBEEnNs.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6077-houses-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac8f/KXb6x8_OO7xXVIOsmmRX9_Q50gDr0p.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1125683905
+}

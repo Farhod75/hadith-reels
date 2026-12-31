@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6077-salam",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asia, a wide old stone footbridge over a clear stream, green willow trees, warm golden morning sunlight. Exactly two men on the bridge. The man on the left, seen from behind at a three-quarter angle, wears a long plain dark blue robe with long sleeves and a white turban. He steps toward the other man and holds out one open right hand to him in a friendly greeting at chest height, his left arm hangs down. The man on the right wears a long plain ochre robe with long sleeves and a grey turban, he stands with his back to the camera and begins to turn toward the outstretched hand. No faces visible, only the backs of the turbans. Two people only, each has two arms and two hands with five fingers. Feeling of relief, warmth, humility and reconciliation. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2cdd5-3df7-74f1-afdd-ad8c96867271",
+    "submitted_utc":  "2026-12-31T20:40:33.8490505Z",
+    "completed_utc":  "2026-12-31T20:40:50.2299990Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6077-salam-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac94/Jsj6dtr2v8a8tdrX16fsj_JH5S262L.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6077-salam-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac94/haSoz9hrP5QNX5pvcfIrR_KGoih0n5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6077-salam-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac94/Nkq9g-CJhRappGRazzAvk_bR47VGS0.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6077-salam-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac94/K5uh8YM7G-rPhQWa6TGp3_72a0USt1.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1833605502
+}

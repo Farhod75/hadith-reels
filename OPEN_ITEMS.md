@@ -24,7 +24,9 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2554 (Every One of You Is a Shepherd) - PUBLISHED 2026-12-31 (R510-R513, TG 686-693, YT xxJw8EhJ18U / u-hEqzuOQ88 / PuEkKfHZqS8 / EetEMRrIpmc, no notices; IG+FB by publish-run.mjs, AI badge seen on all four; TikTok by the operator); library f6da7138, slug bukhari-2554. Next reel: R514.**
+- **Sahih al-Bukhari #6077 (The Better One Says Salam First) - PUBLISHED 2026-12-31 (R514-R517, TG 694-697, YT Wk7We3nV_yY / mbo0ASfBff8 / zIqNXg4V6-k / a-5ZgFm9JGw, no notices; IG+FB by publish-run.mjs, FB AI label switched on and saved on all four: EN 2007001193615385, RU 1894800731650617, UZ 1864583781519183, TJ 1532746918783131; TikTok handed to the operator); library b5065495, slug bukhari-6077. Next reel: R518.**
+- Open: #6077 has no explanation page yet, and no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes. `book` is empty on the row (item: backfill-book.py).
+- DONE 2026-12-31 (P535): register-clips.py adds one new clip to a registered set.
 - Open: #2554 has no explanation page yet. HadeethEnc 5819 fits in all five languages (dry run clean). Its Tajik hadith text names Ibn Mas'ud instead of Ibn Umar; the page does not show that field. Waits for the operator's yes.
 - DONE 2026-12-31 (P524): confirmed on a slow link. Telegram took about 10 minutes per 12-14 MB reel (30-50 KB/s); all four were posted once, in order, with no lost answer.
 - Open: #2072 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.

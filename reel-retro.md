@@ -2857,3 +2857,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Operator corrections of the assistant:** firewood looked unnatural; a cradle may not read for English viewers; the book must be in the mother's hands; then lower, not over her head.
 **The finding:** for a reader seen from behind, ask for a three-quarter back view with the book at chest height; a strict back view lifts the book over the head or gives extra hands.
 **Books map:** Usvai Hasana vol. II p.202, vol. III pp.119 and 148 quote this hadith (Bukhari, Wasaya 9); nothing in Ar-Raheeq or Ibn Hisham.
+
+---
+
+## R514-R517 - Sahih al-Bukhari #6077 - 2026-12-31
+**Shipped:** EN, RU, UZ, TJ - TG 694-697, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** the machine Tajik said 'three days and nights' for three nights and added words in brackets; faces visible in all four first stills of the men turning away; the same men seen from behind looked like friends on a walk; a phone held screen outwards; an edit of the shoes that took away one leg and a foot; a push-in that would have cut the boots at the frame edge (zoom 1.0 + 0.04).
+**Escaped to publish** none known.
+**Root causes** the narrator was not in lib/refs.ts when the candidate was uploaded, so promote skipped the row and the name was set on the candidate by hand; "seen from behind" and "turned away from each other" cannot both show in one frame without covering the faces.
+**Prevention landed** P535 (one new clip joins a registered set). Abu Ayyub al-Ansari added to refs.ts and narrator_ar.py.
+**Prevention deferred** add a missing narrator BEFORE upload-candidates.py; plan-scenes.py writes `sidecar` where FLUX stills need `still_sidecar` (changed by hand in clips-6077.json).
+**The finding:** for people turned away from each other use a side view with deep hoods; for an edit of shoes, say that both feet of each person stay visible.
+**Books map:** Usvai Hasana vol. III p.109 (no grudge beyond three days) and p.252 (greeting first); Bukhari 6073-6075 as the related event; nothing found in Ar-Raheeq RU.

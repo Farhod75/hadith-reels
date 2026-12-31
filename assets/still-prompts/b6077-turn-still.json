@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6077-turn",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asia, a wide old stone footbridge over a clear stream, green willow trees, soft morning light. Exactly two men have met in the middle of the bridge and have turned away from each other: they stand back to back, about two steps apart, with arms folded, heads bowed and turned away. The man on the left wears a long plain dark blue robe with long sleeves and a white turban and faces the left edge. The man on the right wears a long plain ochre robe with long sleeves and a grey turban and faces the right edge. Both are seen from behind at a three-quarter angle from far enough that no face is visible. Two people only, each has two arms and two legs. Feeling of hurt pride, coldness and stubbornness. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2cdd4-cddf-7a90-ac24-423cc7212df4",
+    "submitted_utc":  "2026-12-31T20:40:05.1342809Z",
+    "completed_utc":  "2026-12-31T20:40:21.5416016Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6077-turn-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac92/WMJk7kn-8fme8zIiyfYGa_2HtVYJqJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6077-turn-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac92/vsYK9k-IMCNUd7McQf8jB_2rfFgZDc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6077-turn-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac92/uyeYS-B2o6mDkLTm7DQx__HrbCgiY0.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6077-turn-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8ac92/tBJZwgPDIly9dbODQehil_0o8NIVB3.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1143820068
+}

@@ -1,3 +1,9 @@
+## [2026-12-31c] - Sahih al-Bukhari #6077 published (R514-R517)
+
+- TG 694-697, IG+FB, YouTube; TikTok handed to the operator. FB AI label on for all four.
+
+---
+
 ## [2026-12-31b] - P535: register-clips.py adds one new clip to a registered set
 
 - Clips already registered with the same entry are skipped; a changed entry is still refused.

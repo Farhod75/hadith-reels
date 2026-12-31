@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6077-call",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a bright living room with a large window and green trees outside, morning sunlight. Exactly one adult man stands by the window, seen from behind at a three-quarter angle, his face is turned to the window and not visible. He wears a plain grey long-sleeved sweater and dark trousers. With his right hand he holds one plain black smartphone to his right ear, his left hand rests on the window sill. On the sill stands one small green potted plant. One person only, exactly two arms and two hands. No picture frames, no books, no curtains with patterns. Feeling of courage, hope and tenderness, making a call to someone after a long silence. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2cdd5-aceb-7ab1-9f72-ceac10a8556b",
+  "submitted_utc": "2026-12-31T20:41:02.2582224Z",
+  "completed_utc": "2026-12-31T20:41:22.7309567Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6077-call-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac97/9wEM88Lk3XXM6E_aNwwPM_3kkU0uy8.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6077-call-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac97/HCa8tAjX70jELf7tImCJs_EtjQuCVc.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6077-call-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac97/mJw24s7QxYujjA2lpHQWD_Kj7GJfuZ.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6077-call-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8ac97/yYLXmKGRpJwA_L22T1AcN_XOEfzKUk.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1202805929
+}

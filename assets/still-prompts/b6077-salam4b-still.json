@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b6077-salam4b",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Make the robe of the man on the left longer, so that the dark blue robe reaches down to the stones and covers his shoes. Keep everything else exactly the same: both men, their turbans and outstretched hands, the ochre robe and the two brown shoes of the man on the right, the stone bridge, the water, the willow trees, the golden light, the colours and the framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b6077-salam-2.jpg",
+                   "sha256":  "ef696cb664c2fe11f5123befe9281fc63df9612839a9eef2d2a2062cbec330f4",
+                   "bytes":  1123470
+               },
+    "submitted_utc":  "2026-12-31T20:45:53.3911908Z",
+    "completed_utc":  "2026-12-31T20:45:59.0504734Z",
+    "output":  {
+                   "file":  "out\\refs\\b6077-salam4b.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8acb3/HLjZcFEVyufPmD5cdn4tM_5cc6f3c65c6f49a3bf1860ed0e6d99e3.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  922666398
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6077-salam3",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Change only the surface of the shoes of the man in the blue robe: both of his two shoes become plain brown leather with a smooth flat brown leather sole. His two feet stay in exactly the same place, shape and walking position, the raised heel and the second foot in front both visible. The man in the ochre robe keeps both of his two brown shoes visible on the stones. Keep everything else exactly the same: both men, their turbans, robes, trousers and outstretched hands, the stone bridge, the water, the willow trees, the golden light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6077-salam-2.jpg",
+    "sha256": "ef696cb664c2fe11f5123befe9281fc63df9612839a9eef2d2a2062cbec330f4",
+    "bytes": 1123470
+  },
+  "submitted_utc": "2026-12-31T20:45:43.9998355Z",
+  "completed_utc": "2026-12-31T20:45:51.8003721Z",
+  "output": {
+    "file": "out\\refs\\b6077-salam3.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8acb3/w-8FMYnCZmdfJoN8uDz3O_6702e58026194fd6853bee8d218ce435.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 4099899923
+}

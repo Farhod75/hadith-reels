@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "d3f7747b-84b2-4d95-99e4-a8e3080c9fee",
+    "ref": "bukhari #6077",
+    "text_arabic": "لاَ يَحِلُّ لِرَجُلٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثِ لَيَالٍ، يَلْتَقِيَانِ فَيُعْرِضُ هَذَا وَيُعْرِضُ هَذَا، وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلاَمِ.",
+    "proposed": {
+      "text_english": "It is not lawful for a man to forsake his brother beyond three nights, meeting each other and this one turning away and that one turning away, and the better of the two is the one who begins with the greeting of peace.",
+      "text_russian": "Не дозволено человеку избегать своего брата более трёх ночей: встречаются они, и отворачивается этот, и отворачивается тот, а лучший из них двоих — тот, кто первым начинает приветствие.",
+      "text_uzbek_cyrillic": "Бир кишига биродарини уч кечадан ортиқ тарк этиши ҳалол бўлмайди — улар учрашадилар-у, бу юз ўгиради, у ҳам юз ўгиради. Уларнинг яхшироғи саломни бошлаб берганидир.",
+      "text_tajik": "Ҷоиз нест, ки марде аз бародари худ зиёда аз се шабонарӯз ҳиҷрат кунад, (ба тавре ки) якдигарро вохӯранд, ин рӯй гардонад ва он ҳам рӯй гардонад, ва беҳтарини он ду касест, ки аввал салом гӯяд."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-31T18:06:27+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-31T18:06:29+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-31T18:06:33+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2026-12-31T18:06:38+00:00"
+      }
+    }
+  }
+]

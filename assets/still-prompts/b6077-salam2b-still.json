@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b6077-salam2b",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Replace the modern black shoes with a thick rubber sole on the man in the blue robe by simple old soft brown leather ankle boots with a thin flat smooth sole. Replace the dark knitted cuff on his left wrist by the plain blue sleeve of the robe. Keep everything else exactly the same: both men, their backs, turbans, robes and outstretched hands, the stone bridge, the water, the willow trees, the golden light, the colours and the framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b6077-salam-2.jpg",
+                   "sha256":  "ef696cb664c2fe11f5123befe9281fc63df9612839a9eef2d2a2062cbec330f4",
+                   "bytes":  1123470
+               },
+    "submitted_utc":  "2026-12-31T20:44:34.9653123Z",
+    "completed_utc":  "2026-12-31T20:44:42.0972310Z",
+    "output":  {
+                   "file":  "out\\refs\\b6077-salam2b.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8acac/yYboK25WeKGz7UfKdlzEG_fb9478cfa1f841b08f8c7228ca572199.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  1760261188
+}

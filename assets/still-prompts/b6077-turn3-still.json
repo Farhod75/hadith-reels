@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6077-turn3",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval Central Asia, on top of a wide old stone footbridge with green willow trees behind, pale cool morning light. Exactly two men who have quarrelled walk away from each other in opposite directions, a wide gap of two metres of bare stone between them. The man on the left wears a long dark blue cloak with long sleeves and a deep hood pulled far forward, he walks toward the left edge of the picture. The man on the right wears a long ochre cloak with long sleeves and a deep hood pulled far forward, he walks toward the right edge of the picture. Side view: their backs are turned to each other, both heads are bowed, the deep hoods completely hide their faces, only cloth is visible. Two people only, each has two arms and two legs, simple flat leather boots. Feeling of hurt pride, coldness and distance. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. Both men sit in the upper middle of the frame, fully inside the frame from head to shoes and not cropped, with the same natural ground continuing below them. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2cdd9-0f2a-7eb3-bcbe-cfb3bc334978",
+  "submitted_utc": "2026-12-31T20:44:43.9200614Z",
+  "completed_utc": "2026-12-31T20:45:00.4140093Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6077-turn3-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8acad/MkxNUDGseOQYscEeuXKOi_lVOX3yap.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6077-turn3-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8acad/f35a1dfOu0LiaiIJHlHsY_KvjAuT14.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6077-turn3-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8acad/74PTr9CM2QNrFk3wgLlLS_vFVJJxZh.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6077-turn3-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8acad/5VLlpqOPRjhV8bzrE6Bg2_js0ARcEr.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 2068918645
+}

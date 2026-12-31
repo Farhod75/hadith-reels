@@ -7,7 +7,7 @@
     "gain": "OPTIONAL, audio only. Per-bed multiplier applied to the mix level (adults: 0.12, P171). Absent means 1.0. The mix is one level for every bed but the masters are not one loudness: measured 2026-10-16, the eight Aswati tracks run -13.35 to -20.22 LUFS against light-of-my-heart-bg at -13.38, the bed 0.12 was tuned on. gain = 10^((-13.38 - LUFS)/20), so every bed lands at the same perceived level. Re-measure if a file is replaced.",
     "notes": "why it is classified this way, or why it was retired"
   },
-  "updated": "2026-12-26",
+  "updated": "2026-12-31",
   "audio": {
     "light-of-my-heart-bg.mp3": {
       "classification": "vocal+daf",
@@ -7496,6 +7496,42 @@
       "verified": true,
       "notes": "Moral, present day: a man takes a small girl over a crossing by the hand, from behind. Bukhari 2554 (every one of you is a shepherd). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/scene-prompts/b2554-crossing2.json"
+    },
+    "b6077-houses.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: two mud-brick houses face each other at night, one window lit, the other dark. No people. Bukhari 6077 (the better of the two greets first). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6077-houses-still.json"
+    },
+    "b6077-turn3.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: two men in hooded cloaks walk away from each other on a stone bridge, faces hidden. Bukhari 6077 (the better of the two greets first). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6077-turn3-still.json"
+    },
+    "b6077-salam3.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: the same two on a bridge, the one in blue comes up first and holds out his hand; seen from behind. Bukhari 6077 (the better of the two greets first). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6077-salam3-still.json"
+    },
+    "b6077-call.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a man at a window makes a phone call, from behind. Bukhari 6077 (the better of the two greets first). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6077-call-still.json"
     }
   }
 }

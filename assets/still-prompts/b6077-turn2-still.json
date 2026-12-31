@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6077-turn2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asia, a wide old stone footbridge over a clear stream, green willow trees, pale cool morning light. The camera stands behind the men. Exactly two men, both seen strictly from behind, only their backs and the backs of their turbans are visible, no faces, no profiles, no beards. They have just passed each other without a word and now walk apart, away from the camera: the man on the left in a long plain dark blue robe with long sleeves and a white turban walks away to the far left, the man on the right in a long plain ochre robe with long sleeves and a grey turban walks away to the far right. A wide empty space of bare stone lies between them. Their arms hang down, shoulders tense, heads turned away from each other. Two people only, each has two arms and two legs. Feeling of hurt pride, coldness and distance. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. Both men sit in the upper middle of the frame, fully inside the frame from turban to shoes and not cropped, with the same natural ground continuing below them. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2cdd7-961e-7d33-a7f7-7f331c6d1ae9",
+    "submitted_utc":  "2026-12-31T20:43:07.3381639Z",
+    "completed_utc":  "2026-12-31T20:43:27.9410678Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6077-turn2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8aca4/XkXTkdYxVUNfJ4EniHnWI_w5KDU9UW.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6077-turn2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8aca4/6wz0VToc30BPUkOAXKH7t_wHomGqdt.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6077-turn2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8aca4/oXh1KgYYz0l3lbIPH_o6A_fmjxg8dM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6077-turn2-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8aca4/O_t0zmfsFE5O1CspB82Mc_qV3fnSei.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1595327293
+}
