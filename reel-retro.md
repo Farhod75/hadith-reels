@@ -2848,7 +2848,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R510-R513 - Sahih al-Bukhari #2554 - 2026-12-31
-**Shipped:** EN, RU, UZ, TJ - TG 686-693, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 686-693, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** a paid translation of the isnad (P532); a shepherd in white under 'the Prophet said' (replaced by the flock alone); a car driving along the zebra; a third hand on the mother's book; bare forearms; cover titles over the book and a head (P533).
 **Escaped to publish** none known. UZ "Қул" was heard by Scribe as "қўл"; the operator gave lg after being asked to listen.
 **Root causes** the candidate was uploaded straight from source-candidates.py; people from behind who hold something need the hands and the camera angle in the first prompt.

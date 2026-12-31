@@ -24,7 +24,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2554 (Every One of You Is a Shepherd) - PUBLISHED 2026-12-31 (R510-R513, TG 686-693, YT xxJw8EhJ18U / u-hEqzuOQ88 / PuEkKfHZqS8 / EetEMRrIpmc, no notices; IG+FB by publish-run.mjs, AI badge seen on all four; TikTok handed to the operator); library f6da7138, slug bukhari-2554. Next reel: R514.**
+- **Sahih al-Bukhari #2554 (Every One of You Is a Shepherd) - PUBLISHED 2026-12-31 (R510-R513, TG 686-693, YT xxJw8EhJ18U / u-hEqzuOQ88 / PuEkKfHZqS8 / EetEMRrIpmc, no notices; IG+FB by publish-run.mjs, AI badge seen on all four; TikTok by the operator); library f6da7138, slug bukhari-2554. Next reel: R514.**
 - Open: #2554 has no explanation page yet. HadeethEnc 5819 fits in all five languages (dry run clean). Its Tajik hadith text names Ibn Mas'ud instead of Ibn Umar; the page does not show that field. Waits for the operator's yes.
 - DONE 2026-12-31 (P524): confirmed on a slow link. Telegram took about 10 minutes per 12-14 MB reel (30-50 KB/s); all four were posted once, in order, with no lost answer.
 - Open: #2072 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
