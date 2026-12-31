@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2554-mother8",
+  "model": "fal-ai/flux-2",
+  "prompt": "Back view photograph, the camera stands behind three people who sit on a patterned carpet facing a clay wall, only the backs of their heads are visible, no faces. A mother in a long cream headscarf and a loose sage-green dress with long sleeves down to the wrists sits in the middle and holds one large open book up in front of her with both hands, her left hand on the left edge and her right hand on the right edge of the book, the book is raised to the height of her head and is clearly visible above her shoulders, its pages are plain blank cream paper. A small boy in a blue shirt sits at her left side and a small girl in a yellow dress sits at her right side, both lean their heads on her arms and look at the book, backs to the camera. Exactly three people, the mother has exactly two arms and two hands and both hold the book. Traditional whitewashed clay home in the past, a niche with folded striped quilts, soft daylight from the left. Tender calm loving mood. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail, all people fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2ca0e-c7a1-77f2-86ad-48f393d80570",
+  "submitted_utc": "2026-12-31T03:04:55.3514718Z",
+  "completed_utc": "2026-12-31T03:05:12.6172950Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2554-mother8-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab893d7/GfjRYDmXtns-KTRn69LUz_Y77nOoQr.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2554-mother8-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab893d7/Rk4k3ijyg0ns39mwnf0YG_LlkroRPd.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2554-mother8-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab893d7/1ONxnQuBLQpQCYEI3HhQ7_5Nrrfflh.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2554-mother8-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab893d7/DdgksCWpLRKSk6OEDPLz8_5WvY0yRR.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 607611797
+}

@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-mother",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A bright cosy traditional home in the past, morning. Exactly three people, all seen strictly from behind, no faces visible: one mother in a loose plain sage-green dress and a long cream headscarf that covers her hair, shoulders and neck, sits on a thick patterned carpet between two small children, a boy in a plain blue shirt and a girl in a plain yellow dress, who lean against her. The mother holds one open old book in front of them, only the edge of the pages is visible over her arm. In front of them a whitewashed wall with a deep wall niche with folded colourful quilts and a window with soft daylight from the side. Three people only, natural arms and hands. Tender, calm, loving mood, warm colours, nothing modern. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2ca06-9f18-7fa2-8ea5-753287f08d8c",
+    "submitted_utc":  "2026-12-31T02:56:01.0284181Z",
+    "completed_utc":  "2026-12-31T02:56:18.0048280Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-mother-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a1/pTr1SVfxSZpKHe1W8YSjg_NjaFFNRt.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-mother-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a1/9Sdy9imDcgXkfTkH_Y1Nn_LP4MQBn3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-mother-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a1/XQrvPVs72cc6Tc44BYj_H_0ADUp65b.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-mother-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a1/RXB_87psZriBbNKGFjnLO_N0cNFMKT.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1198950927
+}

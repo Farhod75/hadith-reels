@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-ruler2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Islamic audience hall of a just governor, daytime, empty, no people. In the centre stands one single empty high-backed wooden armchair with carved geometric star ornament and one plain deep-blue seat cushion, on a low stone step covered with one plain dark red carpet, seen straight from the front. Behind it a cream stone wall with one large pointed arch and blue glazed tiles in a simple star pattern. Tall side windows throw soft daylight on the empty chair. Sober feeling of heavy responsibility, symmetrical composition, blue, cream and red colours, period-correct handmade objects, nothing modern, no papers, no lamps. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9fd-7284-7a83-8b6a-7c13b8626abd",
+    "submitted_utc":  "2026-12-31T02:45:59.7936493Z",
+    "completed_utc":  "2026-12-31T02:46:16.6921573Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-ruler2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89365/e8nPG8iUL03GMFhwAZo41_yfmf2Lpz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-ruler2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89365/mVBXiTNaSuVonUpsJGMmX_k7Pa07lC.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-ruler2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89365/SrYnb6z7mXyOamNzg6UQ7_X4lxPU6z.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-ruler2-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89365/eHM-Q8oSHy0_zxI9znnSs_FVuxMwJw.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1304823271
+}

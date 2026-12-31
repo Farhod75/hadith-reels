@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2554-mother10",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Remove the wooden stand completely. The mother no longer hugs the children: both her arms in the long green sleeves are raised forward and her two hands hold the open book by its left and right edges in front of her at the same place, above her head level. No hands on the children. Keep everything else exactly the same: the mother from behind in the cream headscarf and green dress, the boy in blue and the girl in yellow from behind, the book with blank pages, the niche with quilts, the clay wall, the carpet, the light and the framing. No faces.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2554-mother7.jpg",
+                   "sha256":  "a44c29c5f5dcf1a5e3740fb9088a4f9afa451f5e59e89a5f2344db75cfffbe8d",
+                   "bytes":  377181
+               },
+    "submitted_utc":  "2026-12-31T03:05:53.2049720Z",
+    "completed_utc":  "2026-12-31T03:06:00.4966382Z",
+    "output":  {
+                   "file":  "out\\refs\\b2554-mother10.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab893dc/B62l8OQw5WYaZrDkle6-1_ea7e091fceaa4cc2a60e75df7bc6bb6b.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  3549946701
+}

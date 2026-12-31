@@ -2844,3 +2844,16 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Operator corrections of the assistant:** none.
 **The finding:** the agent ran derive-uzbek-latin --commit without a row and rewrote 80 staging rows (P530); read a script's scope before --commit. The seam-repeat warning on the moral was shown to the operator only after narration; show lint warnings with the texts.
 **Books map:** Ar-Raheeq EN p.119 (the emigrant who asked for the market and lived by his own labour, Bukhari) and p.41 (the Prophet as a shepherd) - context only, not narrated.
+
+---
+
+## R510-R513 - Sahih al-Bukhari #2554 - 2026-12-31
+**Shipped:** EN, RU, UZ, TJ - TG 686-693, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** a paid translation of the isnad (P532); a shepherd in white under 'the Prophet said' (replaced by the flock alone); a car driving along the zebra; a third hand on the mother's book; bare forearms; cover titles over the book and a head (P533).
+**Escaped to publish** none known. UZ "Қул" was heard by Scribe as "қўл"; the operator gave lg after being asked to listen.
+**Root causes** the candidate was uploaded straight from source-candidates.py; people from behind who hold something need the hands and the camera angle in the first prompt.
+**Prevention landed** P532, P533.
+**Prevention deferred** register-clips.py refuses a whole set when one clip is new; the re-render chain now stops at the first failure (&&), the script itself is unchanged.
+**Operator corrections of the assistant:** firewood looked unnatural; a cradle may not read for English viewers; the book must be in the mother's hands; then lower, not over her head.
+**The finding:** for a reader seen from behind, ask for a three-quarter back view with the book at chest height; a strict back view lifts the book over the head or gives extra hands.
+**Books map:** Usvai Hasana vol. II p.202, vol. III pp.119 and 148 quote this hadith (Bukhari, Wasaya 9); nothing in Ar-Raheeq or Ibn Hisham.

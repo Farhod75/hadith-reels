@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-flock",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seventh century Arabia, a wide green spring pasture after good grazing, bright clear morning, low soft hills far away. Exactly one shepherd, seen strictly from behind at some distance, face not visible, in a plain loose off-white ankle-length tunic and a simple plain white head wrap, stands upright holding one straight wooden staff in his right hand. In front of him about fifteen white and brown Arabian fat-tailed sheep graze calmly close together, one small lamb near him. One person only, two arms, two legs, every sheep has four legs and one head. Watchful caring peaceful mood, fresh green and gold colours, nothing modern, no fences, no buildings. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9f5-7f5a-7350-ac97-2b8a555250aa",
+    "submitted_utc":  "2026-12-31T02:37:18.7740026Z",
+    "completed_utc":  "2026-12-31T02:37:35.5683128Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-flock-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89331/LwoEho9MIgAUmVZXWeR_W_dNsaHGLR.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-flock-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89331/teBXFJm8hcF7Cd6A05cYs_WMAhi10t.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-flock-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89331/tBC-uOBbv_6tVCblwQqwC_v6YAhZTJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-flock-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89331/tv-tlHlxEcx6aJ8Ihw-he_qSFpixL3.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1492920072
+}

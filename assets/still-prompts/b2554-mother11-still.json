@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2554-mother11",
+  "model": "fal-ai/flux-2",
+  "prompt": "Three-quarter back view, the camera stands behind and to the left of a mother and slightly above her. She sits on a patterned carpet with an open book resting low on her knees and holds it with both hands, reading in a natural relaxed way, her head bent down to the book. Her long cream headscarf falls forward and completely hides her face, only the back and side of the scarf are visible. She wears a loose sage-green dress with long sleeves down to the wrists. A small boy in a blue shirt sits close at her left side and a small girl in a yellow dress sits close at her right side, both seen from behind with heads bent down to the book, only their hair is visible, no faces. The open book lies low in her lap, clearly visible, pages plain blank cream paper. Exactly three people, the mother has exactly two hands, both on the book. Traditional clay home in the past, a wall niche with folded striped quilts, soft warm daylight from the left. Tender calm loving mood. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail, all people fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2ca33-230c-7a21-addd-a8fa4b151581",
+  "submitted_utc": "2026-12-31T03:44:37.8835022Z",
+  "completed_utc": "2026-12-31T03:44:55.2314347Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2554-mother11-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab894c5/hvq2_JpFquGltNBvNQOnG_7l3JaDSb.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2554-mother11-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab894c5/NA2GtnrtvdDIPZBnxZuBg_upppBfKn.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2554-mother11-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab894c5/WRSBMn74ePgjY0Aa7v59U_z6UcN2S0.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2554-mother11-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab894c5/Q5G28BoYez-b4Zc6XElVP_Fanp6Pqp.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 1307367730
+}

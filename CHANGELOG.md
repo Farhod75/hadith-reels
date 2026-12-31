@@ -1,3 +1,10 @@
+## [2026-12-31] - Sahih al-Bukhari #2554 published (R510-R513)
+
+- TG 686-693, IG+FB, YouTube; TikTok handed to the operator. FB AI badge seen on all four.
+- P524 confirmed on a slow link: about 10 minutes per reel to Telegram, nothing lost, nothing sent twice.
+
+---
+
 ## [2026-12-30h] - Listen for the rest of the library (P534)
 
 - 148 takes (38 hadiths, 35,316 characters) narrated and published; nothing was missing in a word-by-word comparison.

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2554-father4",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the hanging lamp and everything else inside the open doorway, so that only a plain empty clay room with soft warm firelight is seen through the door. Remove the thin wire on the wall of the house. Keep everything else exactly the same: the man in the blue robe and white turban, the donkey, the two baskets with apples, melons and herbs, the rope, the wooden door, the clay walls, the trees, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2554-father3-1.jpg",
+    "sha256": "ec3b8401553ae2aff1ecaaaa87bcfefdeaa66623a0828e5e94121916b1ad409a",
+    "bytes": 1183417
+  },
+  "submitted_utc": "2026-12-31T02:57:46.9688832Z",
+  "completed_utc": "2026-12-31T02:57:57.4700143Z",
+  "output": {
+    "file": "out\\refs\\b2554-father4.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab893ab/tGg4EVJxqzPqWmeCPaXQC_64d26e7c46b34525a934153cc535efa2.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 491789370
+}

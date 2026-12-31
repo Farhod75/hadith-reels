@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-store",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Islamic merchant\u0027s storeroom, no people. Neat rows of full closed linen sacks and three large glazed blue-green ceramic jars with lids stand on clean wooden shelves against a stone wall. In the front centre one solid wooden table, on it lies one iron ring with three large old hand-forged iron keys and beside it one lit brass oil lamp. Everything is complete, clean and in order, warm lamp light and soft daylight from a high side window. Mood of trust and honest care for another man\u0027s property, nothing modern, period-correct handmade objects. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9f6-de31-7030-acc4-70110a8b7306",
+    "submitted_utc":  "2026-12-31T02:38:48.6018315Z",
+    "completed_utc":  "2026-12-31T02:39:05.4335079Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-store-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933a/XDmouSMpbdHDTAEYHIp-4_hPoxrSaA.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-store-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933a/7ke_Ddu1CzFL_2E-DGnBR_KgjdhAWD.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-store-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933a/-uKV_1IEh5ADFsqAke-IW_rxY6a0lN.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-store-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933a/a0BAQ6Y795PPlgVHCQbna_v3k8m1wY.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2045931773
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2554-store4",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the small golden marks on the three blue-green jars, so that their glaze is plain and smooth. Keep everything else exactly the same: the jars and their lids, the shelves with the sacks, the stone wall, the window, the table, the iron ring with the keys, the lit brass oil lamp, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2554-store-3.jpg",
+    "sha256": "9aaac57a681e72e0ded29a0d36b6a25c9dab30e43f6f2f6aa654fd0b1507ad8a",
+    "bytes": 1042339
+  },
+  "submitted_utc": "2026-12-31T02:49:10.0692128Z",
+  "completed_utc": "2026-12-31T02:49:14.9837635Z",
+  "output": {
+    "file": "out\\refs\\b2554-store4.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab89377/y_xdkveXnZgtRsciUcfka_c7e66c68a0d74dceb6fb2d181f9300d9.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 3791523817
+}

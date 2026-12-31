@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-mother12",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seen from behind and from above, over the right shoulder of a mother who sits on a patterned carpet and reads to her two small children. We look down past her cream headscarf and her sage-green shoulder at the open book that lies low in her lap, both her hands in long green sleeves hold its lower corners, the pages are plain blank cream paper. A boy in a blue shirt leans on her left arm and a girl in a yellow dress leans on her right arm, we see only the tops and backs of their heads as they look down at the book. No faces are visible. Exactly three people, the mother has exactly two hands. Traditional clay home in the past, soft warm daylight. Tender calm loving mood. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail, all people fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2ca33-9fbc-7e90-8f1b-080ab900ca3f",
+    "submitted_utc":  "2026-12-31T03:45:10.3042695Z",
+    "completed_utc":  "2026-12-31T03:45:27.2546835Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-mother12-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab894c8/4UGcDGRnsio4C6RkZvSOr_Guu3FAdA.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-mother12-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab894c8/vg7KByZX2eT1z_UZgA-1w_yGipUwwI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-mother12-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab894c8/347YfB7JCwbkeITd4IUuF_IhUaTGIz.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-mother12-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab894c8/goVo1piGAbuaCxBoTqCko_CDf5NEtn.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1496295751
+}

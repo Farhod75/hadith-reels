@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-cradle",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asian home interior, clean and bright, morning, no people, no baby visible. One traditional low wooden rocking cradle painted in warm red and yellow with simple geometric ornament, standing on a red patterned felt rug, a neatly folded small quilt lies over the cradle. Beside it a neat stack of folded colourful cotton quilts and one clay jug with fresh wild flowers on a low wooden stool. Whitewashed clay wall, soft daylight from a small side window. Tender, orderly, loving mood of a well kept home, nothing modern, period-correct handmade objects. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9f7-54e1-71a1-82d6-39b922f49cbd",
+    "submitted_utc":  "2026-12-31T02:39:18.9626561Z",
+    "completed_utc":  "2026-12-31T02:39:40.0473200Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-cradle-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933d/SZfsag7ZFWHe-v_acZI6h_Y2E8Gi2p.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-cradle-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933d/YX7yLXi4Q7OMK9XqyFfkH_JTN9gltU.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-cradle-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933d/kRj_CCGUYUjiTa5E26QFc_WyGDzHka.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-cradle-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8933d/QxO0788u-7IQBtoCEfZ5x_VkSrwuU8.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  101915593
+}

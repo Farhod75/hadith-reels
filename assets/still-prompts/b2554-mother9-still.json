@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-mother9",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Over-the-shoulder photograph from high behind a mother who sits on a patterned carpet, only the back of her long cream headscarf and the shoulders of her loose sage-green dress with long sleeves are visible, no face. In her lap in front of her she holds one large open book with both hands, left hand on the left page edge, right hand on the right page edge, the pages are plain blank cream paper and clearly visible past her shoulder. Two small children sit close on both sides of her, a boy in a blue shirt on the left and a girl in a yellow dress on the right, seen from behind and above, heads bent down to the book, only their hair is visible, no faces. Exactly three people, the mother has exactly two hands. Traditional clay home in the past, soft warm daylight. Tender calm loving mood. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail, all people fully inside the frame and not cropped. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2ca0f-3cf9-7201-9572-2c94ade6325e",
+    "submitted_utc":  "2026-12-31T03:05:25.6912824Z",
+    "completed_utc":  "2026-12-31T03:05:42.6661943Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-mother9-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893da/fUYm1wOTyUmX8s9StjWlQ_kKZZduvn.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-mother9-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893da/iX3Eomo_P1xO31xOT7ALY_uUWHanEl.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-mother9-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893da/8sDhIgbaq3xaxPDE3Kz1Z_elEfPG4i.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-mother9-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893da/hJ9Rmnw1L2Efevxj_qhhA_c2xxEMd4.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  109806945
+}

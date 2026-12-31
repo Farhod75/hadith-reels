@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-class",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a bright kindergarten room in the morning. One woman teacher in a loose plain sage-green dress and a long cream headscarf that covers her hair, shoulders and neck, and exactly four small children in plain colourful clothes sit together in one row on a soft round rug, all seen strictly from behind, no faces visible. The woman in the middle holds one open picture book in front of them, only the edge of the pages is visible. In front of them a big window with green trees outside and low wooden shelves with plain wooden toys. Five people only, natural arms and hands. Tender, calm, caring mood, fresh colours. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2ca07-0650-73c2-89cd-61056e3ee73a",
+    "submitted_utc":  "2026-12-31T02:56:27.4505048Z",
+    "completed_utc":  "2026-12-31T02:56:44.3344400Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-class-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a4/jn8TpGbl6aeixAP-6s88f_ygWhfEMG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-class-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a4/7815YRrznMuQoIcGpgVnJ_AFcauUDp.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-class-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a4/QMLPzTmVlh9cyeWt-MCHj_xYi5GkEw.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-class-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893a4/ufwvH8dRzwSuLUb-NKl8Z_R7ZtRU16.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  63545625
+}

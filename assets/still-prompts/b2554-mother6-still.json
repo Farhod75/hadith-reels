@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-mother6",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A bright cosy traditional clay home in the past, morning. Exactly three people, all seen strictly from behind, no faces visible: one mother in a loose plain sage-green dress and a long cream headscarf that covers her hair, shoulders and neck, sits on a thick patterned carpet between two small children, a boy in a plain blue shirt and a girl in a plain yellow dress. Her two arms lie around the two children. In front of them, higher than their heads and clearly visible above and between them, one large open old book stands on a tall simple wooden reading stand, its two pages are plain blank cream paper. Behind the book a whitewashed clay wall with one niche with folded striped quilts, soft daylight from the left side. The mother has only two hands, one on each child. Tender calm loving mood, warm colours, nothing modern. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2ca0b-0a85-75d2-ace8-a4d1d5ab6279",
+    "submitted_utc":  "2026-12-31T03:00:50.1093756Z",
+    "completed_utc":  "2026-12-31T03:01:11.8129436Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-mother6-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893be/Jm1m_vGk7N5zmVYPploY9_EtfVdWsa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-mother6-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893be/V5Ba3oooBYnkZAtnfUT5a_LbaXN8tt.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-mother6-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893be/JKXcPP6t4_3b-oWyowgs__ykFRHNf3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-mother6-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab893be/itewMXxvA0JVnaoIkx5gG_sgseSoxE.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  338136995
+}

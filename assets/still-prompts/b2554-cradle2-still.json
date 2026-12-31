@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-cradle2",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asian home interior, clean and bright, morning, no people, no baby visible. One traditional Uzbek beshik cradle: a low narrow wooden cradle with two rounded arched end boards joined at the top by one long straight horizontal wooden carrying bar, short curved rockers, slim turned wooden spindles, painted in plain warm red and yellow bands without any symbols. One embroidered silk cloth with simple round flower ornament hangs neatly over the top bar. It stands on a plain red felt rug. Behind it one neat stack of folded striped ikat silk quilts in a wall niche of a whitewashed clay wall. Soft daylight from the side. Tender, orderly, loving mood of a well kept home, nothing modern, no patchwork, no glass windows. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9fe-49a2-7563-8576-44d5a1958bc2",
+    "submitted_utc":  "2026-12-31T02:46:54.8388503Z",
+    "completed_utc":  "2026-12-31T02:47:11.6701395Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-cradle2-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8936b/ZfG8Uv5CyT_KBQqSFWpOd_AKlwO1cv.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-cradle2-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8936b/5Ccbq_Kh2z1us33qp6auk_2EbqFEVw.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-cradle2-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8936b/i0UzwOCXw2TAzPm4mfZWD_j2228xPj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-cradle2-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8936b/NXSY94p5u9JhHWXyS-NdA_Htda7GSS.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  595045793
+}

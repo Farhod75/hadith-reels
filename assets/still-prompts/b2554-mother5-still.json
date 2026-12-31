@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2554-mother5",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Keep the open book exactly where it is and place one simple tall wooden reading stand under it, so that the book rests on the wooden stand in front of the mother and nobody holds it. Remove the small finger tips at the lower edge of the page. The two pages are plain blank cream paper without any lines. Keep everything else exactly the same: the mother from behind in the cream headscarf and green dress with her two arms around the two children, the boy in blue, the girl in yellow, the wall, the window, the niche with the quilts, the carpet, the light, the colours and the framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2554-mother-2.jpg",
+                   "sha256":  "86c1dbab2d2e1afb6684e3002224ccf5b7a2f66b73d91fed9ac18b9268279168",
+                   "bytes":  1009788
+               },
+    "submitted_utc":  "2026-12-31T03:00:39.7266819Z",
+    "completed_utc":  "2026-12-31T03:00:47.9034324Z",
+    "output":  {
+                   "file":  "out\\refs\\b2554-mother5.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab893bc/VceyvwpJTEg07SQf6-USF_e45b841bf4374bbabffff5cd279503d1.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2540752270
+}

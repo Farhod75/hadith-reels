@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2554-mother3",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "The mother has too many hands. Remove the bare forearm and the hand that lie on the shoulder and back of the girl, and show the yellow dress and the long brown hair of the girl there instead. The right arm of the mother in the green sleeve bends forward, its hand is the one that holds the book. Make the pages of the book plain blank cream paper. Keep everything else exactly the same: the cream headscarf, the green dress, the boy in the blue shirt on the left with the left arm of the mother around him, the open book in the same place, the wall, the window, the niche with the quilts, the carpet, the light, the colours and the framing. No faces visible.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2554-mother-2.jpg",
+                   "sha256":  "86c1dbab2d2e1afb6684e3002224ccf5b7a2f66b73d91fed9ac18b9268279168",
+                   "bytes":  1009788
+               },
+    "submitted_utc":  "2026-12-31T02:59:48.7709735Z",
+    "completed_utc":  "2026-12-31T03:00:03.8133960Z",
+    "output":  {
+                   "file":  "out\\refs\\b2554-mother3.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab893b8/Vl6tro54JvEqCoiMcSfz8_c55916f2a3d4475ba0509b09e7ad8835.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  109734523
+}

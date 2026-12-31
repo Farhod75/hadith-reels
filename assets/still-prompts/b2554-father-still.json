@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-father",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asian village lane in late afternoon, golden light, mud-brick houses and green apricot trees. Exactly one man, seen strictly from behind, face not visible, in a long plain indigo quilted robe with a cloth sash and a plain white turban, soft leather boots, walks home carrying one large bundle of dry firewood on his back, tied with a rope over his shoulders. Ahead of him his small house with a thin line of smoke rising from the roof and a warm glowing window. One person only, two arms, two legs, one bundle only. Tired but loving mood of a man who cares for his family, nothing modern. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9f4-bbd7-7233-907a-f51e3e59cf9d",
+    "submitted_utc":  "2026-12-31T02:36:28.2545396Z",
+    "completed_utc":  "2026-12-31T02:37:06.2773439Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-father-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8932e/54i1HNEeJige4vOzTtJ5N_k5f8tT07.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-father-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8932e/o5NWSasTgv6iBaHrrQpXL_OXTAOTES.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-father-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8932e/t43hh6JmD3SxUwY7Nl_K-_1JBpudGe.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-father-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8932e/yJAPlRHISrlxY6b5PY4r8_c9QB3KFj.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  541779980
+}

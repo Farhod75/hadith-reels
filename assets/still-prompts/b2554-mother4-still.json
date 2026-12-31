@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2554-mother4",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "The mother no longer hugs the children: both of her arms in green sleeves reach forward in front of her body and hold the open book, no hands are visible on the backs or shoulders of the children. The boy and the girl sit close beside her with their hands in their laps. Make the pages of the book plain blank cream paper. Everyone is still seen strictly from behind, no faces visible. Keep everything else exactly the same: the headscarf, the clothes, the hair, the wall, the window, the niches with the quilts, the carpet, the light, the colours and the framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2554-mother-3.jpg",
+                   "sha256":  "c01b2f7b288d2e2d361136442f62ad506b2ab0cfd1bf75a1b04b3e2bb0a88bff",
+                   "bytes":  1079763
+               },
+    "submitted_utc":  "2026-12-31T02:59:21.1719719Z",
+    "completed_utc":  "2026-12-31T02:59:28.3300596Z",
+    "output":  {
+                   "file":  "out\\refs\\b2554-mother4.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab893b4/PYq7u2hTSHNg64rBiUHnf_adf63778b4004927bb350f7890f2afd2.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  2916518521
+}

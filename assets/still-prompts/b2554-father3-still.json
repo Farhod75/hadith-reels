@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-father3",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asian village lane in late afternoon, golden light, low mud-brick houses and green trees. Exactly one man, seen strictly from behind, face not visible, in a long plain indigo robe with a cloth sash and a plain white turban, soft leather boots, walks home leading one calm grey donkey by a short rope. The donkey walks beside him, also seen from behind, and carries two woven baskets, one on each side, full of red apples, melons and green herbs. Ahead of them the open wooden gate of his small mud-brick home with warm light inside. One man only, two arms, two legs, one donkey only with four legs, one head and one tail. Relaxed natural walk, loving mood of a man who brings food to his family, nothing modern. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2ca06-262c-76d0-96db-cec8eb1aaf1c",
+    "submitted_utc":  "2026-12-31T02:55:29.6030762Z",
+    "completed_utc":  "2026-12-31T02:55:46.9650207Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-father3-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8939e/igJC-7bNPDe5q1vvFeENy_z5xWSlDe.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-father3-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8939e/Ea0p5EORx8zsR6DpUUR3n_4Zdqj4tY.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-father3-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8939e/FdE6Daf3R_PkAU_91rYJ8_tkOBuw01.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-father3-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8939e/w_wtdX-otNtMxIdtW4dPd_sdm1LjoG.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1344916690
+}

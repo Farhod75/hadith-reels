@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2554-ruler3",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Replace the carved star on the backrest of the wooden chair with one simple carved arabesque of leaves and curved stems in the same dark wood, no star and no triangles. Keep everything else exactly the same: the shape of the chair, the blue cushions, the arch with the blue tiles, the red carpet on the steps, the windows, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2554-ruler2-1.jpg",
+    "sha256": "2ddd3edba57c06d6dc1e2abbefe70a9dbe752955f4f1952207dd17aec99e2c30",
+    "bytes": 1008718
+  },
+  "submitted_utc": "2026-12-31T02:49:02.9092863Z",
+  "completed_utc": "2026-12-31T02:49:08.9542500Z",
+  "output": {
+    "file": "out\\refs\\b2554-ruler3.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab89376/syDXR8d2r022qalr0nuDT_4020636f73744abb8b461281f58e2882.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 1360682478
+}

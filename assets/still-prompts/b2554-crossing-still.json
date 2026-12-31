@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-crossing",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a sunny green city street in the morning. Exactly two people, seen strictly from behind, faces not visible: one adult man in a plain navy jacket and grey trousers and one small girl about six years old in a plain yellow raincoat and blue trousers. They walk side by side across a white striped pedestrian crossing, the man firmly holds the girl\u0027s hand and walks on the side of the street traffic; one stopped plain silver car waits behind the crossing line. Two people only, each with two arms and two legs, natural hands. Protective tender hopeful mood, bright fresh colours, trees with green leaves ahead of them. The car has no visible number plate and no badge. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9f5-eb4b-73b1-bc25-e556dec2cc86",
+    "submitted_utc":  "2026-12-31T02:37:46.3924543Z",
+    "completed_utc":  "2026-12-31T02:38:03.1946875Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-crossing-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89334/EvoEgZ9DOtE-JbqQJISmF_DPIdKcMo.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-crossing-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89334/qwmAO6IepsDrPwzf3yr74_PUjy6yzN.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-crossing-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89334/Hz7abK5xQNDox0fVFDrd4_nPAdCwGs.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-crossing-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89334/VXWa2n1ow9Nncj-xnLbx0_3eXlVKI8.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  280107432
+}

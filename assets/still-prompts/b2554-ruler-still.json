@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2554-ruler",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Islamic council chamber of a just governor, daytime, empty, no people. One low wide wooden seat with a plain deep-blue cushion on a low wooden platform, beside it one small low wooden table holding five tightly rolled paper petitions tied with thin red cords and one unlit brass oil lamp. Behind, a plain cream plaster wall with one tall carved wooden lattice window, soft daylight falls from the side onto the empty seat. The rolled papers are closed and show no writing. Sober feeling of heavy responsibility, warm wood, blue and cream colours, period-correct handmade objects, nothing modern. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2c9f6-651c-7840-95b9-d25cac16108c",
+    "submitted_utc":  "2026-12-31T02:38:17.5967407Z",
+    "completed_utc":  "2026-12-31T02:38:34.4687243Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2554-ruler-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89337/c4LqpiEdWpzf4B_wkXC2T_aPoWwzQB.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2554-ruler-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89337/qSm5_8-cMLwqdK9M0tL5g_veaFNmzl.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2554-ruler-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89337/K6APBg2_arFTmF_pA0UCb_R9pPIRXo.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2554-ruler-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab89337/PK76zyFRwXwrCuTL1mXVB_OtXZU1n7.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1031341899
+}

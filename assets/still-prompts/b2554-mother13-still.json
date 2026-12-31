@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b2554-mother13",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "The mother lowers the book and her arms: she now holds the open book low in front of her chest in a natural reading position with her elbows down at her sides and her head bent down to the book. Only the left and right edges of the book are visible beside her body at chest height, held by her two hands. Nothing is held above her shoulders. Keep everything else exactly the same: the mother from behind in the cream headscarf and green dress, the boy in blue and the girl in yellow from behind, the wall, the niche with the quilts, the carpet, the light and the framing. No faces.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b2554-mother8-4.jpg",
+                   "sha256":  "49e664acb7dc677fcd6cbfeddb26733b7e96e444a0f757128b2a1eebc81bbe1d",
+                   "bytes":  1070218
+               },
+    "submitted_utc":  "2026-12-31T03:45:38.2288199Z",
+    "completed_utc":  "2026-12-31T03:45:44.8080625Z",
+    "output":  {
+                   "file":  "out\\refs\\b2554-mother13.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab894ca/r5lp9CbpWkRVfHmFnEorv_0d1f0c10809745dc8c40d71209ad5545.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  3524506452
+}

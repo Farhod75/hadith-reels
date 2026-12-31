@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2554-flock3",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the long white tuft of wool that touches the ground behind the large white sheep on the right, so that this sheep has a short normal tail and green grass is visible there. Keep everything else exactly the same: the acacia tree, the one wooden staff, the one brown leather water skin, all the other sheep and the small lamb, the hills, the sky, the grass, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2554-flock2-1.jpg",
+    "sha256": "e169f13fa9d401e3585aec183ebcf652e9c1e9207cb3309338c88a20d94c4deb",
+    "bytes": 1201242
+  },
+  "submitted_utc": "2026-12-31T02:48:53.1256786Z",
+  "completed_utc": "2026-12-31T02:49:01.0160702Z",
+  "output": {
+    "file": "out\\refs\\b2554-flock3.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab89376/mOb4WEsM6Ec3-6O3ZjWeM_9ce0036686cb4140b42cbe1e93619024.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 3779017530
+}

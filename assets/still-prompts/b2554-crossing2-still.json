@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2554-crossing2",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a sunny green residential street in the morning. Exactly two people, seen strictly from behind, faces not visible: one adult man in a plain navy jacket and grey trousers and one small girl about six years old in a plain yellow raincoat and blue trousers. They walk hand in hand over a white striped pedestrian crossing towards the opposite pavement with a green hedge, trees and a small park behind it. The man holds the girl's hand firmly. No cars, no bicycles, no traffic lights, no other people. Two people only, each with two arms and two legs, natural hands. Protective tender hopeful mood, bright fresh colours. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. The main subject sits in the upper middle of the frame, fully inside the frame and not cropped, with the same natural floor or ground continuing below it. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2c9fe-b6b5-7c62-b5f0-5b36209ecc52",
+  "submitted_utc": "2026-12-31T02:47:22.7788147Z",
+  "completed_utc": "2026-12-31T02:47:39.5601627Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2554-crossing2-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8936d/MlC_hGXpRyXpk-KJG77ib_9bLNkAjs.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2554-crossing2-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8936d/l5wQF9_HlImCS7njA3lFo_ZvXlkP0c.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2554-crossing2-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8936d/ogK0QYANh1HqWzD5TErvC_xUL4Qv74.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2554-crossing2-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8936d/_raZuroW0n9lrh3uTYCVs_ypVyTL0k.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 176340764
+}
