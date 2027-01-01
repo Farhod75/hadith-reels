@@ -2881,3 +2881,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** the daily comments task left the Playwright browser open, and publish-run.mjs could not start until it was closed by hand.
 **The finding:** for a medieval Muslim ask for a chapan and a small turban, not a hood; ask for a white phone with its camera side up; split a long opening into a wide and a close framing of the same still.
 **Books map:** word search of Usvai Hasana I-III, Ar-Raheeq and Ibn Hisham found nothing. The occasion is in Bukhari 2441 itself: a man asked Ibn Umar about the private talk while he walked with Safwan ibn Muhriz. Bukhari 6069 stands behind the moral.
+
+---
+
+## R522-R525 - Sahih al-Bukhari #6407 - 2027-01-01
+**Shipped:** EN, RU, UZ, TJ - TG 706-709, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** the machine translations said 'the example ... is like the example'; ripe apricots on blossoming branches; two trees drawn as a split collage with a hard line; fingers counting dhikr that closed into a ring and read as yoga; an extra finger in a close-up; a ghost of a face in the train window.
+**Escaped to publish** none known.
+**Root causes** 'the sky brighter on the left and grey on the right' asks FLUX for a collage; it cannot draw a thumb on a finger joint.
+**Prevention landed** none in code.
+**Prevention deferred** none.
+**The finding:** for a contrast in one frame ask for 'one single real photograph, not a collage, one continuous sky'; for remembrance show open palms, not finger counting; get the open palms by editing a good seated figure, not in a new prompt. A short matn (20 s) gives scenes of about 2 s: five stills are the limit.
+**Books map:** Usvai Hasana vol. II p.235 says the same (the Prophet compared those who do not remember Allah to the dead); nothing in Ar-Raheeq or Ibn Hisham.

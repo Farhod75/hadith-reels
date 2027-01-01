@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6407-garden2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove all the small orange apricots from the branches, so that the branches carry only white and pale pink blossom. Remove the green cloth on the ground under the man, so that he sits directly on the grass. Keep everything else exactly the same: the same man seen from behind with his face hidden, the same white turban, the same dark green striped chapan robe, both crossed knees, the blossoming trees, the clay wall, the green grass, the water channel, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6407-garden-2.jpg",
+    "sha256": "592a2936aa4ceaa8c2e210debe827a1e1f3462df69c231714553ef91c526f4dc",
+    "bytes": 1315338
+  },
+  "submitted_utc": "2027-01-01T13:40:41.4048552Z",
+  "completed_utc": "2027-01-01T13:40:51.4693119Z",
+  "output": {
+    "file": "out\\refs\\b6407-garden2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8c47d/WmkGEOblMCE8bYaK8F-y3_8cfb259d2c4d430fa87ff2c87c2ebbb7.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 1176564069
+}

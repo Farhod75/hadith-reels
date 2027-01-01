@@ -24,7 +24,8 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #2441 (Allah Conceals and Forgives) - PUBLISHED 2027-01-01 (R518-R521, TG 698-705, YT -VAHJSAiFMM / BEgxClDVyJM / Kd-atGQS5OE / YKcWu8M1Pc4, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 1603517384960030, RU 1617435633522300, UZ 1899431441252210, TJ 1083279768130842; TikTok by the operator); library 3d20dc07, slug bukhari-2441. Next reel: R522.**
+- **Sahih al-Bukhari #6407 (Like the Living and the Dead) - PUBLISHED 2027-01-01 (R522-R525, TG 706-709, YT PeZdZspmBnA / T1p7jfFGi2E / 5OZHUlDbW0c / yaWgo_rYh9s, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2117115742992176, RU 1188699166850845, UZ 1903872834829434, TJ 1023864370387666; TikTok handed to the operator); library 78efa4e6, slug bukhari-6407. Next reel: R526.**
+- Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc. `book` is empty on the row.
 - Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc. `book` is empty on the row (backfill-book.py reads The Book of Al-Mazalim; write after the operator's yes).
 - Open: #6077 has its explanation page (HadeethEnc 5365 in ar/en/ru/uz/tj, whole, on the operator's yes, 2027-01-01) but no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes. `book` is empty on the row (item: backfill-book.py).
 - DONE 2026-12-31 (P535): register-clips.py adds one new clip to a registered set.

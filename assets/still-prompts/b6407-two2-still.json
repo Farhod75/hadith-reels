@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6407-two2",
+  "model": "fal-ai/flux-2",
+  "prompt": "One single real landscape photograph, not a collage: a wide open plain under one continuous soft sky with light clouds. Two old trees of the same kind and the same height stand near each other with a clear gap between them. The left tree is alive, with a full round crown of fresh green leaves. The right tree is dead, with only bare dry grey-brown branches and not a single leaf. Green meadow grass grows around the left tree and gradually, softly fades into dry yellow grass and bare cracked earth around the right tree. The same daylight, the same sky and the same horizon line run across the whole picture, with no dividing line, no split, no border and no change of colour tone. Exactly two trees. Nobody in the picture, no people, no animals, no buildings, no road. Camera far enough away that both whole trees are in the middle of the frame with free space on the left and right sides, the ground continuing below them to the bottom edge. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d17b-6178-7c41-9fb2-62390fa9a3d2",
+  "submitted_utc": "2027-01-01T13:40:53.3669161Z",
+  "completed_utc": "2027-01-01T13:41:09.9590700Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6407-two2-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c47e/cA6mp4QSMyoePPx27_r6S_lFM62TDX.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6407-two2-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c47e/IciCzaWd7miQgkZxS5O6I_5WTN1dHc.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6407-two2-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c47e/-vKbg3KdZFZjBCnp2wSX6_x154Psxp.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6407-two2-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c47e/XFh7cC33aqJy7TssCjINN_HV4O32ve.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 1849976515
+}

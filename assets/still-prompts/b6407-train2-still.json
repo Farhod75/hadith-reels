@@ -1,0 +1,23 @@
+{
+    "schema":  1,
+    "mode":  "kontext-edit",
+    "name":  "b6407-train2",
+    "model":  "fal-ai/flux-pro/kontext",
+    "prompt":  "Change only the hands and the head of the man. Both hands are now open in supplication: two flat relaxed palms side by side, turned up, held together in front of his chest, all fingers straight and close together, both thumbs lying relaxed at the sides, no finger touches the thumb, no ring shape. Exactly two hands, five fingers on each. His head is turned a little further away toward the window, so that only the back of his white knitted cap, his hair and his ear are visible, no cheek, no beard, no nose. Keep everything else exactly the same: the same one man in the same dark blue jacket with long sleeves, his knee, the same seat, the same train window with the blurred green trees, the warm light, the colours and the framing.",
+    "aspect_ratio":  "9:16",
+    "source":  {
+                   "file":  "out\\refs\\b6407-train-1.jpg",
+                   "sha256":  "fbee7847cf7014a62b334b6c7c34d6dbe8b63fe9d0348a9d1b4bf10b2d9a4522",
+                   "bytes":  901354
+               },
+    "submitted_utc":  "2027-01-01T13:42:48.6139021Z",
+    "completed_utc":  "2027-01-01T13:42:57.8230856Z",
+    "output":  {
+                   "file":  "out\\refs\\b6407-train2.jpg",
+                   "url":  "https://v3b.fal.media/files/b/0ab8c489/lM8Nz8caa2GvcrcgRCciP_ddd79f1e6d834c3e8744fb22e16eda1d.jpg",
+                   "width":  752,
+                   "height":  1392
+               },
+    "chosen":  null,
+    "seed":  605489974
+}

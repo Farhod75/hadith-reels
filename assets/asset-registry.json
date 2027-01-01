@@ -7586,6 +7586,51 @@
       "verified": true,
       "notes": "Moral, present day: a man alone in his room makes dua facing a blank wall, from behind, his phone face down beside the rug. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/still-prompts/b2441-dua4-still.json"
+    },
+    "b6407-stream.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: a clear stream and a green acacia in an Arabian valley. No people. Bukhari 6407 (like the living and the dead). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6407-stream-still.json"
+    },
+    "b6407-garden2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a man in a striped chapan and turban sits alone in a blossoming walled orchard by a full channel, from behind. Bukhari 6407 (like the living and the dead). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6407-garden2-still.json"
+    },
+    "b6407-dry.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: the same kind of orchard, dead: bare trees, a dry cracked channel. No people. Bukhari 6407 (like the living and the dead). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6407-dry-still.json"
+    },
+    "b6407-two2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A living green tree and a dead bare tree side by side on one plain. No people. Bukhari 6407 (like the living and the dead). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6407-two2-still.json"
+    },
+    "b6407-train5.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a man by a train window with open palms, from behind. Bukhari 6407 (like the living and the dead). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6407-train5-still.json"
     }
   }
 }

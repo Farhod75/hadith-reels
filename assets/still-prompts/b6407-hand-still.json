@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6407-hand",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, inside a clean modern commuter train in the morning, a wide window with soft warm sunlight and blurred green fields passing outside. Close view over the shoulder of one seated man: only his right forearm in a dark blue long sleeve, his right hand and his knee in dark trousers are in the picture, his head is out of the frame. The right hand rests relaxed on the knee, palm turned up, all four fingers gently curled toward the palm and close together, the thumb pressed against the middle crease of the little finger, the way Muslims count words of remembrance on the finger joints. The thumb does not touch the index finger, no ring shape, no circle between the fingers. Exactly one hand with five natural fingers. No prayer beads, no ring, no watch, no phone, no bag, no other people. Feeling of calm remembrance in the middle of an ordinary day. The hand is sharp and in the centre of the picture, in the upper middle of the frame, the window light behind it, the plain grey seat continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d17b-c99f-7e72-b21e-90700343d250",
+    "submitted_utc":  "2027-01-01T13:41:20.2367019Z",
+    "completed_utc":  "2027-01-01T13:41:40.6771030Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6407-hand-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c481/XNDgrOJDFTOL44Mr4fiUH_kL1EfIpF.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6407-hand-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c481/-SkRdMGnDoErTf4bynkY3_IZTqViVs.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6407-hand-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c481/COPwRRN-MQ9riarsl8rQe_sUumGWPm.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6407-hand-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c481/UpCXo8IRbSLu8L26nDxEn_KwLiapjC.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  648898373
+}

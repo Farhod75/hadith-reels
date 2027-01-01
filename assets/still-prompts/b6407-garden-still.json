@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6407-garden",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asia, a walled apricot orchard in full white and pale pink blossom, low wall of plain clay far behind, a narrow earthen irrigation channel full of clear running water, fresh green grass, bright warm spring daylight. Exactly one man sits cross-legged on the grass under the nearest blossoming tree beside the channel, seen from behind at a three-quarter back angle, his back and right shoulder toward the camera. He wears a long quilted Central Asian chapan robe with long sleeves, dark green with thin vertical stripes, and a small simple off-white wound cloth turban. His head is slightly bowed and turned away from the camera, his face is not visible at all: no cheek, no beard, no profile. His hands rest in his lap, hidden in front of him. No hood, no prayer beads, no book, no rug. One person only. Feeling of calm, closeness and a living heart. The man and the tree above him are in the upper middle of the frame, fully inside the frame and not cropped, with the same grass and water channel continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d177-2623-79e0-b9be-3ed4846ff090",
+    "submitted_utc":  "2027-01-01T13:36:16.2505333Z",
+    "completed_utc":  "2027-01-01T13:36:36.7058179Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6407-garden-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c463/8JqxkMVBvDNkR1ElATZpd_ISsxtlqa.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6407-garden-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c463/z9SbLsFubK63-E_GDJATA_bZZfpClc.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6407-garden-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c463/Z_6JUd5JiHFJW7NKdNXlS_PuVxnRr6.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6407-garden-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c463/mHI0D9kmFzmaDneWxZmBq_pJNvEtcB.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1983150189
+}

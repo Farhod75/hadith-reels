@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6407-two",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Two large trees of the same kind and the same height stand side by side on an open plain, with a clear gap between them. The tree on the left is fully alive: thick fresh green leaves, green grass and small flowers around its trunk. The tree on the right is completely dead: bare grey dry branches, not a single leaf, cracked dry grey earth around its trunk. The green ground changes into the cracked ground exactly in the middle between them. One wide simple sky over both, brighter on the left and grey on the right, soft daylight. Exactly two trees, nothing else. Nobody in the picture, no people, no animals, no buildings, no road. Both whole trees are in the upper middle of the frame, fully inside the frame and not cropped at the sides, with the same green ground and cracked ground continuing below them to the bottom edge. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d178-2025-7691-b488-a5b3f5b4de06",
+    "submitted_utc":  "2027-01-01T13:37:20.2516009Z",
+    "completed_utc":  "2027-01-01T13:37:36.5946033Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6407-two-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c469/mGjcrYqyygHwRXOBCVm11_Ccg3l7k7.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6407-two-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c469/vLMqqiz1XmMLD6oEj0fka_Smlq5fw0.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6407-two-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c469/HGaL9FY8ZBn39bZrX-5l9_pSHpBCuU.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6407-two-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c469/wwGGLM3vclmPmSuI3f2ZM_rcNSMeuL.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1989448348
+}

@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6407-train",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, inside a clean modern commuter train in the morning, warm sunlight coming through a wide window from the left, blurred green trees and fields passing outside. Exactly one man sits alone on a plain grey seat beside the window, seen from behind and slightly to the right at a three-quarter back angle, turned toward the window, so that only the back of his head, a simple white knitted cap and his shoulders are visible: no face, no cheek, no beard, no profile, no reflection of a face in the glass. He wears a dark blue jacket with long sleeves. His right hand rests on his right knee with the palm turned up, clearly visible, and the tip of his thumb touches the middle joint of his ring finger, counting quietly on his fingers. Exactly one visible right hand with five natural fingers. His left arm is hidden on the other side. No prayer beads, no phone, no bag, no headphones, no other passengers, no screens. Feeling of calm remembrance in the middle of an ordinary day. The man, his hand and the window are in the upper and central part of the frame, fully inside the frame and not cropped, with the plain seat and floor continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d178-8da5-7ca0-bf87-34d40b046a2e",
+    "submitted_utc":  "2027-01-01T13:37:48.3709085Z",
+    "completed_utc":  "2027-01-01T13:38:04.6590912Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6407-train-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c46c/EZOvv80QxQ6Ht2q42Bnqy_5utREdTZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6407-train-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c46c/Z75QnE9qpqKcPlPASjMst_sLFlv6P8.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6407-train-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c46c/GF3kefc8Ulj7A4jb2znnG_ZVHeYS00.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6407-train-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c46c/CzZgOP5eG7Fij-HZEw6Y2_dPBUCdkg.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1369878852
+}

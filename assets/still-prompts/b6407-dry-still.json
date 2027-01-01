@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6407-dry",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval Central Asia, an abandoned walled orchard that has died of drought: several old apricot trees with completely bare grey branches, no leaves, no blossom, low broken wall of plain clay far behind, a narrow earthen irrigation channel that is completely dry with deep cracked mud at the bottom, grey dusty soil, dull overcast sky, cold flat light. Nobody in the picture, no people, no animals, no birds, no water, no grass, no modern objects. Feeling of emptiness, silence and loss. The nearest bare tree stands in the upper middle of the frame, fully inside the frame and not cropped, with the same dry cracked channel and dusty soil continuing below it. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d177-afdc-7790-931d-e4a8f051833a",
+  "submitted_utc": "2027-01-01T13:36:51.5095923Z",
+  "completed_utc": "2027-01-01T13:37:07.8661024Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6407-dry-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c466/SWdwgxd3wm3ofGGAED7EL_8f3rwsDg.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6407-dry-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c466/k_mMpkp459fczHZkie20w_mh3ipY1J.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6407-dry-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c466/oZ-iWy1Ns2p5tNndnNxyJ_qSmRXdsz.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6407-dry-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c466/U26T4plGMYmzVGsc0dAaC_QWjacoBx.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1401226626
+}

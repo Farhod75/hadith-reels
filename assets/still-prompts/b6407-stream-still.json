@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6407-stream",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh-century Arabia in spring, a bright green valley between low sandstone hills. A clear shallow stream runs over smooth pebbles from the foreground into the distance, fresh grass and small yellow wildflowers on both banks. One single umbrella-shaped acacia tree with full green leaves stands beside the water in the middle of the picture. Clear blue sky, soft late morning light, sparkling water. Nobody in the picture, no people, no animals, no palm trees, no buildings, no tents, no modern objects. Feeling of life, freshness and peace. The whole tree is in the upper middle of the frame, fully inside the frame and not cropped, with the same stream and grass continuing below it to the bottom edge. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d176-b289-7a21-b7aa-2fc474545a38",
+  "submitted_utc": "2027-01-01T13:35:46.4486848Z",
+  "completed_utc": "2027-01-01T13:36:03.0507666Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6407-stream-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c460/3o75bmMLFqy3H-rbQlGZU_sCZNTUpL.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6407-stream-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c460/wdWKbRqj2dBU7cxOq0GAZ_wBII495g.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6407-stream-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c460/hES3quvD17Ea_ugwlHitd_WDAquI6x.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6407-stream-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8c460/tOA__x1z6sqGLTYD6-7HJ_kL2RTSTm.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 1263181490
+}

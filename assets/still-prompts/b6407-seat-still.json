@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6407-seat",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, inside a clean modern commuter train in the morning, a wide window on the left with soft warm sunlight and blurred green fields passing outside. Exactly one man sits alone by the window, photographed from directly behind over the back of his plain grey seat, so that only the back of his white knitted cap, the back of his neck and his shoulders in a dark blue jacket are visible: no face, no cheek, no ear in profile, no beard, no reflection in the glass. Both his forearms are raised in front of him, and both open hands are visible above and beyond his right shoulder, side by side, palms turned up toward his face in supplication, not pressed together. One person only, exactly two hands, five fingers on each hand, long sleeves. No other passengers, no phone, no beads, no bag, no screens. Feeling of hope and closeness to his Lord in the middle of an ordinary day. The man and his hands are in the upper middle of the frame, fully inside the frame and not cropped, with the seat continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d17c-3845-7791-b8df-2432efa8cd21",
+    "submitted_utc":  "2027-01-01T13:41:48.5646078Z",
+    "completed_utc":  "2027-01-01T13:42:04.9601182Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6407-seat-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c484/KsxZ1EpT_iNzVq_T9OVVX_3ULGOb68.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6407-seat-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c484/1uEMeLy5XK1LCq3C3RoHH_QxRaehJI.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6407-seat-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c484/N3JPI39NoikcQna6_bu1g_vAlhkc77.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6407-seat-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8c484/2WEhlfcCYwIYmbCi_qGfU_0QHMVfXi.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1386643771
+}

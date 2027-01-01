@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "e6aac389-cb08-41dd-abd2-d2b8e04788e4",
+    "ref": "bukhari #6407",
+    "text_arabic": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ.",
+    "proposed": {
+      "text_english": "The example of the one who remembers his Lord and the one who does not remember him is like the example of the living and the dead.",
+      "text_russian": "Пример того, кто поминает своего Господа, и того, кто не поминает, — пример живого и мёртвого.",
+      "text_uzbek_cyrillic": "Роббисини зикр қилувчи ва зикр қилмайдиган кишининг мисоли тирик ва ўлик кишининг мисолидир.",
+      "text_tajik": "Мисоли касе, ки Парвардигори худро ёд мекунад, ва касе, ки ёд намекунад, мисоли зинда ва мурда аст."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T13:32:28+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T13:32:29+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T13:32:31+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T13:32:33+00:00"
+      }
+    }
+  }
+]
