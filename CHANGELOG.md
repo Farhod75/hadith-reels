@@ -1,3 +1,12 @@
+## [2027-01-01b] - Scheduled tasks check each other; safe doc fixes without asking
+
+- On the operator's yes: Doc drift check now compares the results of the other tasks, writes AGENT_STATUS.md, and
+  corrects stale numbers, dates and ids in HR and HV docs itself. One writer, so tasks do not collide.
+- Hadith text, translations, rules, code and tracker rows stay report-only.
+- Weekly tool review no longer skips its run because other files are uncommitted.
+
+---
+
 ## [2027-01-01] - Explanation page for Sahih al-Bukhari #6077
 
 - HadeethEnc 5365 in Arabic, English, Russian, Uzbek and Tajik, unchanged and credited, on the operator's yes.

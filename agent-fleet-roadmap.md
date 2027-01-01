@@ -17,6 +17,9 @@
 | 14 | competitor-auditing | agent | later, not built |
 | 15 | comment-triaging | agent | partial: daily drafts + report task works; open: collector v2 (hidden TikTok comments, nested IG replies, IG parse noise), FB/IG via Graph API (blocked on developer account) |
 
+> **2027-01-01 (operator decision).** The scheduled tasks check each other and make safe doc fixes.
+> Who writes what, and what no task may change: `AGENT_STATUS.md`.
+
 The plan for building the autonomous agent system for HV + HR.
 
 **Designed:** May 15, 2026

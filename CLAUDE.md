@@ -63,6 +63,8 @@ document.
    it is not a list. Everything not in it lived in chat, and chat ends —
    items have slipped that way twice. Read before planning the session, and
    close an item IN THE FILE when it ships, in the same commit.
+   Then `AGENT_STATUS.md` (one page) - what the scheduled tasks found since the
+   last session. Written by Doc drift check; read it, do not edit its status block.
 4. `fix_patterns.md` — **tail only**, for the current P number and the last few
    patterns. One sequence across HR and HV; HR holds the frontier. Never guess
    the next number.
