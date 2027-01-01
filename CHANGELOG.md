@@ -1,3 +1,10 @@
+## [2027-01-01e] - Related event on the page of Sahih al-Bukhari #6077
+
+- HadeethEnc 8409 (Aisha and Ibn az-Zubayr, the vow and the reconciliation; sahih, al-Bukhari) added in ar/en/ru, unchanged, on the operator's yes.
+- The source has no Uzbek or Tajik entry, so those pages show the Arabic with the "translation will be added" note. The approved paid translation was not run.
+
+---
+
 ## [2027-01-01d] - Sahih al-Bukhari #6407 published (R522-R525)
 
 - TG 706-709, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four.

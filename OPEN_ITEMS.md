@@ -27,7 +27,7 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 - **Sahih al-Bukhari #6407 (Like the Living and the Dead) - PUBLISHED 2027-01-01 (R522-R525, TG 706-709, YT PeZdZspmBnA / T1p7jfFGi2E / 5OZHUlDbW0c / yaWgo_rYh9s, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2117115742992176, RU 1188699166850845, UZ 1903872834829434, TJ 1023864370387666; TikTok by the operator); library 78efa4e6, slug bukhari-6407. Next reel: R526.**
 - Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
 - Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
-- Open: #6077 has its explanation page (HadeethEnc 5365 in ar/en/ru/uz/tj, whole, on the operator's yes, 2027-01-01) but no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes.
+- #6077 explanation page: related event added 2027-01-01 (HadeethEnc 8409, ar/en/ru). Open: no Uzbek or Tajik text at the source; an own reviewed translation would need a labelled path in the event format.
 - DONE 2026-12-31 (P535): register-clips.py adds one new clip to a registered set.
 - DONE 2026-12-31: #2554 has its explanation page - HadeethEnc 5819 in ar/en/ru/uz/tj, on the operator's yes. Its Tajik hadith text names Ibn Mas'ud instead of Ibn Umar; the page does not show that field.
 - DONE 2026-12-31 (P524): confirmed on a slow link. Telegram took about 10 minutes per 12-14 MB reel (30-50 KB/s); all four were posted once, in order, with no lost answer.

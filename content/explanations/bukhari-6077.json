@@ -98,5 +98,42 @@
       }
     }
   ],
-  "related_events": []
+  "related_events": [
+    {
+      "source": "hadeethenc",
+      "source_id": "8409",
+      "publisher": "HadeethEnc.com",
+      "fetched_at": "2027-01-01",
+      "see_also": "",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/8409",
+          "raw": "raw/hadeethenc-8409-ar.json",
+          "raw_sha256": "cc0ee22ff78ba67fd9cff18bb27d96c04e1410ef0b352cc4c3ea411af6c1bea8",
+          "title": "قصة عائشة رضي الله عنها ، مع عبد الله بن الزبير رضي الله عنهما في الهَجْر والنذر",
+          "hadeeth": "عن عوف بن مالك -أو: ابن الحارث- بن الطفيل أن عائشة رضي الله عنها ، حُدِّثَتْ أن عبد الله بن الزبير رضي الله عنهما ، قال في بيع أو عطاء أعطته عائشة رضي الله تعالى عنها: والله لتَنْتَهِيَنَّ عائشة أو لأَحْجُرَنَّ عليها، قالت: أهو قال هذا؟ قالوا: نعم. قالت: هو لله علي نَذْرٌ أن لا أكلم ابن الزبير أبدًا. فاستشفع ابنُ الزبير إليها حين طالت الهجرة. فقالت: لا، والله لا أُشفَّع فيه أبدًا، ولا أَتَحَنَّثُ إلى نذري. فلما طال ذلك على ابن الزبير كلم المِسْوَرَ بْنَ مَخْرَمَةَ، وعبد الرحمن بن الأسود بن عبد يَغُوثَ وقال لهما: أَنْشُدُكُما الله لَمَا أَدْخَلْتُمَانِي على عائشة رضي الله عنها ، فإنها لا يَحِلُّ لها أن تَنْذِرَ قَطِيعَتِي، فأقبل به المِسْوَرُ وعبد الرحمن حتى استأذنا على عائشة فقالا: السلام عليك ورحمة الله وبركاته، أندخل؟ قالت عائشة: ادخلوا. قالوا: كلنا؟ قالت: نعم ادخلوا كلكم، ولا تعلم أن معهما ابن الزبير، فلما دخلوا دخل ابن الزبير الحجاب فاعتنق عائشة رضي الله عنها ، وَطَفِقَ يُنَاشِدُهَا ويبكي، وطَفِقَ المِسْوَرُ، وعبد الرحمن يُنَاشِدَانِهَا إلا كَلّمَتْهُ وقَبِلَتْ منه، ويقولان: إن النبي صلى الله عليه وسلم نهى عما قد علمتِ من الهجرة؛ ولا يحل لمسلم أن يهجر أخاه فوق ثلاث ليال، فلما أكثروا على عائشة من التذكرة والتحريج، طَفِقَتْ تُذَكِّرُهُما وتبكي، وتقول: إني نَذَرْتُ والنذرُ شديدٌ. فلم يزالا بها حتى كلمت ابن الزبير، وأعتقت في نذرها ذلك أربعين رقبة، وكانت تَذْكُرُ نَذْرَهَا بعد ذلك فتبكي حتى تَبُلَّ دموعُها خمارَها.",
+          "attribution": "رواه البخاري",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/8409",
+          "raw": "raw/hadeethenc-8409-en.json",
+          "raw_sha256": "34e1f45f4f429e763b8ad99704febe81f89b40f847a6e6e076f28a2057accc82",
+          "title": "‘Ā'ishah's story with Ibn Az-Zubayr that involved a separation and a vow",
+          "hadeeth": "‘Awf ibn Mālik – or ibn al-Hārith – ibn at-Tufayl reported: ‘Ā’ishah (may Allah be pleased with her) was told that ‘Abdullāh ibn Az-Zubayr, upon hearing that she was selling or giving something as a gift, said: \"By Allah, if ‘Ā’ishah does not give this up, I will declare her incompetent to dispose of her wealth.\" She asked: \"Did he say so?\" They replied: ‘Yes.’ So she said: \"I vow to Allah that I will never speak to Ibn Az-Zubayr.\" When this separation had lasted for a long time, Ibn Az-Zubayr sought to intercede with her, but she said: \"By Allah, I will not accept the intercession of anyone for him and will not commit a sin by breaking my vow.\" As this state of affairs continued for long, Ibn Az-Zubayr was concerned and he approached Al-Miswar ibn Makhramah and ‘Abdur-Rahmān ibn al-Aswad ibn ‘Abd Yaghūth and said to them: \"I beseech you by Allah to help me to visit ‘Ā’ishah; it is unlawful for her to vow to sever ties with me.\" Al-Miswar and ‘Abdur-Rahmān took him to ‘Ā’ishah and asked for permission to enter her house, saying: \"Peace, mercy, and blessings of Allah be upon you! May we come in?\" She said: \"Come in.\" They said: \"All of us?\" She said: \"Yes, come in all of you,\" unaware that Ibn Az-Zubayr was with them. As they came in, Ibn Az-Zubayr entered the screened place and took hold of ‘Ā’ishah and was weeping and imploring her to forgive him. Al-Miswar and ‘Abdur-Rahmān also were begging her to speak to him and accept his apology. They said: \"As you know, the Prophet (may Allah's peace and blessings be upon him) forbade a Muslim from forsaking his fellow Muslim, and it is unlawful for a Muslim to do so for more than three days.\" As they continued to remind and press her, she began to weep and say: \"I made a vow, and a vow is something grave.\" They persisted in their appeal until she talked to Ibn Az-Zubayr, and she freed forty slaves in expiation for her vow. Later, whenever she remembered this vow, she would weep profusely, wetting her veil.",
+          "attribution": "Narrated by Bukhari",
+          "grade": "Authentic hadith"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/8409",
+          "raw": "raw/hadeethenc-8409-ru.json",
+          "raw_sha256": "61abe0ec159d6ee7b1b33b3323dac4f7dbf572dfb55c5eb9eece79f43e48cfbb",
+          "title": "История ‘Аиши (да будет доволен ею Аллах) и ‘Абдуллаха ибн аз-Зубайра (да будет доволен Аллах им и его отцом): бойкот и обет.",
+          "hadeeth": "‘Ауф ибн Малик ибн ат-Туфайль рассказывает, что в своё время ‘Аише (да будет доволен ею Аллах), передали слова [её племянника] ‘Абдуллаха ибн аз-Зубайра (да будет доволен Аллах им и его отцом), сказавшего о продаже или дарении ‘Аишей [принадлежавшего ей]: «Клянусь Аллахом, либо ‘Аиша прекратит делать это, либо я помешаю ей!» Услышав это, она спросила: «Неужели он действительно сказал так?!» Люди сказали: «Да». Тогда она воскликнула: «Я даю обет Аллаху никогда не разговаривать с Ибн аз-Зубайром!» Когда со времени этого разрыва между ними прошло уже много времени, Ибн аз-Зубайр стал обращаться к людям с просьбами заступиться за него перед ‘Аишей, но она говорила: «Нет, клянусь Аллахом, я никогда не приму заступничества за него и не нарушу своего обета!» Тогда Ибн аз-Зубайр сказал аль-Мисвару ибн Махраме и ‘Абд-ар-Рахману ибн аль-Асваду ибн ‘Абд-Ягусу: «Заклинаю вас Аллахом привести меня к ‘Аише, ибо, поистине, не дозволено ей давать обет о разрыве со мной навсегда!» Тогда аль-Мисвар и ‘Абд-ар-Рахман взяли его с собой. Спрашивая разрешения войти к ‘Аише, они сказали: «Мир тебе, милость Аллаха и Его благословения, можно ли нам войти?» ‘Аиша сказала: «Входите». Они спросили: «Все мы?» Она сказала: «Да, входите все». Она не знала о том, что вместе с ними пришёл и Ибн аз-Зубайр. И когда они вошли в дом, Ибн аз-Зубайр, прошёл за занавеску, обнял ‘Аишу и принялся со слезами просить её о прощении. Аль-Мисвар и ‘Абд-ар-Рахман тоже стали просить её начать разговаривать с ним и принять его извинения, говоря: «Ты ведь знаешь, что Пророк (мир ему и благословение Аллаха) запретил мусульманам порывать друг с другом и что мусульманину не разрешается покидать своего брата больше чем на три дня!» И после того, как они напомнили ей об этом и о том, что нарушение этого запрета — грех, она стала напоминать им о своём обете, плакать и говорить: «Поистине, я дала такой обет, нарушение которого — тоже грех!» Однако они продолжали уговаривать ‘Аишу (да будет доволен ею Аллах) до тех пор, пока она не заговорила с Ибн аз-Зубайром, отпустив на волю сорок рабов в качестве искупления за нарушение своего обета. А когда она вспоминала о своём обете впоследствии, то всегда плакала так сильно, что покрывало её становилось мокрым от слёз.",
+          "attribution": "Передал аль-Бухари",
+          "grade": "Достоверный"
+        }
+      }
+    }
+  ]
 }
