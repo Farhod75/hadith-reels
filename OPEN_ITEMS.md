@@ -25,7 +25,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #6077 (The Better One Says Salam First) - PUBLISHED 2026-12-31 (R514-R517, TG 694-697, YT Wk7We3nV_yY / mbo0ASfBff8 / zIqNXg4V6-k / a-5ZgFm9JGw, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2007001193615385, RU 1894800731650617, UZ 1864583781519183, TJ 1532746918783131; TikTok by the operator); library b5065495, slug bukhari-6077. Next reel: R518.**
-- Open: #6077 has no explanation page yet, and no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes. `book` is empty on the row (item: backfill-book.py).
+- Open: #6077 has its explanation page (HadeethEnc 5365 in ar/en/ru/uz/tj, whole, on the operator's yes, 2027-01-01) but no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes. `book` is empty on the row (item: backfill-book.py).
 - DONE 2026-12-31 (P535): register-clips.py adds one new clip to a registered set.
 - DONE 2026-12-31: #2554 has its explanation page - HadeethEnc 5819 in ar/en/ru/uz/tj, on the operator's yes. Its Tajik hadith text names Ibn Mas'ud instead of Ibn Umar; the page does not show that field.
 - DONE 2026-12-31 (P524): confirmed on a slow link. Telegram took about 10 minutes per 12-14 MB reel (30-50 KB/s); all four were posted once, in order, with no lost answer.

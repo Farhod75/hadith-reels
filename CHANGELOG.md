@@ -1,3 +1,9 @@
+## [2027-01-01] - Explanation page for Sahih al-Bukhari #6077
+
+- HadeethEnc 5365 in Arabic, English, Russian, Uzbek and Tajik, unchanged and credited, on the operator's yes.
+
+---
+
 ## [2026-12-31e] - P536: plan-scenes.py writes still_sidecar and keeps a scene's zoom
 
 - clips-<n>.json needs no hand edit for FLUX stills; "zoom" is set per scene in the set file.
