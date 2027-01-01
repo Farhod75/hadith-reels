@@ -1,6 +1,6 @@
 ## [2027-01-01c] - Sahih al-Bukhari #2441 published (R518-R521)
 
-- TG 698-705, IG+FB, YouTube; TikTok handed to the operator. FB AI label on for all four.
+- TG 698-705, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four.
 
 ---
 

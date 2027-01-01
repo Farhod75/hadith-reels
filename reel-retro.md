@@ -2873,7 +2873,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R518-R521 - Sahih al-Bukhari #2441 - 2027-01-01
-**Shipped:** EN, RU, UZ, TJ - TG 698-705, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 698-705, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** the machine Russian said 'I concealed them from you' where the Arabic says 'for you', and the Uzbek leaned the same way; a hooded man by a well who read as a monk; a visible cheek and a phone that looked screen up in the dua scene; footprints that were all right feet; cover titles over the head on RU and TJ; a first scene of more than 20 seconds.
 **Escaped to publish** none known.
 **Root causes** "deep hood" in a wood gives a European monk; a dark phone face down looks the same as a dark screen; a long matn leaves the first scene too long.
