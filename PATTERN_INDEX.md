@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-450 patterns in 463 entries, frontier **P536**. The P-sequence is shared with
+451 patterns in 464 entries, frontier **P541**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -511,5 +511,6 @@ BEFORE changing it.
 - **P534** - the library narration would have put companions' words in the Prophet's mouth
 - **P535** - one new clip could not join a registered set
 - **P536** - plan-scenes.py wrote a clip spec that had to be corrected by hand
+- **P541** - the views report took short lists for whole ones
 
-<!-- pattern-index-stamp entries=463 patterns=450 frontier=536 sha1=1a19caeb6164a97c88cfb37126be1caaa6a9c968 -->
+<!-- pattern-index-stamp entries=464 patterns=451 frontier=541 sha1=bee4a7c0c445b66c35e4b9cd0f489abfb678b3bb -->

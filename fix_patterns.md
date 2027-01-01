@@ -18613,3 +18613,41 @@ could only be typed into motion-<n>.json, so the next --write removed it.
 **Tripwire:** test_motion_and_clips_use_the_prefix, test_p536_*
 
 **Status:** FIXED
+
+---
+
+## PATTERN 541: the views report took short lists for whole ones
+
+**Date:** 2027-01-01  **Repo:** hadith-reels  **Severity:** wrong numbers, reported as "ok"
+
+**What happened.** In the report of 2027-01-01 TikTok had 8 posts of 525, YouTube had lost all 60 Shorts of R286-R345, and
+Facebook stood at exactly 100 rows. Every source said "ok".
+
+**Causes.**
+- TikTok now writes older dates as "Dec 12, 2026, 1:50 PM", with a comma after the year. `tt.js` and `collect.py` did not read it.
+- `yt.js` clicked Next and waited a fixed 2.5 s. A click while Studio is still loading moves on one page more: two clicks
+  150 ms apart went from 91-120 to 151-180. The 60 lost rows are exactly two pages of 30.
+- Studio itself sometimes drops one row from a page ("481-509", then "511-526"). A reload brings it back.
+- The Meta table holds 200 rows at most, and under the Facebook filter half of them were stories. Loading can also stall
+  earlier: one run stopped at 81.
+- Meta's "31 дек 2026 г." was not read as a date, so the 3-day check was skipped for those posts.
+- Playwright MCP writes only to `%TEMP%/.playwright-mcp`; `collect.py` looked in the old app folder.
+
+**Fix.**
+- `yt.js` reads a page only when the footer range, the row count and the ids have all changed, and compares the rows with "of N".
+- `tt.js` takes both date forms and reports any other.
+- `meta.js` needs the "Публикации" tick too, and reads the list from both ends until the halves meet.
+- A collector that is short sets `error`. `collect.py` then stops before writing anything.
+- `collect.py` reads HR_PLAYWRIGHT_DIR if set, else the folder with the newest views-*.json.
+
+**Facebook = Instagram (corrects P436).** For a cross-posted reel the "Просмотры" column is Facebook + Instagram together under
+either filter. The page of #1145 RU shows it: 5 480 = 213 from Facebook + 5 267 from Instagram. All 191 reels found under both
+filters agree within 2%. The report now calls the column Instagram+Facebook; Facebook stays out of the total.
+
+**Checked live 2027-01-01.** YouTube 526 of 526 (284 of 284 tracker reels, R291 = 10 074), TikTok 525, Facebook 205.
+
+**Rule.** A collector compares its count with the platform's own, or proves it reached the end. "Nothing new appeared" is not the end.
+
+**Tripwire:** test_p541_* in scripts/lib/test_views_collect.py
+
+**Status:** FIXED

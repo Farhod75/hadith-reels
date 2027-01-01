@@ -10,12 +10,14 @@ HOW
   1. Telegram is read here, from the public page t.me/s/<channel> (no login).
   2. YouTube, TikTok, Instagram and Facebook need the operator's signed-in browser.
      The scheduled run (or a person) runs the browser collectors first, each saving
-     JSON with browser_evaluate's `filename`:
+     JSON with browser_evaluate's `filename` (an absolute path in %TEMP%/.playwright-mcp):
        scripts/views/yt.js    -> views-yt.json   (YouTube Studio, Shorts list)
        scripts/views/tt.js    -> views-tt.json   (TikTok Studio, Posts)
-       scripts/views/meta.js  -> views-ig.json   (Business Suite Content, filter "Лента Instagram")
-       scripts/views/meta.js  -> views-fb.json   (same page, filter "Лента Facebook")
-     A missing or stale (>6 h) file is reported, never guessed.
+       scripts/views/meta.js  -> views-ig.json   (Business Suite Content, filter "Публикации" + "Лента Instagram")
+       scripts/views/meta.js  -> views-fb.json   (same page, filter "Публикации" + "Лента Facebook")
+     A missing or stale (>6 h) file is reported, never guessed. A file that says it is incomplete
+     (fewer rows than Studio's own "of N", an unknown date format, Meta's 200-row limit) stops the run
+     before anything is written.
   3. This script joins everything to reel-tracker.md:
        Telegram  - by the message id in the row's notes ("TG 329")
        YouTube   - by the video id in the row's notes (".../shorts/<id>")
@@ -32,6 +34,7 @@ USAGE
 import argparse
 import csv
 import datetime as dt
+import glob
 import io
 import json
 import os
@@ -40,14 +43,14 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RAW_DEFAULT = os.environ.get('HR_PLAYWRIGHT_DIR',
-                             r'C:\Users\Farhod\AppData\Local\AnthropicClaude\app-6.28899.6\.playwright-mcp')
 OUT = os.path.join(ROOT, 'out', 'views')
 CHANNEL = 'SahihHadithReels'
 PLATFORMS = ('tg', 'yt', 'tt', 'ig', 'fb')
-NAMES = {'tg': 'Telegram', 'yt': 'YouTube', 'tt': 'TikTok', 'ig': 'Instagram', 'fb': 'Facebook (проверить, не в итоге)'}
-RU_MONTHS = {'январ': 1, 'феврал': 2, 'март': 3, 'апрел': 4, 'ма': 5, 'июн': 6, 'июл': 7,
-             'август': 8, 'сентябр': 9, 'октябр': 10, 'ноябр': 11, 'декабр': 12}
+NAMES = {'tg': 'Telegram', 'yt': 'YouTube', 'tt': 'TikTok', 'ig': 'Instagram+Facebook',
+         'fb': 'Facebook (тот же общий счётчик Meta, не в итоге)'}
+RU_MONTHS = {m: i + 1 for i, m in enumerate(   # first three letters: 'декабрь', 'дек' and 'дек.' alike
+    ['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'])}
+RU_MONTHS['мая'] = 5
 EN_MONTHS = {m: i + 1 for i, m in enumerate(
     ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'])}
 STALE_HOURS = 6
@@ -108,6 +111,30 @@ def fetch_tg(oldest, pages=60):
     return out
 
 
+def raw_default(env=None):
+    """Where the browser files are: HR_PLAYWRIGHT_DIR when set; else, of %TEMP%/.playwright-mcp and the
+    desktop app's own folders, the one with the newest views-*.json."""
+    env = os.environ if env is None else env
+    if env.get('HR_PLAYWRIGHT_DIR'):
+        return env['HR_PLAYWRIGHT_DIR']
+    local = env.get('LOCALAPPDATA') or ''
+    temp = os.path.join(env.get('TEMP') or os.path.join(local, 'Temp'), '.playwright-mcp')
+    dirs = [temp] + sorted(glob.glob(os.path.join(local, 'AnthropicClaude', 'app-*', '.playwright-mcp')))
+
+    def newest(d):
+        return max([os.path.getmtime(f) for f in glob.glob(os.path.join(d, 'views-*.json'))], default=0)
+    return max(dirs, key=newest)       # a tie (no files anywhere) keeps %TEMP%
+
+
+def incomplete(name, d):
+    """Why a browser file must not be used, or None."""
+    if d.get('error'):
+        return d['error']
+    if name == 'yt' and d.get('expected') != len(d['rows']):
+        return '%d rows, Studio says %s' % (len(d['rows']), d.get('expected'))
+    return None
+
+
 def load_raw(raw, name):
     p = os.path.join(raw, 'views-%s.json' % name)
     if not os.path.exists(p):
@@ -120,17 +147,17 @@ def load_raw(raw, name):
 
 
 def post_date(s, today):
-    """TikTok 'Nov 25, 10:15 AM' (year implied) or Meta '25 ноябрь 2026 г. 14:05' -> date."""
+    """TikTok 'Nov 25, 10:15 AM' (year implied) or 'Dec 12, 2026, 1:50 PM'; Meta '25 ноябрь 2026 г. 14:05'
+    or '31 дек 2026 г.' -> date."""
     s = (s or '').strip()
-    m = re.match(r'([A-Z][a-z]{2})\s(\d{1,2}),\s(?:(\d{4})\s)?', s)
+    m = re.match(r'([A-Z][a-z]{2})\s(\d{1,2}),\s(?:(\d{4}),?\s)?', s)
     if m:
         y = int(m.group(3)) if m.group(3) else today.year
         d = dt.date(y, EN_MONTHS[m.group(1)], int(m.group(2)))
         return d if d <= today else d.replace(year=y - 1)
-    m = re.match(r'(\d{1,2})\s(\w+)\s(\d{4})', s)
+    m = re.match(r'(\d{1,2})\s(\w+)\.?\s(\d{4})', s)
     if m:
-        mon = next((v for k, v in sorted(RU_MONTHS.items(), key=lambda kv: -len(kv[0]))
-                    if m.group(2).lower().startswith(k)), None)
+        mon = RU_MONTHS.get(m.group(2).lower()[:3])
         if mon:
             return dt.date(int(m.group(3)), mon, int(m.group(1)))
     return None
@@ -167,13 +194,20 @@ def match_captions(reels, titles, rows, views_key, today):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--raw', default=RAW_DEFAULT)
+    ap.add_argument('--raw', default=None)
     ap.add_argument('--skip', default='')
     a = ap.parse_args()
     skip = set(x for x in a.skip.split(',') if x)
     today = dt.date.today()
     reels = parse_tracker()
     status, data = {}, {p: {} for p in PLATFORMS}
+    raw = a.raw or raw_default()
+    files = {p: (None, 'skipped') if p in skip else load_raw(raw, p) for p in ('yt', 'tt', 'ig', 'fb')}
+    bad = [(p, incomplete(p, d)) for p, (d, _) in files.items() if d]
+    bad = ['views-%s.json: %s' % (p, why) for p, why in bad if why]
+    if bad:
+        raise SystemExit('STOP - incomplete browser files in %s, nothing written:\n  %s\n'
+                         'Reload the page, run its script again, then collect.py.' % (raw, '\n  '.join(bad)))
 
     if 'tg' not in skip:
         ids = [r['tg'] for r in reels if r['tg']]
@@ -185,7 +219,7 @@ def main():
             status['tg'] = 'FAILED %s' % e
 
     titles = {}
-    yt, st = (None, 'skipped') if 'yt' in skip else load_raw(a.raw, 'yt')
+    yt, st = files['yt']
     status['yt'] = st
     if yt:
         byid = {x['id']: x for x in yt['rows']}
@@ -196,7 +230,7 @@ def main():
                 if num(x['views']) is not None:
                     data['yt'][r['r']] = num(x['views'])
     for p, key in (('tt', 'views'), ('ig', 'Просмотры'), ('fb', 'Просмотры')):
-        d, st = (None, 'skipped') if p in skip else load_raw(a.raw, p)
+        d, st = files[p]
         status[p] = st
         if d:
             data[p] = match_captions(reels, titles, d['rows'], key, today)
@@ -206,9 +240,9 @@ def main():
     rows = []
     for r in reels:
         vals = {p: data[p].get(r['r']) for p in PLATFORMS}
-        # Facebook stays out of the total: for a reel cross-posted from Instagram, Business Suite's FB
-        # 'Просмотры' runs within a few views of the IG figure (2 261 vs 2 254 on R299), i.e. it looks
-        # like the shared counter, and adding it would count the same views twice. Shown, not summed.
+        # Facebook stays out of the total: for a cross-posted reel Business Suite's 'Просмотры' is Facebook +
+        # Instagram together under either filter (#1145 RU, 2027-01-01: 5 480 = 213 Facebook + 5 267
+        # Instagram on the reel's own page). Adding it would count the same views twice. Shown, not summed.
         rows.append(dict(r, **vals, total=sum(v for p, v in vals.items() if v and p != 'fb')))
     fields = ['r', 'date', 'ref', 'theme', 'lang', 'slug'] + list(PLATFORMS) + ['total']
     with io.open(os.path.join(OUT, stamp + '.csv'), 'w', encoding='utf-8-sig', newline='') as fh:

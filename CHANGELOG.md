@@ -1,3 +1,13 @@
+## [2027-01-01f] - P541: the views report stops on a short list
+
+- **yt.js:** waits for each Studio page and checks the rows against "of N"; 526 of 526 (was 466).
+- **tt.js, collect.py:** TikTok's new date form, and Meta's short month names; 525 posts (was 8).
+- **meta.js:** needs "Публикации" + one feed in the filter; gets past the 200-row limit by reading from both ends; Facebook 205 posts (was 100).
+- **collect.py:** stops on an incomplete file; finds the newest Playwright folder; the Instagram column is named Instagram+Facebook, because Meta's number is the sum of both.
+- 14 tests in scripts/lib/test_views_collect.py.
+
+---
+
 ## [2027-01-01e] - Related event on the page of Sahih al-Bukhari #6077
 
 - HadeethEnc 8409 (Aisha and Ibn az-Zubayr, the vow and the reconciliation; sahih, al-Bukhari) added in ar/en/ru, unchanged, on the operator's yes.
