@@ -24,10 +24,10 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6407 (Like the Living and the Dead) - PUBLISHED 2027-01-01 (R522-R525, TG 706-709, YT PeZdZspmBnA / T1p7jfFGi2E / 5OZHUlDbW0c / yaWgo_rYh9s, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2117115742992176, RU 1188699166850845, UZ 1903872834829434, TJ 1023864370387666; TikTok handed to the operator); library 78efa4e6, slug bukhari-6407. Next reel: R526.**
-- Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc. `book` is empty on the row.
-- Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc. `book` is empty on the row (backfill-book.py reads The Book of Al-Mazalim; write after the operator's yes).
-- Open: #6077 has its explanation page (HadeethEnc 5365 in ar/en/ru/uz/tj, whole, on the operator's yes, 2027-01-01) but no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes. `book` is empty on the row (item: backfill-book.py).
+- **Sahih al-Bukhari #6407 (Like the Living and the Dead) - PUBLISHED 2027-01-01 (R522-R525, TG 706-709, YT PeZdZspmBnA / T1p7jfFGi2E / 5OZHUlDbW0c / yaWgo_rYh9s, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2117115742992176, RU 1188699166850845, UZ 1903872834829434, TJ 1023864370387666; TikTok by the operator); library 78efa4e6, slug bukhari-6407. Next reel: R526.**
+- Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
+- Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
+- Open: #6077 has its explanation page (HadeethEnc 5365 in ar/en/ru/uz/tj, whole, on the operator's yes, 2027-01-01) but no related event. Bukhari 6073-6075 (Aisha and Ibn az-Zubayr, the vow and the reconciliation) is the event that fits; needs a reviewed translation and the operator's yes.
 - DONE 2026-12-31 (P535): register-clips.py adds one new clip to a registered set.
 - DONE 2026-12-31: #2554 has its explanation page - HadeethEnc 5819 in ar/en/ru/uz/tj, on the operator's yes. Its Tajik hadith text names Ibn Mas'ud instead of Ibn Umar; the page does not show that field.
 - DONE 2026-12-31 (P524): confirmed on a slow link. Telegram took about 10 minutes per 12-14 MB reel (30-50 KB/s); all four were posted once, in order, with no lost answer.
@@ -46,8 +46,8 @@ it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 - DONE 2026-12-28 (P522): tg-post-set.py and publish-js.py refuse a reel shorter than its narration (scripts/lib/reel_gate.py).
 - Open: Bukhari #6005 has only the Arabic HadeethEnc explanation (66269); EN/RU/UZ/TJ are missing.
 - FB «ИИ-контент» badge, #2569, checked 2026-12-28: shown on UZ and TJ, not on EN (reel 1510471184512309) and RU (30347542934936376) though the label is on in the editor; rechecked after the #6015 publish, still not shown.
-- Open (agent #13, run 2026-12-25 failed): moral rule ruled 2026-12-27 (naming Allah and tying the action to Him is enough); cases 005/007/008 re-labelled; TJ #2733 name ruled «Умми»; Arabic matn added to all cases; book-name check in lint-content.py done (P520; 46 of 130 library rows have no `book`, backfill-book.py fills it); rerun 2026-12-28 FAIL (RUN-2026-12-28.md): #2733 title ruled not a defect (2026-12-28); nafs richness still missed in 003 H, 004 S.
-- Open: hadith-verifier shows tag names in English in the Uzbek UI (seen on Android, 2026-12-25).
+- Open (agent #13, run 2026-12-25 failed): moral rule ruled 2026-12-27 (naming Allah and tying the action to Him is enough); cases 005/007/008 re-labelled; TJ #2733 name ruled «Умми»; Arabic matn added to all cases; book-name check in lint-content.py done (P520; `book` written for 39 rows on the operator's yes, 2027-01-01; 14 of 140 stay empty: the source page does not settle them); rerun 2026-12-28 FAIL (RUN-2026-12-28.md): #2733 title ruled not a defect (2026-12-28); nafs richness still missed in 003 H, 004 S.
+- DONE 2027-01-01: hadith-verifier shows tag names in the UI language (RU, UZ in both scripts, TJ; HV commit 40bfeba). Arabic UI keeps the English tag: no reviewed Arabic list.
 - **DONE 2026-11-12: R3 - the render record (P358, P407).** The two open parts closed by P407: a
   `.render.lock` per reel folder refuses a concurrent render, and the previous reel + render.json + SRT are
   copied to `prev\<time>\` before a re-render (last 5 kept). Lock refusal verified; stale takeover and the
@@ -1850,12 +1850,12 @@ to `v2\.6`) and P215 (no clip's prompt was ever stored).
 
 **Agent #15 (comment triage) - NEXT after the Bukhari #1145 set (operator 2026-12-08: "доделай ролик а потом агент. не забудь").**
 All platforms: FB, IG, YouTube, TikTok (+ Telegram if comments are on). Plan agreed:
-(1) DONE 2026-12-08 v1: scripts/comments/collect.js (TikTok Studio, YouTube Studio inbox, Business Suite IG/FB inbox; read only; first run 74 comments). v2 TODO: TikTok auto-hides some comments (hateful; not in Studio list or search) - also open hidden/filtered; expand nested IG replies (View replies); IG parse picks up View-replies/likes lines as author/when. Was: browser collector, no API - Meta Business Suite comment inbox, YouTube Studio comments, TikTok Studio
+(1) DONE 2026-12-08 v1: scripts/comments/collect.js (TikTok Studio, YouTube Studio inbox, Business Suite IG/FB inbox; read only; first run 74 comments). v2 DONE (77b4726; checked 2027-01-01: no noise lines in the last three digests, nested IG replies opened). Cannot be collected: TikTok auto-hides some comments (hateful; not in Studio list or search) - also open hidden/filtered; expand nested IG replies (View replies); IG parse picks up View-replies/likes lines as author/when. Was: browser collector, no API - Meta Business Suite comment inbox, YouTube Studio comments, TikTok Studio
 comments (READ only; TikTok uploads stay on the phone, P467) -> one out/comments-<date>.json, questions and
 objections flagged, a draft reply per comment in the commenter's language; replies posted only on the operator's "да";
 (2) YouTube Data API - CODE READY 2026-12-09: scripts/comments/yt_api.py (read only, API key, commentThreads.list allThreadsRelatedToChannelId, answered flag, 3 tests); key in .env.local 2026-12-09, first run 49 comments in 3 days (Studio inbox showed ~10), daily digest uses it for YT; replying needs OAuth (later);
 (3) Graph API for FB/IG once the developer account is unblocked;
-(4) DONE - scheduled task "HR comments daily digest" (7:47 ET): collects, triages, drafts replies, reports; posts only what the operator approves. Left: (3) and the v2 collector TODO above.
+(4) DONE - scheduled task "HR comments daily digest" (7:47 ET): collects, triages, drafts replies, reports; posts only what the operator approves. Left: (3).
 Trigger case: IG comments on the hv-five-nights short (2026-12-08) asking "тўқимами?" - answered by hand.
 
 **Agent #15 (comment triage), step 1: the Meta app.** BLOCKED behind the

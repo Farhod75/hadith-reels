@@ -1,6 +1,7 @@
 ## [2027-01-01d] - Sahih al-Bukhari #6407 published (R522-R525)
 
-- TG 706-709, IG+FB, YouTube; TikTok handed to the operator. FB AI badge seen on all four.
+- TG 706-709, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four.
+- hadith_library.book written for 39 rows with backfill-book.py on the operator's yes; 14 rows stay empty.
 
 ---
 

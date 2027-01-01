@@ -15,7 +15,7 @@
 | 12 | asset-auditing | code | DONE: `scripts/audit-assets.py` |
 | 13 | reel-producing | agent | SKILL.md + evals; 2026-12-24: run 1 failed (2 of 4), after term-by-term fix run 2 passed (4 of 4, same cases); second-hadith cases still needed; see evals/RUN-2026-12-24.md |
 | 14 | competitor-auditing | agent | later, not built |
-| 15 | comment-triaging | agent | partial: daily drafts + report task works; open: collector v2 (hidden TikTok comments, nested IG replies, IG parse noise), FB/IG via Graph API (blocked on developer account) |
+| 15 | comment-triaging | agent | partial: daily drafts + report task works; collector v2 done (nested IG replies, noise filter; hidden TikTok comments are not shown in Studio); open: FB/IG via Graph API (blocked on developer account) |
 
 > **2027-01-01 (operator decision).** The scheduled tasks check each other and make safe doc fixes.
 > Who writes what, and what no task may change: `AGENT_STATUS.md`.

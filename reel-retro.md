@@ -2885,7 +2885,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R522-R525 - Sahih al-Bukhari #6407 - 2027-01-01
-**Shipped:** EN, RU, UZ, TJ - TG 706-709, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 706-709, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** the machine translations said 'the example ... is like the example'; ripe apricots on blossoming branches; two trees drawn as a split collage with a hard line; fingers counting dhikr that closed into a ring and read as yoga; an extra finger in a close-up; a ghost of a face in the train window.
 **Escaped to publish** none known.
 **Root causes** 'the sky brighter on the left and grey on the right' asks FLUX for a collage; it cannot draw a thumb on a finger joint.
