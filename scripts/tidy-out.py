@@ -38,6 +38,7 @@ KEEP_DIRS = {'backgrounds', 'refs', 'work', 'published', '_archive', '_legacy', 
              'library-narration', 'source-cache', 'talking', 'views'}
 DIR_ALIAS = {'hv5': 'hv-five-nights', 'hvr': 'hv-rajab-fake'}   # their page frames, before the slug was used
 DIR_AGE, WORK_AGE, LOOSE_AGE = 2, 7, 14                          # days
+COMMENTS_FILE = re.compile(r'^comments-\d{4}-\d{2}-\d{2}\.json$')   # the daily digest's own collections
 LIVE_SET_FILE = re.compile(r'^(caption-(\d+)(-[a-z]{2})?(-tg-video)?\.(txt|json)|draft-[a-z-]+?-(\d+)-[a-z]{2}\.txt|'
                            r'set-(\d+)\.json|tg-(\d+)\.(json|log)|clips-(\d+)\.json|render-[a-z-]+?-(\d+)\.(json|log)|'
                            r'platform-(\d+)\.md|cover-(\d+)-[a-z]{2}\.jpg)$')   # P374: covers + platform texts
@@ -127,6 +128,13 @@ def classify(name, known, age_days=0):
         # files when the tracker publishes it.
         return None, 'unpublished set %s, in work - stays' % num
     if name.startswith(('source-queries', 'proposed-')) and age_days < LOOSE_AGE:
+        return None, 'tool input, recent - stays'
+    if COMMENTS_FILE.match(name) and age_days < LOOSE_AGE:
+        # The daily comment digest compares the new collection with the previous
+        # out/comments-<date>.json and keeps only what is new since then. On 2027-01-01 the
+        # tidy moved every one of them to _archive/misc as 'not read by any tool', which
+        # would have made the whole backlog look new again on the next run. The recent ones
+        # stay at the top of out/, where the digest looks for them.
         return None, 'tool input, recent - stays'
     if name.startswith('fb-') or ext in ('.zip', '.mp4', '.jpg', '.png'):
         return 'deliverables', 'for the operator'

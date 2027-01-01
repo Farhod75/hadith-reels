@@ -126,3 +126,17 @@ def test_p531_a_name_taken_in_the_archive_gets_a_date(tmp_path):
     got = to.free_name(str(taken), str(src))
     assert os.path.basename(got).startswith('push-2026') and not os.path.exists(got)
     assert to.free_name(str(tmp_path / 'b.log'), str(src)) == str(tmp_path / 'b.log')
+
+
+def test_the_recent_comment_digests_stay_at_the_top_of_out():
+    # 2027-01-01: the tidy moved every out/comments-<date>.json to _archive/misc as
+    # 'not read by any tool'. The daily comment digest compares its new collection with
+    # the previous one of those files, so archiving them makes the whole backlog look
+    # new again. Recent ones stay; old ones may go.
+    to.UNPUBLISHED.clear()
+    dest, why = to.classify('comments-2027-01-01.json', known=set(), age_days=0)
+    assert dest is None, (dest, why)
+    dest, why = to.classify('comments-2026-12-31.json', known={'2581'}, age_days=1)
+    assert dest is None, (dest, why)
+    dest, why = to.classify('comments-2026-11-01.json', known=set(), age_days=61)
+    assert dest.replace('\\', '/') == '_archive/misc', (dest, why)
