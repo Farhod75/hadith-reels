@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2441-ruins",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval Central Asia, a ruined fortress wall of old mud brick on a bare grey plain, its tall gate tower broken open and half collapsed, fallen bricks at its foot, heavy black storm clouds above, one distant flash of lightning far on the horizon, cold dim light, dust in the wind. Nobody in the picture, no people, no animals, no flags, no fire, no modern objects. Feeling of warning, dread and ruin. The broken tower stands in the upper middle of the frame, fully inside the frame and not cropped, with the same bare ground and scattered bricks continuing below it. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2cf31-4fe4-7e91-8bc9-78ae3463c561",
+  "submitted_utc": "2027-01-01T03:00:44.9254931Z",
+  "completed_utc": "2027-01-01T03:00:57.5069942Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2441-ruins-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57d/_44MCPi1V5sS50GgN3Pvh_UG6SByfj.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2441-ruins-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57d/8Yyet35qVKwwC2f9xQ9vI_PMblNnNK.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2441-ruins-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57d/UfdpcXWtDHynYWsmUAnR4_19wcXKIr.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2441-ruins-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57d/Y42D9RpnrEobXt6PSYG9D_ba3WjwgA.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 802695524
+}

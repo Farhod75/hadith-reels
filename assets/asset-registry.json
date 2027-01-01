@@ -7532,6 +7532,60 @@
       "verified": true,
       "notes": "Moral, present day: a man at a window makes a phone call, from behind. Bukhari 6077 (the better of the two greets first). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/still-prompts/b6077-call-still.json"
+    },
+    "b2441-tent.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: a goat-hair tent in a green valley after sunset, its curtain lowered. No people. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b2441-tent-still.json"
+    },
+    "b2441-tentclose.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: the lowered curtain of the same tent, closer, warm glow through the weave. No people. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b2441-tentclose-still.json"
+    },
+    "b2441-well2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a man in a striped chapan and turban sits bent over beside an old well, face hidden. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b2441-well2-still.json"
+    },
+    "b2441-shore.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Footprints on wet sand, the far ones washed away by the wave at sunrise. No people. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b2441-shore-still.json"
+    },
+    "b2441-ruins.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a ruined mud-brick fortress tower under a storm sky. No people. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b2441-ruins-still.json"
+    },
+    "b2441-dua4.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a man alone in his room makes dua facing a blank wall, from behind, his phone face down beside the rug. Bukhari 2441 (Allah conceals and forgives). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b2441-dua4-still.json"
     }
   }
 }

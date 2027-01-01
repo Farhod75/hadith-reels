@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2441-well",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Medieval Central Asia, an old round stone well in a quiet grove of tall poplars, cold blue evening light, fallen yellow leaves on the ground. Exactly one man sits alone on the low stone step beside the well, seen from behind at a three-quarter angle. He wears a long dark brown wool cloak with long sleeves and a deep hood pulled far forward, his head is bowed low, the hood completely hides his face, only cloth is visible. Both hands rest together on his knees. One person only, exactly two arms, two hands and two legs, simple flat leather boots. Feeling of regret, fear and shame. The man and the well sit in the upper middle of the frame, fully inside the frame and not cropped, with the same leafy ground continuing below them. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2cf30-5675-7633-9e47-c21261ebf882",
+    "submitted_utc":  "2027-01-01T02:59:41.0791339Z",
+    "completed_utc":  "2027-01-01T02:59:57.6519364Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2441-well-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b577/-hfYyY6ejRyse1zUuoKXE_rGBu7UmG.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2441-well-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b577/caB1vt6fvnhH1GhwwkOTX_9ghqkPl2.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2441-well-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b577/lGenwlnk5fv_mIZN02wEG_ncBXbUq3.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2441-well-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b577/m8YuBOgcnWy3GK2_SQWoH_CQStH5yI.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1054358919
+}

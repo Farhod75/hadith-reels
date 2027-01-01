@@ -1,3 +1,9 @@
+## [2027-01-01c] - Sahih al-Bukhari #2441 published (R518-R521)
+
+- TG 698-705, IG+FB, YouTube; TikTok handed to the operator. FB AI label on for all four.
+
+---
+
 ## [2027-01-01b] - Scheduled tasks check each other; safe doc fixes without asking
 
 - On the operator's yes: Doc drift check now compares the results of the other tasks, writes AGENT_STATUS.md, and

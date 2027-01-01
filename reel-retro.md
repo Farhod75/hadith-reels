@@ -2869,3 +2869,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** add a missing narrator BEFORE upload-candidates.py; plan-scenes.py writes `sidecar` where FLUX stills need `still_sidecar` (changed by hand in clips-6077.json).
 **The finding:** for people turned away from each other use a side view with deep hoods; for an edit of shoes, say that both feet of each person stay visible.
 **Books map:** Usvai Hasana vol. III p.109 (no grudge beyond three days) and p.252 (greeting first); Bukhari 6073-6075 as the related event; nothing found in Ar-Raheeq RU.
+
+---
+
+## R518-R521 - Sahih al-Bukhari #2441 - 2027-01-01
+**Shipped:** EN, RU, UZ, TJ - TG 698-705, IG, FB, YouTube; TikTok handed to the operator.
+**Caught before publish** the machine Russian said 'I concealed them from you' where the Arabic says 'for you', and the Uzbek leaned the same way; a hooded man by a well who read as a monk; a visible cheek and a phone that looked screen up in the dua scene; footprints that were all right feet; cover titles over the head on RU and TJ; a first scene of more than 20 seconds.
+**Escaped to publish** none known.
+**Root causes** "deep hood" in a wood gives a European monk; a dark phone face down looks the same as a dark screen; a long matn leaves the first scene too long.
+**Prevention landed** P536 (still_sidecar and zoom written by plan-scenes.py).
+**Prevention deferred** the daily comments task left the Playwright browser open, and publish-run.mjs could not start until it was closed by hand.
+**The finding:** for a medieval Muslim ask for a chapan and a small turban, not a hood; ask for a white phone with its camera side up; split a long opening into a wide and a close framing of the same still.
+**Books map:** word search of Usvai Hasana I-III, Ar-Raheeq and Ibn Hisham found nothing. The occasion is in Bukhari 2441 itself: a man asked Ibn Umar about the private talk while he walked with Safwan ibn Muhriz. Bukhari 6069 stands behind the moral.

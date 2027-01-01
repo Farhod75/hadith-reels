@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2441-tentclose",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh-century Arabia, a wide green valley with fresh spring grass and a few acacia trees, soft golden light just after sunset, first stars in a clear deep blue sky. One traditional long low Bedouin tent of dark brown woven goat hair, held by plain wooden poles and tight ropes staked in the ground. Its heavy woven side curtain hangs fully lowered to the grass and closes the whole front, so nothing inside can be seen. A faint warm glow shows through the weave. Nobody in the picture, no people, no animals, no modern objects, no metal. Feeling of shelter, closeness and safety. The whole tent sits in the upper middle of the frame, fully inside the frame and not cropped, with the same green grass continuing below it to the bottom edge. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2cf2f-e157-7163-b08c-035265276f51",
+  "submitted_utc": "2027-01-01T02:59:10.9257630Z",
+  "completed_utc": "2027-01-01T02:59:27.5439982Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2441-tent-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b574/aS4dEqxGOc_vtK_xbtTiS_Loo40sgf.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1788363029,
+  "note": "Same still as b2441-tent-1, closer framing of the lowered curtain (code motion)."
+}

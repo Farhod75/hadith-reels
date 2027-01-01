@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2441-dua3",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "The smartphone on the floor is now lying face down: its plain white back with two small round camera lenses in one corner is on top, no logo. The man has turned his head a little further to the left toward the wall, so only the back of his head, his hair and his ear are visible, no cheek and no beard. Keep everything else exactly the same: the same man with the same white knitted cap, dark hair, grey long-sleeved sweater and dark trousers, the same kneeling pose, both raised open hands with five fingers each, the same dark green prayer rug, wooden floor, blank cream wall, light and framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2441-dua-4.jpg",
+    "sha256": "0a8250a3b685af273d3aee420f7ecec1aae6ea9492061ba4b54ed659f76fc751",
+    "bytes": 862956
+  },
+  "submitted_utc": "2027-01-01T03:04:54.3639126Z",
+  "completed_utc": "2027-01-01T03:05:02.9955424Z",
+  "output": {
+    "file": "out\\refs\\b2441-dua3.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8b596/_jCcFvZeuKm6kdy2rah1E_da0ff2676a494c3194dfa55231ff01b4.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 3781414611
+}

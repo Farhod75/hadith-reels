@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b2441-dua",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a quiet modern bedroom at night, soft warm light coming from the left side. Exactly one adult man sits on his knees on a plain dark green prayer rug on a wooden floor, facing a completely blank cream wall. He is seen from behind at a three-quarter angle, his face is turned away and not visible. He wears a plain grey long-sleeved sweater, dark trousers and a simple white knitted cap. He holds both hands in front of him at chest height, side by side, palms open and turned up in supplication, the hands are apart from each other and not pressed together. On the floor beside the rug lies one black smartphone, face down, its back side up, screen not visible. One person only, exactly two arms and two hands, five fingers on each hand, long sleeves. No window, no door, no lamp in the picture, no pictures on the wall, no books. Feeling of humility, hope and being alone with his Lord. The man and the phone sit in the upper middle of the frame, fully inside the frame and not cropped, with the same wooden floor continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2cf31-cef7-7843-a7b4-ebface889226",
+    "submitted_utc":  "2027-01-01T03:01:17.4635987Z",
+    "completed_utc":  "2027-01-01T03:01:41.9132303Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b2441-dua-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b581/lD9qb45aY_Ka56vRkItDK_qiahR2fg.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b2441-dua-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b581/rSAiUSFaOeTK52pllMOBK_gTZ2Q7kq.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b2441-dua-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b581/303Lnega9zeLtrpQebyAi_k0ooIY5a.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b2441-dua-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8b581/55VxGhHjnJug7CrQ64dQK_XnTEFrcd.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1828820211
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b2441-dua4",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "The smartphone on the floor is now lying face down: its plain white back with two small round camera lenses in one corner is on top, no logo. Keep everything else exactly the same: the same man with the same white knitted cap, dark hair, grey long-sleeved sweater and dark trousers, the same kneeling pose, both raised open hands with five fingers each, the same dark green prayer rug, wooden floor, blank cream wall, light and framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b2441-dua-2.jpg",
+    "sha256": "8c36840642b6529c555d5dbf62e46ff654005572e68d06558367d20fb92b8a69",
+    "bytes": 860307
+  },
+  "submitted_utc": "2027-01-01T03:05:03.5554648Z",
+  "completed_utc": "2027-01-01T03:05:09.4412970Z",
+  "output": {
+    "file": "out\\refs\\b2441-dua4.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8b596/ty0Jyd-iCl3NecnHfNjtl_0a7bd223d77c445999e96b4f5a1c09af.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 1762899488
+}

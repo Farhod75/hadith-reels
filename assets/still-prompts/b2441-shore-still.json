@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b2441-shore",
+  "model": "fal-ai/flux-2",
+  "prompt": "Bright calm sunrise on a wide sandy sea shore, pink and gold light, clean gentle water. One single line of barefoot human footprints in smooth wet sand runs from the foreground toward the distance along the water. A thin sheet of clear foamy wave slides over the line of footprints from the side: the nearer prints are still clear, the farther prints are already half washed away, and beyond them the sand is perfectly smooth. Nobody in the picture, no people, no feet, no boats, no shells, no objects. Feeling of relief, forgiveness and a clean new beginning. High three-quarter view looking down the shore, the footprints and the edge of the wave are in the middle of the frame. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2cf30-d582-7fe3-86df-90546cf37a1f",
+  "submitted_utc": "2027-01-01T03:00:13.5795136Z",
+  "completed_utc": "2027-01-01T03:00:33.9823550Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b2441-shore-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57b/jQ10ya5fVplZ95eovk25W_9jaLO6Ku.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b2441-shore-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57b/vvHRIdN9SMhon_pqJChPy_HGOpPdJS.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b2441-shore-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57b/ubO4Vt_gac2c0wOYBXhfG_8pDMtSyW.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b2441-shore-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8b57b/COpRwfDp86Wc6EbkT3EIr_0aPlsaWJ.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 241773541
+}
