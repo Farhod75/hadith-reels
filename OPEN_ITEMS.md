@@ -25,8 +25,7 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
 - **Sahih al-Bukhari #6407 (Like the Living and the Dead) - PUBLISHED 2027-01-01 (R522-R525, TG 706-709, YT PeZdZspmBnA / T1p7jfFGi2E / 5OZHUlDbW0c / yaWgo_rYh9s, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2117115742992176, RU 1188699166850845, UZ 1903872834829434, TJ 1023864370387666; TikTok by the operator); library 78efa4e6, slug bukhari-6407. Next reel: R526.**
-- Open (P541): the scheduled task "Отчёт по просмотрам" still runs its own copy of tt.js and --raw. It should run scripts/views/*.js as they are, tick "Публикации" + the feed for meta.js, and call collect.py without --raw.
-- Open (P541), operator's call: the Facebook column repeats Instagram+Facebook, so the second Meta run can be dropped. Facebook alone is shown only on each reel's own page in Business Suite.
+- DONE 2027-01-01 (P541): the scheduled task "Отчёт по просмотрам рилсов" runs scripts/views/*.js unchanged, ticks "Публикации" + "Лента Instagram", and calls collect.py --skip fb. On the operator's yes the separate Facebook run is dropped: Meta gives one number for both.
 - Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
 - Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
 - #6077 explanation page: related event added 2027-01-01 (HadeethEnc 8409, ar/en/ru). Open: no Uzbek or Tajik text at the source; an own reviewed translation would need a labelled path in the event format.

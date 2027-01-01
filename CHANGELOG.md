@@ -1,3 +1,9 @@
+## [2027-01-01g] - The views report task uses the fixed collectors
+
+- On the operator's yes: no TikTok workaround, no --raw, two ticks in the Meta filter, no separate Facebook run (P541).
+
+---
+
 ## [2027-01-01f] - P541: the views report stops on a short list
 
 - **yt.js:** waits for each Studio page and checks the rows against "of N"; 526 of 526 (was 466).
