@@ -2921,7 +2921,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R534-R537 - HV short: 27th night of Rajab (Bukhari #349) - 2027-01-02
-**Shipped:** EN, RU, UZ, TJ - TG 722-729, IG, FB, YouTube; TikTok handed to the operator. Timed before the night of 27 Rajab (4 to 5 January 2027).
+**Shipped:** EN, RU, UZ, TJ - TG 722-729, IG, FB, YouTube; TikTok by the operator. Timed before the night of 27 Rajab (4 to 5 January 2027).
 **Caught before publish** by the agent: the stamp and the cards 1.4 s late in RU, UZ and TJ 0.7 to 1.6 s, because cfg places marks by their share of the text; the last line touching the authentic card when that card has four lines; the grade alone on a second line.
 **Escaped to publish** none known.
 **Root causes** hv_short.py cfg estimates times from text length; page.html has fixed positions and no overflow check.
