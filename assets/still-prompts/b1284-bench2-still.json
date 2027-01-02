@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b1284-bench2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Turn both heads fully away from the camera so that no face is visible at all: only the dark hair on the back of both heads is seen, no ear, no cheek, no beard. The left man still has his head lowered in sorrow. Remove the red sign on the ceiling. Keep exactly two men, the arm of the right man around the back of the left man with one hand, the dark blue jackets, the bench, all legs and shoes and the corridor as they are.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b1284-bench-3.jpg",
+    "sha256": "91c1d46a646c42b48da9ef9f0b5b6d63105620d4f0af458f9e2bd758e53d183b",
+    "bytes": 891057
+  },
+  "submitted_utc": "2027-01-02T14:11:02.2792917Z",
+  "completed_utc": "2027-01-02T14:11:08.5110632Z",
+  "output": {
+    "file": "out\\refs\\b1284-bench2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8e6f2/6LOjre0RAZMlB5LJ5CSE1_569b5cde3053489ba719078fb6a8da79.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 4123882356
+}

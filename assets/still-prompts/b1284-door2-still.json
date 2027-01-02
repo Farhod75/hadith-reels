@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b1284-door2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the hanging lantern inside the doorway and remove the metal handle and lock from the wooden door, leave plain wood there. Keep the warm light from inside, the open wooden door, the mud-brick house, the date palm, the blue evening sky and all the footprints in the sand exactly as they are.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b1284-door-1.jpg",
+    "sha256": "b9712a76280868e9dcfa7a94fa10efd1427e140635f28091f48073703c8e50cc",
+    "bytes": 1015515
+  },
+  "submitted_utc": "2027-01-02T14:10:43.2979163Z",
+  "completed_utc": "2027-01-02T14:10:49.0296981Z",
+  "output": {
+    "file": "out\\refs\\b1284-door2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8e6f0/hqY_QSawM98lpDcq8V4KZ_5db25087c3e44ecabccd568ebe5d2d30.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 3026964698
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1284-bench",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Present day, a quiet hospital corridor in soft evening light. Exactly two men in plain modern jackets with long sleeves sit side by side on a simple bench, seen from behind. The man on the left sits bent forward with his head lowered in sorrow, the man on the right leans toward him and has one arm around his back. No face is visible: no cheek, no beard, no profile. Exactly two men. No child, no bed, no medical devices, no patients, no doctors, no phones. Warm, close, comforting feeling. The men are in the upper middle of the frame, fully inside the frame and not cropped, with the same plain floor continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2d6ba-78ba-7a31-85dd-cbaf33cfabe1",
+    "submitted_utc":  "2027-01-02T14:07:54.3129168Z",
+    "completed_utc":  "2027-01-02T14:08:06.6617007Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1284-bench-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6e0/ug1mwG-pCjuruq9mN0F8__oeeeJvhu.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1284-bench-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6e0/JkGWDUfbvO4Zovlc_oAI7_kBU16vAV.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1284-bench-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6e0/qpEhtFRvKrrebVyM6FsFM_PfXpCWqu.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2021439769
+}

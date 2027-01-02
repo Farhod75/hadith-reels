@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1284-drops",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Close view of a long green palm leaf after rain, clear drops of water gather along it and run down to its tip, one large drop is about to fall, soft grey light with a gentle warm glow behind, garden blurred in the background. Nobody in the picture, no people, no hands, no animals, no buildings. Tender, moving feeling like tears. The leaf and the drop are in the middle of the frame. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2d6b9-b680-7cb0-8e68-60f8c36a1f50",
+    "submitted_utc":  "2027-01-02T14:07:04.6005202Z",
+    "completed_utc":  "2027-01-02T14:07:16.9101199Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1284-drops-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6db/xLlSRkIBwBk7jvVQw6DxK_haQHj3Tj.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1284-drops-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6db/s70t1yJcvk61W4Imqzzl8_0ii42s8b.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1284-drops-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6db/vvfj7wXB4ZsB_JfBGXzOI_Ikrr5SSV.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  62934365
+}

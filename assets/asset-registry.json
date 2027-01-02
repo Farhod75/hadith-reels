@@ -7772,6 +7772,78 @@
       "verified": true,
       "notes": "Moral, present day: a finger stops beside the send button; the chat on the screen has no words. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/still-prompts/b6478-send-still.json"
+    },
+    "b1284-run2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Opening, Prophetic era: the feet of a messenger hurry over sand, from behind, cut above the shins. FLUX 2 still -> Kling 3.0 Pro i2v 10s. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/scene-prompts/b1284-run2.json"
+    },
+    "b1284-leaf2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "One golden leaf rests on still water, ripples spread. No people. FLUX 2 still -> Kling 3.0 Pro i2v 10s. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/scene-prompts/b1284-leaf2.json"
+    },
+    "b1284-shoot.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A small green plant in dry cracked earth. No people. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/still-prompts/b1284-shoot-still.json"
+    },
+    "b1284-door2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era, dusk: an open door with warm light, footprints lead away. No people. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/still-prompts/b1284-door2-still.json"
+    },
+    "b1284-skin.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "An old leather waterskin hangs on poles. No people; the child is not shown. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/still-prompts/b1284-skin-still.json"
+    },
+    "b1284-drops2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "A drop of water hangs from a palm leaf after rain. No people. FLUX 2 still -> Kling 3.0 Pro i2v 10s. Only 5.5-10.0 s of the take, slowed: the first part showed the drop on a string. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/scene-prompts/b1284-drops2.json"
+    },
+    "b1284-cloak2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval winter street: a man in a plain robe and turban lays his cloak on an old man; no faces. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/still-prompts/b1284-cloak2-still.json"
+    },
+    "b1284-bench2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a man sits beside a grieving friend on a hospital bench, hand on his back; from behind. Bukhari 1284 (these tears are mercy). MODE B, no faces.",
+      "prompt_sidecar": "assets/still-prompts/b1284-bench2-still.json"
     }
   }
 }

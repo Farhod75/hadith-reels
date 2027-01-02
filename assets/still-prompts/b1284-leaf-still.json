@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1284-leaf",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "One golden autumn leaf has just left a low tree branch and floats in the air above a still clear pool, soft warm light, green garden blurred far behind. The branch with its other leaves is at the top, the single falling leaf is in the middle of the frame, its reflection in the water below. Nobody in the picture, no people, no animals, no buildings. Calm, quiet, tender feeling: everything has its time. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2d6b8-2155-7ec3-b9d6-9651c0781718",
+    "submitted_utc":  "2027-01-02T14:05:20.8654345Z",
+    "completed_utc":  "2027-01-02T14:05:33.3334627Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1284-leaf-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6d1/U1RCl6yO4bIMptoRFVcnd_QAAXBXYZ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1284-leaf-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6d1/zG1iHRWnpUBcwROSdtSRY_wL6vpmQK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1284-leaf-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6d1/f7r9gPjKi9tG4tbXXz8mW_Elk3T5Ls.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  130893512
+}

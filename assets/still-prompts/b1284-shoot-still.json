@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1284-shoot",
+  "model": "fal-ai/flux-2",
+  "prompt": "A single small green plant with a few fresh leaves stands upright in dry cracked desert earth, a light wind bends it slightly but it holds, soft golden morning light, low stone hills far behind. Nobody in the picture, no people, no animals, no buildings. Feeling of patience and hope. The plant is in the middle of the frame, fully inside the frame, with the same cracked earth continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2d6b8-8cb6-7001-9471-6a6d9b81a343",
+  "submitted_utc": "2027-01-02T14:05:48.3432024Z",
+  "completed_utc": "2027-01-02T14:06:00.6795189Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1284-shoot-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6d4/yXSA2aGzyQ5fkF65ABqB4_ESLYIvA0.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1284-shoot-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6d4/RjPq5Y7DkWw0KH_PnlzsB_DH4pskxm.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1284-shoot-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6d4/HuHc16R0TQkjtReqX960F_aEUEjQPe.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1872697345
+}

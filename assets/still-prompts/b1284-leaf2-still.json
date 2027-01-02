@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1284-leaf2",
+  "model": "fal-ai/flux-2",
+  "prompt": "One golden autumn leaf has just come to rest on the surface of a still dark clear pool, seen from above at a slight angle, a few soft round ripples spread out around it, warm light reflected in the water. Only one leaf, nothing else on the water. Nobody in the picture, no people, no animals, no branches, no grass, no stones. Calm, quiet, tender feeling: everything has its time. The leaf is in the middle of the frame, fully inside the frame, with the same still water continuing below and above. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2d6bc-23e0-70e1-9524-258a9f36d6e3",
+  "submitted_utc": "2027-01-02T14:09:43.6693777Z",
+  "completed_utc": "2027-01-02T14:09:56.0404960Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1284-leaf2-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6eb/4d-3Ky9pbhkw8cW5EsNuY_j7SuqbAj.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1284-leaf2-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6eb/PPWXur6ufmf_DW_CJhlNv_Aw5Uo8sJ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1284-leaf2-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6eb/wG9iBdCncF99M0-vnN24K_Zk4MPvHV.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 1763789943
+}

@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab8e75e/1_duouLTmWK5zrogvdCMP_output.mp4",
+    "name":  "b1284-run2",
+    "image":  "out\\refs\\b1284-run2-3.jpg",
+    "file":  "out\\backgrounds\\new\\b1284-run2.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2027-01-02T14:25:52.8079154Z",
+    "size_bytes":  13693454,
+    "negative_prompt":  "blur, distort, low quality, text, watermark, deformed hands, extra fingers, extra limbs, fused fingers",
+    "prompt":  "The camera stays still at ground level. The two feet in simple leather sandals keep walking quickly away from the camera over the sand, one step after another with natural human gait, small puffs of dust rise behind the heels, the robe hem sways. Exactly two feet, feet keep their shape. No new people or objects, no text. Photorealistic.",
+    "request_id":  "01a2d6ca-eced-7b01-bacb-eacf1883c47d",
+    "model":  "fal-ai/kling-video/v3/pro/image-to-video",
+    "schema":  1,
+    "generate_audio":  false,
+    "duration_sec":  10,
+    "completed_utc":  "2027-01-02T14:30:20.5335223Z",
+    "mode":  "image-to-video"
+}

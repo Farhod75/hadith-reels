@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b1284-run2",
+  "model": "fal-ai/flux-2",
+  "prompt": "Extreme close-up at ground level, seventh-century Arabia, early morning. Two bare feet in very simple ancient flat leather sandals, only one thin leather thong between the toes and one thin strap around the ankle, no buckles, no thick soles, hurry over soft sand away from the camera, seen from behind: heels toward the camera, one heel lifted, sand dust flying. Above the ankles only the lower hem of a long undyed robe, cut off by the top edge of the picture. Nothing above the shins is in the picture: no knees, no body, no arms, no hands, no head. Exactly two feet. Blurred mud-brick wall behind. Feeling of urgency. The feet are in the middle of the frame, with the same sand continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 3,
+  "request_id": "01a2d6bb-a93d-7d43-876f-bbbb73224a9f",
+  "submitted_utc": "2027-01-02T14:09:12.1079129Z",
+  "completed_utc": "2027-01-02T14:09:24.6843522Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b1284-run2-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6e8/R58O1lmZhhabqh85gi37d_HY4Chttt.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b1284-run2-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6e8/-LnrSECyuRcpH_2b9BpYy_YOh1ugH7.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b1284-run2-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8e6e8/ccO4VeMfzaSVBo-Q8RQee_G5siwCw0.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 1868271994
+}

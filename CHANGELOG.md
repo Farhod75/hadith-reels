@@ -1,3 +1,11 @@
+## [2027-01-02b] - Sahih al-Bukhari #1284 published (R538-R541)
+
+- TG 730-737, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four. First of two sets with Kling clips (3 of 8 scenes).
+- UZ pronunciation dictionary: 'олгани', which was spoken as the word for "the one who died".
+- path-to-jannah-bg-s2 used for the first time (RU), 3 dB quieter than the target on the operator's word.
+
+---
+
 ## [2027-01-02] - HV short "27th night of Rajab" (R534-R537)
 
 - Two new beds from the unheard second parts of long ones: path-to-jannah-bg-s2, light-of-my-heart-bg-s2 (operator's idea 2026-10-16); private YouTube test clean.

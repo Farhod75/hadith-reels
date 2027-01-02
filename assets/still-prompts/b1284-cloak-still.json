@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1284-cloak",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A medieval town in the Islamic world, a cold winter evening, light snow on a plain stone street. Exactly two men seen from behind at a three-quarter back angle: an old man sits bent over on a low stone step, and a younger man in a simple plain long robe with long sleeves and a small simple wound turban stands beside him and lays his own thick plain brown cloak around the old man\u0027s shoulders with both hands. No stripes, no pattern. No face is visible: no cheek, no beard, no profile. Exactly two men, exactly two hands on the cloak. No weapons, no animals, no modern objects, no window, no door. Warm feeling of mercy. The men are in the upper middle of the frame, fully inside the frame and not cropped, with the same snowy stone paving continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2d6ba-13a0-7753-92b4-8fdae05c64c6",
+    "submitted_utc":  "2027-01-02T14:07:28.4329998Z",
+    "completed_utc":  "2027-01-02T14:07:40.7320250Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1284-cloak-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6de/s0oGdL_0eZf7WwfAkcTSm_ynFHINsM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1284-cloak-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6de/gXQGpQFe13Wi7O8nTcenT_w8Gmxiu5.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1284-cloak-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6de/7TkAQXemlx8c121PEa1U9_SwcPKZxf.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1619572857
+}

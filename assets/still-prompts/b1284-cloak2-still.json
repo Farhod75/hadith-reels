@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b1284-cloak2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Turn both heads fully away from the camera so that no face is visible at all: of the standing man only the back of the turban and the back of the neck are seen, and the old man has the brown cloak pulled up over his head like a hood so that only the cloth is seen. Remove the iron sign at the top right wall. Keep exactly two men, the same plain grey robe and wound turban, the hand on the cloak with its long sleeve, both feet of the standing man, the stone step, the snow and the street as they are.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b1284-cloak-3.jpg",
+    "sha256": "09bf141dc5e28d98f1b43818f72240c6462a0e713d3ded12b14b0caeb008be16",
+    "bytes": 1053337
+  },
+  "submitted_utc": "2027-01-02T14:10:51.4366414Z",
+  "completed_utc": "2027-01-02T14:10:58.6497682Z",
+  "output": {
+    "file": "out\\refs\\b1284-cloak2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8e6f1/zxT2kh96Qpmvgy2L-XDPl_363b7117ea344f8f906d6b33e9973fc0.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 3429874023
+}

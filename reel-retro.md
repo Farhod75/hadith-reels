@@ -2929,3 +2929,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** both points are in OPEN_ITEMS.
 **The finding:** use the muhaddith's own word on the stamp: this report is batil (false), not mawdu. Say "you may come across", not "going around online", when no viral post was seen.
 **Books map:** not searched.
+
+---
+
+## R538-R541 - Sahih al-Bukhari #1284 - 2027-01-02
+**Shipped:** EN, RU, UZ, TJ - TG 730-737, IG, FB, YouTube; TikTok handed to the operator. First of two sets with Kling clips (run2, leaf2, drops2); the other five scenes are code motion.
+**Caught before publish** by the agent: UZ 'олгани' (what He took) spoken as 'ўлгани' (the one who died), seen first in the Scribe transcript and proved by the vowel formants; a Kling drop stretched on a string. The operator, by ear: the first fix (/ɒ/) read as 'алгани'; the nasheed in RU a little too loud.
+**Escaped to publish** none known.
+**Root causes** stt-validate compares the SRT with the draft, and the SRT is aligned to the draft, so a word spoken as another word still gives 0 findings. Scribe had heard it, nobody compares that text.
+**Prevention landed** 'олгани' /ɔlɡaˈni/ in tts/pronunciation-uz.json (seven variants measured; /ɔ/ has the vowel of 'бола').
+**Prevention deferred** a check of what Scribe heard against the draft for near words with another meaning: OPEN_ITEMS.
+**The finding:** path-to-jannah-bg-s2 in RU wants NasheedGain 0.58 (gap 14.0), not the 0.83 of the P338 target (10.8): drums carry further than a voice. Kling clips are 10 s, scenes ran to 14.6 s in UZ: slowed to 0.68 at most; ask for 15 s, or cut the first scene shorter.
+**Books map:** not searched.

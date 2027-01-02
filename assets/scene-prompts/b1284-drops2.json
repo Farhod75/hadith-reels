@@ -1,0 +1,18 @@
+{
+    "video_url":  "https://v3b.fal.media/files/b/0ab8e798/pecauoJPJc-ZPmPvFVwj4_output.mp4",
+    "name":  "b1284-drops2",
+    "image":  "out\\refs\\b1284-drops2-2.jpg",
+    "file":  "out\\backgrounds\\new\\b1284-drops2.mp4",
+    "resolution":  null,
+    "submitted_utc":  "2027-01-02T14:36:27.8740885Z",
+    "size_bytes":  9882929,
+    "negative_prompt":  "blur, distort, low quality, text, watermark, deformed hands, extra fingers, extra limbs, fused fingers",
+    "prompt":  "The camera stays still. The clear drop at the tip of the middle palm leaf slowly grows heavy, trembles, falls straight down out of the picture, then a new small drop gathers at the same tip. The leaves sway very slightly. No new objects, no people, no text. Photorealistic.",
+    "request_id":  "01a2d6d4-9dc8-7b21-8c34-f78755937fae",
+    "model":  "fal-ai/kling-video/v3/pro/image-to-video",
+    "schema":  1,
+    "generate_audio":  false,
+    "duration_sec":  10,
+    "completed_utc":  "2027-01-02T14:39:38.8194671Z",
+    "mode":  "image-to-video"
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b1284-run",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seventh-century Arabia, early morning. Low camera close to the ground behind a messenger who hurries along a narrow sandy lane between plain mud-brick walls. Only his lower legs are in the picture, from the knees down: the hem of a plain long undyed robe and two feet in simple leather sandals, one foot just lifting off the sand, a little dust in the air. Exactly two feet. Nobody else, no face, no hands, no upper body, no modern objects. Feeling of urgency. The feet are in the middle of the frame, fully inside the frame, with the same sand continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  3,
+    "request_id":  "01a2d6b7-9d3b-7b22-8867-e316159ff796",
+    "submitted_utc":  "2027-01-02T14:04:46.7536252Z",
+    "completed_utc":  "2027-01-02T14:04:59.3889806Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b1284-run-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6cd/h_Vf88GrTXsZD4SBOIc8O_Dc002yGC.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b1284-run-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6cd/UD2tV2EWlImdOdX5vI0UR_PuFv84dQ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b1284-run-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8e6cd/qfRdZDRbrLVToj-hyDsoa_pAaA28OB.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  76958921
+}
