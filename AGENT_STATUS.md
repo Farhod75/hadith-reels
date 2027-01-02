@@ -17,17 +17,19 @@ Never changed by a task: hadith text, translations, grades, narrators, rules, co
 pattern bodies, and the Last checked / Next due dates outside a real tool review.
 
 <!-- STATUS:BEGIN -->
-2027-01-01 08:46 ET - daily cross-check
-audit: doc audit: 521 reels, pattern frontier P536, newest reel row 2027-01-01 (R518-R521), 0 days old - exit 0, no drift
-comments digest: ran 07:50 ET, succeeded; out/comments-2027-01-01.json written, then moved to out/_archive/misc by today's tidy
-comments digest: out/views/comments-triage.json MISSING - no counts, waiting list or disputes available to this run
-views report: 2026-12-31 (1 day old), all sources ok; growth TG +30, YT +21265, TT +167, IG +647, FB +544; best UZ, worst EN
-tool review: Last checked 2026-12-26, Next due 2027-01-02 (tomorrow); next run tonight 18:41 ET - pushes block if it fails
-CI HR: run 722 success, c8c163e (= HEAD)
-CI HV: run 255 success, beae955 (= HEAD); auto-fix agent run 9 skipped, no failure to act on
-patterns: HR frontier P536; HV's fix_patterns.md already holds two higher numbers with one gap - next free number is in today's email; no collision above 500
+2027-01-01 23:19 ET - daily cross-check
+audit: doc audit: 533 reels, pattern frontier P542, newest reel row 2027-01-01 (R518-R533), 1 day old - exit 0, no drift
+comments digest: ran 07:50 ET, succeeded; out/comments-2027-01-01.json written (37 items: YT 9, TT 14, IG 14, none answered)
+comments digest: out/views/comments-triage.json MISSING for the 2nd day - no counts, waiting list or disputes for this run
+comments digest: its own note says no previous comments-*.json was found to diff against, so those 37 are not all new
+views report: 2027-01-01 (same day), all sources ok; growth TG +13, YT +6549, TT +386, IG +1433, FB +1388; best UZ 6996, worst EN 731
+tool review: ran 18:41 ET; Last checked 2027-01-01, Next due 2027-01-08 - pushes not blocked
+CI HR: run 735 success, 3130ce7 (= HEAD)
+CI HV: run 256 success, 40bfeba (= HEAD); auto-fix agent run 10 skipped, no failure to act on
+patterns: HR frontier P542 is now past HV's highest (P540); no collision above 500; next free number is in today's email
+cross-check: views CSV ends at R525 - R526-R533 went out 19:44 and 22:41 ET, after the 12:43 ET collection, so not a gap
 HV: uncommitted .gitignore, AGENTS.md, next-env.d.ts - another chat's work, left untouched
-HV: a stale .git/objects/maintenance.lock is left behind (git fetch warning)
+repos: stale .git/objects/maintenance.lock in both (HV's dated 2027-01-01 13:46) - harmless, not removed by this task
 fixed this run: nothing - audit clean and no stale number, date, version or id proven
-needs Farhod: 1) why comments-triage.json was not written; 2) the tidy moved comments-<date>.json out of out/, so the next digest loses its baseline
+needs Farhod: 1) comments-triage.json still not written by the digest; 2) today's digest ran without a baseline
 <!-- STATUS:END -->
