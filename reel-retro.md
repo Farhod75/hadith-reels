@@ -2897,11 +2897,11 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R526-R529 - Sahih al-Bukhari #6488 - 2027-01-01
-**Shipped:** EN, RU, UZ, TJ - TG 710-713, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 710-713, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** the operator: on 'and the Fire is likewise' the picture was a bag of spilled oranges - the choice to help or pass by was in my head, not in the frame. Replaced with sandals one step from a campfire of thin twigs. By the agent: metal buckles on the sandals of the Prophet's era; a chin at the top edge; a cross-shaped strap in one fire variant; UZ and TJ said 'to one of you' for 'to any one of you'.
 **Escaped to publish** none known.
 **Root causes** the scene was chosen for the moral while the words under it were still the matn.
-**Prevention landed** none in code.
-**Prevention deferred** YouTube applied its own AI label to all four ("Other notices"): our upload leaves the altered-content question unanswered. Answering Yes needs the operator's word.
+**Prevention landed** P542: the YouTube upload answers the AI question.
+**Prevention deferred** Shorts before #6488 still have no answer to that question.
 **The finding:** read each scene together with the exact words spoken over it; a picture that needs an explanation is the wrong picture. When the matn names a thing (fire), show an ordinary one of it, near.
 **Books map:** not searched. Musnad Ahmad 22808 (HadeethEnc 66224, small sins as sticks for one fire), Bukhari 6478, 6492 and 6308 stand behind the moral.

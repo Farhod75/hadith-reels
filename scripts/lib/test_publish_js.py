@@ -128,3 +128,12 @@ def test_yt_stops_on_googles_identity_check_before_typing():
 def test_meta_upload_waits_for_the_composer_before_calling_it_logged_out():
     # P515: on a slow link the composer took over 6 s and a signed-in session was reported as a checkpoint
     assert pj.META_UP.index("waitFor({timeout:90000})") < pj.META_UP.index("logged out or checkpoint")
+
+
+def test_p542_yt_declares_ai_content_and_stops_if_the_answer_did_not_stick():
+    # #6488: the question was left unanswered and YouTube put its own AI label on all four Shorts
+    js = pj.yt_js(TEXTS, "en", "7536", "bukhari-7536", repo="R")
+    yes = js.index("[name=VIDEO_HAS_ALTERED_CONTENT_YES]")
+    assert js.index("#toggle-button") < yes < js.index("#next-button")
+    assert "VIDEO_HAS_ALTERED_CONTENT_NO" not in js
+    assert js.index("the AI question was not answered") < js.index("#next-button")

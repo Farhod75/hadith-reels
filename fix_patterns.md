@@ -18651,3 +18651,24 @@ filters agree within 2%. The report now calls the column Instagram+Facebook; Fac
 **Tripwire:** test_p541_* in scripts/lib/test_views_collect.py
 
 **Status:** FIXED
+
+---
+
+## PATTERN 542: YouTube's AI question was left unanswered on upload
+
+**Date:** 2027-01-01  **Repo:** hadith-reels  **Severity:** disclosure; YouTube labelled the videos for us
+
+**What happened.** All four #6488 Shorts showed "Other notices" in Studio. It is not a claim: YouTube had put its own AI label
+on them.
+
+**Cause.** `publish-js.py` set the audience and the tags and never touched the AI question. YouTube requires an answer for a
+realistic-looking scene that did not occur, and the reels have such scenes.
+
+**Fix.** The upload step answers Yes, and stops before publishing if the answer did not stick. The four Shorts were answered
+Yes in Studio on the operator's word and read back after a reload. Shorts before #6488 still have no answer.
+
+**Rule.** A notice in Studio is read before it is called harmless or a claim.
+
+**Tripwire:** test_p542_* in scripts/lib/test_publish_js.py
+
+**Status:** FIXED

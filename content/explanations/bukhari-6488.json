@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "slug": "bukhari-6488",
+  "library_id": "e6046872-9a4e-4245-b5a4-5b2e2adc843d",
+  "collection": "Sahih al-Bukhari",
+  "hadith_number": "6488",
+  "library_is_excerpt": false,
+  "occasion": null,
+  "commentaries": [
+    {
+      "source": "hadeethenc",
+      "source_id": "3581",
+      "publisher": "HadeethEnc.com",
+      "licence": "HadeethEnc API terms: no modification, addition or deletion of the content; credit the publisher and source (HadeethEnc.com).",
+      "fetched_at": "2027-01-01",
+      "references_ar": "صحيح البخاري (8/ 102) (6488).\nشرح رياض الصالحين، لابن عثيمين (2/ 99).\nفتح الباري، لابن حجر(11/ 321).\nبهجة الناظرين شرح رياض الصالحين، لسليم الهلالي (1/ 186).\nنزهة المتقين شرح رياض الصالحين، لمصطفى الخِن وغيره (1/ 136).",
+      "langs": {
+        "ar": {
+          "url": "https://hadeethenc.com/ar/browse/hadith/3581",
+          "raw": "raw/hadeethenc-3581-ar.json",
+          "raw_sha256": "d27737d9310a639d80cb60b06fbe79f291d36718daeee77ea1fd706b850ced41",
+          "title": "الجنة أقرب إلى أحدكم من شراك نعله، والنار مثل ذلك",
+          "hadeeth": "عن ابن مسعود رضي الله عنه قال: قال النبي صلى الله عليه وسلم: «الْجَنَّةُ أَقْرَبُ إِلَى أَحَدِكُمْ مِنْ شِرَاكِ نَعْلِهِ، وَالنَّارُ مِثْلُ ذَلِكَ».",
+          "explanation": "أَخبَرَ النبيُّ صلى الله عليه وسلم أنَّ الجنة والنار قريبتان من الإنسان كقُربِ سَيْرِ الحِذاء الذي يكون على ظَهر القَدَم؛ لأنه قد يفعل طاعةً من رضوان الله عز وجل يدخل بها الجنة، أو معصيةً تكون سببًا لدخول النار.",
+          "lessons": [
+            "الترغيب في الخير وإن قلَّ، والترهيب عن الشر وإن قلَّ.",
+            "لا بد للمسلم في حياته من الجمع بين الرجاء والخوف، وسؤال الله سبحانه دومًا الثبات على الحق حتى يَسْلَمَ ولا يَغْتَرَّ بحالِه."
+          ],
+          "word_meanings": [],
+          "attribution": "رواه البخاري",
+          "grade": "صحيح"
+        },
+        "en": {
+          "url": "https://hadeethenc.com/en/browse/hadith/3581",
+          "raw": "raw/hadeethenc-3581-en.json",
+          "raw_sha256": "8b463c740da75c452176d0bdc906e09a664a9c8279f491f7be6d943ab2ab3cb0",
+          "title": "Paradise is nearer to one of you than his shoelaces, and so is Hellfire",
+          "hadeeth": "Ibn Mas‘ūd (may Allah be pleased with him) reported: The Prophet (may Allah’s peace and blessings be upon him) said: \"Paradise is nearer to one of you than his shoelaces, and so is Hellfire.\"",
+          "explanation": "The Prophet (may Allah's peace and blessings be upon him) informs that Paradise and Hellfire are so close to people like their shoelaces, which lie above their feet. This is because a person may perform a good deed that pleases Allah Almighty and causes him to enter Paradise or commit a sin that leads him to Hellfire.",
+          "lessons": [
+            "This encourages us to do good, even if it's a little, and warns us against evil, even if it's a little.\r",
+            "In his life, a Muslim should combine hope and fear and constantly implore Allah Almighty to make him steadfast to the truth, so that he can be safe and keep away from self-conceit."
+          ],
+          "word_meanings": [],
+          "attribution": "Narrated by Al-Bukhāri",
+          "grade": "Authentic"
+        },
+        "ru": {
+          "url": "https://hadeethenc.com/ru/browse/hadith/3581",
+          "raw": "raw/hadeethenc-3581-ru.json",
+          "raw_sha256": "b1bf97f1310332e0af87fcc9f44549dd6dc4fc7907e52165947d7358630bfaff",
+          "title": "Рай ближе к каждому из вас, чем ремни его сандалий, и столь же (близок к каждому) огонь",
+          "hadeeth": "От Ибн Мас'уда (да будет доволен им Аллах) передаётся, что Пророк (да благословит его Аллах и приветствует) сказал: «Рай ближе к каждому из вас, чем ремни его сандалий, и столь же (близок к каждому) огонь».",
+          "explanation": "Пророк (да благословит его Аллах и приветствует) сообщил, что Рай и Ад близки к человеку подобно тому, как близок к нему ремешок его обуви, который находится на ноге. Ведь быть может, что человек покорно совершит благое дело, из числа тех дел, которыми доволен Всемогущий и Великий Аллах и посредством него войдет в Рай или же совершит ослушание, которое станет причиной его попадания в огонь.",
+          "lessons": [
+            "Побуждение к совершению благого, даже если оно будет малым и предостережение от злодеяния, даже если оно будет малым.\r",
+            "Мусульманину в своей жизни необходимо объединять между надеждой и страхом, и постоянно просить Аллаха, Свят Он, стойкости на истине, дабы спастись и не поддаться обольщению своим положением."
+          ],
+          "word_meanings": [],
+          "attribution": "Передал аль-Бухари",
+          "grade": "Достоверный хадис"
+        },
+        "uz": {
+          "url": "https://hadeethenc.com/uz/browse/hadith/3581",
+          "raw": "raw/hadeethenc-3581-uz.json",
+          "raw_sha256": "2f63559f028d4ef78a6f95cf03f58c9173feb46d40ed84db9073d62f1c4b54b5",
+          "title": "Жаннат сизларга поябзалингизинг ипидан ҳам яқиндир. Дўзах ҳам худди шундай», дедилар",
+          "hadeeth": "Ибн Масъуд разияллоҳу анҳу ривоят қилади: «Расулуллоҳ соллаллоҳу алайҳи ва саллам: «Жаннат сизларга поябзалингизинг ипидан ҳам яқиндир. Дўзах ҳам худди шундай», дедилар».",
+          "explanation": "Расулуллоҳ соллаллоҳу алайҳи ва саллам ушбу ҳадиси шарифда жаннат ва дўзах инсонга кийиб олган поябзалидан кўра яқинроқ эканини хабар бердилар. Чунки инсон Аллоҳ рози бўладиган бир яхши ишни қилиб жаннатга кириши ёки бир маъсият иш сабабли дўзахга кириши мумкин.",
+          "lessons": [
+            "Оз бўлса ҳам яхшиликка тарғиб қилингани, оз бўлса-да ёмонликдан қўрқитилгани.\r",
+            "Мусулмон ҳаёти давомида умид ва қўрқўв ўртасида бўлмоғи, ўз ҳолидан мамнун бўлиб, алданиб қолмасдан ҳар доим Аллоҳдан ҳақ узра собитқадам қилмоғини сўраши лозимлиги."
+          ],
+          "word_meanings": [],
+          "attribution": "Имом Бухорий ривояти",
+          "grade": "Саҳиҳ"
+        },
+        "tj": {
+          "url": "https://hadeethenc.com/tg/browse/hadith/3581",
+          "raw": "raw/hadeethenc-3581-tg.json",
+          "raw_sha256": "43891043ce7e1d9e79f28c0bdf3ba9b6d2c3599b1f661521f86cda3e30c6cde2",
+          "title": "Биҳишт ба шумо наздиктар аз банди кафшҳоятон аст ва дӯзах низ монанди он",
+          "hadeeth": "Аз ибни Масъуд (Худованд аз ӯ розӣ бод) ривоят аст, ки гуфт: Паёмбар (Салому дуруди Аллоҳ бар ӯ бод) фармуданд: \"Биҳишт ба шумо наздиктар аз банди кафшҳоятон аст ва дӯзах низ монанди он\".",
+          "explanation": "Паёмбар (Салому дуруди Аллоҳ бар ӯ бод) мегӯянд, биҳишт ва дӯзах ба андозаи банди кафшҳо, ки пушти пой аст, ба инсон наздик аст, чун мумкин аст инсон амале анҷом медиҳад, ки сабаби ризои Худованд гашта ба сабаби он вориди биҳишт мешавад, ё муртакиби гуноҳе мешавад, ки ӯро вориди дӯзах мекунад.",
+          "lessons": [
+            "Ташвиқ ба анҷом додани амали нек, агарчанд андак бошад, ва бим додан аз амали бад, агарчанд ҳам андак бошад.\r",
+            "Зиндагии мусалмон бояд ҳамеша миёни тарс ва умед бошад, ҳамеша аз Худованд устуворӣ бар ҳақро талаб кунад ва мағрури ҳоли худ нагашта худро таслими ҳақ намояд."
+          ],
+          "word_meanings": [],
+          "attribution": "رواه البخاري",
+          "grade": "Саҳеҳ"
+        }
+      }
+    }
+  ],
+  "related_events": []
+}

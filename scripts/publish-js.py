@@ -171,6 +171,10 @@ YT = '''async (page) => {
   await page.waitForTimeout(4000);
   await page.locator('[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]').click();
   await page.locator('#toggle-button').click();
+  // P542: every reel is made of realistic AI scenes, so the AI question is always answered Yes
+  const ai = page.locator('[name=VIDEO_HAS_ALTERED_CONTENT_YES]');
+  await ai.click(); await page.waitForTimeout(500);
+  if (await ai.getAttribute('aria-checked') !== 'true') return {blocked: 'the AI question was not answered - look at the form, nothing published'};
   const tags = page.getByRole('textbox', {name: /Tags/i});
   await tags.click(); await page.keyboard.insertText(TAGS + ',');
   for (let i=0;i<3;i++){ await page.locator('#next-button').click(); await page.waitForTimeout(1500); }

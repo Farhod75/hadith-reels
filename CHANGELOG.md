@@ -1,6 +1,13 @@
-## [2027-01-01f] - Sahih al-Bukhari #6488 published (R526-R529)
+## [2027-01-01i] - YouTube AI question answered; explanation for #6488
 
-- TG 710-713, IG+FB, YouTube; TikTok handed to the operator. FB AI badge seen on all four.
+- P542: publish-js.py answers Yes to YouTube's AI question and stops if the answer did not stick. Done by hand on the four #6488 Shorts.
+- Explanation page for Sahih al-Bukhari #6488 (HadeethEnc 3581, ar/en/ru/uz/tj, whole), on the operator's yes.
+
+---
+
+## [2027-01-01h] - Sahih al-Bukhari #6488 published (R526-R529)
+
+- TG 710-713, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four.
 
 ---
 
