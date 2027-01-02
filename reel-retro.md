@@ -2933,7 +2933,7 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R538-R541 - Sahih al-Bukhari #1284 - 2027-01-02
-**Shipped:** EN, RU, UZ, TJ - TG 730-737, IG, FB, YouTube; TikTok handed to the operator. First of two sets with Kling clips (run2, leaf2, drops2); the other five scenes are code motion.
+**Shipped:** EN, RU, UZ, TJ - TG 730-737, IG, FB, YouTube; TikTok by the operator. First of two sets with Kling clips (run2, leaf2, drops2); the other five scenes are code motion.
 **Caught before publish** by the agent: UZ 'олгани' (what He took) spoken as 'ўлгани' (the one who died), seen first in the Scribe transcript and proved by the vowel formants; a Kling drop stretched on a string. The operator, by ear: the first fix (/ɒ/) read as 'алгани'; the nasheed in RU a little too loud.
 **Escaped to publish** none known.
 **Root causes** stt-validate compares the SRT with the draft, and the SRT is aligned to the draft, so a word spoken as another word still gives 0 findings. Scribe had heard it, nobody compares that text.

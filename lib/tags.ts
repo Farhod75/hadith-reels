@@ -121,6 +121,7 @@ export const TAG_CANONICAL: Record<string, string> = {
   fitna: 'fitna',
   tahara: 'tahara', purity: 'tahara', clean: 'tahara',
   death: 'death',
+  grief: 'grief',   // 2027-01-02, bukhari-1284
   neighbor: 'neighbor', neighbour: 'neighbor',
   prophet: 'prophet',
   orphan: 'orphan', orphans: 'orphan',
@@ -158,6 +159,7 @@ export const TAG_FORMS: Record<string, TagForms> = {
   fitna:        { en: 'fitna',       ru: 'фитна',        uz: 'фитна',        tj: 'фитна' },
   tahara:       { en: 'purity',      ru: 'чистота',      uz: 'таҳорат',      tj: 'таҳорат' },
   death:        { en: 'death',       ru: 'смерть',       uz: 'ўлим',         tj: 'марг' },
+  grief:        { en: 'grief',       ru: 'горе',         uz: 'қайғу',        tj: 'ғам' },
   neighbor:     { en: 'neighbor',    ru: 'сосед',        uz: 'қўшни',        tj: 'ҳамсоя' },
   prophet:      { en: 'prophet',     ru: 'пророк',       uz: 'пайғамбар',    tj: 'пайғамбар' },
   orphan:       { en: 'orphan',      ru: 'сирота',       uz: 'етим',         tj: 'ятим' },
