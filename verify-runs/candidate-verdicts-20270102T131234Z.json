@@ -1,0 +1,114 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #1284",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "My son is dying",
+              "why": "Arabic قُبِضَ is past tense meaning 'has died/was taken', not 'is dying' (present/ongoing)."
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "as though it were in a waterskin",
+              "why": "The Arabic compares the rattling breath itself to a worn waterskin (كَأَنَّهَا شَنٌّ); it does not say it was in a waterskin. The qualification that the waterskin is worn is also missing."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "fail"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "душа его колебалась",
+              "why": "تَتَقَعْقَعُ означает «издавала хрипящий, дребезжащий звук», а не «колебалась». Звуковой характер описания в переводе утрачен."
+            },
+            {
+              "type": "omitted",
+              "quote": "и воистину Аллах милует из Своих рабов милосердных",
+              "why": "В إِنَّمَا содержится ограничение: Аллах милует из Своих рабов только милосердных. Перевод «воистину» этого ограничения не передаёт."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "error",
+          "issues": [],
+          "confidence": "low",
+          "raw": ""
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "[гўё эски мешдек]",
+              "why": "Арабчада эски мешга ўхшатиш фақат бир марта, ровийнинг «шундай деган деб ўйлайман» деган изоҳи билан келган. Таржимада бу ўхшатиш ровийнинг гапида сақлангани ҳолда, ундан олдин ҳам мустақил тасвир сифатида қўшилган."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "incomplete"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "нафасаш метаконид",
+              "why": "The Arabic describes the child's breath rattling, not shaking."
+            },
+            {
+              "type": "changed",
+              "quote": "гӯё пӯсти кӯҳна бошад",
+              "why": "شَنٌّ denotes an old, worn waterskin, not merely an old skin or hide."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "adc5ace7908e809717b837632bbe1210a2cb89bc8638c28f2e52e909e68b5b17",
+      "text_english": "27eb093ff25428d184bfef2597edf5d6e7db106f2f9ed12ccd33513d75eb38c7",
+      "text_russian": "c24a63c64e56faf65a54f6b612284d7db3904799646b4598fa06fbf2eb470ace",
+      "text_uzbek_cyrillic": "89245c5c5f98996cd676e2bd7acca7446af4ce0ebdffe3e5bd263aaeba688842",
+      "text_tajik": "a462991f2ea75252918810076644c3695bfddf91c3f227eeb6e8686f35bdf6b2"
+    },
+    "checked_at": "2027-01-02T13:14:26+00:00"
+  }
+]

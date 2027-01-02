@@ -67,6 +67,8 @@ _RAW = {
     u'المقدام بن معدي كرب': "Miqdam ibn Ma'dikarib",
     u'المقدام بن معدي كرب الكندي': "Miqdam ibn Ma'dikarib",
     u'عثمان بن عفان': 'Uthman ibn Affan',
+    u'أسامة بن زيد': 'Usama ibn Zayd',
+    u'أسامة بن زيد بن حارثة': 'Usama ibn Zayd',
     u'أبو أيوب': 'Abu Ayyub al-Ansari',
     u'أبو أيوب الأنصاري': 'Abu Ayyub al-Ansari',
 }

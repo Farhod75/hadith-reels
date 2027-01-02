@@ -1,0 +1,91 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #1284",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "A son of mine is dying",
+              "why": "Arabic says 'قُبِضَ' (has died/passed away), not 'is dying'"
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "ru": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "Мой сын при смерти",
+              "why": "Arabic قُبِضَ is past tense meaning 'has died/been taken', not 'is dying' (при смерти)"
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "changed",
+              "quote": "Писарам ҷон дода истодааст",
+              "why": "Arabic قُبِضَ is a completed past-tense passive verb meaning 'has died/been taken', but the translation renders it as a present continuous 'is dying', changing the reported state of the child from already deceased to still dying."
+            }
+          ],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "adc5ace7908e809717b837632bbe1210a2cb89bc8638c28f2e52e909e68b5b17",
+      "text_english": "8b862288803c2aaf2ef3d4cc7ef3b0d57ed2a53e9526078ec0a7ce67be74ba94",
+      "text_russian": "4a08e83d5839a58015f1b933e85b4c2cb516edaab03f99ada6f42b266d6fd081",
+      "text_uzbek_cyrillic": "2504112d8c055ba51ed53fbf332826b4daa36f1b1301cfac7b450697f9c492d4",
+      "text_tajik": "17b157f955c2608e8856edaffaf29b421e86ce88813b44de2118180a4c623393"
+    },
+    "checked_at": "2027-01-02T13:16:29+00:00"
+  }
+]
