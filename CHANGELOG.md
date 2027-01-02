@@ -1,3 +1,9 @@
+## [2027-01-01f] - Sahih al-Bukhari #6488 published (R526-R529)
+
+- TG 710-713, IG+FB, YouTube; TikTok handed to the operator. FB AI badge seen on all four.
+
+---
+
 ## [2027-01-01g] - The views report task uses the fixed collectors
 
 - On the operator's yes: no TikTok workaround, no --raw, two ticks in the Meta filter, no separate Facebook run (P541).

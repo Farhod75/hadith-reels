@@ -24,7 +24,10 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6407 (Like the Living and the Dead) - PUBLISHED 2027-01-01 (R522-R525, TG 706-709, YT PeZdZspmBnA / T1p7jfFGi2E / 5OZHUlDbW0c / yaWgo_rYh9s, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2117115742992176, RU 1188699166850845, UZ 1903872834829434, TJ 1023864370387666; TikTok by the operator); library 78efa4e6, slug bukhari-6407. Next reel: R526.**
+- **Sahih al-Bukhari #6488 (Nearer Than Your Sandal Strap) - PUBLISHED 2027-01-01 (R526-R529, TG 710-713, YT -b52c1r2DRI / jaxaRSodxlw / fPFKwVoiHwk / h6ISOO-zYUw, no claims; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 1084737451312423, RU 2076164106403699, UZ 2248357559398341, TJ 2626231344537314; TikTok handed to the operator); library e6046872, slug bukhari-6488. Next reel: R530.**
+- Open: #6488 explanation page: HadeethEnc 3581 exists (ar/en/ru/uz/tg); add with fetch-explanation.py on the operator's yes.
+- Open: YouTube put its own AI label on the four #6488 Shorts ("Other notices", not a claim). publish-js.py leaves the altered-content question unanswered; answer Yes on upload after the operator's yes.
+- Candidates on small sins (operator asked 2027-01-01): Musnad Ahmad 22808 (sticks for one fire, HadeethEnc 66224), Bukhari 6478 (a word said without thought). Bukhari 6492 and 6308 (HadeethEnc 3300 for the first) are words of Anas and Ibn Masud, not of the Prophet.
 - DONE 2027-01-01 (P541): the scheduled task "Отчёт по просмотрам рилсов" runs scripts/views/*.js unchanged, ticks "Публикации" + "Лента Instagram", and calls collect.py --skip fb. On the operator's yes the separate Facebook run is dropped: Meta gives one number for both.
 - Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
 - Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.

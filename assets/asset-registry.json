@@ -7631,6 +7631,51 @@
       "verified": true,
       "notes": "Moral, present day: a man by a train window with open palms, from behind. Bukhari 6407 (like the living and the dead). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/still-prompts/b6407-train5-still.json"
+    },
+    "b6488-strap2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: leather sandals on a stone beside a desert path. No people. Bukhari 6488 (nearer than the sandal strap). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6488-strap2-still.json"
+    },
+    "b6488-tie2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a traveller in a striped chapan tightens his sandal strap, head out of frame. Bukhari 6488 (nearer than the sandal strap). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6488-tie2-still.json"
+    },
+    "b6488-spill.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Present day: a bag of oranges has spilled at a neighbour's closed door. No people. Bukhari 6488 (nearer than the sandal strap). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6488-spill-still.json"
+    },
+    "b6488-help.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a man from behind puts the oranges back into the bag. Bukhari 6488 (nearer than the sandal strap). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6488-help-still.json"
+    },
+    "b6488-fire.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval, dusk: the traveller sits with his sandals one step from a small campfire of thin twigs (the twigs of Musnad Ahmad 22808). An ordinary fire, Hell is not depicted. Bukhari 6488 (nearer than the sandal strap). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6488-fire-still.json"
     }
   }
 }

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6488-fire",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval Central Asia, early evening in a mountain valley, soft blue dusk light and the warm glow of a small campfire. Close low view at ground level. Exactly one traveller sits beside the fire, and only his lower legs are in the picture: the hem of a long quilted striped Central Asian chapan robe in dark blue and cream, loose dark trousers and two feet in simple brown leather strap sandals resting on the stony ground. Only one step from his sandals a small campfire burns with low orange flames and glowing red embers, built from many thin small dry twigs. A small neat heap of thin dry twigs lies beside the fire. His head, face and hands are completely out of the frame. One person only, exactly two feet, the fire does not touch the sandals. No pot, no bread, no animals, no tent, no modern objects. Quiet, serious mood. The sandals and the fire are close to each other, sharp and large in the middle of the frame, fully inside the frame and not cropped, with the same stony ground continuing below them. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d382-a73c-7ba3-8778-ac5f24c0225e",
+  "submitted_utc": "2027-01-01T23:08:04.4977127Z",
+  "completed_utc": "2027-01-01T23:08:21.1539222Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6488-fire-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d1c9/_8nz3o3pbVB1xIRPEaanr_zjLlvo29.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6488-fire-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d1c9/iZ5hazTKEZb6DqB6GZ0MK_C8jVZHZZ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6488-fire-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d1c9/EimCXxy_ryxDNrhZUlAcr_k05irZm4.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6488-fire-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d1c9/gZ_ShvDhg0MCU2NG6PnqE_lt3l5IVG.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 1819431628
+}

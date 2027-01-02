@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6488-help",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a clean bright landing in an ordinary apartment building with pale walls and a large window with soft warm daylight. Exactly one man kneels on one knee on the light stone floor in front of a closed brown wooden apartment door, seen from behind at a three-quarter back angle. He wears a grey jacket with long sleeves, dark trousers, sneakers and a simple white knitted cap. Only the back of his head is visible: no face, no cheek, no beard, no profile. He puts an orange into an upright brown paper shopping bag that stands beside him and is already full of oranges. Two more oranges lie on the floor near the bag. Exactly two hands, five natural fingers on each: one hand holds the top edge of the bag, the other holds one orange above the bag at chest height. One person only. The door is plain, with no number. No bread, no bottles, no phone. Feeling of quiet kindness toward a neighbour. The man and the bag are in the upper middle of the frame, fully inside the frame and not cropped, with the same stone floor continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d2d3-bb67-7cc3-9907-7e6c2fe77d2a",
+  "submitted_utc": "2027-01-01T19:57:01.8536356Z",
+  "completed_utc": "2027-01-01T19:57:18.2594598Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6488-help-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4f/Y1L_QCryoztLQYacptr3m_SgqhsQML.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6488-help-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4f/Ua4q7_vBYdvCDXC2OOoQB_CotghL8U.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6488-help-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4f/yT7zlB6UUFyAO3o8XebUz_WaSNO4vW.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6488-help-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4f/f5jvRfglOxFhBX3qftX_0_KLkjMjxT.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 2071415817
+}

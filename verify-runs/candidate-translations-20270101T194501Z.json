@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "e72a7f17-9d14-44ca-996b-80d67ddab8d0",
+    "ref": "bukhari #6488",
+    "text_arabic": "الْجَنَّةُ أَقْرَبُ إِلَى أَحَدِكُمْ مِنْ شِرَاكِ نَعْلِهِ، وَالنَّارُ مِثْلُ ذَلِكَ.",
+    "proposed": {
+      "text_english": "Paradise is nearer to any one of you than the strap of his sandal, and the Fire is likewise.",
+      "text_russian": "Рай ближе к любому из вас, чем ремешок его сандалии, и Огонь — подобно этому.",
+      "text_uzbek_cyrillic": "Жаннат бирингизга наълин тасмасидан яқинроқдир, дўзах ҳам шундай.",
+      "text_tajik": "Биҳишт ба яке аз шумо аз банди кафши ӯ наздиктар аст ва дӯзах низ ҳамин тавр."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T19:44:55+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T19:44:56+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T19:44:58+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-01T19:45:01+00:00"
+      }
+    }
+  }
+]

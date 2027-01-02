@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6488-strap",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "Seventh-century Arabia, bright early morning. One pair of simple brown leather sandals, each with one clear leather strap across the top and a thin thong between the toes, stands on a flat pale stone beside a sandy footpath that leads away between low rocky hills and green desert shrubs. Warm clear sunlight falls on the leather straps, which are sharp and detailed. Exactly two sandals, one left and one right. Nobody in the picture, no people, no feet, no hands, no animals, no buildings, no staff, no modern objects. Feeling of a path about to begin. The sandals are in the middle of the frame, large, fully inside the frame and not cropped, with the same pale stone and sand continuing below them. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d2d1-7c56-7a32-aa35-0ebd96fc6733",
+    "submitted_utc":  "2027-01-01T19:54:34.4070376Z",
+    "completed_utc":  "2027-01-01T19:54:51.0597443Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6488-strap-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8cd40/-L21FpSDbV6kS07O3-wTM_NvobdVQn.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6488-strap-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8cd40/3n5_LRxXEziMUgfxGAhwW_JZ0g92KK.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6488-strap-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8cd40/sMpqL3GbexyWXV_X4Topp_aT5duq20.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6488-strap-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8cd40/7IjUjRa-7JB0D8yBPNgzB_C1qgyeDP.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  292711101
+}

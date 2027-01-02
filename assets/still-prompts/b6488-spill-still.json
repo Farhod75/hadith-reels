@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6488-spill",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, a clean bright landing in an ordinary apartment building with pale walls and a large window with soft daylight. In front of a closed brown wooden apartment door a brown paper shopping bag has tipped over on its side, and six bright oranges have rolled out of it across the light stone floor. Nobody in the picture, no people, no hands, no animals. The door is plain, with no number. No bread, no bottles, no other food. Feeling of a small trouble that anybody could help with. The bag and the oranges are in the middle of the frame, large, fully inside the frame and not cropped, with the same light stone floor continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d2d3-104d-7e12-9c8b-d203fc1015f2",
+  "submitted_utc": "2027-01-01T19:56:18.0461495Z",
+  "completed_utc": "2027-01-01T19:56:34.7410885Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6488-spill-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4b/Ur3HwNjvjmR6VLwpNJLqY_kpNMw48I.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6488-spill-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4b/tTRDSewivAM59a_zDrWrl_okpspyV0.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6488-spill-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4b/sIZ1lJb1VgTIJNIbjYYj5_PS7ZDL0A.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6488-spill-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd4b/X_uFgOWl0WqTymPjyKnkc_V5omCVQC.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 2,
+  "seed": 549272178
+}

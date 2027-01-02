@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6488-tie2",
+  "model": "fal-ai/flux-2",
+  "prompt": "Medieval Central Asia, bright spring day on a mountain road. Close view of exactly one traveller who has put one foot on a low flat roadside stone to fasten the leather strap of his sandal. Only the lower part of his body is in the picture, from the waist down: a long quilted striped Central Asian chapan robe in dark blue and cream, loose plain trousers, his head and face are completely out of the frame. Exactly two hands in long sleeves, five natural fingers on each, pull the leather strap of the one sandal on the stone. Behind him a stony road goes on toward green hills and snowy mountains. One person only, exactly two hands and two feet, both feet in simple brown leather sandals. No staff, no bag, no animals, no modern objects. The foot on the stone and the hands are large and sharp in the middle of the frame, fully inside the frame and not cropped, with the same stony road continuing below. Vertical 9:16 photorealistic cinematic photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d2d2-472e-7e42-bbb2-59b8015dce8a",
+  "submitted_utc": "2027-01-01T19:55:26.5706688Z",
+  "completed_utc": "2027-01-01T19:55:43.1952651Z",
+  "variants": [
+    {
+      "n": 3,
+      "file": "out\\refs\\b6488-tie-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8cd46/-k80UWpg47hi5GkhO5Qn6_bOs9bbhr.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 2055169413,
+  "note": "b6488-tie variant 3, top 26 px cropped locally (PIL, no model) so no chin shows.",
+  "output": {
+    "file": "out\\refs\\b6488-tie2.jpg"
+  }
+}

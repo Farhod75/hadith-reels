@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6488-strap2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Remove the small metal buckles from both sandals, so that the leather straps are plain and have no metal at all. Keep everything else exactly the same: the same two brown leather sandals with their toe thongs, both soles whole, the same pale stone, the sandy path, the green shrubs, the rocky hills, the sky, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6488-strap-2.jpg",
+    "sha256": "94291d07247e952ddacba23972b4869efc1e505d4accdc309da8520ae0ecd2b0",
+    "bytes": 1055016
+  },
+  "submitted_utc": "2027-01-01T19:58:23.4535183Z",
+  "completed_utc": "2027-01-01T19:58:31.4698646Z",
+  "output": {
+    "file": "out\\refs\\b6488-strap2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8cd57/TIaYsoq7xTahtAl-z2x6l_ef3b01a3a3ff4a3c8baaca9bcb822e3e.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 3158174070
+}
