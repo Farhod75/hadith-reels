@@ -1,3 +1,10 @@
+## [2027-01-02] - HV short "27th night of Rajab" (R534-R537)
+
+- hv-rajab-27: the report of twelve rak'ahs on the 27th night of Rajab (batil, Ibn Hajar, Tabyin al-Ajab 32, per Dorar) against Bukhari #349. TG 722-729, IG+FB, YouTube; TikTok handed to the operator.
+- The scheduled "Doc drift check" commits from Windows PowerShell only and never restores a file it did not change (operator's yes, 2027-01-01).
+
+---
+
 ## [2027-01-01k] - Sahih al-Bukhari #6478 published (R530-R533)
 
 - TG 714-721, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four; the YouTube AI answer (P542) worked on its first live run.

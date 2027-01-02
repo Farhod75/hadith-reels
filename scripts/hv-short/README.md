@@ -12,5 +12,5 @@ Config: slug, claim_ar (Arabic on the claim card), grade_ar (e.g. موضوع), b
 L (labels k, tr, stamp, src, dorarw, authh, autht, ref, cta1). `hv_short.py` refuses a config with a
 missing label or a mark that is not in the narration. Tests: test_hv_short.py.
 
-Shipped: hv-rajab-fake (R338-R341), hv-five-nights (R354-R357).
+Shipped: hv-rajab-fake (R338-R341), hv-five-nights (R354-R357), hv-rajab-27 (R534-R537).
 Rules kept: no people, no moon or crescent (the HV mark is a check badge), deep links in captions.

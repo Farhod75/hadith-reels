@@ -2917,3 +2917,15 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 **Prevention deferred** 'гапиришдан': four IPA rules did not take (8 takes, the stress was right in one and that one added a sound). Reworded to 'сўзлашдан'; 'айтишдан' is the spare.
 **The finding:** for viewers of every language use a plain long robe and a small turban, not a striped chapan (operator). For a falling thing ask for it far below the edge with its trail above it. Audition the moral alone: the take the operator picks goes straight into the reel, with no second paid take.
 **Books map:** not searched. HadeethEnc 3608 is near but not this text, see OPEN_ITEMS.
+
+---
+
+## R534-R537 - HV short: 27th night of Rajab (Bukhari #349) - 2027-01-02
+**Shipped:** EN, RU, UZ, TJ - TG 722-729, IG, FB, YouTube; TikTok handed to the operator. Timed before the night of 27 Rajab (4 to 5 January 2027).
+**Caught before publish** by the agent: the stamp and the cards 1.4 s late in RU, UZ and TJ 0.7 to 1.6 s, because cfg places marks by their share of the text; the last line touching the authentic card when that card has four lines; the grade alone on a second line.
+**Escaped to publish** none known.
+**Root causes** hv_short.py cfg estimates times from text length; page.html has fixed positions and no overflow check.
+**Prevention landed** none in code: times were taken from Scribe words and written into the render file by hand; labels shortened.
+**Prevention deferred** both points are in OPEN_ITEMS.
+**The finding:** use the muhaddith's own word on the stamp: this report is batil (false), not mawdu. Say "you may come across", not "going around online", when no viral post was seen.
+**Books map:** not searched.
