@@ -386,6 +386,48 @@
       },
       "mood": "energetic"
     },
+    "aswati-Victory-March-s2.mp3": {
+      "gain": 1.06,
+      "classification": "vocal",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Part s2 of aswati-Victory-March.mp3, from 77.55 s to 148.85 s, 71.3 s, cut at quiet points (operator listened, his yes 2027-01-02). Energetic and martial: pair deliberately. Same licence and the same P301 doubt as the parent. Do not put the parent, -s2 or -s3 together in one set.",
+      "rights": {
+        "status": "unverified",
+        "source": "Aswati starter pack",
+        "basis": "Aswati Content License, 21 June 2026: worldwide, non-exclusive, royalty-free, perpetual for files downloaded lawfully, commercial and monetized use permitted, no attribution required. Certificate on disk in out/backgrounds/licenses/. Downloaded 2026-10-05.",
+        "doubt": "P301. ffprobe reads this file's ID3 tags as: 20.6s Recording (Aug 10 @ 11:12 PM) (Remix) (Remastered x2), artist marsadinstitute. Seven of the eight aswati beds carry artist=marsadinstitute and titles that are phone voice memos recorded between 22:43 and 23:12 on one evening, a file pulled off SoundCloud and remixed twice, or the instrumental of an existing named nasheed - each marked (Remix) and (Remastered). That is a user-upload remix platform. The licence grants the platform's own terms of service and cannot grant rights in recordings its uploaders did not hold.",
+        "content_id": {
+          "checked": "2027-01-02",
+          "result": "clean",
+          "evidence": "2027-01-02: private test upload jTC6gosm7UY carrying only this bed and three others: Studio \"Copyright - No issues found\" (the draft was deleted afterwards). Not proof of rights; a claim can still come later."
+        }
+      },
+      "mood": "energetic"
+    },
+    "aswati-Victory-March-s3.mp3": {
+      "gain": 1.06,
+      "classification": "vocal",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Part s3 of aswati-Victory-March.mp3, from 148.85 s to the end, 71.1 s, cut at quiet points (operator listened, his yes 2027-01-02). Energetic and martial: pair deliberately. Same licence and the same P301 doubt as the parent. Do not put the parent, -s2 or -s3 together in one set.",
+      "rights": {
+        "status": "unverified",
+        "source": "Aswati starter pack",
+        "basis": "Aswati Content License, 21 June 2026: worldwide, non-exclusive, royalty-free, perpetual for files downloaded lawfully, commercial and monetized use permitted, no attribution required. Certificate on disk in out/backgrounds/licenses/. Downloaded 2026-10-05.",
+        "doubt": "P301. ffprobe reads this file's ID3 tags as: 20.6s Recording (Aug 10 @ 11:12 PM) (Remix) (Remastered x2), artist marsadinstitute. Seven of the eight aswati beds carry artist=marsadinstitute and titles that are phone voice memos recorded between 22:43 and 23:12 on one evening, a file pulled off SoundCloud and remixed twice, or the instrumental of an existing named nasheed - each marked (Remix) and (Remastered). That is a user-upload remix platform. The licence grants the platform's own terms of service and cannot grant rights in recordings its uploaders did not hold.",
+        "content_id": {
+          "checked": "2027-01-02",
+          "result": "clean",
+          "evidence": "2027-01-02: private test upload jTC6gosm7UY carrying only this bed and three others: Studio \"Copyright - No issues found\" (the draft was deleted afterwards). Not proof of rights; a claim can still come later."
+        }
+      },
+      "mood": "energetic"
+    },
     "vocal-hamd-kids-01.mp3": {
       "classification": "vocal",
       "lanes": [],

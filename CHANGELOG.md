@@ -3,6 +3,7 @@
 - TG 730-737, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four. First of two sets with Kling clips (3 of 8 scenes).
 - UZ pronunciation dictionary: 'олгани', which was spoken as the word for "the one who died".
 - Hashtag 'grief' in four languages: the push gate found it missing after the captions were built, so #1284 shipped without it.
+- Two more beds, energetic: aswati-Victory-March-s2 and -s3, on the operator's yes.
 - path-to-jannah-bg-s2 used for the first time (RU), 3 dB quieter than the target on the operator's word.
 
 ---
