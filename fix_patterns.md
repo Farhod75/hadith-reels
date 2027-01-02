@@ -18672,3 +18672,23 @@ Yes in Studio on the operator's word and read back after a reload. Shorts before
 **Tripwire:** test_p542_* in scripts/lib/test_publish_js.py
 
 **Status:** FIXED
+
+---
+
+## PATTERN 543: the tidy read the 27 of an HV short's slug as a hadith number
+
+**Date:** 2027-01-02  **Repo:** hadith-reels  **Severity:** hygiene; the publish record stayed in out/
+
+**What happened.** After the HV short hv-rajab-27 was published, its captions, texts, frames and publish record stayed at the
+top of out/ as "unpublished set 27, in work".
+
+**Cause.** `hv_slug` matched a name by the first two words of a slug. hv-rajab-27 and hv-rajab-fake share them, so it gave no
+answer, and the number rule took the 27. Names that do not start with the slug (caption-, publish-, set-) were never matched.
+
+**Fix.** A name that holds the whole slug belongs to that short; the two-word prefix is used only when one slug has it.
+
+**Rule.** Match the whole slug before reading a number out of a name.
+
+**Tripwire:** test_p543_* in scripts/lib/test_tidy_out.py
+
+**Status:** FIXED

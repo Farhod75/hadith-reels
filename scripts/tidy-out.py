@@ -63,6 +63,9 @@ def hv_slug(name, slugs):
     for alias, slug in DIR_ALIAS.items():
         if name.startswith(alias + '-') and slug in slugs:
             return slug
+    whole = [s for s in slugs if s.startswith('hv-') and re.search(r'(?<![a-z0-9])%s(?![a-z0-9])' % re.escape(s), name)]
+    if whole:                                       # P543: caption-hv-rajab-27-en.txt; the 27 is not a hadith number
+        return max(whole, key=len)
     hits = [s for s in slugs if s.startswith('hv-') and name.startswith('-'.join(s.split('-')[:2]) + '-')]
     return hits[0] if len(hits) == 1 else None
 

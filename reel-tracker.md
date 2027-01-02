@@ -1041,7 +1041,7 @@ clips themselves need `-Duration 10` on generate-scene.ps1, which defaults to 5.
 | Kids reels | 52 |
 | Avg duration | ~40s |
 | Avg file size | ~13 MB |
-| Hadiths used (unique) | 132 |
+| Hadiths used (unique) | 133 |
 | Library rows | 142 (132 used, 10 unused - 2027-01-01) |
 | Hadith collections used | 7 (Sahih al-Bukhari ×319, Sahih Muslim ×152, Jami at-Tirmidhi ×30, Sunan Abu Dawud ×16, Sunan an-Nasai ×8, Sunan Ibn Majah ×8, Musnad Ahmad ×4) |
 | Companions cited | 35 (Abu Ayyub al-Ansari ×4, Abu Hurairah ×223, Anas ibn Malik ×56, Abdullah ibn Masud ×24, Abdullah ibn Amr ×20, Abu Bakra ×16, Jabir ibn Abdullah ×12, Abu Musa al-Ashari ×16, Aisha ×13, Umar ibn al-Khattab ×8, Adiy ibn Hatim ×8, Ibn Umar ×20, Abu Darda ×8, Suhaib ×8, Hudhayfah ibn al-Yaman ×8, Ibn Abbas ×8, Abu Said al-Khudri ×8, Abu Dharr ×9, Nu'man ibn Bashir ×4, Mu'awiyah ibn Jahimah ×4, Uthman ibn Affan ×4, Itban ibn Malik ×4, Salman al-Farisi ×4, Umm Salamah ×4, Jubayr ibn Mut'im ×4, Abu Malik al-Ashari ×4, Jarir ibn Abdullah ×4, Shaddad ibn Aws ×4, Abu Shuraih al-Adawi ×4, Ubadah ibn as-Samit ×4, Mu'awiyah ibn Abi Sufyan ×4, Hasan ibn Ali ×4, Abu Said al-Khudri and Abu Hurairah ×4, Sahl ibn Sa'd ×4, Miqdam ibn Ma'dikarib ×4) |

@@ -3,7 +3,7 @@
 **Generated. Do not hand-edit** - run `python scripts/build-pattern-index.py`.
 `audit-docs.py` fails the push when this file and `fix_patterns.md` disagree.
 
-452 patterns in 465 entries, frontier **P542**. The P-sequence is shared with
+453 patterns in 466 entries, frontier **P543**. The P-sequence is shared with
 hadith-verifier, so the count here is lower than the frontier.
 
 **Read the pattern, never this line.** Full text: search `## PATTERN <n>`
@@ -513,5 +513,6 @@ BEFORE changing it.
 - **P536** - plan-scenes.py wrote a clip spec that had to be corrected by hand
 - **P541** - the views report took short lists for whole ones
 - **P542** - YouTube's AI question was left unanswered on upload
+- **P543** - the tidy read the 27 of an HV short's slug as a hadith number
 
-<!-- pattern-index-stamp entries=465 patterns=452 frontier=542 sha1=a1369ccf4117de083c711a24846317370c4449f1 -->
+<!-- pattern-index-stamp entries=466 patterns=453 frontier=543 sha1=c7efb47499236c0258e4279b87d849e21343aaf9 -->

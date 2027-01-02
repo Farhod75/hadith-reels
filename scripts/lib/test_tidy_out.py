@@ -140,3 +140,13 @@ def test_the_recent_comment_digests_stay_at_the_top_of_out():
     assert dest is None, (dest, why)
     dest, why = to.classify('comments-2026-11-01.json', known=set(), age_days=61)
     assert dest.replace('\\', '/') == '_archive/misc', (dest, why)
+
+
+def test_p543_an_hv_slug_that_ends_in_a_number_is_not_a_set_number():
+    slugs = {'hv-rajab-27', 'hv-rajab-fake', 'hv-five-nights'}
+    for name in ('hv-rajab-27-frames-en', 'caption-hv-rajab-27-en-tg-video.txt', 'publish-hv-rajab-27.json', 'set-hv-rajab-27.json'):
+        assert to.hv_slug(name, slugs) == 'hv-rajab-27'
+    assert to.hv_slug('hv-rajab-fake-frames-uz', slugs) == 'hv-rajab-fake'
+    assert to.hv_slug('hv-five-page.html', slugs) == 'hv-five-nights'
+    assert to.hv_slug('hv-rajab-page.html', slugs) is None       # two shorts share the prefix
+    assert to.hv_slug('caption-hv-rajab-275.txt', slugs) is None

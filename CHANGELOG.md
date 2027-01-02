@@ -1,5 +1,6 @@
 ## [2027-01-02] - HV short "27th night of Rajab" (R534-R537)
 
+- P543: tidy-out.py files an HV short by its whole slug, so a slug that ends in a number is not read as a hadith number.
 - hv-rajab-27: the report of twelve rak'ahs on the 27th night of Rajab (batil, Ibn Hajar, Tabyin al-Ajab 32, per Dorar) against Bukhari #349. TG 722-729, IG+FB, YouTube; TikTok handed to the operator.
 - The scheduled "Doc drift check" commits from Windows PowerShell only and never restores a file it did not change (operator's yes, 2027-01-01).
 
