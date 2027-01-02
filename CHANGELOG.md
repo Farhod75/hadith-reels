@@ -1,6 +1,6 @@
 ## [2027-01-01k] - Sahih al-Bukhari #6478 published (R530-R533)
 
-- TG 714-721, IG+FB, YouTube; TikTok handed to the operator. FB AI badge seen on all four; the YouTube AI answer (P542) worked on its first live run.
+- TG 714-721, IG+FB, YouTube; TikTok by the operator. FB AI badge seen on all four; the YouTube AI answer (P542) worked on its first live run.
 - TJ pronunciation dictionary: 'паём'.
 
 ---

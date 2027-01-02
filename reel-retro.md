@@ -2909,11 +2909,11 @@ and when a sign-in is lost, ask for the one sign-in, not for the work.
 ---
 
 ## R530-R533 - Sahih al-Bukhari #6478 - 2027-01-01
-**Shipped:** EN, RU, UZ, TJ - TG 714-721, IG, FB, YouTube; TikTok handed to the operator.
+**Shipped:** EN, RU, UZ, TJ - TG 714-721, IG, FB, YouTube; TikTok by the operator.
 **Caught before publish** the operator, by ear: TJ 'паём' read as 'поём'; UZ 'гапиришдан' drawn out and stressed wrong. By the agent: a stone that seemed to fly up; a visible eye; model B flagged an added 'many' in the Russian.
 **Escaped to publish** none known.
 **Root causes** the voice misreads single words; word-level checks compare the text, not the sound.
 **Prevention landed** 'паём' in tts/pronunciation-tj.json (3 of 3 good).
 **Prevention deferred** 'гапиришдан': four IPA rules did not take (8 takes, the stress was right in one and that one added a sound). Reworded to 'сўзлашдан'; 'айтишдан' is the spare.
 **The finding:** for viewers of every language use a plain long robe and a small turban, not a striped chapan (operator). For a falling thing ask for it far below the edge with its trail above it. Audition the moral alone: the take the operator picks goes straight into the reel, with no second paid take.
-**Books map:** not searched. HadeethEnc 3608 explains this hadith (ar/en/ru).
+**Books map:** not searched. HadeethEnc 3608 is near but not this text, see OPEN_ITEMS.
