@@ -30,6 +30,27 @@
       },
       "mood": "energetic"
     },
+    "light-of-my-heart-bg-s2.mp3": {
+      "gain": 1.05,
+      "classification": "vocal+daf",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Second part of light-of-my-heart-bg.mp3, from 66.67 s to the end, 83.3 s, cut at a quiet point with a 0.6 s fade-in (operator's idea 2026-10-16, his yes 2027-01-02). A reel longer than 67 s on the parent plays into this part, so do not put both in one set.",
+      "rights": {
+        "status": "unverified",
+        "source": "not recorded",
+        "basis": "None. Where this file came from was never written down.",
+        "doubt": "P301. With no recorded source there is nothing to check and nothing to rely on. Treat as unknown rather than as safe.",
+        "content_id": {
+          "checked": "2027-01-02",
+          "result": "clean",
+          "evidence": "2027-01-02: private test upload jTC6gosm7UY carrying only this bed and three others: Studio \"Copyright - No issues found\". Not proof of rights; a claim can still come later."
+        }
+      },
+      "mood": "energetic"
+    },
     "path-to-jannah-bg.mp3": {
       "classification": "vocal+daf",
       "lanes": [
@@ -47,6 +68,27 @@
           "checked": null,
           "result": null,
           "evidence": null
+        }
+      },
+      "mood": "calm"
+    },
+    "path-to-jannah-bg-s2.mp3": {
+      "gain": 1.01,
+      "classification": "vocal+daf",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Second part of path-to-jannah-bg.mp3, from 82.66 s to the end, 74.2 s, cut at a quiet point with a 0.6 s fade-in (operator's idea 2026-10-16, his yes 2027-01-02). A reel longer than 83 s on the parent plays into this part, so do not put both in one set.",
+      "rights": {
+        "status": "unverified",
+        "source": "not recorded",
+        "basis": "None. Where this file came from was never written down.",
+        "doubt": "P301. With no recorded source there is nothing to check and nothing to rely on. Treat as unknown rather than as safe.",
+        "content_id": {
+          "checked": "2027-01-02",
+          "result": "clean",
+          "evidence": "2027-01-02: private test upload jTC6gosm7UY carrying only this bed and three others: Studio \"Copyright - No issues found\". Not proof of rights; a claim can still come later."
         }
       },
       "mood": "calm"

@@ -918,7 +918,7 @@ whose provenance the REGISTRY has verified - that is, whose audio entry carries 
 rule governs the Aswati beds exactly as it governs the rest; there is no
 per-vendor exception any more.
 
-**Right now that means no bed gets a credit line.** All 25 audio entries read
+**Right now that means no bed gets a credit line.** All audio entries read
 `rights.status: "unverified"`. The Aswati beds are why the rule changed: the
 certificate licensed a remix platform's terms of service, not the recordings its
 users uploaded, and ffprobe reads the eight of them as a SoundCloud rip, the
