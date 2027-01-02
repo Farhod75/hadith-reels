@@ -1,3 +1,9 @@
+## [2027-01-01j] - Libraries upgraded
+
+- @anthropic-ai/sdk 1.25.0, @playwright/test 1.66.1, remotion 4.0.553, @supabase/supabase-js 2.121.0, on the operator's yes.
+
+---
+
 ## [2027-01-01i] - YouTube AI question answered; explanation for #6488
 
 - P542: publish-js.py answers Yes to YouTube's AI question and stops if the answer did not stick. Done by hand on the four #6488 Shorts.
