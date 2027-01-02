@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6478-kind",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A medieval town street in the Islamic world, warm afternoon light, plain stone walls. Exactly two men. An old man sits on a low stone bench with his head bowed in sadness, seen from behind. A younger man stands beside him, also seen from behind at a three-quarter back angle, and gently lays one hand on the old man\u0027s shoulder to comfort him. Both wear simple plain long loose robes, the younger one in cream, the old one in soft brown, and small simple white wound turbans. No stripes, no pattern, no embroidery. Their faces are not visible at all: no cheek, no beard, no profile. Exactly two men, one visible hand with five natural fingers on the shoulder. No weapons, no book, no animals, no modern objects. Feeling of warmth and kindness. Both men are in the upper middle of the frame, fully inside the frame and not cropped, with the same stone paving continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d432-e6bf-7032-809b-0437c8db2f07",
+    "submitted_utc":  "2027-01-02T02:20:35.1191047Z",
+    "completed_utc":  "2027-01-02T02:20:59.6378239Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6478-kind-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d64d/1AWTVd9JNsCKv9IExFp0d_WuBNKorg.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6478-kind-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d64d/58E81Kv0eLVJUq5Fzicdz_a70KYavE.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6478-kind-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d64d/7obZSJBt9MRHsUpgrZlQx_ReuwdQ6l.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6478-kind-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d64d/tAbHbqLNEhpTaoUkbGVrd_iIuUX0sn.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  358456464
+}

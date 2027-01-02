@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6478-behind",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "A medieval market street in the Islamic world, cool grey light, plain stone walls and cloth awnings. Camera stands directly behind two men who stand side by side in the front, and sees only their backs: the backs of two fully wrapped white turbans, two necks, two plain long loose robes, one dark brown and one dark grey, no stripes, no pattern. Their two turbans lean together until they touch, like two people sharing a secret about somebody. Both look straight ahead, away from the camera, at a third man far in front of them in the same street. The third man in a plain cream robe walks away from them alone, also seen only from the back, head bowed, shoulders low. No face, no ear profile, no cheek, no beard, no eyes anywhere. Exactly three men in the whole street. No hands raised, no weapons, no animals, no modern objects. Feeling of a hurtful word said behind somebody\u0027s back. The two turbans are in the upper middle of the frame, fully inside the frame and not cropped, with the same stone paving continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d43a-7284-7ab0-a1b0-ddd900bf6e41",
+    "submitted_utc":  "2027-01-02T02:28:47.9116264Z",
+    "completed_utc":  "2027-01-02T02:29:09.3167544Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6478-behind-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d67e/R-gHIqAhzJ9c3onkWKfcx_D8f8fVQM.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6478-behind-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d67e/D1uxIa5VPnUMSmc-iXs4O_9ghKnMsE.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6478-behind-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d67e/Q8SGLBDn0VudC-ag4TYYn_xGG7tQeT.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6478-behind-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d67e/cpcIarPC1NsOPaUdrjoud_Ea4emmzO.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  2073210146
+}

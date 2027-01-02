@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6478-steps",
+  "model": "fal-ai/flux-2",
+  "prompt": "Wide old stone steps climb up a green mountainside, step after step, straight up toward a bright open sky with warm golden morning light at the top. Fresh grass and small white wildflowers grow on both sides of the steps. Camera stands at the bottom of the steps and looks up. Nobody in the picture, no people, no animals, no buildings, no gate, no door, no handrail, no sun disc. Feeling of rising higher and higher, hope and joy. The steps are in the middle of the frame from the bottom to the top. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d433-baab-78c0-a4d0-d8453118c628",
+  "submitted_utc": "2027-01-02T02:21:29.3330069Z",
+  "completed_utc": "2027-01-02T02:21:49.9218929Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6478-steps-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d652/OiHoPJRtpYZNYNfHwYOoo_NtDxf1Mn.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6478-steps-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d652/DCWVyUfwSdEKCrxlwCsKx_yCWaFOZ2.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6478-steps-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d652/RgUpQz2pR4BKyGQgzUPiX_0W3al7FX.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6478-steps-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d652/TJkNe-ue3cP3wUxVqmWNk_7WiRcw9Z.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 3,
+  "seed": 31347375
+}

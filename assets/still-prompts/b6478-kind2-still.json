@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6478-kind2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Change only the heads of the two men. Turn both heads further away from the camera, so that only the back of each white turban and the hair at the back of each neck are visible: no face, no cheek, no beard, no nose, no profile. Keep everything else exactly the same: the same two men, the same cream robe and brown robe, the same small white wound turbans, the same hand with five fingers on the old man's shoulder, all four feet in the same sandals, the same stone bench, the same stone walls, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6478-kind-2.jpg",
+    "sha256": "07999b49b220358cb950b7aabce3d19d010559c178c85235d987511e238d5366",
+    "bytes": 924409
+  },
+  "submitted_utc": "2027-01-02T02:26:39.1917133Z",
+  "completed_utc": "2027-01-02T02:26:45.8119298Z",
+  "output": {
+    "file": "out\\refs\\b6478-kind2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8d670/B1egj_5uDX7HDtVu2FIjl_38658726471b487ea742575ab13e9579.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": 1,
+  "seed": 1476781772
+}

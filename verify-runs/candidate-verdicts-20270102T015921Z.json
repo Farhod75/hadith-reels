@@ -1,0 +1,79 @@
+[
+  {
+    "candidate_id": null,
+    "ref": "bukhari #6478",
+    "agreement": "disagree",
+    "per_language": {
+      "en": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "ru": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "fail",
+          "issues": [
+            {
+              "type": "added",
+              "quote": "(многие)",
+              "why": "В арабском сказано «درجات» — «степени», без уточнения, что их много."
+            }
+          ],
+          "confidence": "high"
+        },
+        "agreement": "disagree"
+      },
+      "uz": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      },
+      "tj": {
+        "a": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "b": {
+          "verdict": "pass",
+          "issues": [],
+          "confidence": "high"
+        },
+        "agreement": "pass"
+      }
+    },
+    "models": {
+      "a": "claude-sonnet-5",
+      "b": "gpt-6.1-sol"
+    },
+    "input_sha256": {
+      "text_arabic": "51c0b427f9ccd21234c01f9bf14acf8cac1eca26fad04c4068def3142ec58b5e",
+      "text_english": "531821487ecae4fe3d446547a78c3d99aefbd683b284c227e6fa3b5bacbdf05d",
+      "text_russian": "8d61af6cdd1e26bfd42c4135c82b15032ac6aa41f0f72093fa9f77c45f39fc32",
+      "text_uzbek_cyrillic": "f34f13820ccd568285762c4385258cd6e2be68377d6c254cdd2c3b2e372613bc",
+      "text_tajik": "fb1b3db7f19d54a0ef12030d8cb46b1d18bb7e39cc2af46878fd8dd14389b7c0"
+    },
+    "checked_at": "2027-01-02T01:59:49+00:00"
+  }
+]

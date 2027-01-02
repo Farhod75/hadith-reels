@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6478-mat",
+  "model": "fal-ai/flux-2",
+  "prompt": "Seventh-century Arabia, soft early morning light. A simple woven palm-leaf mat lies on clean sand in the shade of tall date palms, a plain clay water jug stands beside it, a low mud-brick wall far behind. Nobody in the picture, no people, no animals, no modern objects, no carpet, no book. Feeling of calm before listening to important words. The mat and the jug are in the middle of the frame, fully inside the frame and not cropped, with the same clean sand continuing below them. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d432-1a86-7801-8a1b-8f28f71a481e",
+  "submitted_utc": "2027-01-02T02:19:42.6293265Z",
+  "completed_utc": "2027-01-02T02:20:03.3990819Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6478-mat-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d647/fpEbgRJjhkA3Vvm7JO1Zx_PL8vQnwt.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6478-mat-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d647/DL94fFQfgGEFdfT_Fg5KI_YtpChEAd.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6478-mat-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d647/CQvcjaAxRqmy-dy5ti3Cz_do2MeaH3.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6478-mat-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d647/XPoDE4pE1SrJoI50mErr5_rJERZP89.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 1002504455
+}

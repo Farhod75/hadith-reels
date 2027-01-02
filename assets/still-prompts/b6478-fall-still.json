@@ -1,0 +1,42 @@
+{
+    "schema":  1,
+    "mode":  "text-to-image",
+    "name":  "b6478-fall",
+    "model":  "fal-ai/flux-2",
+    "prompt":  "The edge of a high cliff above a very deep dark rocky gorge, heavy grey storm sky, cold light. One single grey stone the size of a fist has just broken off the edge and is falling through the air into the gorge, a little dust and a few tiny pebbles trail behind it. The bottom of the gorge is lost in darkness and mist. Nobody in the picture, no people, no animals, no birds, no water, no fire, no buildings. Feeling of a small thing that falls very far and cannot be called back. The falling stone is in the centre of the frame, sharp and clearly separate from the cliff, with the deep gorge continuing below it. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+    "image_size":  "portrait_16_9",
+    "num_inference_steps":  28,
+    "safety_tolerance":  "2",
+    "count_requested":  4,
+    "request_id":  "01a2d435-fcdb-7781-9a48-a52c778687d2",
+    "submitted_utc":  "2027-01-02T02:23:57.3814137Z",
+    "completed_utc":  "2027-01-02T02:25:06.6285213Z",
+    "variants":  [
+                     {
+                         "n":  1,
+                         "file":  "out\\refs\\b6478-fall-1.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d666/FitP2n2UFpJlFuQQ5ym8p_GwZEFCXJ.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  2,
+                         "file":  "out\\refs\\b6478-fall-2.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d666/VMDaNrxHElyAKEdAbmmaB_P19ye99W.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  3,
+                         "file":  "out\\refs\\b6478-fall-3.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d666/XV7yeH3z9_WIsN6UbsiiM_Ob4E9vcs.png",
+                         "downloaded":  true
+                     },
+                     {
+                         "n":  4,
+                         "file":  "out\\refs\\b6478-fall-4.jpg",
+                         "url":  "https://v3b.fal.media/files/b/0ab8d666/k4jJpqMUsrS8mnEAiNtr6_MRvUxUUG.png",
+                         "downloaded":  true
+                     }
+                 ],
+    "chosen":  null,
+    "seed":  1788217978
+}

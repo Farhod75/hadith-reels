@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6478-send",
+  "model": "fal-ai/flux-2",
+  "prompt": "Present day, evening at home, soft warm lamp light in a blurred living room. Very close view over the shoulder of one man: only his two hands in dark blue long sleeves are in the picture, his head is out of the frame. The left hand holds a smartphone upright. The screen shows a plain simple chat with empty pale grey and pale green message bubbles without any words, and one round green button with a small white paper plane at the lower right corner of the screen. The thumb of his right hand has stopped in the air just above this round button and does not touch it. Exactly two hands, five natural fingers on each. One phone only. No other people. Feeling of a pause before sending. The phone and the hands are large and sharp in the upper middle of the frame, fully inside the frame and not cropped, with the blurred dark table continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d437-83eb-7341-9e61-8da6b47da5c1",
+  "submitted_utc": "2027-01-02T02:25:37.4947452Z",
+  "completed_utc": "2027-01-02T02:26:50.4457417Z",
+  "variants": [
+    {
+      "n": 1,
+      "file": "out\\refs\\b6478-send-1.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d670/KC7rdE11pMXLm2JfQ8PYz_1TsHhl0R.png",
+      "downloaded": true
+    },
+    {
+      "n": 2,
+      "file": "out\\refs\\b6478-send-2.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d670/4en-89hzLh0J1Mt5-OMEH_EXyHZvJQ.png",
+      "downloaded": true
+    },
+    {
+      "n": 3,
+      "file": "out\\refs\\b6478-send-3.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d670/TZgaFb0qMgkvCpvfvitYV_sKYJFqRn.png",
+      "downloaded": true
+    },
+    {
+      "n": 4,
+      "file": "out\\refs\\b6478-send-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d670/e3I_w03ueyJEH2DSYZtJh_WGneb8lG.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 4,
+  "seed": 1696815636
+}

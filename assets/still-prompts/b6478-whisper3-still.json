@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "mode": "text-to-image",
+  "name": "b6478-whisper3",
+  "model": "fal-ai/flux-2",
+  "prompt": "A medieval market street in the Islamic world, cool grey light, plain stone walls and wooden awnings. Exactly three men in simple plain long loose robes and small simple wound turbans, no stripes, no pattern. In the front on the left two men stand close together, seen from behind at a three-quarter back angle, and lean their heads toward each other, one of them holds his open hand beside his mouth to whisper. Farther away on the right a third man walks away from them alone with his head bowed and his shoulders low, seen from behind. No face is visible: no cheek, no beard, no profile. Exactly three men. No weapons, no animals, no modern objects. Feeling of a hurtful word said behind someone's back. The men are in the upper middle of the frame, fully inside the frame and not cropped, with the same stone paving continuing below. Vertical 9:16 photorealistic cinematic photograph, one single real photograph, natural proportions, sharp detail. No text, no writing, no letters, no signs, no logos, no watermark.",
+  "image_size": "portrait_16_9",
+  "num_inference_steps": 28,
+  "safety_tolerance": "2",
+  "count_requested": 4,
+  "request_id": "01a2d434-97a7-7c82-8dd5-d945b9eed0ef",
+  "submitted_utc": "2027-01-02T02:22:25.9416330Z",
+  "completed_utc": "2027-01-02T02:23:24.2732007Z",
+  "variants": [
+    {
+      "n": 4,
+      "file": "out\\refs\\b6478-whisper-4.jpg",
+      "url": "https://v3b.fal.media/files/b/0ab8d65c/D6_m37XUoebl6jE-8NSjM_fTwxDoQ3.png",
+      "downloaded": true
+    }
+  ],
+  "chosen": 1,
+  "seed": 2055904674,
+  "output": {
+    "file": "out\\refs\\b6478-whisper3-1.jpg"
+  },
+  "note": "b6478-whisper variant 4, the visible eye put in soft shadow locally (PIL, no model)."
+}

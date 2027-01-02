@@ -1,0 +1,39 @@
+[
+  {
+    "candidate_id": "5f5df140-1e00-48a1-98e0-9859178e9ad4",
+    "ref": "bukhari #6478",
+    "text_arabic": "إِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ رِضْوَانِ اللَّهِ لاَ يُلْقِي لَهَا بَالاً، يَرْفَعُ اللَّهُ بِهَا دَرَجَاتٍ، وَإِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ سَخَطِ اللَّهِ لاَ يُلْقِي لَهَا بَالاً يَهْوِي بِهَا فِي جَهَنَّمَ.",
+    "proposed": {
+      "text_english": "A servant speaks a word that pleases Allah, giving it no thought, and Allah raises him by it in degrees; and a servant speaks a word that incurs the displeasure of Allah, giving it no thought, and he falls by it into Hell.",
+      "text_russian": "Поистине, раб (Аллаха) произносит слово, вызывающее довольство Аллаха, не придавая ему значения, и Аллах возвышает его этим на (многие) степени. И поистине, раб произносит слово, вызывающее гнев Аллаха, не придавая ему значения, и оно ввергает его из-за этого в Геенну.",
+      "text_uzbek_cyrillic": "Албатта, банда Аллоҳнинг розилигидан бўлган бир сўзни айтадики, унга аҳамият бермайди, Аллоҳ у сабабли унинг даражаларини кўтаради. Ва албатта, банда Аллоҳнинг ғазабидан бўлган бир сўзни айтадики, унга аҳамият бермайди, у сабабли жаҳаннамга йиқилади.",
+      "text_tajik": "Ҳамоно банда суханеро мегӯяд, ки мояи хушнудии Аллоҳ аст, ва ба он аҳамияте намедиҳад, вале Аллоҳ ба сабаби он дараҷаҳояшро баланд мекунад; ва ҳамоно банда суханеро мегӯяд, ки мояи хашми Аллоҳ аст, ва ба он аҳамияте намедиҳад, вале ба сабаби он дар ҷаҳаннам меафтад."
+    },
+    "translation_meta": {
+      "text_english": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-02T01:59:06+00:00"
+      },
+      "text_russian": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-02T01:59:09+00:00"
+      },
+      "text_uzbek_cyrillic": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-02T01:59:14+00:00"
+      },
+      "text_tajik": {
+        "provenance": "machine",
+        "model": "claude-sonnet-5",
+        "source_field": "text_arabic",
+        "at": "2027-01-02T01:59:19+00:00"
+      }
+    }
+  }
+]

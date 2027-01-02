@@ -7676,6 +7676,60 @@
       "verified": true,
       "notes": "Medieval, dusk: the traveller sits with his sandals one step from a small campfire of thin twigs (the twigs of Musnad Ahmad 22808). An ordinary fire, Hell is not depicted. Bukhari 6488 (nearer than the sandal strap). MODE B, no faces. FLUX stills -> CODE MOTION.",
       "prompt_sidecar": "assets/still-prompts/b6488-fire-still.json"
+    },
+    "b6478-mat.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Prophetic era: a palm mat and a clay jug under date palms. No people. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6478-mat-still.json"
+    },
+    "b6478-kind2.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: a man comforts a sad old man, hand on his shoulder, from behind. Plain robes, white turbans. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6478-kind2-still.json"
+    },
+    "b6478-steps.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Stone steps rise up a green mountainside toward the light. No people. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6478-steps-still.json"
+    },
+    "b6478-whisper3.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Medieval: two men whisper behind the back of a third who walks away alone. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6478-whisper3-still.json"
+    },
+    "b6478-drop.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "One stone falls from a cliff edge into a deep dark gorge. No people; Hell is not depicted. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6478-drop-still.json"
+    },
+    "b6478-send.mp4": {
+      "classification": "scene",
+      "lanes": [
+        "adults"
+      ],
+      "verified": true,
+      "notes": "Moral, present day: a finger stops beside the send button; the chat on the screen has no words. Bukhari 6478 (one word without thinking). MODE B, no faces. FLUX stills -> CODE MOTION.",
+      "prompt_sidecar": "assets/still-prompts/b6478-send-still.json"
     }
   }
 }

@@ -24,9 +24,11 @@ The operator ran the Sol 6.1 audit on `out/deliverables/sol-audit-2026-11-03.zip
 (snapshot 57eedca). Each finding was re-read against the code at fa359d3 before
 it went on this list (CLAUDE.md "verify the premise"). R-numbers are Sol's.
 
-- **Sahih al-Bukhari #6488 (Nearer Than Your Sandal Strap) - PUBLISHED 2027-01-01 (R526-R529, TG 710-713, YT -b52c1r2DRI / jaxaRSodxlw / fPFKwVoiHwk / h6ISOO-zYUw, no claims; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 1084737451312423, RU 2076164106403699, UZ 2248357559398341, TJ 2626231344537314; TikTok by the operator); library e6046872, slug bukhari-6488. Next reel: R530.**
+- **Sahih al-Bukhari #6478 (One Word Without Thinking) - PUBLISHED 2027-01-01 (R530-R533, TG 714-721, YT i2t0gpSd5kI / CIHBvJIawj8 / Ikw_TmMkedo / Lw84SQGUnZI, no notices; IG+FB by publish-run.mjs, FB AI badge seen on all four: EN 2519075065568561, RU 1541911974483099, UZ 1165986786440027, TJ 1210322814808459; TikTok handed to the operator); library 5bb8b9ec, slug bukhari-6478. Next reel: R534.**
+- Open: #6478 explanation page: HadeethEnc 3608 (ar/en/ru; no Uzbek or Tajik); add with fetch-explanation.py on the operator's yes.
+- Proposed 2027-01-01, no yes yet: Kling only for the opening scene and the scenes where motion matters, on two sets from R534. Median views per reel 5-9 days after posting, Kling (R250-R333) against code motion (R334 on): YouTube 124 / 256, TikTok 0 / 114, Instagram 1751 / 474. The Instagram fall began while Kling was in use; cause not proven.
 - Open: Shorts published before #6488 leave YouTube's AI question unanswered (P542 answers it from now on). Answering them in Studio needs the operator's yes.
-- Candidates on small sins (operator asked 2027-01-01): Musnad Ahmad 22808 (sticks for one fire, HadeethEnc 66224), Bukhari 6478 (a word said without thought). Bukhari 6492 and 6308 (HadeethEnc 3300 for the first) are words of Anas and Ibn Masud, not of the Prophet.
+- Candidates on small sins (operator asked 2027-01-01): Musnad Ahmad 22808 (sticks for one fire, HadeethEnc 66224) (Bukhari 6478 done, R530-R533). Bukhari 6492 and 6308 (HadeethEnc 3300 for the first) are words of Anas and Ibn Masud, not of the Prophet.
 - DONE 2027-01-01 (P541): the scheduled task "Отчёт по просмотрам рилсов" runs scripts/views/*.js unchanged, ticks "Публикации" + "Лента Instagram", and calls collect.py --skip fb. On the operator's yes the separate Facebook run is dropped: Meta gives one number for both.
 - Open: #6407 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.
 - Open: #2441 has no explanation page: find-hadeethenc.py finds no entry in HadeethEnc.

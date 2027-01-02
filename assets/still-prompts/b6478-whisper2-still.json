@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "mode": "kontext-edit",
+  "name": "b6478-whisper2",
+  "model": "fal-ai/flux-pro/kontext",
+  "prompt": "Change only the heads of the two men in the front. Turn both heads further away from the camera while they still lean close to each other, so that only the backs of their turbans and the hair at the back of their necks are visible: no eyes, no nose, no cheek, no beard, no profile. The right man still holds his hand up beside his mouth. Keep everything else exactly the same: the same two men in grey robes with their feet, the third man walking away alone in the distance with both his feet, the market stalls, the awnings, the stone walls, the wet stone paving, the light, the colours and the framing.",
+  "aspect_ratio": "9:16",
+  "source": {
+    "file": "out\\refs\\b6478-whisper-4.jpg",
+    "sha256": "0798eb674f07b63d327ded3963ff2b994f0bd70a9c111253ae4dabcd556201ca",
+    "bytes": 991543
+  },
+  "submitted_utc": "2027-01-02T02:28:06.2945000Z",
+  "completed_utc": "2027-01-02T02:28:21.2985604Z",
+  "output": {
+    "file": "out\\refs\\b6478-whisper2.jpg",
+    "url": "https://v3b.fal.media/files/b/0ab8d67a/BCkpWI780EDAehtd46YPq_3cc97236aeba45ccab3f6f70850f8068.jpg",
+    "width": 752,
+    "height": 1392
+  },
+  "chosen": null,
+  "seed": 1935605373
+}
